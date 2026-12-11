@@ -1,0 +1,433 @@
+"""Polymarket live tennis edge alerts -> ntfy push notifications.
+
+MODE=discover : listen for ~20 min, then send ONE summary push showing what the
+                Polymarket sports feed and market structure really look like.
+MODE=alert    : watch live tennis games, compare model fair odds with the live
+                market price, push an alert when your edge rules are met.
+
+Needs: NTFY_TOPIC (secret). Optional: MODE, RUN_SECONDS, DISCOVER_SECONDS.
+Alert-only. It never places bets.
+"""
+import asyncio
+import csv
+import json
+import os
+import re
+import time
+import unicodedata
+from datetime import datetime, timezone
+
+import requests
+import websockets
+
+import model
+
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
+MODE = os.environ.get("MODE", "discover").strip().lower()
+RUN_SECONDS = int(os.environ.get("RUN_SECONDS", str(5 * 3600 + 50 * 60)))
+DISCOVER_SECONDS = int(os.environ.get("DISCOVER_SECONDS", "1200"))
+TENNIS_WORDS = [w.strip() for w in os.environ.get(
+    "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger").lower().split(",")]
+ELO_FILE = os.environ.get("ELO_FILE", "Challenger_Elo_ratings.csv")
+ALERT_LOG = "alerts_log.csv"
+PRIOR_FILE = "prior_cache.json"
+COOLDOWN = 240  # seconds between repeat alerts on the same game/side
+MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
+
+SPORTS_WS = "wss://sports-api.polymarket.com/ws"
+GAMMA = "https://gamma-api.polymarket.com"
+CLOB = "https://clob.polymarket.com"
+FEE = 0.02
+
+SKIP_WORDS = ("next gen", "nextgen", "fast4", "fast 4")
+
+
+# ------------------------------------------------------------------ utils
+def log(*a):
+    print(datetime.now(timezone.utc).strftime("%H:%M:%S"), *a, flush=True)
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z ]", " ", s).split()
+
+
+def push(title, body, priority="default"):
+    if not NTFY_TOPIC:
+        log("NO NTFY_TOPIC SET:", title, body)
+        return
+    try:
+        requests.post(
+            f"https://ntfy.sh/{NTFY_TOPIC}",
+            data=body.encode("utf-8"),
+            headers={"Title": title.encode("ascii", "ignore").decode(),
+                     "Priority": priority, "Tags": "tennis"},
+            timeout=15,
+        )
+    except Exception as e:  # noqa
+        log("push failed", e)
+
+
+def get_json(url, params=None):
+    try:
+        r = requests.get(url, params=params, timeout=15)
+        if r.status_code == 200:
+            return r.json()
+        log("HTTP", r.status_code, url)
+    except Exception as e:  # noqa
+        log("GET failed", url, e)
+    return None
+
+
+def js(v):
+    """Gamma returns some list fields as JSON strings."""
+    if isinstance(v, str):
+        try:
+            return json.loads(v)
+        except Exception:
+            return v
+    return v
+
+
+# --------------------------------------------------------------- Elo file
+def load_elo():
+    players = {}
+    if not os.path.exists(ELO_FILE):
+        return players
+    with open(ELO_FILE, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            toks = norm(r.get("Player", ""))
+            if not toks:
+                continue
+            def num(k):
+                try:
+                    return float(r.get(k) or "")
+                except ValueError:
+                    return None
+            players.setdefault(toks[-1], []).append({
+                "toks": toks, "overall": num("Overall Elo"),
+                "hard": num("Hard rating"), "clay": num("Clay rating")})
+    return players
+
+
+def find_elo(players, name, surface):
+    toks = norm(name)
+    if not toks:
+        return None
+    cands = players.get(toks[-1], [])
+    if len(toks) > 1:  # use first name / initial when available
+        cands = [c for c in cands if c["toks"][0][0] == toks[0][0]]
+    if len(cands) != 1:  # none or ambiguous (look-alike names) -> no Elo
+        return None
+    c = cands[0]
+    if c["overall"] is None:
+        return None
+    surf = c.get(surface)
+    return (c["overall"] + surf) / 2 if surf else c["overall"]
+
+
+# ------------------------------------------------------------ score parse
+def set_done(a, b):
+    return (a >= 6 and a - b >= 2) or (b >= 6 and b - a >= 2) or sorted((a, b)) == [6, 7]
+
+
+def parse_sets(score):
+    """Return list of (gamesHome, gamesAway) per set, or None if the format is
+    not recognised as set-by-set game scores (e.g. '6-3, 2-1')."""
+    if not score or not isinstance(score, str):
+        return None
+    pairs = re.findall(r"(\d{1,2})\s*-\s*(\d{1,2})", score)
+    if not pairs:
+        return None
+    sets = [(int(a), int(b)) for a, b in pairs]
+    if len(sets) == 1:
+        a, b = sets[0]
+        # A single pair is ambiguous (sets won vs games in first set): reject
+        # if it looks like a sets tally.
+        if max(a, b) <= 2 and not set_done(a, b):
+            return None
+    if len(sets) > 3 or any(max(a, b) > 7 for a, b in sets):
+        return None
+    return sets
+
+
+# ---------------------------------------------------------------- markets
+class MarketBook:
+    """Finds a game's moneyline market and reads prices."""
+
+    def __init__(self):
+        self.cache = {}
+
+    def lookup(self, slug):
+        if slug in self.cache:
+            return self.cache[slug]
+        data = get_json(f"{GAMMA}/events", {"slug": slug})
+        ev = data[0] if isinstance(data, list) and data else None
+        info = None
+        if ev:
+            for m in ev.get("markets", []):
+                outs = js(m.get("outcomes"))
+                toks = js(m.get("clobTokenIds"))
+                q = (m.get("question") or "").lower()
+                kind = (m.get("sportsMarketType") or "").lower()
+                if not (isinstance(outs, list) and isinstance(toks, list)
+                        and len(outs) == 2 and len(toks) == 2):
+                    continue
+                if any(w in q for w in ("set ", "o/u", "handicap", "total", "spread")):
+                    continue
+                if kind and kind != "moneyline":
+                    continue
+                info = {"title": ev.get("title", ""), "outcomes": outs,
+                        "tokens": toks, "question": m.get("question", ""),
+                        "prices": js(m.get("outcomePrices"))}
+                break
+        self.cache[slug] = info
+        return info
+
+    @staticmethod
+    def ask(token):
+        d = get_json(f"{CLOB}/price", {"token_id": token, "side": "BUY"})
+        try:
+            return float(d["price"])
+        except Exception:
+            return None
+
+    @staticmethod
+    def bid(token):
+        d = get_json(f"{CLOB}/price", {"token_id": token, "side": "SELL"})
+        try:
+            return float(d["price"])
+        except Exception:
+            return None
+
+
+def match_side(name, outcomes):
+    """Which outcome index (0/1) corresponds to this player name, else None."""
+    toks = norm(name)
+    hits = []
+    for i, o in enumerate(outcomes):
+        otoks = norm(o)
+        if toks and otoks and (toks[-1] in otoks or otoks[-1] in toks):
+            hits.append(i)
+    return hits[0] if len(hits) == 1 else None
+
+
+# ------------------------------------------------------------------- bot
+class Bot:
+    def __init__(self):
+        self.elo = load_elo()
+        self.markets = MarketBook()
+        self.games = {}
+        self.last_alert = {}
+        self.priors = {}
+        self.seen_leagues = {}
+        self.samples = []
+        self.sample_slugs = []
+        self.unparsed = {}
+        if os.path.exists(PRIOR_FILE):
+            try:
+                self.priors = json.load(open(PRIOR_FILE))
+            except Exception:
+                self.priors = {}
+
+    def is_tennis(self, g):
+        lg = str(g.get("leagueAbbreviation", "")).lower()
+        slug = str(g.get("slug", "")).lower()
+        return any(w in lg or slug.startswith(w) or f"-{w}-" in slug for w in TENNIS_WORDS)
+
+    def save_priors(self):
+        try:
+            json.dump(self.priors, open(PRIOR_FILE, "w"))
+        except Exception:
+            pass
+
+    # ---- prior (pre-match fair probability that home wins)
+    def prior_for(self, g, info, home_idx):
+        gid = str(g.get("gameId") or g.get("slug"))
+        if gid in self.priors:
+            return self.priors[gid]
+        sets = parse_sets(g.get("score"))
+        at_start = sets is not None and len(sets) == 1 and sum(sets[0]) <= 1
+        status = str(g.get("status", "")).lower()
+        if status == "scheduled" or at_start:
+            ask = MarketBook.ask(info["tokens"][home_idx])
+            opp = MarketBook.ask(info["tokens"][1 - home_idx])
+            if ask and opp and 0.9 < ask + opp < 1.15:
+                p = ask / (ask + opp)
+                self.priors[gid] = p
+                self.save_priors()
+                return p
+        # fall back to Elo only (men, both players found) when we missed the start
+        surface = "clay" if "clay" in (info["title"] or "").lower() else "hard"
+        rh = find_elo(self.elo, g.get("homeTeam", ""), surface)
+        ra = find_elo(self.elo, g.get("awayTeam", ""), surface)
+        if rh and ra:
+            return model.elo_prob(rh, ra)
+        return None
+
+    def tour_for(self, g, info):
+        text = f"{g.get('leagueAbbreviation','')} {g.get('slug','')} {info['title']}".lower()
+        if "wta" in text or "women" in text or "-w15" in text or "-w35" in text or "w15" in text or "w35" in text:
+            return "women"
+        return "men"
+
+    # ---- one game update
+    def on_game(self, g):
+        if not isinstance(g, dict):
+            return
+        lg = str(g.get("leagueAbbreviation", "")).lower()
+        self.seen_leagues[lg] = self.seen_leagues.get(lg, 0) + 1
+        if not self.is_tennis(g):
+            return
+        gid = str(g.get("gameId") or g.get("slug"))
+        self.games[gid] = g
+        if len(self.samples) < 8 and (not self.samples or json.dumps(g)[:200] not in
+                                      [s[:200] for s in self.samples]):
+            self.samples.append(json.dumps(g)[:600])
+        slug = g.get("slug")
+        if slug and slug not in self.sample_slugs and len(self.sample_slugs) < 3:
+            self.sample_slugs.append(slug)
+        if MODE != "alert":
+            return
+        if not g.get("live") or g.get("ended"):
+            return
+        self.evaluate(g)
+
+    def evaluate(self, g):
+        text = f"{g.get('slug','')} {g.get('homeTeam','')} {g.get('awayTeam','')}".lower()
+        if any(w in text for w in SKIP_WORDS):
+            return
+        sets = parse_sets(g.get("score"))
+        if sets is None:
+            gid = str(g.get("gameId"))
+            if gid not in self.unparsed:
+                self.unparsed[gid] = g.get("score")
+            return
+        info = self.markets.lookup(g.get("slug", ""))
+        if not info:
+            return
+        home_idx = match_side(g.get("homeTeam", ""), info["outcomes"])
+        if home_idx is None:
+            return  # can't safely map players to outcomes (lookalike names etc.)
+        prior = self.prior_for(g, info, home_idx)
+        if prior is None:
+            return
+        tour = self.tour_for(g, info)
+        p_home = model.live_match_prob(prior, tour, sets)
+        if p_home is None:
+            return
+        asks = [MarketBook.ask(t) for t in info["tokens"]]
+        if None in asks:
+            return
+        # glitch guard: both sides should roughly sum to 1
+        if not (0.92 <= sum(asks) <= 1.10):
+            return
+        for side, label_idx in ((0, home_idx), (1, 1 - home_idx)):
+            fair = p_home if side == 0 else 1 - p_home
+            price = asks[label_idx]
+            if price >= 0.97 or price <= 0.03:
+                continue
+            edge = fair - price
+            if edge > MAX_EDGE:
+                # Too good to be true: usually a wrong score, a home/away mix-up
+                # or a stale feed. Don't tell you to bet; just flag it once.
+                key = (str(g.get("gameId")), "suspicious")
+                if key not in self.last_alert:
+                    self.last_alert[key] = time.time()
+                    push("Check data: huge edge",
+                         f"{g.get('homeTeam')} vs {g.get('awayTeam')} score {sets}: model says "
+                         f"{fair*100:.0f}% vs app {price*100:.0f}%. Probably bad data - NOT a bet signal.",
+                         "low")
+                continue
+            stake = model.stake_for(edge, price, live=True)
+            if stake is None:
+                continue
+            name = g.get("homeTeam") if side == 0 else g.get("awayTeam")
+            key = (str(g.get("gameId")), side)
+            if time.time() - self.last_alert.get(key, 0) < COOLDOWN:
+                continue
+            self.last_alert[key] = time.time()
+            payout = (1 - price) / price
+            ev = fair * payout * (1 - FEE) - (1 - fair)
+            score_txt = " ".join(f"{a}-{b}" for a, b in sets)
+            body = (
+                f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
+                f"Score (home-away): {score_txt}\n"
+                f"BET: {name} to win\n"
+                f"Fair {model.american(fair)} ({fair*100:.0f}%) vs app {model.american(price)} ({price*100:.0f}%)\n"
+                f"Edge {edge*100:.1f} pts, EV after fee {ev*100:+.0f}%\n"
+                f"Stake ${stake:.2f}. Check names + score before betting."
+            )
+            push(f"EDGE ${stake:.2f}: {name}", body, "high")
+            log("ALERT", body.replace("\n", " | "))
+            new = not os.path.exists(ALERT_LOG)
+            with open(ALERT_LOG, "a", newline="") as f:
+                w = csv.writer(f)
+                if new:
+                    w.writerow(["time_utc", "game", "side", "score", "fair", "price", "edge", "stake"])
+                w.writerow([datetime.now(timezone.utc).isoformat(), slug_of(g), name,
+                            score_txt, round(fair, 4), price, round(edge, 4), stake])
+
+    # ---- discovery summary
+    def discovery_report(self):
+        lines = ["LEAGUES SEEN: " + ", ".join(f"{k or '?'}={v}" for k, v in
+                                              sorted(self.seen_leagues.items(), key=lambda x: -x[1])[:15])]
+        lines.append(f"TENNIS GAMES: {len(self.games)}")
+        for s in self.samples[:4]:
+            lines.append("MSG: " + s[:400])
+        for slug in self.sample_slugs[:2]:
+            data = get_json(f"{GAMMA}/events", {"slug": slug})
+            ev = data[0] if isinstance(data, list) and data else None
+            if not ev:
+                lines.append(f"GAMMA {slug}: no event found")
+                continue
+            ms = [f"{(m.get('sportsMarketType') or '?')}|{m.get('question','')[:50]}|{js(m.get('outcomes'))}"
+                  for m in ev.get("markets", [])[:6]]
+            lines.append(f"GAMMA {slug}: " + " ;; ".join(ms))
+        text = "\n".join(lines)
+        return text[:3900]
+
+
+def slug_of(g):
+    return g.get("slug") or g.get("gameId")
+
+
+async def run():
+    bot = Bot()
+    duration = DISCOVER_SECONDS if MODE == "discover" else RUN_SECONDS
+    end = time.time() + duration
+    push(f"Tennis bot started ({MODE})", f"Running up to {duration//60} min.", "low")
+    while time.time() < end:
+        try:
+            async with websockets.connect(SPORTS_WS, ping_interval=None) as ws:
+                log("connected")
+                while time.time() < end:
+                    try:
+                        raw = await asyncio.wait_for(ws.recv(), timeout=30)
+                    except asyncio.TimeoutError:
+                        continue
+                    if raw == "ping":
+                        await ws.send("pong")
+                        continue
+                    try:
+                        msg = json.loads(raw)
+                    except Exception:
+                        continue
+                    for g in (msg if isinstance(msg, list) else [msg]):
+                        bot.on_game(g)
+        except Exception as e:  # reconnect on any failure
+            log("ws error", repr(e))
+            await asyncio.sleep(5)
+    if MODE == "discover":
+        push("Tennis bot: feed check", bot.discovery_report(), "default")
+    else:
+        if bot.unparsed:
+            sample = list(bot.unparsed.values())[:5]
+            push("Tennis bot: unreadable scores", f"Could not read score format: {sample}", "low")
+        push("Tennis bot stopped", "Run ended (a new run starts on schedule).", "low")
+    log("done")
+
+
+if __name__ == "__main__":
+    asyncio.run(run())
