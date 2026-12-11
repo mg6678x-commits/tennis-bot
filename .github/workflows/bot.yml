@@ -1,0 +1,36 @@
+name: tennis-bot
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "discover or alert"
+        default: "discover"
+
+concurrency:
+  group: tennis-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Restore saved pre-match prices
+        uses: actions/cache@v4
+        with:
+          path: prior_cache.json
+          key: priors-${{ github.run_id }}
+          restore-keys: priors-
+      - name: Run bot
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MODE: ${{ github.event.inputs.mode || vars.BOT_MODE || 'discover' }}
+        run: python bot.py
