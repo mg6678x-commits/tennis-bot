@@ -137,16 +137,12 @@ def parse_sets(score):
     not recognised as set-by-set game scores (e.g. '6-3, 2-1')."""
     if not score or not isinstance(score, str):
         return None
+    score = re.sub(r"\(\s*\d+\s*-\s*\d+\s*\)", "", score)  # drop tiebreak scores
     pairs = re.findall(r"(\d{1,2})\s*-\s*(\d{1,2})", score)
     if not pairs:
         return None
     sets = [(int(a), int(b)) for a, b in pairs]
-    if len(sets) == 1:
-        a, b = sets[0]
-        # A single pair is ambiguous (sets won vs games in first set): reject
-        # if it looks like a sets tally.
-        if max(a, b) <= 2 and not set_done(a, b):
-            return None
+    # Feed check confirmed scores are always set-by-set games ("6-3, 1-6, 0-0").
     if len(sets) > 3 or any(max(a, b) > 7 for a, b in sets):
         return None
     return sets
@@ -213,6 +209,28 @@ def match_side(name, outcomes):
     return hits[0] if len(hits) == 1 else None
 
 
+def slug_home_idx(slug, outcomes):
+    """Feed slugs look like itf-lieber1-segger1-2026-12-03 (home first).
+    Match each slug name stub to one outcome; return the home outcome index."""
+    parts = (slug or "").lower().split("-")
+    if len(parts) < 3:
+        return None
+    stubs = [re.sub(r"[^a-z]", "", parts[1]), re.sub(r"[^a-z]", "", parts[2])]
+    if not all(stubs):
+        return None
+    def hits(stub):
+        return [i for i, o in enumerate(outcomes)
+                if any(t.startswith(stub) or stub.startswith(t) for t in norm(o) if len(t) > 2)]
+    h, a = hits(stubs[0]), hits(stubs[1])
+    if len(h) == 1 and len(a) == 1 and h[0] != a[0]:
+        return h[0]
+    return None
+
+
+def game_id(g):
+    return str(g.get("gameId") or g.get("slug"))
+
+
 # ------------------------------------------------------------------- bot
 class Bot:
     def __init__(self):
@@ -244,7 +262,7 @@ class Bot:
 
     # ---- prior (pre-match fair probability that home wins)
     def prior_for(self, g, info, home_idx):
-        gid = str(g.get("gameId") or g.get("slug"))
+        gid = game_id(g)
         if gid in self.priors:
             return self.priors[gid]
         sets = parse_sets(g.get("score"))
@@ -260,15 +278,15 @@ class Bot:
                 return p
         # fall back to Elo only (men, both players found) when we missed the start
         surface = "clay" if "clay" in (info["title"] or "").lower() else "hard"
-        rh = find_elo(self.elo, g.get("homeTeam", ""), surface)
-        ra = find_elo(self.elo, g.get("awayTeam", ""), surface)
+        rh = find_elo(self.elo, info["outcomes"][home_idx], surface)
+        ra = find_elo(self.elo, info["outcomes"][1 - home_idx], surface)
         if rh and ra:
             return model.elo_prob(rh, ra)
         return None
 
     def tour_for(self, g, info):
         text = f"{g.get('leagueAbbreviation','')} {g.get('slug','')} {info['title']}".lower()
-        if "wta" in text or "women" in text or "-w15" in text or "-w35" in text or "w15" in text or "w35" in text:
+        if "wta" in text or "women" in text or re.search(r"\bw(15|25|35|50|75|100)\b", text):
             return "women"
         return "men"
 
@@ -280,7 +298,7 @@ class Bot:
         self.seen_leagues[lg] = self.seen_leagues.get(lg, 0) + 1
         if not self.is_tennis(g):
             return
-        gid = str(g.get("gameId") or g.get("slug"))
+        gid = game_id(g)
         self.games[gid] = g
         if len(self.samples) < 8 and (not self.samples or json.dumps(g)[:200] not in
                                       [s[:200] for s in self.samples]):
@@ -300,21 +318,27 @@ class Bot:
             return
         sets = parse_sets(g.get("score"))
         if sets is None:
-            gid = str(g.get("gameId"))
+            gid = game_id(g)
             if gid not in self.unparsed:
                 self.unparsed[gid] = g.get("score")
             return
         info = self.markets.lookup(g.get("slug", ""))
         if not info:
             return
-        home_idx = match_side(g.get("homeTeam", ""), info["outcomes"])
+        home_idx = slug_home_idx(g.get("slug"), info["outcomes"])
+        if home_idx is None and g.get("homeTeam"):
+            home_idx = match_side(g.get("homeTeam", ""), info["outcomes"])
         if home_idx is None:
             return  # can't safely map players to outcomes (lookalike names etc.)
         prior = self.prior_for(g, info, home_idx)
         if prior is None:
             return
+        home_name = info["outcomes"][home_idx]
+        away_name = info["outcomes"][1 - home_idx]
         tour = self.tour_for(g, info)
-        p_home = model.live_match_prob(prior, tour, sets)
+        serving = str(((g.get("liveState") or {}).get("tennis") or {}).get("serving", "")).lower()
+        server = {"home": "A", "away": "B"}.get(serving)
+        p_home = model.live_match_prob(prior, tour, sets, server)
         if p_home is None:
             return
         asks = [MarketBook.ask(t) for t in info["tokens"]]
@@ -332,19 +356,19 @@ class Bot:
             if edge > MAX_EDGE:
                 # Too good to be true: usually a wrong score, a home/away mix-up
                 # or a stale feed. Don't tell you to bet; just flag it once.
-                key = (str(g.get("gameId")), "suspicious")
+                key = (game_id(g), "suspicious")
                 if key not in self.last_alert:
                     self.last_alert[key] = time.time()
                     push("Check data: huge edge",
-                         f"{g.get('homeTeam')} vs {g.get('awayTeam')} score {sets}: model says "
+                         f"{home_name} vs {away_name} score {sets}: model says "
                          f"{fair*100:.0f}% vs app {price*100:.0f}%. Probably bad data - NOT a bet signal.",
                          "low")
                 continue
             stake = model.stake_for(edge, price, live=True)
             if stake is None:
                 continue
-            name = g.get("homeTeam") if side == 0 else g.get("awayTeam")
-            key = (str(g.get("gameId")), side)
+            name = home_name if side == 0 else away_name
+            key = (game_id(g), side)
             if time.time() - self.last_alert.get(key, 0) < COOLDOWN:
                 continue
             self.last_alert[key] = time.time()
@@ -352,7 +376,7 @@ class Bot:
             ev = fair * payout * (1 - FEE) - (1 - fair)
             score_txt = " ".join(f"{a}-{b}" for a, b in sets)
             body = (
-                f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
+                f"{home_name} vs {away_name}\n"
                 f"Score (home-away): {score_txt}\n"
                 f"BET: {name} to win\n"
                 f"Fair {model.american(fair)} ({fair*100:.0f}%) vs app {model.american(price)} ({price*100:.0f}%)\n"
