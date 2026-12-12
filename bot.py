@@ -370,6 +370,26 @@ class Bot:
                 w.writerow([datetime.now(timezone.utc).isoformat(), slug_of(g), name,
                             score_txt, round(fair, 4), price, round(edge, 4), stake])
 
+    # ---- live score for the sell tracker
+    def live_lookup(self, slug, side, title=""):
+        """Return (set scores, side_is_home, tour) for a live game, else None."""
+        g = next((x for x in list(self.games.values())
+                  if x.get("slug") == slug and x.get("live") and not x.get("ended")), None)
+        if not g:
+            return None
+        sets = parse_sets(g.get("score"))
+        if sets is None:
+            return None
+        side_t = norm(side)
+        home_t, away_t = norm(g.get("homeTeam", "")), norm(g.get("awayTeam", ""))
+        if not side_t:
+            return None
+        in_home = side_t[-1] in home_t
+        in_away = side_t[-1] in away_t
+        if in_home == in_away:      # can't tell which player it is
+            return None
+        return sets, in_home, self.tour_for(g, {"title": title})
+
     # ---- discovery summary
     def discovery_report(self):
         lines = ["LEAGUES SEEN: " + ", ".join(f"{k or '?'}={v}" for k, v in
@@ -399,7 +419,7 @@ async def run():
     duration = DISCOVER_SECONDS if MODE == "discover" else RUN_SECONDS
     end = time.time() + duration
     push(f"Tennis bot started ({MODE})", f"Running up to {duration//60} min.", "low")
-    closer = asyncio.create_task(closes.loop(end))  # closing prices for open bets
+    closer = asyncio.create_task(closes.loop(end, bot.live_lookup))  # closes + sell alerts
     while time.time() < end:
         try:
             async with websockets.connect(SPORTS_WS, ping_interval=None) as ws:
