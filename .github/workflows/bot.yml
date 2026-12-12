@@ -26,7 +26,9 @@ jobs:
       - name: Restore saved pre-match prices
         uses: actions/cache@v4
         with:
-          path: prior_cache.json
+        path: |
+            prior_cache.json
+            closes_state.json
           key: priors-${{ github.run_id }}
           restore-keys: priors-
       - name: Run bot
