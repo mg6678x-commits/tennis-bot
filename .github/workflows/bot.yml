@@ -13,6 +13,9 @@ concurrency:
   group: tennis-bot
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -35,4 +38,14 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           MODE: ${{ github.event.inputs.mode || vars.BOT_MODE || 'discover' }}
+          RUN_SECONDS: "20400"  # 5h40m, leaves time to save data before the 355-min limit
         run: python bot.py
+      - name: Save recorded data to the repo
+        if: always()
+        run: |
+          git config user.name "tennis-bot"
+          git config user.email "tennis-bot@users.noreply.github.com"
+          git add data/ || true
+          git commit -m "data $(date -u +%Y-%m-%d_%H%M)" || echo "nothing new"
+          git pull --rebase --autostash || true
+          git push || echo "push failed"
