@@ -22,6 +22,7 @@ import websockets
 
 import closes
 import model
+import recorder
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 MODE = os.environ.get("MODE", "discover").strip().lower()
@@ -30,7 +31,7 @@ DISCOVER_SECONDS = int(os.environ.get("DISCOVER_SECONDS", "1200"))
 TENNIS_WORDS = [w.strip() for w in os.environ.get(
     "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger").lower().split(",")]
 ELO_FILE = os.environ.get("ELO_FILE", "Challenger_Elo_ratings.csv")
-ALERT_LOG = "alerts_log.csv"
+ALERT_LOG = "data/alerts_log.csv"  # paper bets, committed to the repo
 PRIOR_FILE = "prior_cache.json"
 COOLDOWN = 240  # seconds between repeat alerts on the same game/side
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
@@ -362,6 +363,7 @@ class Bot:
             )
             push(f"EDGE ${stake:.2f}: {name}", body, "high")
             log("ALERT", body.replace("\n", " | "))
+            os.makedirs("data", exist_ok=True)
             new = not os.path.exists(ALERT_LOG)
             with open(ALERT_LOG, "a", newline="") as f:
                 w = csv.writer(f)
@@ -420,6 +422,8 @@ async def run():
     end = time.time() + duration
     push(f"Tennis bot started ({MODE})", f"Running up to {duration//60} min.", "low")
     closer = asyncio.create_task(closes.loop(end, bot.live_lookup))  # closes + sell alerts
+    rec = recorder.Recorder(bot, parse_sets, match_side, MarketBook)
+    rec_task = asyncio.create_task(rec.loop(end))  # live data for the model (no bets)
     while time.time() < end:
         try:
             async with websockets.connect(SPORTS_WS, ping_interval=None) as ws:
@@ -442,6 +446,7 @@ async def run():
             log("ws error", repr(e))
             await asyncio.sleep(5)
     closer.cancel()
+    rec_task.cancel()
     closes.save_state(closes.load_state())
     if MODE == "discover":
         push("Tennis bot: feed check", bot.discovery_report(), "default")
