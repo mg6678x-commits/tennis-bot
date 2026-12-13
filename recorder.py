@@ -6,6 +6,8 @@ the score changes or a price moves 1c+:
                                    price and the model's fair price
 When a match ends it saves the final score and winner:
     data/results.csv
+and both players' closing prices:
+    data/closes.csv
 Edge alerts are saved as paper bets in data/alerts_log.csv (by bot.py).
 The workflow commits the data folder to the repo at the end of each run.
 It never bets.
@@ -16,6 +18,7 @@ import os
 import time
 from datetime import datetime, timezone
 
+import closes
 import model
 
 DATA_DIR = "data"
@@ -88,6 +91,7 @@ class Recorder:
                         "final_score": " ".join(f"{a}-{b}" for a, b in sets),
                         "winner": winner_of(sets),
                         "prior_home": round(prior, 4) if prior else ""})
+                    closes.record_close(slug)  # closing prices, every match seen
                 continue
             if not g.get("live") or sets is None:
                 continue

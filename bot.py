@@ -166,6 +166,8 @@ class MarketBook:
             return self.cache[slug]
         data = get_json(f"{GAMMA}/events", {"slug": slug})
         ev = data[0] if isinstance(data, list) and data else None
+        if not ev:
+            return None  # not cached, so a failed request is retried
         info = None
         if ev:
             for m in ev.get("markets", []):
@@ -183,6 +185,9 @@ class MarketBook:
                 info = {"title": ev.get("title", ""), "outcomes": outs,
                         "tokens": toks, "question": m.get("question", ""),
                         "prices": js(m.get("outcomePrices"))}
+                for t in ev.get("teams") or []:  # "home" / "away" names
+                    if t.get("ordering") in ("home", "away"):
+                        info[t["ordering"]] = t.get("name")
                 break
         self.cache[slug] = info
         return info
@@ -270,7 +275,7 @@ class Bot:
 
     def tour_for(self, g, info):
         text = f"{g.get('leagueAbbreviation','')} {g.get('slug','')} {info['title']}".lower()
-        if "wta" in text or "women" in text or "-w15" in text or "-w35" in text or "w15" in text or "w35" in text:
+        if "wta" in text or "women" in text or re.search(r"\bw\d{2,3}\b", text):
             return "women"
         return "men"
 
@@ -283,6 +288,11 @@ class Bot:
         if not self.is_tennis(g):
             return
         gid = str(g.get("gameId") or g.get("slug"))
+        # the sports feed no longer sends player names: take them from the market
+        if g.get("slug") and not (g.get("homeTeam") and g.get("awayTeam")):
+            info = self.markets.lookup(g["slug"])
+            if info and info.get("home") and info.get("away"):
+                g["homeTeam"], g["awayTeam"] = info["home"], info["away"]
         self.games[gid] = g
         if len(self.samples) < 8 and (not self.samples or json.dumps(g)[:200] not in
                                       [s[:200] for s in self.samples]):
@@ -448,6 +458,13 @@ async def run():
     closer.cancel()
     rec_task.cancel()
     closes.save_state(closes.load_state())
+    named = sum(1 for g in bot.games.values() if g.get("homeTeam"))
+    recorder.append("data/runs.csv",
+                    ["ended_utc", "mode", "tennis_games_seen", "with_names",
+                     "live_games_recorded"],
+                    {"ended_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                     "mode": MODE, "tennis_games_seen": len(bot.games),
+                     "with_names": named, "live_games_recorded": len(rec.last)})
     if MODE == "discover":
         push("Tennis bot: feed check", bot.discovery_report(), "default")
     else:

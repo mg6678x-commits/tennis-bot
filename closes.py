@@ -23,6 +23,7 @@ import csv
 import io
 import json
 import os
+import threading
 import time
 from datetime import datetime, timezone
 
@@ -39,6 +40,12 @@ STATE_FILE = "closes_state.json"
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 CHECK_EVERY = 60        # seconds between price checks
 SHEET_EVERY = 600       # seconds between re-reading Open Bets
+HISTORY = "https://data-api.polymarket.com/v2/prices-history"
+CLOSES_FILE = "data/closes.csv"   # permanent, committed to the repo
+CLOSE_COLS = ["saved_utc", "slug", "match", "market", "side", "start_utc",
+              "close_c", "price_time_utc", "mins_before_start", "bet",
+              "entry_c", "clv"]
+_file_lock = threading.Lock()
 
 
 def log(*a):
@@ -91,7 +98,7 @@ def parse_time(s):
 
 
 # ------------------------------------------------------------ open bets
-def read_open_bets():
+def read_open_bets(any_status=False):
     try:
         r = requests.get(SHEET_CSV, timeout=15)
         r.raise_for_status()
@@ -103,7 +110,7 @@ def read_open_bets():
         bet = (row.get("#") or "").strip()
         slug = (row.get("Polymarket slug") or "").strip().rstrip("/").split("/")[-1]
         status = (row.get("Status") or "").strip().lower()
-        if not (bet and slug and status == "open"):
+        if not (bet and slug and (any_status or status == "open")):
             continue
         try:
             entry = float(row.get("Entry (c)") or 0)
@@ -139,7 +146,9 @@ def find_market(ev, side):
         if is_total:
             unit = "set" if "set" in s else "game"
             line = "".join(c for c in s if c.isdigit() or c == ".").strip(".")
-            if unit in q and line and line in q:
+            # game totals read "Match O/U 21.5"; set totals "Total Sets O/U 2.5"
+            right = kind == ("tennis_set_totals" if unit == "set" else "tennis_match_totals")
+            if (right or unit in q) and line and line in q:
                 want = s.split()[0]
                 for i, o in enumerate(outs):
                     if str(o).lower().startswith(want):
@@ -175,6 +184,103 @@ def price_cents(m, idx):
             return round(float(prices[idx]) * 100, 1)
         except Exception:
             return None
+
+
+# -------------------------------------------------------- saved closes
+def price_before(token, start):
+    """(price in cents, time) of the last price before start, or None."""
+    end = int(start.timestamp())
+    params = {"token_id": token, "start": end - 86400, "end": end}
+    for extra in ({"bucket_seconds": 60}, {}):  # 1-min data expires after ~7 days
+        d = get_json(HISTORY, {**params, **extra})
+        # exact ticks (resolution 0) include the settlement payout (0c / 100c),
+        # even inside the window, so only use the time-bucketed prices
+        points = [p for p in (d or {}).get("data") or []
+                  if p.get("resolution_seconds")]
+        if points:
+            p = points[-1]
+            return (round(float(p["price"]) * 100, 1),
+                    datetime.fromtimestamp(p["timestamp"], timezone.utc))
+    return None
+
+
+def saved_closes():
+    try:
+        with open(CLOSES_FILE, newline="", encoding="utf-8") as f:
+            return {(r["slug"], r["bet"], r["side"]) for r in csv.DictReader(f)}
+    except FileNotFoundError:
+        return set()
+
+
+def write_close(row):
+    with _file_lock:
+        if (row["slug"], str(row.get("bet", "")), row["side"]) in saved_closes():
+            return False
+        os.makedirs(os.path.dirname(CLOSES_FILE), exist_ok=True)
+        new = not os.path.exists(CLOSES_FILE)
+        with open(CLOSES_FILE, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, CLOSE_COLS)
+            if new:
+                w.writeheader()
+            w.writerow(row)
+        return True
+
+
+def record_close(slug, bet=None):
+    """Save the closing price from Polymarket's price history, so the bot does
+    not need to have been running before the match. Without a bet: both players'
+    moneyline. With a bet: that side, plus entry and CLV. Returns rows written."""
+    data = get_json(f"{GAMMA}/events", {"slug": slug})
+    ev = data[0] if isinstance(data, list) and data else None
+    if not ev:
+        return 0
+    if bet:
+        m, idx = find_market(ev, bet["side"])
+        sides = [idx]
+        # wait for the result, so the start time is final (matches get delayed)
+        if m is None or not m.get("closed"):
+            return 0
+    else:
+        m = next((x for x in ev.get("markets", [])
+                  if (x.get("sportsMarketType") or "").lower() == "moneyline"), None)
+        sides = [0, 1]
+    if m is None:
+        return 0
+    start = start_of(ev, m)
+    now = datetime.now(timezone.utc)
+    if start is None or now < start:
+        return 0
+    outs, toks = js(m.get("outcomes")), js(m.get("clobTokenIds"))
+    written = 0
+    for i in sides:
+        found = price_before(toks[i], start)
+        if not found:
+            log(f"no price history before start: {slug} {outs[i]}")
+            continue
+        cents, at = found
+        row = {"saved_utc": now.isoformat(timespec="seconds"), "slug": slug,
+               "match": ev.get("title", ""), "market": m.get("question", ""),
+               "side": outs[i], "start_utc": start.isoformat(timespec="seconds"),
+               "close_c": cents, "price_time_utc": at.isoformat(timespec="seconds"),
+               "mins_before_start": round((start - at).total_seconds() / 60),
+               "bet": "", "entry_c": "", "clv": ""}
+        if bet:
+            row.update(bet=bet["bet"], side=bet["side"], entry_c=bet["entry"],
+                       clv=round(cents - bet["entry"], 1) if bet["entry"] else "")
+        written += write_close(row)
+    return written
+
+
+def backfill_bets():
+    """Save the close for every bet in the sheet (open or settled) not saved yet."""
+    done = {(slug, bet) for slug, bet, _ in saved_closes()}
+    for b in read_open_bets(any_status=True) or []:
+        if (b["slug"], b["bet"]) not in done:
+            try:
+                if record_close(b["slug"], b):
+                    log(f"#{b['bet']}: close saved")
+            except Exception as e:  # noqa
+                log(f"#{b['bet']}: close not saved", repr(e))
 
 
 # ---------------------------------------------------------------- state
@@ -335,6 +441,7 @@ async def loop(end_time, live_lookup=None):
                 fresh = await asyncio.to_thread(read_open_bets)
                 if fresh is not None:
                     bets = fresh
+                await asyncio.to_thread(backfill_bets)
                 last_read = time.time()
             for b in bets:
                 await asyncio.to_thread(check, b, state, live_lookup)
