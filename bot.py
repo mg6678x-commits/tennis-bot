@@ -11,6 +11,7 @@ Alert-only. It never places bets.
 import asyncio
 import csv
 import json
+import math
 import os
 import re
 import time
@@ -41,6 +42,18 @@ CLOB = "https://clob.polymarket.com"
 FEE = 0.02
 
 SKIP_WORDS = ("next gen", "nextgen", "fast4", "fast 4")
+SIDE_LOG = "data/side_alerts_log.csv"
+SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals",
+              "tennis_match_totals", "tennis_set_handicap")
+
+
+def logit(p):
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return math.log(p / (1 - p))
+
+
+def unlogit(x):
+    return 1 / (1 + math.exp(-x))
 
 
 # ------------------------------------------------------------------ utils
@@ -169,6 +182,15 @@ class MarketBook:
         if not ev:
             return None  # not cached, so a failed request is retried
         info = None
+        side = []
+        for m in ev.get("markets", []):
+            kind = (m.get("sportsMarketType") or "").lower()
+            outs, toks = js(m.get("outcomes")), js(m.get("clobTokenIds"))
+            if (kind in SIDE_KINDS and not m.get("closed") and isinstance(outs, list)
+                    and isinstance(toks, list) and len(outs) == 2 and len(toks) == 2):
+                side.append({"kind": kind, "question": m.get("question", ""),
+                             "outcomes": outs, "tokens": toks, "line": m.get("line"),
+                             "start": closes.start_of(ev, m)})
         if ev:
             for m in ev.get("markets", []):
                 outs = js(m.get("outcomes"))
@@ -186,6 +208,7 @@ class MarketBook:
                         "tokens": toks, "question": m.get("question", ""),
                         "prices": js(m.get("outcomePrices")),
                         "start": closes.start_of(ev, m)}
+                info["side"] = side
                 for t in ev.get("teams") or []:  # "home" / "away" names
                     if t.get("ordering") in ("home", "away"):
                         info[t["ordering"]] = t.get("name")
@@ -236,6 +259,11 @@ class Bot:
         self.sample_slugs = []
         self.unparsed = {}
         self.alerted = set()  # matches already alerted (also from earlier runs)
+        self.side_checked = {}
+        self.side_pre = {}    # (game, market question) -> pre-match price of outcome 0
+        if os.path.exists(SIDE_LOG):
+            with open(SIDE_LOG, newline="") as f:
+                self.alerted |= {r.get("game") for r in csv.DictReader(f)}
         if os.path.exists(ALERT_LOG):
             with open(ALERT_LOG, newline="") as f:
                 self.alerted = {r.get("game") for r in csv.DictReader(f)}
@@ -405,6 +433,99 @@ class Bot:
                     w.writerow(["time_utc", "game", "side", "score", "fair", "price", "edge", "stake"])
                 w.writerow([datetime.now(timezone.utc).isoformat(), slug_of(g), name,
                             score_txt, round(fair, 4), price, round(edge, 4), stake])
+        self.side_markets(g, info, sets, prior, tour, home_idx)
+
+    # ---- set winner / total sets / total games / set handicap
+    def side_market_fair(self, kind, m, probs, home_name):
+        """Model chance (raw, before anchoring) that outcome 0 of market m wins."""
+        o0_home = match_side(home_name, [m["outcomes"][0], "~"]) == 0
+        if kind == "tennis_first_set_winner":
+            p = probs.get("set1")
+        elif kind == "tennis_set_winner":
+            p = probs.get(f"set{int(float(m['line'] or 2))}")
+        elif kind == "tennis_set_totals":
+            return probs["three_sets"]          # outcome 0 = "Over 2.5"
+        elif kind == "tennis_match_totals":
+            try:
+                return model.p_over(probs["games"], float(m["line"]))
+            except (TypeError, ValueError):
+                return None
+        else:                                   # set handicap: outcome 0 is -1.5
+            return probs["a_2_0"] if o0_home else probs["b_2_0"]
+        if p is None:
+            return None
+        return p if o0_home else 1 - p
+
+    def side_markets(self, g, info, sets, prior, tour, home_idx):
+        slug = g.get("slug")
+        if slug in self.alerted or slug in closes.OPEN_SLUGS:
+            return
+        if time.time() - self.side_checked.get(slug, 0) < 45:
+            return                                # at most one check per 45 s
+        self.side_checked[slug] = time.time()
+        live = model.side_probs(prior, tour, sets)
+        pre = model.side_probs(prior, tour, [(0, 0)])
+        if not live or not pre:
+            return
+        home_name = info["outcomes"][home_idx]
+        score_txt = " ".join(f"{a}-{b}" for a, b in sets)
+        for m in info.get("side", []):
+            kind = m["kind"]
+            key = (slug, m["question"])
+            if key not in self.side_pre:      # market's own pre-match price
+                found = (closes.price_before(m["tokens"][0], m["start"] - timedelta(minutes=5))
+                         if m["start"] else None)
+                self.side_pre[key] = found[0] / 100 if found else None
+            mkt0 = self.side_pre[key]
+            raw_live = self.side_market_fair(kind, m, live, home_name)
+            raw_pre = self.side_market_fair(kind, m, pre, home_name)
+            if mkt0 is None or raw_live is None or raw_pre is None:
+                continue
+            if raw_live <= 0.01 or raw_live >= 0.99:
+                continue                          # already decided
+            # keep the market's own pre-match view (sets are correlated etc.),
+            # move it only by what the score has changed since then
+            fair0 = unlogit(logit(mkt0) + logit(raw_live) - logit(raw_pre))
+            self.side_seen = getattr(self, "side_seen", 0) + 1
+            asks = [MarketBook.ask(t) for t in m["tokens"]]
+            if None in asks or not (0.95 <= sum(asks) <= 1.06):
+                continue                          # thin or one-sided book
+            for i in (0, 1):
+                fair = fair0 if i == 0 else 1 - fair0
+                price = asks[i]
+                if price >= 0.97 or price <= 0.03:
+                    continue
+                edge = fair - price
+                if edge > MAX_EDGE:
+                    continue
+                if kind == "tennis_set_handicap":
+                    stake = 1.05 if edge >= 0.08 else None
+                else:
+                    stake = model.stake_for(edge, price, live=True)
+                if stake is None:
+                    continue
+                self.alerted.add(slug)
+                outcome = m["outcomes"][i]
+                body = (f"TEST side market\n{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
+                        f"Score (home-away): {score_txt}\n"
+                        f"BET: {outcome} ({m['question']})\n"
+                        f"Fair {model.american(fair)} ({fair*100:.0f}%) vs app "
+                        f"{model.american(price)} ({price*100:.0f}%), edge {edge*100:.1f} pts\n"
+                        f"Stake ${stake:.2f}. Don't pay more than "
+                        f"{model.american(model.price_limit(fair, price))}.")
+                push(f"SIDE ${stake:.2f}: {outcome}", body, "high")
+                log("SIDE", body.replace("\n", " | "))
+                os.makedirs("data", exist_ok=True)
+                new = not os.path.exists(SIDE_LOG)
+                with open(SIDE_LOG, "a", newline="") as f:
+                    w = csv.writer(f)
+                    if new:
+                        w.writerow(["time_utc", "game", "market", "outcome", "token",
+                                    "score", "fair", "price", "edge", "stake"])
+                    w.writerow([datetime.now(timezone.utc).isoformat(), slug, m["question"],
+                                outcome, m["tokens"][i], score_txt, round(fair, 4), price,
+                                round(edge, 4), stake])
+                return
 
     # ---- live score for the sell tracker
     def live_lookup(self, slug, side, title=""):

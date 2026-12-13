@@ -168,3 +168,100 @@ def price_limit(fair, price, live=True):
     while stake_for(fair - price - 0.01, price + 0.01, live) is not None:
         price += 0.01
     return price
+
+
+# ---------- side markets: sets, set winners, total games ----------
+
+def _set_dp(sA, sB):
+    """Per-set and whole-match outcome distributions for serve probs sA, sB."""
+    hA, hB = game_hold(sA), game_hold(sB)
+    x, y = sA * (1 - sB), (1 - sA) * sB
+    tbA = x / (x + y)  # tiebreak approximation: point-pair odds
+
+    @lru_cache(None)
+    def set_from(ga, gb, srv):
+        """{(A won set, games still to play in set, server of next set): prob}"""
+        if ga == 6 and gb == 6:
+            return {(True, 1, other(srv)): tbA, (False, 1, other(srv)): 1 - tbA}
+        pa = hA if srv == "A" else 1 - hB
+        out = {}
+        for won, p in ((True, pa), (False, 1 - pa)):
+            a, b = (ga + 1, gb) if won else (ga, gb + 1)
+            nxt = other(srv)
+            if (a >= 6 and a - b >= 2) or (a == 7 and b == 5):
+                items = {(True, 0, nxt): 1.0}
+            elif (b >= 6 and b - a >= 2) or (b == 7 and a == 5):
+                items = {(False, 0, nxt): 1.0}
+            else:
+                items = set_from(a, b, nxt)
+            for (w, g, s), q in items.items():
+                k = (w, g + 1, s)
+                out[k] = out.get(k, 0) + p * q
+        return out
+
+    @lru_cache(None)
+    def match_from(sa, sb, srv):
+        """From the start of a set: {(A won, sets played from here, games from here): prob}"""
+        out = {}
+        for (w, g, s), p in set_from(0, 0, srv).items():
+            a, b = (sa + 1, sb) if w else (sa, sb + 1)
+            if a == 2 or b == 2:
+                rest = {(a == 2, 0, 0): 1.0}
+            else:
+                rest = match_from(a, b, s)
+            for (mw, n, rg), q in rest.items():
+                k = (mw, n + 1, g + rg)
+                out[k] = out.get(k, 0) + p * q
+        return out
+
+    return set_from, match_from
+
+
+def side_probs(prior_match_prob, tour, set_scores):
+    """Live chances for side markets, from home (A) player's view.
+    Returns dict: match, set{n} (A wins set n), three_sets, a_2_0, b_2_0,
+    games (dict total games -> prob). None if the score is invalid."""
+    sA, sB = calibrate(prior_match_prob, S_AVG[tour])
+    set_from, match_from = _set_dp(sA, sB)
+    sa = sb = ga = gb = played = 0
+    for i, (a, b) in enumerate(set_scores):
+        done = (a >= 6 and a - b >= 2) or (b >= 6 and b - a >= 2) or sorted((a, b)) == [6, 7]
+        played += a + b
+        if done:
+            sa, sb = (sa + 1, sb) if a > b else (sa, sb + 1)
+        elif i != len(set_scores) - 1:
+            return None
+        else:
+            ga, gb = a, b
+    if sa == 2 or sb == 2:
+        return None
+    cur = sa + sb + 1                    # set being played
+    res = {"match": 0.0, "three_sets": 0.0, "a_2_0": 0.0, "b_2_0": 0.0,
+           f"set{cur}": 0.0, "games": {}}
+    if cur == 1:
+        res["set2"] = 0.0
+    for srv, w0 in (("A", 0.5), ("B", 0.5)):   # next server unknown
+        for (w, g, s), p in set_from(ga, gb, srv).items():
+            a, b = (sa + 1, sb) if w else (sa, sb + 1)
+            res[f"set{cur}"] += w0 * p * w
+            if a == 2 or b == 2:
+                rest = {(a == 2, 0, 0): 1.0}
+            else:
+                rest = match_from(a, b, s)
+                if cur == 1:
+                    res["set2"] += w0 * p * sum(
+                        q for (w2, g2, s2), q in set_from(0, 0, s).items() if w2)
+            for (mw, n, rg), q in rest.items():
+                pq = w0 * p * q
+                total_sets = sa + sb + 1 + n
+                res["match"] += pq * mw
+                res["three_sets"] += pq * (total_sets == 3)
+                res["a_2_0"] += pq * (mw and total_sets == 2)
+                res["b_2_0"] += pq * ((not mw) and total_sets == 2)
+                t = played + g + rg
+                res["games"][t] = res["games"].get(t, 0) + pq
+    return res
+
+
+def p_over(games, line):
+    return sum(p for t, p in games.items() if t > line)

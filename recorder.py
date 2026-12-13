@@ -8,7 +8,9 @@ When a match ends it saves the final score and winner:
     data/results.csv
 and both players' closing prices:
     data/closes.csv
-Edge alerts are saved as paper bets in data/alerts_log.csv (by bot.py).
+Edge alerts are saved as paper bets in data/alerts_log.csv and side-market
+alerts (set winner, total sets/games, set handicap) in data/side_alerts_log.csv
+(by bot.py).
 The workflow commits the data folder to the repo at the end of each run.
 It never bets.
 """
