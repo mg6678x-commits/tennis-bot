@@ -7,7 +7,7 @@ on:
     inputs:
       mode:
         description: "discover or alert"
-        default: "discover"
+        default: "alert"
 
 concurrency:
   group: tennis-bot

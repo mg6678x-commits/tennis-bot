@@ -150,14 +150,21 @@ def american(p):
 
 
 def stake_for(edge, price, live=True):
-    """Stake tiers from the setup file. edge and price are probabilities (0-1)."""
-    min_edge = 0.02 if live else 0.03
-    if 0.75 <= price <= 0.83:
-        min_edge = max(min_edge, 0.04)  # favorite rule
-    if edge < min_edge:
+    """Current stake rules. edge and price are probabilities (0-1)."""
+    edge = round(edge, 4)
+    if live and (price < 0.45 or price >= 0.75):  # the biggest leaks
+        return 1.05 if edge >= 0.08 else None
+    if edge < (0.02 if live else 0.03):
         return None
     if edge >= 0.08:
         return 3.00
     if edge >= 0.05:
         return 2.00
     return 1.05
+
+
+def price_limit(fair, price, live=True):
+    """Highest price (0-1) at which this is still a bet."""
+    while stake_for(fair - price - 0.01, price + 0.01, live) is not None:
+        price += 0.01
+    return price

@@ -15,7 +15,7 @@ import os
 import re
 import time
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import requests
 import websockets
@@ -33,7 +33,6 @@ TENNIS_WORDS = [w.strip() for w in os.environ.get(
 ELO_FILE = os.environ.get("ELO_FILE", "Challenger_Elo_ratings.csv")
 ALERT_LOG = "data/alerts_log.csv"  # paper bets, committed to the repo
 PRIOR_FILE = "prior_cache.json"
-COOLDOWN = 240  # seconds between repeat alerts on the same game/side
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
 
 SPORTS_WS = "wss://sports-api.polymarket.com/ws"
@@ -139,6 +138,7 @@ def parse_sets(score):
     not recognised as set-by-set game scores (e.g. '6-3, 2-1')."""
     if not score or not isinstance(score, str):
         return None
+    score = re.sub(r"\([^)]*\)", "", score)  # drop tiebreak points, e.g. 7-6(7-4)
     pairs = re.findall(r"(\d{1,2})\s*-\s*(\d{1,2})", score)
     if not pairs:
         return None
@@ -184,7 +184,8 @@ class MarketBook:
                     continue
                 info = {"title": ev.get("title", ""), "outcomes": outs,
                         "tokens": toks, "question": m.get("question", ""),
-                        "prices": js(m.get("outcomePrices"))}
+                        "prices": js(m.get("outcomePrices")),
+                        "start": closes.start_of(ev, m)}
                 for t in ev.get("teams") or []:  # "home" / "away" names
                     if t.get("ordering") in ("home", "away"):
                         info[t["ordering"]] = t.get("name")
@@ -194,7 +195,8 @@ class MarketBook:
 
     @staticmethod
     def ask(token):
-        d = get_json(f"{CLOB}/price", {"token_id": token, "side": "BUY"})
+        """Price you pay to buy now (CLOB side=SELL is the best ask)."""
+        d = get_json(f"{CLOB}/price", {"token_id": token, "side": "SELL"})
         try:
             return float(d["price"])
         except Exception:
@@ -202,7 +204,8 @@ class MarketBook:
 
     @staticmethod
     def bid(token):
-        d = get_json(f"{CLOB}/price", {"token_id": token, "side": "SELL"})
+        """Price you get selling now (CLOB side=BUY is the best bid)."""
+        d = get_json(f"{CLOB}/price", {"token_id": token, "side": "BUY"})
         try:
             return float(d["price"])
         except Exception:
@@ -232,6 +235,10 @@ class Bot:
         self.samples = []
         self.sample_slugs = []
         self.unparsed = {}
+        self.alerted = set()  # matches already alerted (also from earlier runs)
+        if os.path.exists(ALERT_LOG):
+            with open(ALERT_LOG, newline="") as f:
+                self.alerted = {r.get("game") for r in csv.DictReader(f)}
         if os.path.exists(PRIOR_FILE):
             try:
                 self.priors = json.load(open(PRIOR_FILE))
@@ -251,27 +258,41 @@ class Bot:
 
     # ---- prior (pre-match fair probability that home wins)
     def prior_for(self, g, info, home_idx):
+        """Pre-match market probability that home wins. Elo has 0% weight."""
         gid = str(g.get("gameId") or g.get("slug"))
         if gid in self.priors:
             return self.priors[gid]
+        ask = opp = None
+        start = info.get("start")
+        if start and start <= datetime.now(timezone.utc):
+            # price history 5 min before the start, even if we joined late
+            found = [closes.price_before(info["tokens"][i], start - timedelta(minutes=5))
+                     for i in (home_idx, 1 - home_idx)]
+            if all(found):
+                ask, opp = found[0][0] / 100, found[1][0] / 100
         sets = parse_sets(g.get("score"))
-        at_start = sets is not None and len(sets) == 1 and sum(sets[0]) <= 1
-        status = str(g.get("status", "")).lower()
-        if status == "scheduled" or at_start:
+        if not (ask and opp) and sets and len(sets) == 1 and sum(sets[0]) <= 1:
             ask = MarketBook.ask(info["tokens"][home_idx])
             opp = MarketBook.ask(info["tokens"][1 - home_idx])
-            if ask and opp and 0.9 < ask + opp < 1.15:
-                p = ask / (ask + opp)
-                self.priors[gid] = p
-                self.save_priors()
-                return p
-        # fall back to Elo only (men, both players found) when we missed the start
+        if ask and opp and 0.9 < ask + opp < 1.15:
+            p = ask / (ask + opp)
+            self.priors[gid] = p
+            self.save_priors()
+            return p
+        return None
+
+    def elo_flag(self, g, info, prior_home):
+        """Note when Elo differs from the market by 10+ points (men only)."""
         surface = "clay" if "clay" in (info["title"] or "").lower() else "hard"
         rh = find_elo(self.elo, g.get("homeTeam", ""), surface)
         ra = find_elo(self.elo, g.get("awayTeam", ""), surface)
-        if rh and ra:
-            return model.elo_prob(rh, ra)
-        return None
+        if not (rh and ra) or self.tour_for(g, info) != "men":
+            return ""
+        elo = model.elo_prob(rh, ra)
+        if abs(elo - prior_home) < 0.10:
+            return ""
+        return (f"Elo flag: pre-match {g.get('homeTeam')} {elo*100:.0f}% by Elo "
+                f"vs {prior_home*100:.0f}% market\n")
 
     def tour_for(self, g, info):
         text = f"{g.get('leagueAbbreviation','')} {g.get('slug','')} {info['title']}".lower()
@@ -352,14 +373,14 @@ class Bot:
                          f"{fair*100:.0f}% vs app {price*100:.0f}%. Probably bad data - NOT a bet signal.",
                          "low")
                 continue
+            slug = g.get("slug")
+            if slug in self.alerted or slug in closes.OPEN_SLUGS:
+                continue
             stake = model.stake_for(edge, price, live=True)
             if stake is None:
                 continue
             name = g.get("homeTeam") if side == 0 else g.get("awayTeam")
-            key = (str(g.get("gameId")), side)
-            if time.time() - self.last_alert.get(key, 0) < COOLDOWN:
-                continue
-            self.last_alert[key] = time.time()
+            self.alerted.add(slug)
             payout = (1 - price) / price
             ev = fair * payout * (1 - FEE) - (1 - fair)
             score_txt = " ".join(f"{a}-{b}" for a, b in sets)
@@ -369,7 +390,10 @@ class Bot:
                 f"BET: {name} to win\n"
                 f"Fair {model.american(fair)} ({fair*100:.0f}%) vs app {model.american(price)} ({price*100:.0f}%)\n"
                 f"Edge {edge*100:.1f} pts, EV after fee {ev*100:+.0f}%\n"
-                f"Stake ${stake:.2f}. Check names + score before betting."
+                f"Stake ${stake:.2f}. Don't pay more than "
+                f"{model.american(model.price_limit(fair, price))}.\n"
+                f"{self.elo_flag(g, info, prior)}"
+                f"Check names, score, fatigue and court speed first."
             )
             push(f"EDGE ${stake:.2f}: {name}", body, "high")
             log("ALERT", body.replace("\n", " | "))

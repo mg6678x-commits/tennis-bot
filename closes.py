@@ -46,6 +46,7 @@ CLOSE_COLS = ["saved_utc", "slug", "match", "market", "side", "start_utc",
               "close_c", "price_time_utc", "mins_before_start", "bet",
               "entry_c", "clv"]
 _file_lock = threading.Lock()
+OPEN_SLUGS = set()  # matches with an open bet in the sheet
 
 
 def log(*a):
@@ -301,7 +302,7 @@ def save_state(state):
 def bid_cents(m, idx):
     """Price you'd get selling now (best bid)."""
     toks = js(m.get("clobTokenIds"))
-    d = get_json(f"{CLOB}/price", {"token_id": toks[idx], "side": "SELL"})
+    d = get_json(f"{CLOB}/price", {"token_id": toks[idx], "side": "BUY"})
     try:
         return round(float(d["price"]) * 100, 1)
     except Exception:
@@ -441,6 +442,8 @@ async def loop(end_time, live_lookup=None):
                 fresh = await asyncio.to_thread(read_open_bets)
                 if fresh is not None:
                     bets = fresh
+                    OPEN_SLUGS.clear()
+                    OPEN_SLUGS.update(b["slug"] for b in fresh)
                 await asyncio.to_thread(backfill_bets)
                 last_read = time.time()
             for b in bets:
