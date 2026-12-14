@@ -641,7 +641,7 @@ async def run():
     duration = DISCOVER_SECONDS if MODE == "discover" else RUN_SECONDS
     end = time.time() + duration
     push(f"Tennis bot started ({MODE})", f"Running up to {duration//60} min. Tap to test the link.",
-         "low", "https://polymarket.com")
+         "low", "https://polymarket.us/live")
     closer = asyncio.create_task(closes.loop(end, bot.live_lookup))  # closes + sell alerts
     rec = recorder.Recorder(bot, parse_sets, match_side, MarketBook)
     rec_task = asyncio.create_task(rec.loop(end))  # live data for the model (no bets)

@@ -25,8 +25,9 @@ import json
 import os
 import threading
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
+import re
 import requests
 
 import model
@@ -53,9 +54,67 @@ def log(*a):
     print(datetime.now(timezone.utc).strftime("%H:%M:%S"), "[close]", *a, flush=True)
 
 
-def market_url(slug):
-    """Polymarket page for a match; tapping the alert opens it."""
-    return f"https://polymarket.com/event/{slug}" if slug else None
+_US_URLS = {}
+US_SITE = "https://polymarket.us"
+US_GATEWAY = "https://gateway.polymarket.us/v1/events/slug/"
+
+
+def _ascii(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if c.isascii() and c.isalpha() or c == " ").lower().split()
+
+
+def _abbr(player):
+    """'Federico Iannaccone' -> candidates like 'fedian' (first 3 + last 3)."""
+    t = _ascii(player)
+    if len(t) < 2:
+        return [t[0][:6]] if t else []
+    out = [t[0][:3] + t[-1][:3], t[0][:3] + t[1][:3]]
+    return list(dict.fromkeys(out))
+
+
+def market_url(slug, title=None):
+    """Link that opens the match in the Polymarket US app (falls back to the
+    US live page). Matches are found by rebuilding the US slug from the
+    player names and checking it against the US site, which is free."""
+    if not slug:
+        return US_SITE + "/live"
+    if slug in _US_URLS:
+        return _US_URLS[slug]
+    url = US_SITE + "/live"
+    try:
+        if not title:
+            ev = get_json(f"{GAMMA}/events", {"slug": slug}) or []
+            title = ev[0].get("title", "") if ev else ""
+        names = title.split(":", 1)[-1]
+        players = [p.strip() for p in re.split(r"\s+vs\.?\s+", names) if p.strip()]
+        m = re.search(r"(\d{4})-(\d{2})-(\d{2})$", slug)
+        if len(players) == 2 and m and "/" not in names:
+            day = datetime(int(m[1]), int(m[2]), int(m[3]))
+            dates = [(day + timedelta(days=k)).strftime("%Y-%m-%d") for k in (0, -1, 1)]
+            g = slug.split("-")[0]
+            prefixes = {"atp": ["atp"], "wta": ["wta"], "itf": ["itfme", "itfwo"]}.get(g, [g])
+            found = None
+            for pre in prefixes:
+                for a in _abbr(players[0]):
+                    for b in _abbr(players[1]):
+                        for d in dates:
+                            cand = f"{pre}-{a}-{b}-{d}"
+                            r = requests.get(US_GATEWAY + cand, timeout=10)
+                            if r.status_code == 200 and (r.json().get("event") or {}).get("slug"):
+                                found = r.json()["event"]
+                                break
+                        if found: break
+                    if found: break
+                if found: break
+            if found:
+                league = re.sub(r"-\d{4}$", "", found.get("seriesSlug") or g)
+                url = f"{US_SITE}/sports/{league}/{found['slug']}"
+    except Exception as e:  # noqa
+        log("US link lookup failed", e)
+    _US_URLS[slug] = url
+    return url
 
 
 def push(title, body, url=None):
