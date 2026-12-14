@@ -27,6 +27,9 @@ KEY = os.environ.get("ODDSPAPI_KEY", "")
 API = "https://api.oddspapi.io/v4"
 GAMMA = "https://gamma-api.polymarket.com"
 CATS = [c.strip() for c in os.environ.get("SHARP_CATS", "Challenger,WTA 125K").split(",")]
+# Only used to fill spare slots in a 5-tournament request (costs nothing extra)
+FILLER_CATS = ["ITF Men", "ITF Women"]
+SNAP_DIR = "data/pinnacle"
 SCAN_EVERY = int(os.environ.get("SHARP_SCAN_SECONDS", str(3 * 3600)))
 MONTH_CAP = 150          # bot share; the other ~100 a month are for matches checked in chat
 MIN_EDGE = 0.03
@@ -92,7 +95,8 @@ def fixtures():
     fx = [{"id": x["fixtureId"], "t": x["tournamentId"], "cat": x.get("categoryName"),
            "start": x.get("startTime"), "p1": x.get("participant1Name"),
            "p2": x.get("participant2Name")}
-          for x in d if x.get("categoryName") in CATS and x.get("hasOdds")]
+          for x in d if x.get("categoryName") in CATS + FILLER_CATS and x.get("hasOdds")
+          and "/" not in (x.get("participant1Name") or "")]
     os.makedirs("data", exist_ok=True)
     json.dump({"date": today.isoformat(), "fixtures": fx}, open(FIX_FILE, "w"))
     return fx
@@ -157,6 +161,49 @@ def _append(path, cols, row):
         w.writerow(row)
 
 
+_MK = None
+
+
+def _markets():
+    global _MK
+    if _MK is None:
+        try:
+            _MK = json.load(open("oddspapi_markets.json"))
+        except Exception:
+            _MK = {}
+    return _MK
+
+
+def save_snapshot(data, by_id, now):
+    """Every Pinnacle game/set market for every fixture, one line per fixture."""
+    import gzip
+    mk = _markets()
+    os.makedirs(SNAP_DIR, exist_ok=True)
+    path = f"{SNAP_DIR}/{now.date().isoformat()}.jsonl.gz"
+    with gzip.open(path, "at") as out:
+        for fx in data:
+            pin = (fx.get("bookmakerOdds") or {}).get("pinnacle") or {}
+            rows = []
+            for mid, m in (pin.get("markets") or {}).items():
+                if mid not in mk or not m.get("marketActive"):
+                    continue
+                name, _type, period, line, outs = mk[mid]
+                prices = {}
+                for oid, o in (m.get("outcomes") or {}).items():
+                    p = (o.get("players") or {}).get("0") or {}
+                    if p.get("active") and p.get("price"):
+                        prices[outs.get(oid, oid)] = [p["price"], p.get("limit")]
+                if len(prices) >= 2:
+                    rows.append([name, period, line, prices])
+            if not rows:
+                continue
+            f = by_id.get(fx.get("fixtureId"), {})
+            out.write(json.dumps({"t": now.isoformat(timespec="seconds"),
+                                  "fixture": fx.get("fixtureId"), "start": fx.get("startTime"),
+                                  "cat": f.get("cat"), "p1": f.get("p1"), "p2": f.get("p2"),
+                                  "markets": rows}, separators=(",", ":")) + "\n")
+
+
 LOG_COLS = ["time_utc", "fixture", "start", "p1", "p2", "pin_fair_p1", "pin_odds_p1",
             "pin_odds_p2", "slug", "ask_p1", "ask_p2", "edge_p1", "edge_p2"]
 
@@ -177,7 +224,17 @@ def scan(market_book, match_side, push, log):
         log("sharp: no upcoming fixtures")
         return
     by_id = {f["id"]: f for f in soon}
-    tours = sorted({f["t"] for f in soon})
+    main = sorted({f["t"] for f in soon if f["cat"] in CATS})
+    if not main:
+        log("sharp: no upcoming Challenger fixtures")
+        return
+    # fill every request up to 5 tournaments with ITF ones (most matches first)
+    count = {}
+    for f in soon:
+        if f["cat"] not in CATS:
+            count[f["t"]] = count.get(f["t"], 0) + 1
+    spare = (-len(main)) % 5
+    tours = main + sorted(count, key=lambda t: -count[t])[:spare]
     last_fair = {}
     for r in _read(LOG):
         last_fair[r["fixture"]] = float(r["pin_fair_p1"])
@@ -190,6 +247,7 @@ def scan(market_book, match_side, push, log):
                  tournamentIds=",".join(map(str, tours[i:i + 5])))
         if not isinstance(d, list):
             continue
+        save_snapshot(d, by_id, now)
         for fx in d:
             f = by_id.get(fx.get("fixtureId"))
             if not f:
@@ -218,8 +276,8 @@ def scan(market_book, match_side, push, log):
                 "edge_p1": round(edges[0], 4) if edges[0] is not None else "",
                 "edge_p2": round(edges[1], 4) if edges[1] is not None else ""})
             moved = f1 - last_fair[f["id"]] if f["id"] in last_fair else 0.0
-            if f["id"] in alerted:
-                continue
+            if f["id"] in alerted or f["cat"] not in CATS:
+                continue  # ITF is logged for data only, no alerts
             for side in (0, 1):
                 e = edges[side]
                 if e is None or not (MIN_EDGE <= e <= MAX_EDGE):
