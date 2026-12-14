@@ -117,11 +117,11 @@ def market_url(slug, title=None):
     return url
 
 
-def push(title, body, url=None):
+def push(title, body, url=None, priority="default"):
     if not NTFY_TOPIC:
         log("NO NTFY_TOPIC:", title, body)
         return
-    headers = {"Title": title, "Tags": "chart_with_upwards_trend"}
+    headers = {"Title": title, "Tags": "chart_with_upwards_trend", "Priority": priority}
     if url:
         headers["Click"] = url
         headers["Actions"] = f"view, Open market, {url}"
@@ -451,7 +451,7 @@ def sell_check(b, st, m, idx, live_lookup=None):
            + (f" | score {score}" if score else "") +
            f" | {why}. Cashout about ${value:.2f} on ${b['stake']:.2f}.")
     log(msg)
-    push(f"{kind} #{b['bet']}", msg, market_url(b["slug"]))
+    push(f"{kind} #{b['bet']}", msg, market_url(b["slug"]), "high")
 
 
 def check(b, state, live_lookup=None):
