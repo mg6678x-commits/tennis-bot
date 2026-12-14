@@ -194,6 +194,7 @@ def read_open_bets(any_status=False):
                      "stake": num("Stake ($)", 0),
                      "sellable": (row.get("Sellable?") or "").strip().lower() == "yes",
                      "target": num("Target (+pts, blank = 8)", 8),
+                     "entry_fair": num("Fair at entry (c)", 0) or alert_fair(slug),
                      "stop": num("Stop (-pts, blank = 10)", 10)})
     return bets
 
@@ -376,6 +377,43 @@ def bid_cents(m, idx):
         return None
 
 
+HOLD_EDGE = 4.0      # pts of value the model must still see to keep holding at fair
+
+
+def alert_fair(slug):
+    """Fair price (cents) the bot gave when it alerted on this match, if any."""
+    for path in ("data/alerts_log.csv", "data/side_alerts_log.csv", "data/sharp_alerts_log.csv"):
+        if not os.path.exists(path):
+            continue
+        with open(path, newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("game") == slug or r.get("slug") == slug:
+                    try:
+                        v = float(r.get("fair") or r.get("pin_fair") or 0)
+                        return round(v * 100, 1) if v <= 1 else v
+                    except ValueError:
+                        pass
+    return 0.0
+
+
+def fair_reached(b, st, bid, fair, score, profit):
+    """Price got to the target fair price: decide hold or sell now.
+    Returns (kind, why) or None. After a HOLD the target moves up to the model's
+    new fair price, so the check runs again when the market gets there."""
+    target = st.get("fair_target") or b.get("entry_fair")
+    if not target or bid < target:
+        return None
+    if fair is not None and fair - bid >= HOLD_EDGE:
+        st["fair_target"] = fair
+        return ("HOLD", f"hit fair {target:g}c, but model now says {fair:g}c "
+                        f"({fair - bid:g} pts above bid {bid:g}c). Keep it; next check at {fair:g}c")
+    st["fair_target"] = 101           # done: no more fair checks
+    if fair is None:
+        return ("SELL NOW", f"bid {bid:g}c reached fair {target:g}c; no live score to re-check")
+    return ("SELL NOW", f"bid {bid:g}c reached fair {target:g}c and model now says {fair:g}c: "
+                        f"no edge left, lock +{profit:g} pts")
+
+
 RISK_BASE = 2.0      # pts: sell even if the model sees this much edge left...
 RISK_SHARE = 0.25    # ...plus this share of your current profit (more profit = sell sooner)
 REALERT_MOVE = 5.0   # re-alert if the bid moves this many pts since the last alert
@@ -413,7 +451,10 @@ def sell_check(b, st, m, idx, live_lookup=None):
     fair, score = model_fair(b, st, live_lookup)
 
     kind = why = None
-    if fair is not None:
+    hit = fair_reached(b, st, bid, fair, score, profit)
+    if hit:
+        kind, why = hit
+    elif fair is not None:
         edge_left = round(fair - bid, 1)        # >0: model says holding is worth more
         cushion = RISK_BASE + RISK_SHARE * max(profit, 0)
         if profit >= 3 and edge_left <= cushion:
@@ -438,8 +479,8 @@ def sell_check(b, st, m, idx, live_lookup=None):
         return
 
     last = st.setdefault("alerts", {}).get(kind)
-    if last is not None and abs(bid - last) < REALERT_MOVE:
-        return
+    if hit is None and last is not None and abs(bid - last) < REALERT_MOVE:
+        return  # (fair checks limit themselves through fair_target)
     st["alerts"][kind] = bid
 
     shares = b["stake"] / (b["entry"] / 100) if b["stake"] else 0
