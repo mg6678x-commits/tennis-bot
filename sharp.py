@@ -301,10 +301,10 @@ def scan(market_book, match_side, push, log):
                         f"Pinnacle fair {model.american(fair_s)} ({fair_s*100:.0f}%), "
                         f"Pinnacle odds {pin_odds:.2f}\n"
                         f"App {model.american(price)} ({price*100:.0f}%)\n"
-                        f"Edge {e*100:.1f} pts. Stake ${stake:.2f}. Don't pay more than "
+                        f"Edge {e*100:.1f} pts. Stake $1.05 (test phase; rules say ${stake:.2f}). Don't pay more than "
                         f"{model.american(model.price_limit(fair_s, price, live=False))}.\n"
                         f"{move_txt}Check names and fatigue first.")
-                push(f"SHARP ${stake:.2f}: {name}", body, "high", closes.market_url(slug))
+                push(f"SHARP $1.05: {name}", body, "high", closes.market_url(slug))
                 log("SHARP ALERT", body.replace("\n", " | "))
                 _append(ALERTS, ["time_utc", "fixture", "slug", "side", "pin_fair", "price",
                                  "edge", "stake"],

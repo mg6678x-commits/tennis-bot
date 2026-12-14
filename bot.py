@@ -37,6 +37,14 @@ ELO_FILE = os.environ.get("ELO_FILE", "Challenger_Elo_ratings.csv")
 ALERT_LOG = "data/alerts_log.csv"  # paper bets, committed to the repo
 PRIOR_FILE = "prior_cache.json"
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
+# Testing phase: every alert says $1.05 until we have 30-40 graded bot bets.
+TEST_STAKE = float(os.environ.get("TEST_STAKE", "1.05"))
+
+
+def stake_txt(stake):
+    if TEST_STAKE and stake > TEST_STAKE:
+        return f"Stake ${TEST_STAKE:.2f} (test phase; rules say ${stake:.2f})"
+    return f"Stake ${stake:.2f}"
 
 SPORTS_WS = "wss://sports-api.polymarket.com/ws"
 GAMMA = "https://gamma-api.polymarket.com"
@@ -437,12 +445,12 @@ class Bot:
                 f"BET: {name} to win\n"
                 f"Fair {model.american(fair)} ({fair*100:.0f}%) vs app {model.american(price)} ({price*100:.0f}%)\n"
                 f"Edge {edge*100:.1f} pts, EV after fee {ev*100:+.0f}%\n"
-                f"Stake ${stake:.2f}. Don't pay more than "
+                f"{stake_txt(stake)}. Don't pay more than "
                 f"{model.american(model.price_limit(fair, price))}.\n"
                 f"{self.elo_flag(g, info, prior)}"
                 f"Check names, score, fatigue and court speed first."
             )
-            push(f"EDGE ${stake:.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
+            push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
             log("ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
             new = not os.path.exists(ALERT_LOG)
@@ -576,9 +584,9 @@ class Bot:
                         f"BET: {outcome} ({m['question']})\n"
                         f"Fair {model.american(fair)} ({fair*100:.0f}%) vs app "
                         f"{model.american(price)} ({price*100:.0f}%), edge {edge*100:.1f} pts\n"
-                        f"Stake ${stake:.2f}. Don't pay more than "
+                        f"{stake_txt(stake)}. Don't pay more than "
                         f"{model.american(model.price_limit(fair, price))}.")
-                push(f"SIDE ${stake:.2f}: {outcome}", body, "high", closes.market_url(slug))
+                push(f"SIDE ${min(stake, TEST_STAKE or stake):.2f}: {outcome}", body, "high", closes.market_url(slug))
                 log("SIDE", body.replace("\n", " | "))
                 os.makedirs("data", exist_ok=True)
                 new = not os.path.exists(SIDE_LOG)
