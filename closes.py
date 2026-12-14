@@ -53,14 +53,22 @@ def log(*a):
     print(datetime.now(timezone.utc).strftime("%H:%M:%S"), "[close]", *a, flush=True)
 
 
-def push(title, body):
+def market_url(slug):
+    """Polymarket page for a match; tapping the alert opens it."""
+    return f"https://polymarket.com/event/{slug}" if slug else None
+
+
+def push(title, body, url=None):
     if not NTFY_TOPIC:
         log("NO NTFY_TOPIC:", title, body)
         return
+    headers = {"Title": title, "Tags": "chart_with_upwards_trend"}
+    if url:
+        headers["Click"] = url
+        headers["Actions"] = f"view, Open market, {url}"
     try:
         requests.post(f"https://ntfy.sh/{NTFY_TOPIC}", data=body.encode("utf-8"),
-                      headers={"Title": title, "Tags": "chart_with_upwards_trend"},
-                      timeout=15)
+                      headers=headers, timeout=15)
     except Exception as e:  # noqa
         log("push failed", e)
 
@@ -384,7 +392,7 @@ def sell_check(b, st, m, idx, live_lookup=None):
            + (f" | score {score}" if score else "") +
            f" | {why}. Cashout about ${value:.2f} on ${b['stake']:.2f}.")
     log(msg)
-    push(f"{kind} #{b['bet']}", msg)
+    push(f"{kind} #{b['bet']}", msg, market_url(b["slug"]))
 
 
 def check(b, state, live_lookup=None):
@@ -428,7 +436,7 @@ def check(b, state, live_lookup=None):
     msg = (f"CLOSE #{b['bet']} {b['side']}: {close:g}c "
            f"(entry {b['entry']:g}c) CLV {sign}{clv:g} pts")
     log(msg)
-    push(f"CLOSE #{b['bet']}", msg)
+    push(f"CLOSE #{b['bet']}", msg, market_url(b["slug"]))
 
 
 async def loop(end_time, live_lookup=None):

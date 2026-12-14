@@ -75,16 +75,20 @@ def norm(s):
     return re.sub(r"[^a-z ]", " ", s).split()
 
 
-def push(title, body, priority="default"):
+def push(title, body, priority="default", url=None):
     if not NTFY_TOPIC:
         log("NO NTFY_TOPIC SET:", title, body)
         return
+    headers = {"Title": title.encode("ascii", "ignore").decode(),
+               "Priority": priority, "Tags": "tennis"}
+    if url:  # tap the alert (or its button) to open the market
+        headers["Click"] = url
+        headers["Actions"] = f"view, Open market, {url}"
     try:
         requests.post(
             f"https://ntfy.sh/{NTFY_TOPIC}",
             data=body.encode("utf-8"),
-            headers={"Title": title.encode("ascii", "ignore").decode(),
-                     "Priority": priority, "Tags": "tennis"},
+            headers=headers,
             timeout=15,
         )
     except Exception as e:  # noqa
@@ -438,7 +442,7 @@ class Bot:
                 f"{self.elo_flag(g, info, prior)}"
                 f"Check names, score, fatigue and court speed first."
             )
-            push(f"EDGE ${stake:.2f}: {name}", body, "high")
+            push(f"EDGE ${stake:.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
             log("ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
             new = not os.path.exists(ALERT_LOG)
@@ -484,7 +488,7 @@ class Bot:
                 f"History: wins the third set about {rate*100:.0f}% of the time.\n"
                 f"Stake $1.05. Don't pay more than {model.american(limit)}.\n"
                 f"Skip if already bet on this match, or they look hurt.")
-        push(f"SET 3 $1.05: {name}", body, "high")
+        push(f"SET 3 $1.05: {name}", body, "high", closes.market_url(slug))
         log("DECIDER", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         new = not os.path.exists(DECIDER_LOG)
@@ -574,7 +578,7 @@ class Bot:
                         f"{model.american(price)} ({price*100:.0f}%), edge {edge*100:.1f} pts\n"
                         f"Stake ${stake:.2f}. Don't pay more than "
                         f"{model.american(model.price_limit(fair, price))}.")
-                push(f"SIDE ${stake:.2f}: {outcome}", body, "high")
+                push(f"SIDE ${stake:.2f}: {outcome}", body, "high", closes.market_url(slug))
                 log("SIDE", body.replace("\n", " | "))
                 os.makedirs("data", exist_ok=True)
                 new = not os.path.exists(SIDE_LOG)

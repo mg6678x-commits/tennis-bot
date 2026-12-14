@@ -245,7 +245,8 @@ def scan(market_book, match_side, push, log):
                         f"Edge {e*100:.1f} pts. Stake ${stake:.2f}. Don't pay more than "
                         f"{model.american(model.price_limit(fair_s, price, live=False))}.\n"
                         f"{move_txt}Check names and fatigue first.")
-                push(f"SHARP ${stake:.2f}: {name}", body, "high")
+                push(f"SHARP ${stake:.2f}: {name}", body, "high",
+                     f"https://polymarket.com/event/{slug}" if slug else None)
                 log("SHARP ALERT", body.replace("\n", " | "))
                 _append(ALERTS, ["time_utc", "fixture", "slug", "side", "pin_fair", "price",
                                  "edge", "stake"],
