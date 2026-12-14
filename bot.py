@@ -5,7 +5,8 @@ MODE=discover : listen for ~20 min, then send ONE summary push showing what the
 MODE=alert    : watch live tennis games, compare model fair odds with the live
                 market price, push an alert when your edge rules are met.
 
-Needs: NTFY_TOPIC (secret). Optional: MODE, RUN_SECONDS, DISCOVER_SECONDS.
+Needs: NTFY_TOPIC (secret). Optional: ODDSPAPI_KEY (Pinnacle check, sharp.py),
+MODE, RUN_SECONDS, DISCOVER_SECONDS.
 Alert-only. It never places bets.
 """
 import asyncio
@@ -24,6 +25,7 @@ import websockets
 import closes
 import model
 import recorder
+import sharp
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 MODE = os.environ.get("MODE", "discover").strip().lower()
@@ -638,6 +640,8 @@ async def run():
     closer = asyncio.create_task(closes.loop(end, bot.live_lookup))  # closes + sell alerts
     rec = recorder.Recorder(bot, parse_sets, match_side, MarketBook)
     rec_task = asyncio.create_task(rec.loop(end))  # live data for the model (no bets)
+    sharp_task = asyncio.create_task(  # pre-match check against Pinnacle
+        sharp.loop(end, bot.markets, match_side, push, log)) if MODE == "alert" else None
     while time.time() < end:
         try:
             async with websockets.connect(SPORTS_WS, ping_interval=None) as ws:
@@ -661,6 +665,8 @@ async def run():
             await asyncio.sleep(5)
     closer.cancel()
     rec_task.cancel()
+    if sharp_task:
+        sharp_task.cancel()
     closes.save_state(closes.load_state())
     named = sum(1 for g in bot.games.values() if g.get("homeTeam"))
     recorder.append("data/runs.csv",
