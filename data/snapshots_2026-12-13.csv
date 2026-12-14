@@ -811,3 +811,237 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-13T22:58:41+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 2-3,0.83,0.19,0.81,0.17,0.65,0.7679
 2026-12-13T22:58:41+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-2,0.81,0.22,0.78,0.19,0.285,0.7053
 2026-12-13T22:58:41+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-1,0.09,0.93,0.07,0.91,0.225,0.0648
+2026-12-13T23:01:30+00:00,itf-balciu1-pieczk1-2026-12-13,itf-balciu1-pieczk1-2026-12-13,men,Manvydas Balciunas,Olaf Pieczkowski,6-2 6-1,1.0,0.001,0.999,0.0,0.44,1.0
+2026-12-13T23:01:30+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-1,0.09,0.94,0.06,0.91,0.225,0.0648
+2026-12-13T23:01:30+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 2-3,0.86,0.16,0.84,0.14,0.65,0.7679
+2026-12-13T23:01:30+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-6,0.73,0.31,0.69,0.27,0.725,0.7635
+2026-12-13T23:01:30+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-2,0.72,0.3,0.7,0.28,0.285,0.7053
+2026-12-13T23:01:30+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-0,1.0,0.01,0.99,0.0,0.595,0.9804
+2026-12-13T23:01:30+00:00,itf-lopez5-cilek1-2026-12-13,itf-lopez5-cilek1-2026-12-13,women,Eva Lopez,Musemma Cilek,3-6 4-6,0.001,1.0,0.0,0.999,0.34,0.0
+2026-12-13T23:02:44+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-1,0.08,0.95,0.05,0.92,0.225,0.0648
+2026-12-13T23:02:44+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 3-3,0.86,0.16,0.84,0.14,0.65,0.8308
+2026-12-13T23:02:44+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-6,0.72,0.29,0.71,0.28,0.725,0.7635
+2026-12-13T23:02:44+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.66,0.36,0.64,0.34,0.285,0.6047
+2026-12-13T23:03:48+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-1,0.06,0.96,0.04,0.94,0.225,0.0648
+2026-12-13T23:03:48+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 3-3,0.9,0.11,0.89,0.1,0.65,0.8308
+2026-12-13T23:03:48+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-6,0.71,0.3,0.7,0.29,0.725,0.7635
+2026-12-13T23:03:48+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.62,0.4,0.6,0.38,0.285,0.6047
+2026-12-13T23:04:51+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 3-3,0.86,0.15,0.85,0.14,0.65,0.8308
+2026-12-13T23:04:51+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.58,0.44,0.56,0.42,0.285,0.6047
+2026-12-13T23:04:51+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-1,1.0,0.01,0.99,0.0,0.595,0.963
+2026-12-13T23:05:54+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-1,0.08,0.93,0.07,0.92,0.225,0.0648
+2026-12-13T23:05:54+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 3-3,0.9,0.12,0.88,0.1,0.65,0.8308
+2026-12-13T23:05:54+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-6,0.65,0.37,0.63,0.35,0.725,0.7635
+2026-12-13T23:05:54+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.65,0.37,0.63,0.35,0.285,0.6047
+2026-12-13T23:06:58+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-1,0.11,0.92,0.08,0.89,0.225,0.0648
+2026-12-13T23:06:58+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 4-3,0.93,0.08,0.92,0.07,0.65,0.9
+2026-12-13T23:06:58+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 0-0,0.54,0.48,0.52,0.46,0.725,0.655
+2026-12-13T23:06:58+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.71,0.3,0.7,0.29,0.285,0.6047
+2026-12-13T23:08:01+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-1,0.07,0.94,0.06,0.93,0.225,0.0648
+2026-12-13T23:08:01+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 4-3,0.94,0.08,0.92,0.06,0.65,0.9
+2026-12-13T23:08:01+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.66,0.38,0.62,0.34,0.285,0.6047
+2026-12-13T23:08:01+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-1,1.0,0.029,0.971,0.0,0.595,0.963
+2026-12-13T23:09:04+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-2,0.05,0.96,0.04,0.95,0.225,0.039
+2026-12-13T23:09:04+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 4-3,0.92,0.09,0.91,0.08,0.65,0.9
+2026-12-13T23:09:04+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.64,0.37,0.63,0.36,0.285,0.6047
+2026-12-13T23:09:04+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-1,0.993,0.018,0.982,0.007,0.595,0.963
+2026-12-13T23:09:04+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,2-3,0.51,0.5,0.5,0.49,0.675,0.5779
+2026-12-13T23:10:08+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-2,0.06,0.95,0.05,0.94,0.225,0.039
+2026-12-13T23:10:08+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 4-3,0.93,0.08,0.92,0.07,0.65,0.9
+2026-12-13T23:10:08+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 1-1,0.54,0.48,0.52,0.46,0.725,0.6438
+2026-12-13T23:10:08+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.6,0.43,0.57,0.4,0.285,0.6047
+2026-12-13T23:10:08+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-2,0.984,0.029,0.971,0.016,0.595,0.9332
+2026-12-13T23:10:08+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,2-3,0.5,0.51,0.49,0.5,0.675,0.5779
+2026-12-13T23:11:12+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-2,0.07,0.94,0.06,0.93,0.225,0.039
+2026-12-13T23:11:12+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 4-3,0.9,0.11,0.89,0.1,0.65,0.9
+2026-12-13T23:11:12+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 2-1,0.61,0.4,0.6,0.39,0.725,0.7714
+2026-12-13T23:11:12+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-3,0.6,0.42,0.58,0.4,0.285,0.6047
+2026-12-13T23:11:12+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-2,0.969,0.049,0.951,0.031,0.595,0.9332
+2026-12-13T23:11:12+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,2-3,0.54,0.47,0.53,0.46,0.675,0.5779
+2026-12-13T23:12:16+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-2,0.07,0.95,0.05,0.93,0.225,0.039
+2026-12-13T23:12:16+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 4-3,0.92,0.1,0.9,0.08,0.65,0.9
+2026-12-13T23:12:16+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 2-2,0.57,0.48,0.52,0.43,0.725,0.6317
+2026-12-13T23:12:16+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-4,0.54,0.47,0.53,0.46,0.285,0.4981
+2026-12-13T23:12:16+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-2,0.956,0.06,0.94,0.044,0.595,0.9332
+2026-12-13T23:12:16+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,2-3,0.55,0.52,0.48,0.45,0.675,0.5779
+2026-12-13T23:13:19+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-2,0.07,0.94,0.06,0.93,0.225,0.039
+2026-12-13T23:13:19+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 5-3,0.98,0.03,0.97,0.02,0.65,0.9637
+2026-12-13T23:13:19+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 3-2,0.7,0.34,0.66,0.3,0.725,0.7772
+2026-12-13T23:13:19+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-4,0.55,0.46,0.54,0.45,0.285,0.4981
+2026-12-13T23:13:19+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-3,0.945,0.07,0.93,0.055,0.595,0.8811
+2026-12-13T23:13:19+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,2-3,0.63,0.4,0.6,0.37,0.675,0.5779
+2026-12-13T23:14:23+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 0-2,0.09,0.92,0.08,0.91,0.225,0.039
+2026-12-13T23:14:23+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 4-2,0.76,0.25,0.75,0.24,0.725,0.9086
+2026-12-13T23:14:23+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-4,0.62,0.39,0.61,0.38,0.285,0.4981
+2026-12-13T23:14:23+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-3,0.937,0.08,0.92,0.063,0.595,0.8811
+2026-12-13T23:14:23+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.67,0.35,0.65,0.33,0.675,0.6617
+2026-12-13T23:15:27+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-2,0.1,0.92,0.08,0.9,0.225,0.0652
+2026-12-13T23:15:27+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 4-3,0.65,0.36,0.64,0.35,0.725,0.7898
+2026-12-13T23:15:27+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 3-4,0.65,0.37,0.63,0.35,0.285,0.4981
+2026-12-13T23:15:27+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-3,0.975,0.047,0.953,0.025,0.595,0.8811
+2026-12-13T23:15:27+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.7,0.32,0.68,0.3,0.675,0.6617
+2026-12-13T23:16:31+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-2,0.09,0.93,0.07,0.91,0.225,0.0652
+2026-12-13T23:16:31+00:00,itf-eto1-tran4-2026-12-13,itf-eto1-tran4-2026-12-13,women,Naoko Eto,Audrey Tran,6-4 5-3,0.997,0.013,0.987,0.003,0.65,0.9637
+2026-12-13T23:16:31+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 5-4,0.7,0.31,0.69,0.3,0.725,0.8159
+2026-12-13T23:16:31+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-4,0.67,0.34,0.66,0.33,0.285,0.6142
+2026-12-13T23:16:31+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-3,0.965,0.058,0.942,0.035,0.595,0.8811
+2026-12-13T23:16:31+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.67,0.36,0.64,0.33,0.675,0.6617
+2026-12-13T23:17:34+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-2,0.08,0.93,0.07,0.92,0.225,0.0652
+2026-12-13T23:17:34+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 7-4,0.88,0.13,0.87,0.12,0.725,1.0
+2026-12-13T23:17:34+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-4,0.63,0.39,0.61,0.37,0.285,0.6142
+2026-12-13T23:17:34+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 4-3,0.949,0.078,0.924,0.051,0.595,0.8811
+2026-12-13T23:17:34+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.63,0.44,0.56,0.37,0.675,0.6617
+2026-12-13T23:17:34+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-2,0.22,0.79,0.21,0.78,0.115,0.1897
+2026-12-13T23:18:39+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-2,0.11,0.92,0.08,0.89,0.225,0.0652
+2026-12-13T23:18:39+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 7-5,0.83,0.19,0.81,0.17,0.725,1.0
+2026-12-13T23:18:39+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-4,0.7,0.31,0.69,0.3,0.285,0.6142
+2026-12-13T23:18:39+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 5-3,0.984,0.03,0.97,0.016,0.595,0.9558
+2026-12-13T23:18:39+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.59,0.42,0.58,0.41,0.675,0.6617
+2026-12-13T23:18:39+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-2,0.22,0.8,0.2,0.78,0.115,0.1897
+2026-12-13T23:19:43+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-2,0.09,0.94,0.06,0.91,0.225,0.0652
+2026-12-13T23:19:43+00:00,itf-werner3-wilcox1-2026-12-13,itf-werner3-wilcox1-2026-12-13,men,Elias Julian Werner,Oliver Wilcox,6-3 5-7 7-5,0.85,0.2,0.8,0.15,0.725,1.0
+2026-12-13T23:19:43+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.65,0.39,0.61,0.35,0.675,0.6617
+2026-12-13T23:19:43+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-2,0.21,0.81,0.19,0.79,0.115,0.1897
+2026-12-13T23:20:47+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-3,0.06,0.96,0.04,0.94,0.225,0.0362
+2026-12-13T23:20:47+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-4,0.64,0.38,0.62,0.36,0.285,0.6142
+2026-12-13T23:20:47+00:00,itf-elkin1-rozhko1-2026-12-13,itf-elkin1-rozhko1-2026-12-13,women,Amanda Carolina Nava Elkin,Elizaveta Rozhkova,6-2 5-3,0.993,0.019,0.981,0.007,0.595,0.9558
+2026-12-13T23:20:47+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.68,0.36,0.63,0.34,0.675,0.6617
+2026-12-13T23:20:47+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-3,0.17,0.84,0.16,0.83,0.115,0.1351
+2026-12-13T23:21:50+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-3,0.08,0.94,0.05,0.92,0.225,0.0362
+2026-12-13T23:21:50+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-4,0.7,0.31,0.69,0.3,0.285,0.6142
+2026-12-13T23:21:50+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.7,0.36,0.64,0.3,0.675,0.6617
+2026-12-13T23:21:50+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-3,0.12,0.89,0.11,0.88,0.115,0.1351
+2026-12-13T23:22:53+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-3,0.09,0.93,0.07,0.91,0.225,0.0362
+2026-12-13T23:22:53+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-4,0.64,0.38,0.62,0.36,0.285,0.6142
+2026-12-13T23:22:53+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.66,0.41,0.59,0.34,0.675,0.6617
+2026-12-13T23:22:53+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-4,0.1,0.91,0.09,0.9,0.115,0.0911
+2026-12-13T23:23:56+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-3,0.1,0.91,0.09,0.9,0.225,0.0362
+2026-12-13T23:23:56+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-5,0.59,0.43,0.57,0.41,0.285,0.4726
+2026-12-13T23:23:56+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.6,0.47,0.53,0.4,0.675,0.6617
+2026-12-13T23:23:56+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-4,0.1,0.92,0.08,0.9,0.115,0.0911
+2026-12-13T23:24:59+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 1-3,0.11,0.92,0.08,0.89,0.225,0.0362
+2026-12-13T23:24:59+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-5,0.55,0.46,0.54,0.45,0.285,0.4726
+2026-12-13T23:24:59+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,3-3,0.69,0.33,0.67,0.31,0.675,0.6617
+2026-12-13T23:24:59+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-4,0.07,0.94,0.06,0.93,0.115,0.0911
+2026-12-13T23:26:01+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-3,0.13,0.89,0.11,0.87,0.225,0.0646
+2026-12-13T23:26:01+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-5,0.48,0.53,0.47,0.52,0.285,0.4726
+2026-12-13T23:26:01+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-3,0.69,0.33,0.67,0.31,0.675,0.7465
+2026-12-13T23:26:01+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-5,0.06,0.95,0.05,0.94,0.115,0.0556
+2026-12-13T23:27:04+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-5,0.58,0.43,0.57,0.42,0.285,0.4726
+2026-12-13T23:27:04+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-3,0.75,0.3,0.7,0.25,0.675,0.7465
+2026-12-13T23:27:04+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-5,0.07,0.95,0.05,0.93,0.115,0.0556
+2026-12-13T23:28:06+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-3,0.13,0.9,0.1,0.87,0.225,0.0646
+2026-12-13T23:28:06+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-5,0.57,0.44,0.56,0.43,0.285,0.4726
+2026-12-13T23:28:06+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-3,0.75,0.27,0.73,0.25,0.675,0.7465
+2026-12-13T23:28:06+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-5,0.07,0.94,0.06,0.93,0.115,0.0556
+2026-12-13T23:29:09+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-3,0.08,0.93,0.07,0.92,0.225,0.0646
+2026-12-13T23:29:09+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 4-5,0.7,0.32,0.68,0.3,0.285,0.4726
+2026-12-13T23:29:09+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-3,0.71,0.3,0.7,0.29,0.675,0.7465
+2026-12-13T23:29:09+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,3-5,0.09,0.92,0.08,0.91,0.115,0.0556
+2026-12-13T23:30:13+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-3,0.06,0.95,0.05,0.94,0.225,0.0646
+2026-12-13T23:30:13+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 5-5,0.76,0.25,0.75,0.24,0.285,0.6205
+2026-12-13T23:30:13+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,4-5,0.09,0.92,0.08,0.91,0.115,0.0875
+2026-12-13T23:31:15+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-4,0.07,0.95,0.05,0.93,0.225,0.031
+2026-12-13T23:31:15+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 5-5,0.77,0.24,0.76,0.23,0.285,0.6205
+2026-12-13T23:31:15+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-4,0.64,0.38,0.62,0.36,0.675,0.6568
+2026-12-13T23:31:15+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,4-5,0.11,0.9,0.1,0.89,0.115,0.0875
+2026-12-13T23:32:18+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-4,0.08,0.93,0.07,0.91,0.225,0.031
+2026-12-13T23:32:18+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 5-5,0.72,0.32,0.68,0.28,0.285,0.6205
+2026-12-13T23:32:18+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-4,0.66,0.35,0.65,0.34,0.675,0.6568
+2026-12-13T23:32:18+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,4-5,0.11,0.91,0.09,0.89,0.115,0.0875
+2026-12-13T23:33:21+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-4,0.08,0.93,0.07,0.92,0.225,0.031
+2026-12-13T23:33:21+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 5-5,0.73,0.29,0.71,0.27,0.285,0.6205
+2026-12-13T23:33:21+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-4,0.63,0.39,0.61,0.37,0.675,0.6568
+2026-12-13T23:34:24+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-4,0.04,0.97,0.03,0.96,0.225,0.031
+2026-12-13T23:34:24+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 5-5,0.71,0.31,0.69,0.29,0.285,0.6205
+2026-12-13T23:34:24+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-4,0.57,0.45,0.55,0.43,0.675,0.6568
+2026-12-13T23:34:24+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,4-5,0.12,0.89,0.11,0.88,0.115,0.0875
+2026-12-13T23:35:27+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-4,0.03,0.99,0.01,0.97,0.225,0.031
+2026-12-13T23:35:27+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 5-5,0.79,0.22,0.78,0.21,0.285,0.6205
+2026-12-13T23:35:27+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-4,0.5,0.54,0.46,0.5,0.675,0.6568
+2026-12-13T23:35:27+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,4-5,0.13,0.89,0.1,0.86,0.115,0.0875
+2026-12-13T23:36:30+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 2-4,0.05,0.97,0.03,0.94,0.225,0.031
+2026-12-13T23:36:30+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-5,0.88,0.13,0.87,0.12,0.285,0.7974
+2026-12-13T23:36:30+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-5,0.41,0.6,0.4,0.59,0.675,0.5274
+2026-12-13T23:36:30+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-5,0.24,0.78,0.22,0.76,0.115,0.15
+2026-12-13T23:37:32+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-5,0.87,0.14,0.86,0.13,0.285,0.7974
+2026-12-13T23:37:32+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-5,0.47,0.54,0.46,0.53,0.675,0.5274
+2026-12-13T23:37:32+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-5,0.27,0.75,0.25,0.73,0.115,0.15
+2026-12-13T23:38:34+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.09,0.92,0.08,0.91,0.225,0.0614
+2026-12-13T23:38:34+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-5,0.82,0.19,0.8,0.19,0.285,0.7974
+2026-12-13T23:38:34+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,4-5,0.6,0.43,0.57,0.4,0.675,0.5274
+2026-12-13T23:38:34+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-5,0.21,0.8,0.2,0.79,0.115,0.15
+2026-12-13T23:39:40+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-5,0.74,0.28,0.72,0.26,0.285,0.7974
+2026-12-13T23:39:40+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,5-5,0.63,0.39,0.61,0.37,0.675,0.6526
+2026-12-13T23:39:40+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-5,0.12,0.89,0.11,0.88,0.115,0.15
+2026-12-13T23:40:42+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.07,0.94,0.06,0.93,0.225,0.0614
+2026-12-13T23:40:42+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-5,0.72,0.31,0.69,0.28,0.285,0.7974
+2026-12-13T23:40:42+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,5-5,0.68,0.35,0.65,0.32,0.675,0.6526
+2026-12-13T23:40:42+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-6,0.12,0.89,0.11,0.88,0.115,0.0921
+2026-12-13T23:41:45+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.1,0.92,0.08,0.9,0.225,0.0614
+2026-12-13T23:41:45+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-5,0.76,0.27,0.72,0.24,0.285,0.7974
+2026-12-13T23:41:45+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,5-5,0.66,0.36,0.64,0.34,0.675,0.6526
+2026-12-13T23:41:45+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-6,0.13,0.88,0.12,0.87,0.115,0.0921
+2026-12-13T23:42:48+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.1,0.93,0.07,0.9,0.225,0.0614
+2026-12-13T23:42:48+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-6,0.67,0.35,0.65,0.33,0.285,0.6327
+2026-12-13T23:42:48+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,5-5,0.67,0.36,0.64,0.33,0.675,0.6526
+2026-12-13T23:42:48+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-6,0.1,0.91,0.09,0.9,0.115,0.0921
+2026-12-13T23:43:50+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.13,0.9,0.1,0.87,0.225,0.0614
+2026-12-13T23:43:50+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-6,0.72,0.31,0.69,0.28,0.285,0.6327
+2026-12-13T23:43:50+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,5-5,0.67,0.35,0.65,0.33,0.675,0.6526
+2026-12-13T23:43:50+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-6,0.14,0.87,0.13,0.86,0.115,0.0921
+2026-12-13T23:44:53+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.13,0.88,0.12,0.87,0.225,0.0614
+2026-12-13T23:44:53+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-6,0.87,0.14,0.86,0.13,0.285,0.6327
+2026-12-13T23:44:53+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,6-5,0.7,0.32,0.68,0.3,0.675,0.7578
+2026-12-13T23:44:53+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-6,0.13,0.9,0.1,0.87,0.115,0.0921
+2026-12-13T23:45:56+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.1,0.91,0.09,0.9,0.225,0.0614
+2026-12-13T23:45:56+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-6,0.94,0.07,0.93,0.06,0.285,0.6327
+2026-12-13T23:45:56+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,6-5,0.74,0.28,0.72,0.26,0.675,0.7578
+2026-12-13T23:45:56+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 0-0,0.1,0.91,0.09,0.9,0.115,0.0446
+2026-12-13T23:45:56+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,3-1,0.94,0.08,0.92,0.06,0.825,0.8977
+2026-12-13T23:46:59+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-4,0.07,0.94,0.06,0.93,0.225,0.0614
+2026-12-13T23:46:59+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-6,0.99,0.03,0.97,0.02,0.285,0.6327
+2026-12-13T23:46:59+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,6-5,0.8,0.23,0.77,0.2,0.675,0.7578
+2026-12-13T23:46:59+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 0-0,0.09,0.92,0.08,0.91,0.115,0.0446
+2026-12-13T23:48:02+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-5,0.04,0.97,0.03,0.96,0.225,0.021
+2026-12-13T23:48:02+00:00,itf-fu3-xu7-2026-12-13,itf-fu3-xu7-2026-12-13,women,Kairrie Fu,Baotong Xu,6-3 6-6,1.0,0.01,0.99,0.0,0.285,0.6327
+2026-12-13T23:48:02+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,6-5,0.82,0.2,0.8,0.18,0.675,0.7578
+2026-12-13T23:48:02+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,3-1,0.94,0.07,0.93,0.06,0.825,0.8977
+2026-12-13T23:49:05+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-5,0.05,0.97,0.03,0.95,0.225,0.021
+2026-12-13T23:49:05+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,6-5,0.8,0.23,0.77,0.2,0.675,0.7578
+2026-12-13T23:49:05+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 0-0,0.11,0.9,0.1,0.89,0.115,0.0446
+2026-12-13T23:49:05+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,3-1,0.95,0.07,0.93,0.05,0.825,0.8977
+2026-12-13T23:49:05+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-3,0.05,0.96,0.04,0.95,0.145,0.0702
+2026-12-13T23:50:09+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,6-5,0.78,0.24,0.76,0.22,0.675,0.7578
+2026-12-13T23:50:09+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 0-0,0.15,0.87,0.13,0.85,0.115,0.0446
+2026-12-13T23:50:09+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,4-1,0.94,0.07,0.93,0.06,0.825,0.9168
+2026-12-13T23:51:12+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-5,0.04,0.97,0.03,0.96,0.225,0.021
+2026-12-13T23:51:12+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,6-5,0.85,0.16,0.84,0.15,0.675,0.7578
+2026-12-13T23:51:12+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-0,0.15,0.87,0.13,0.85,0.115,0.0732
+2026-12-13T23:52:15+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-5,0.03,0.98,0.02,0.97,0.225,0.021
+2026-12-13T23:52:15+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.85,0.16,0.84,0.15,0.675,0.8548
+2026-12-13T23:52:15+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-0,0.2,0.82,0.18,0.8,0.115,0.0732
+2026-12-13T23:52:15+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,4-1,0.93,0.08,0.92,0.07,0.825,0.9168
+2026-12-13T23:52:15+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-3,0.06,0.95,0.05,0.94,0.145,0.0702
+2026-12-13T23:53:22+00:00,itf-beck1-yang14-2026-12-13,itf-beck1-yang14-2026-12-13,women,Ava Beck,Vivian Yang,1-6 3-5,0.01,1.0,0.0,0.99,0.225,0.021
+2026-12-13T23:53:22+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-0,0.2,0.81,0.19,0.8,0.115,0.0732
+2026-12-13T23:53:22+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,4-1,0.92,0.09,0.91,0.08,0.825,0.9168
+2026-12-13T23:54:25+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.85,0.18,0.82,0.15,0.675,0.8548
+2026-12-13T23:54:25+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-0,0.15,0.87,0.13,0.85,0.115,0.0732
+2026-12-13T23:54:25+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,4-2,0.94,0.07,0.93,0.06,0.825,0.9031
+2026-12-13T23:54:25+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-4,0.06,0.95,0.05,0.94,0.145,0.0609
+2026-12-13T23:55:30+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.85,0.17,0.83,0.15,0.675,0.8548
+2026-12-13T23:55:30+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-1,0.14,0.89,0.11,0.86,0.115,0.0484
+2026-12-13T23:55:30+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,4-2,0.94,0.08,0.92,0.06,0.825,0.9031
+2026-12-13T23:55:30+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-4,0.05,0.96,0.04,0.95,0.145,0.0609
+2026-12-13T23:56:32+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-1,0.09,0.92,0.08,0.91,0.115,0.0484
+2026-12-13T23:56:32+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,5-2,0.94,0.07,0.93,0.06,0.825,0.922
+2026-12-13T23:57:35+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.85,0.16,0.84,0.15,0.675,0.8548
+2026-12-13T23:57:35+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,5-2,0.95,0.06,0.94,0.05,0.825,0.922
+2026-12-13T23:57:35+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-4,0.05,0.97,0.03,0.95,0.145,0.0609
+2026-12-13T23:58:38+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.82,0.21,0.79,0.18,0.675,0.8548
+2026-12-13T23:58:38+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-2,0.06,0.95,0.05,0.94,0.115,0.0289
+2026-12-13T23:58:38+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-5,0.05,0.96,0.04,0.95,0.145,0.0582
+2026-12-13T23:59:40+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.83,0.19,0.81,0.17,0.675,0.8548
+2026-12-13T23:59:40+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-2,0.07,0.95,0.05,0.93,0.115,0.0289
+2026-12-13T23:59:40+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,5-2,0.96,0.05,0.95,0.04,0.825,0.922

@@ -1,0 +1,1030 @@
+time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,prior_home,fair_home
+2026-12-14T00:00:43+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.79,0.23,0.77,0.21,0.675,0.8548
+2026-12-14T00:00:43+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-2,0.06,0.95,0.05,0.94,0.115,0.0289
+2026-12-14T00:01:46+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-0,0.74,0.27,0.73,0.26,0.675,0.8548
+2026-12-14T00:01:46+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-2,0.06,0.96,0.04,0.94,0.115,0.0289
+2026-12-14T00:01:46+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 0-0,0.96,0.05,0.95,0.04,0.825,0.9291
+2026-12-14T00:02:48+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-1,0.74,0.28,0.72,0.26,0.675,0.7982
+2026-12-14T00:02:48+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-2,0.08,0.93,0.07,0.92,0.115,0.0289
+2026-12-14T00:03:51+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-3,0.05,0.96,0.04,0.95,0.115,0.0127
+2026-12-14T00:03:51+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 0-0,0.95,0.06,0.94,0.05,0.825,0.9291
+2026-12-14T00:04:54+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-1,0.8,0.22,0.78,0.2,0.675,0.7982
+2026-12-14T00:04:54+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-3,0.06,0.95,0.05,0.94,0.115,0.0127
+2026-12-14T00:04:54+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 0-0,0.96,0.05,0.95,0.04,0.825,0.9291
+2026-12-14T00:04:54+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 0-0,0.05,0.96,0.04,0.95,0.145,0.0575
+2026-12-14T00:05:57+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-1,0.73,0.3,0.7,0.27,0.675,0.7982
+2026-12-14T00:05:57+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-3,0.05,0.96,0.04,0.95,0.115,0.0127
+2026-12-14T00:05:57+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 0-0,0.98,0.03,0.97,0.02,0.825,0.9291
+2026-12-14T00:07:00+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-2,0.68,0.33,0.67,0.32,0.675,0.7369
+2026-12-14T00:07:00+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 1-3,0.06,0.95,0.04,0.95,0.115,0.0127
+2026-12-14T00:07:00+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 0-0,0.05,0.97,0.03,0.95,0.145,0.0575
+2026-12-14T00:08:02+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-2,0.7,0.32,0.68,0.3,0.675,0.7369
+2026-12-14T00:08:02+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 2-3,0.07,0.94,0.06,0.93,0.115,0.0297
+2026-12-14T00:08:02+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 1-0,0.974,0.038,0.962,0.026,0.825,0.9545
+2026-12-14T00:08:02+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 0-0,0.04,0.98,0.02,0.96,0.145,0.0575
+2026-12-14T00:09:05+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-2,0.69,0.34,0.66,0.32,0.675,0.7369
+2026-12-14T00:09:05+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 1-0,0.058,0.956,0.044,0.942,0.145,0.0911
+2026-12-14T00:10:08+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-2,0.69,0.33,0.67,0.31,0.675,0.7369
+2026-12-14T00:10:08+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 2-3,0.12,0.9,0.1,0.88,0.115,0.0297
+2026-12-14T00:10:08+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 1-0,0.956,0.058,0.942,0.044,0.825,0.9545
+2026-12-14T00:11:10+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 0-2,0.73,0.29,0.71,0.27,0.675,0.7369
+2026-12-14T00:11:10+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 2-3,0.11,0.91,0.09,0.89,0.115,0.0297
+2026-12-14T00:11:10+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 1-1,0.956,0.058,0.942,0.044,0.825,0.9249
+2026-12-14T00:11:10+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 1-0,0.043,0.965,0.035,0.957,0.145,0.0911
+2026-12-14T00:12:13+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-2,0.73,0.29,0.71,0.27,0.675,0.7886
+2026-12-14T00:12:13+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 2-3,0.07,0.96,0.04,0.94,0.115,0.0297
+2026-12-14T00:12:13+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 1-1,0.965,0.048,0.952,0.035,0.825,0.9249
+2026-12-14T00:12:13+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 1-1,0.042,0.966,0.034,0.958,0.145,0.0616
+2026-12-14T00:13:16+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-2,0.72,0.3,0.7,0.28,0.675,0.7886
+2026-12-14T00:13:16+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 2-4,0.03,0.99,0.01,0.97,0.115,0.0107
+2026-12-14T00:14:18+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-2,0.67,0.35,0.65,0.33,0.675,0.7886
+2026-12-14T00:14:18+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 2-4,0.04,0.969,0.031,0.96,0.115,0.0107
+2026-12-14T00:14:18+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 2-1,0.966,0.048,0.952,0.034,0.825,0.9537
+2026-12-14T00:14:18+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 1-1,0.067,0.947,0.053,0.933,0.145,0.0616
+2026-12-14T00:15:21+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-2,0.67,0.34,0.66,0.33,0.675,0.7886
+2026-12-14T00:16:24+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-3,0.65,0.37,0.63,0.35,0.675,0.7202
+2026-12-14T00:16:24+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 2-5,0.01,0.994,0.006,0.99,0.115,0.0028
+2026-12-14T00:17:26+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 2-1,0.956,0.066,0.934,0.044,0.825,0.9537
+2026-12-14T00:17:26+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-1,0.078,0.937,0.063,0.922,0.145,0.1001
+2026-12-14T00:18:29+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-3,0.62,0.42,0.58,0.38,0.675,0.7202
+2026-12-14T00:18:29+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 2-1,0.936,0.084,0.916,0.064,0.825,0.9537
+2026-12-14T00:18:29+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-1,0.096,0.918,0.082,0.904,0.145,0.1001
+2026-12-14T00:19:32+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-3,0.55,0.47,0.53,0.45,0.675,0.7202
+2026-12-14T00:19:32+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 2-2,0.929,0.089,0.911,0.071,0.825,0.9203
+2026-12-14T00:20:34+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-4,0.55,0.47,0.53,0.45,0.675,0.6664
+2026-12-14T00:20:34+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-1,0.11,0.909,0.091,0.89,0.145,0.1001
+2026-12-14T00:21:37+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 3-5,0.009,0.992,0.008,0.991,0.115,0.007
+2026-12-14T00:21:37+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 2-2,0.947,0.068,0.932,0.053,0.825,0.9203
+2026-12-14T00:21:37+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-1,0.082,0.929,0.071,0.918,0.145,0.1001
+2026-12-14T00:22:40+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-4,0.52,0.49,0.51,0.48,0.675,0.6664
+2026-12-14T00:22:40+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 3-5,0.029,0.984,0.016,0.971,0.115,0.007
+2026-12-14T00:22:40+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-1,0.091,0.92,0.08,0.903,0.145,0.1001
+2026-12-14T00:23:42+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-4,0.51,0.51,0.49,0.49,0.675,0.6664
+2026-12-14T00:23:42+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-2,0.946,0.069,0.931,0.054,0.825,0.9537
+2026-12-14T00:23:42+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-1,0.109,0.91,0.09,0.891,0.145,0.1001
+2026-12-14T00:24:45+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-4,0.52,0.49,0.51,0.48,0.675,0.6664
+2026-12-14T00:24:45+00:00,itf-young3-nichol1-2026-12-13,itf-young3-nichol1-2026-12-13,men,Stevie YOUNG,Darcy Nicholls,5-7 3-5,0.01,0.999,0.001,0.99,0.115,0.007
+2026-12-14T00:24:45+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-2,0.956,0.059,0.941,0.044,0.825,0.9537
+2026-12-14T00:24:45+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-1,0.094,0.919,0.081,0.906,0.145,0.1001
+2026-12-14T00:25:48+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-5,0.51,0.51,0.49,0.5,0.675,0.6296
+2026-12-14T00:25:48+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-2,0.947,0.069,0.931,0.053,0.825,0.9537
+2026-12-14T00:25:48+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-2,0.064,0.945,0.055,0.936,0.145,0.0661
+2026-12-14T00:26:50+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-5,0.52,0.5,0.5,0.48,0.675,0.6296
+2026-12-14T00:26:50+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-2,0.97,0.056,0.944,0.03,0.825,0.9537
+2026-12-14T00:26:50+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,3-1,0.93,0.09,0.91,0.07,0.775,0.8555
+2026-12-14T00:27:54+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-2,0.955,0.058,0.942,0.045,0.825,0.9537
+2026-12-14T00:27:54+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-2,0.054,0.963,0.037,0.946,0.145,0.0661
+2026-12-14T00:27:54+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,3-1,0.94,0.08,0.92,0.06,0.775,0.8555
+2026-12-14T00:28:57+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-5,0.53,0.48,0.52,0.47,0.675,0.6296
+2026-12-14T00:28:57+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-2,0.975,0.045,0.955,0.025,0.825,0.9537
+2026-12-14T00:28:57+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,4-1,0.95,0.07,0.93,0.05,0.775,0.8843
+2026-12-14T00:30:00+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 1-5,0.53,0.49,0.51,0.47,0.675,0.6296
+2026-12-14T00:30:00+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-2,0.948,0.068,0.932,0.052,0.825,0.9537
+2026-12-14T00:30:00+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 2-2,0.085,0.928,0.072,0.915,0.145,0.0661
+2026-12-14T00:31:03+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 2-5,0.53,0.48,0.52,0.47,0.675,0.6448
+2026-12-14T00:31:03+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-3,0.935,0.084,0.916,0.065,0.825,0.9153
+2026-12-14T00:31:03+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 3-2,0.104,0.908,0.092,0.896,0.145,0.1114
+2026-12-14T00:31:03+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,4-1,0.96,0.08,0.92,0.04,0.775,0.8843
+2026-12-14T00:32:06+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-3,0.947,0.068,0.932,0.053,0.825,0.9153
+2026-12-14T00:32:06+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 3-2,0.126,0.888,0.112,0.874,0.145,0.1114
+2026-12-14T00:32:06+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,4-1,0.96,0.06,0.94,0.04,0.775,0.8843
+2026-12-14T00:33:08+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 2-5,0.53,0.49,0.51,0.47,0.675,0.6448
+2026-12-14T00:33:08+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 3-3,0.959,0.058,0.942,0.041,0.825,0.9153
+2026-12-14T00:33:08+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 3-2,0.156,0.859,0.141,0.844,0.145,0.1114
+2026-12-14T00:33:08+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,4-1,0.97,0.05,0.95,0.03,0.775,0.8843
+2026-12-14T00:34:11+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 2-5,0.56,0.45,0.55,0.44,0.675,0.6448
+2026-12-14T00:34:11+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 4-3,0.965,0.048,0.952,0.035,0.825,0.9551
+2026-12-14T00:34:11+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 3-2,0.21,0.815,0.185,0.79,0.145,0.1114
+2026-12-14T00:34:11+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,4-1,0.97,0.06,0.94,0.03,0.775,0.8843
+2026-12-14T00:35:14+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 3-5,0.6,0.41,0.59,0.4,0.675,0.6672
+2026-12-14T00:35:14+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 4-3,0.979,0.038,0.962,0.021,0.825,0.9551
+2026-12-14T00:35:14+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 4-2,0.231,0.779,0.221,0.769,0.145,0.1676
+2026-12-14T00:35:14+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,5-1,0.97,0.05,0.95,0.03,0.775,0.9006
+2026-12-14T00:36:17+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 3-5,0.62,0.4,0.6,0.38,0.675,0.6672
+2026-12-14T00:36:17+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 4-2,0.261,0.759,0.241,0.74,0.145,0.1676
+2026-12-14T00:37:20+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 3-5,0.64,0.38,0.62,0.35,0.675,0.6672
+2026-12-14T00:37:20+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 4-3,0.966,0.048,0.952,0.034,0.825,0.9551
+2026-12-14T00:37:20+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 4-2,0.299,0.718,0.282,0.701,0.145,0.1676
+2026-12-14T00:37:20+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,5-1,0.97,0.06,0.94,0.03,0.775,0.9006
+2026-12-14T00:38:22+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 3-5,0.66,0.35,0.65,0.34,0.675,0.6672
+2026-12-14T00:38:22+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-2,0.311,0.699,0.301,0.689,0.145,0.2142
+2026-12-14T00:38:22+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,5-2,0.95,0.06,0.94,0.05,0.775,0.8932
+2026-12-14T00:39:26+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 4-5,0.67,0.34,0.66,0.33,0.675,0.7355
+2026-12-14T00:39:26+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 4-3,0.956,0.065,0.935,0.044,0.825,0.9551
+2026-12-14T00:40:29+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 4-5,0.68,0.34,0.66,0.32,0.675,0.7355
+2026-12-14T00:40:29+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 4-4,0.918,0.099,0.901,0.082,0.825,0.91
+2026-12-14T00:40:29+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-2,0.336,0.679,0.321,0.664,0.145,0.2142
+2026-12-14T00:40:29+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,5-2,0.94,0.08,0.92,0.06,0.775,0.8932
+2026-12-14T00:41:31+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 4-5,0.68,0.33,0.67,0.32,0.675,0.7355
+2026-12-14T00:41:31+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 4-4,0.948,0.068,0.932,0.052,0.825,0.91
+2026-12-14T00:41:31+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-2,0.31,0.708,0.292,0.69,0.145,0.2142
+2026-12-14T00:41:31+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,5-2,0.95,0.07,0.93,0.05,0.775,0.8932
+2026-12-14T00:42:34+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 4-5,0.74,0.28,0.72,0.26,0.675,0.7355
+2026-12-14T00:42:34+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 4-4,0.956,0.058,0.942,0.044,0.825,0.91
+2026-12-14T00:42:34+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-2,0.298,0.719,0.281,0.702,0.145,0.2142
+2026-12-14T00:42:34+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,5-2,0.96,0.06,0.94,0.04,0.775,0.8932
+2026-12-14T00:43:37+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 4-5,0.8,0.21,0.79,0.2,0.675,0.7355
+2026-12-14T00:43:37+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-4,0.965,0.048,0.952,0.035,0.825,0.9596
+2026-12-14T00:43:37+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.26,0.759,0.241,0.74,0.145,0.1958
+2026-12-14T00:43:37+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 0-0,0.96,0.06,0.94,0.04,0.775,0.9057
+2026-12-14T00:44:39+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 5-5,0.87,0.14,0.86,0.13,0.675,0.8367
+2026-12-14T00:44:39+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-4,0.956,0.064,0.936,0.044,0.825,0.9596
+2026-12-14T00:44:39+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.283,0.729,0.271,0.717,0.145,0.1958
+2026-12-14T00:45:42+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 5-5,0.86,0.15,0.85,0.14,0.675,0.8367
+2026-12-14T00:45:42+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.329,0.707,0.293,0.671,0.145,0.1958
+2026-12-14T00:46:45+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 5-5,0.87,0.15,0.86,0.12,0.675,0.8367
+2026-12-14T00:46:45+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-4,0.936,0.085,0.915,0.064,0.825,0.9596
+2026-12-14T00:46:45+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.28,0.739,0.261,0.72,0.145,0.1958
+2026-12-14T00:47:47+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 5-5,0.92,0.1,0.9,0.08,0.675,0.8367
+2026-12-14T00:47:47+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-4,0.947,0.076,0.924,0.053,0.825,0.9596
+2026-12-14T00:47:47+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 0-0,0.97,0.06,0.94,0.03,0.775,0.9057
+2026-12-14T00:48:50+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-5,0.92,0.09,0.91,0.08,0.675,0.9216
+2026-12-14T00:48:50+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-4,0.96,0.055,0.945,0.04,0.825,0.9596
+2026-12-14T00:48:50+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.216,0.8,0.2,0.784,0.145,0.1958
+2026-12-14T00:48:50+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 0-0,0.97,0.05,0.95,0.03,0.775,0.9057
+2026-12-14T00:49:53+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-5,0.9,0.11,0.89,0.1,0.675,0.9216
+2026-12-14T00:49:53+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-4,0.989,0.028,0.972,0.008,0.825,0.9596
+2026-12-14T00:49:53+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.264,0.759,0.241,0.736,0.145,0.1958
+2026-12-14T00:50:55+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-5,0.93,0.09,0.91,0.07,0.675,0.9216
+2026-12-14T00:50:55+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-4,0.95,0.069,0.931,0.05,0.825,0.9596
+2026-12-14T00:50:55+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.269,0.749,0.251,0.731,0.145,0.1958
+2026-12-14T00:50:55+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 0-0,0.98,0.03,0.97,0.02,0.775,0.9057
+2026-12-14T00:51:58+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-5,0.89,0.12,0.88,0.11,0.675,0.9216
+2026-12-14T00:51:58+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-5,0.936,0.088,0.912,0.064,0.825,0.9055
+2026-12-14T00:51:58+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-3,0.159,0.856,0.144,0.841,0.145,0.1958
+2026-12-14T00:51:58+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 1-0,0.98,0.04,0.96,0.02,0.775,0.9352
+2026-12-14T00:53:02+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.85,0.19,0.81,0.15,0.675,0.8313
+2026-12-14T00:53:02+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-5,0.959,0.058,0.942,0.041,0.825,0.9055
+2026-12-14T00:53:02+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-4,0.159,0.856,0.144,0.841,0.145,0.1472
+2026-12-14T00:53:02+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 1-0,0.98,0.03,0.97,0.02,0.775,0.9352
+2026-12-14T00:54:04+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.79,0.22,0.78,0.21,0.675,0.8313
+2026-12-14T00:54:04+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-5,0.948,0.067,0.933,0.052,0.825,0.9055
+2026-12-14T00:54:04+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-4,0.138,0.88,0.12,0.862,0.145,0.1472
+2026-12-14T00:55:08+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.79,0.23,0.77,0.21,0.675,0.8313
+2026-12-14T00:55:08+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 5-5,0.947,0.077,0.923,0.053,0.825,0.9055
+2026-12-14T00:56:10+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.73,0.28,0.72,0.27,0.675,0.8313
+2026-12-14T00:56:10+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-5,0.956,0.058,0.942,0.044,0.825,0.9565
+2026-12-14T00:56:10+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-4,0.129,0.898,0.102,0.871,0.145,0.1472
+2026-12-14T00:56:10+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 1-0,0.97,0.05,0.95,0.03,0.775,0.9352
+2026-12-14T00:57:13+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.76,0.26,0.74,0.24,0.675,0.8313
+2026-12-14T00:57:13+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-5,0.087,0.928,0.072,0.913,0.145,0.0808
+2026-12-14T00:57:13+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 1-0,0.98,0.03,0.97,0.02,0.775,0.9352
+2026-12-14T00:58:16+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.83,0.19,0.81,0.17,0.675,0.8313
+2026-12-14T00:58:16+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-5,0.928,0.088,0.912,0.072,0.825,0.9565
+2026-12-14T00:58:16+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-5,0.04,0.974,0.026,0.96,0.145,0.0808
+2026-12-14T00:58:16+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 1-0,0.985,0.02,0.98,0.015,0.775,0.9352
+2026-12-14T00:58:16+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,0-3,0.03,0.985,0.015,0.97,0.1,0.0464
+2026-12-14T00:59:19+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.77,0.24,0.76,0.23,0.675,0.8313
+2026-12-14T00:59:19+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-5,0.938,0.078,0.922,0.062,0.825,0.9565
+2026-12-14T00:59:19+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-6,0.03,0.979,0.021,0.97,0.145,0.0368
+2026-12-14T00:59:19+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 2-0,0.994,0.02,0.98,0.006,0.775,0.961
+2026-12-14T01:00:22+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.7,0.34,0.66,0.3,0.675,0.8313
+2026-12-14T01:00:22+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 2-0,1.0,0.01,0.99,0.0,0.775,0.961
+2026-12-14T01:01:25+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-6,0.65,0.36,0.64,0.35,0.675,0.8313
+2026-12-14T01:01:25+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,0.94,0.078,0.922,0.06,0.825,0.898
+2026-12-14T01:01:25+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-6,0.056,0.965,0.035,0.944,0.145,0.0368
+2026-12-14T01:02:29+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 0-0,0.59,0.42,0.58,0.41,0.675,0.6189
+2026-12-14T01:02:29+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,0.97,0.048,0.952,0.03,0.825,0.898
+2026-12-14T01:03:32+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 0-0,0.6,0.41,0.59,0.4,0.675,0.6189
+2026-12-14T01:03:32+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,0.947,0.068,0.932,0.053,0.825,0.898
+2026-12-14T01:03:32+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 5-6,0.043,0.978,0.022,0.957,0.145,0.0368
+2026-12-14T01:03:32+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 3-0,1.0,0.01,0.99,0.0,0.775,0.9802
+2026-12-14T01:04:36+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,0.94,0.088,0.911,0.061,0.825,0.898
+2026-12-14T01:04:36+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.08,0.937,0.063,0.92,0.145,0.0882
+2026-12-14T01:04:36+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,0-4,0.029,0.984,0.016,0.971,0.1,0.0404
+2026-12-14T01:05:39+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,0.899,0.119,0.881,0.101,0.825,0.898
+2026-12-14T01:05:39+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.129,0.889,0.111,0.871,0.145,0.0882
+2026-12-14T01:06:43+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 0-1,0.5,0.51,0.49,0.5,0.675,0.4706
+2026-12-14T01:06:43+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.072,0.947,0.053,0.928,0.145,0.0882
+2026-12-14T01:07:46+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 2-1,0.69,0.33,0.67,0.31,0.675,0.7454
+2026-12-14T01:07:46+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,0.948,0.069,0.931,0.052,0.825,0.898
+2026-12-14T01:07:46+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.105,0.909,0.091,0.89,0.145,0.0882
+2026-12-14T01:08:49+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 3-1,0.83,0.19,0.82,0.16,0.675,0.871
+2026-12-14T01:08:49+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,0.922,0.096,0.904,0.078,0.825,0.898
+2026-12-14T01:08:49+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.073,0.945,0.055,0.927,0.145,0.0882
+2026-12-14T01:08:49+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,0-5,0.028,0.984,0.016,0.972,0.1,0.0387
+2026-12-14T01:09:52+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 5-1,0.94,0.07,0.93,0.06,0.675,0.9903
+2026-12-14T01:09:52+00:00,itf-sheare1-browni1-2026-12-13,itf-sheare1-browni1-2026-12-13,men,Matthew Shearer,Matthew Browning,6-2 6-6,1.0,0.01,0.99,0.0,0.825,0.898
+2026-12-14T01:09:52+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.049,0.964,0.036,0.951,0.145,0.0882
+2026-12-14T01:09:52+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 4-0,1.0,0.01,0.99,0.0,0.775,0.9926
+2026-12-14T01:10:55+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 6-1,0.97,0.05,0.95,0.03,0.675,1.0
+2026-12-14T01:10:55+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.095,0.939,0.061,0.905,0.145,0.0882
+2026-12-14T01:11:59+00:00,itf-fu2-nakano1-2026-12-13,itf-fu2-nakano1-2026-12-13,men,Hong-Lin Fu,Ryuichiro Nakano,7-5 6-7 6-2,0.99,0.03,0.97,0.01,0.675,1.0
+2026-12-14T01:11:59+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.021,0.993,0.007,0.979,0.145,0.0882
+2026-12-14T01:13:02+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-6,0.001,1.0,0.0,0.999,0.145,0.0882
+2026-12-14T01:13:02+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,0-5,0.018,0.994,0.006,0.982,0.1,0.0387
+2026-12-14T01:14:04+00:00,itf-correa1-baker3-2026-12-13,itf-correa1-baker3-2026-12-13,men,Adrian Correa,Nikolas Baker,0-6 6-7,0.001,1.0,0.0,0.999,0.145,0.0
+2026-12-14T01:14:04+00:00,itf-mckenz1-baker2-2026-12-13,itf-mckenz1-baker2-2026-12-13,women,Naomi McKenzie,Caitlin Baker,6-2 5-0,1.0,0.01,0.99,0.0,0.775,0.9984
+2026-12-14T01:15:06+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-5,0.029,0.985,0.015,0.971,0.1,0.0393
+2026-12-14T01:19:13+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 0-0,0.028,0.984,0.016,0.972,0.1,0.0383
+2026-12-14T01:28:24+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 0-1,0.018,0.993,0.007,0.982,0.1,0.0236
+2026-12-14T01:34:30+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-1,0.04,0.969,0.031,0.96,0.1,0.0419
+2026-12-14T01:36:32+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-1,0.03,0.978,0.022,0.97,0.1,0.0419
+2026-12-14T01:38:34+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-2,0.019,0.989,0.011,0.981,0.1,0.0248
+2026-12-14T01:38:34+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,0-3,0.54,0.48,0.52,0.46,0.825,0.6531
+2026-12-14T01:40:38+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,0-3,0.56,0.45,0.55,0.44,0.825,0.6531
+2026-12-14T01:41:39+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,0-3,0.52,0.5,0.5,0.48,0.825,0.6531
+2026-12-14T01:42:41+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-3,0.017,0.993,0.007,0.983,0.1,0.0107
+2026-12-14T01:42:41+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,0-3,0.55,0.48,0.51,0.45,0.825,0.6531
+2026-12-14T01:42:41+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,3-0,0.91,0.11,0.89,0.09,0.68,0.8159
+2026-12-14T01:43:43+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,0-3,0.58,0.44,0.56,0.42,0.825,0.6531
+2026-12-14T01:44:45+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-3,0.58,0.44,0.56,0.42,0.825,0.6948
+2026-12-14T01:44:45+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,3-0,0.93,0.1,0.9,0.07,0.68,0.8159
+2026-12-14T01:45:47+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-3,0.63,0.38,0.62,0.37,0.825,0.6948
+2026-12-14T01:45:47+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,3-0,0.91,0.1,0.9,0.09,0.68,0.8159
+2026-12-14T01:45:47+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,3-0,0.89,0.12,0.88,0.11,0.72,0.8429
+2026-12-14T01:46:50+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,3-2,0.86,0.15,0.85,0.14,0.83,0.8612
+2026-12-14T01:46:50+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-3,0.56,0.47,0.53,0.44,0.825,0.6948
+2026-12-14T01:46:50+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,3-0,0.92,0.1,0.9,0.08,0.68,0.8159
+2026-12-14T01:47:53+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-4,0.013,0.993,0.007,0.987,0.1,0.004
+2026-12-14T01:47:53+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-4,0.5,0.52,0.48,0.5,0.825,0.6239
+2026-12-14T01:47:53+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,3-0,0.93,0.09,0.91,0.07,0.68,0.8159
+2026-12-14T01:47:53+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,3-0,0.9,0.11,0.89,0.1,0.72,0.8429
+2026-12-14T01:48:56+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,3-2,0.85,0.18,0.82,0.15,0.83,0.8612
+2026-12-14T01:48:56+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,4-0,0.94,0.08,0.92,0.06,0.68,0.8413
+2026-12-14T01:48:56+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,3-0,0.92,0.1,0.9,0.08,0.72,0.8429
+2026-12-14T01:50:00+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,3-2,0.86,0.16,0.84,0.14,0.83,0.8612
+2026-12-14T01:50:00+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-4,0.45,0.57,0.43,0.55,0.825,0.6239
+2026-12-14T01:50:00+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,4-0,0.94,0.07,0.93,0.06,0.68,0.8413
+2026-12-14T01:50:00+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,3-0,0.93,0.09,0.91,0.07,0.72,0.8429
+2026-12-14T01:50:00+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,3-0,0.96,0.05,0.95,0.04,0.915,0.959
+2026-12-14T01:50:00+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-3,0.027,0.983,0.017,0.973,0.06,0.0281
+2026-12-14T01:51:04+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-5,0.013,0.993,0.007,0.987,0.1,0.0006
+2026-12-14T01:51:04+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,3-2,0.89,0.13,0.87,0.11,0.83,0.8612
+2026-12-14T01:51:04+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-4,0.43,0.58,0.42,0.57,0.825,0.6239
+2026-12-14T01:51:04+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,5-0,0.95,0.07,0.93,0.05,0.68,0.8538
+2026-12-14T01:51:04+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,4-0,0.94,0.08,0.92,0.06,0.72,0.8648
+2026-12-14T01:51:04+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,3-0,0.97,0.05,0.95,0.03,0.915,0.959
+2026-12-14T01:52:08+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,3-2,0.9,0.12,0.88,0.1,0.83,0.8612
+2026-12-14T01:52:08+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-5,0.41,0.6,0.4,0.59,0.825,0.5659
+2026-12-14T01:52:08+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,4-0,0.93,0.08,0.92,0.07,0.72,0.8648
+2026-12-14T01:52:08+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,3-0,0.97,0.05,0.95,0.04,0.915,0.959
+2026-12-14T01:53:12+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,3-2,0.88,0.13,0.87,0.12,0.83,0.8612
+2026-12-14T01:53:12+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,5-0,0.95,0.06,0.94,0.05,0.68,0.8538
+2026-12-14T01:53:12+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,4-0,0.93,0.09,0.91,0.07,0.72,0.8648
+2026-12-14T01:53:12+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,3-0,0.96,0.05,0.95,0.03,0.915,0.959
+2026-12-14T01:54:17+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-5,0.002,1.0,0.0,0.998,0.1,0.0006
+2026-12-14T01:54:17+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.91,0.1,0.9,0.09,0.83,0.8987
+2026-12-14T01:54:17+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-5,0.4,0.62,0.38,0.6,0.825,0.5659
+2026-12-14T01:54:17+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,5-0,0.96,0.06,0.94,0.04,0.68,0.8538
+2026-12-14T01:54:17+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,4-0,0.92,0.09,0.91,0.08,0.72,0.8648
+2026-12-14T01:54:17+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,3-0,0.97,0.05,0.95,0.03,0.915,0.959
+2026-12-14T01:55:21+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.92,0.09,0.91,0.08,0.83,0.8987
+2026-12-14T01:55:21+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-0,0.36,0.66,0.34,0.64,0.825,0.5383
+2026-12-14T01:55:21+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,5-0,0.95,0.06,0.94,0.05,0.68,0.8538
+2026-12-14T01:55:21+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,4-0,0.93,0.09,0.91,0.07,0.72,0.8648
+2026-12-14T01:55:21+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,4-0,0.969,0.043,0.957,0.031,0.915,0.9648
+2026-12-14T01:56:25+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.93,0.09,0.91,0.07,0.83,0.8987
+2026-12-14T01:56:25+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-0,0.36,0.65,0.35,0.64,0.825,0.5383
+2026-12-14T01:56:25+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,5-0,0.95,0.07,0.93,0.05,0.68,0.8538
+2026-12-14T01:56:25+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,4-0,0.93,0.08,0.92,0.07,0.72,0.8648
+2026-12-14T01:56:25+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,3-0,0.983,0.028,0.972,0.017,0.92,0.9616
+2026-12-14T01:57:30+00:00,itf-sands1-tripat1-2026-12-14,itf-sands1-tripat1-2026-12-14,men,Zachary Sands,Eric Tripathi,1-6 1-6,0.001,1.0,0.0,0.999,0.1,0.0
+2026-12-14T01:57:30+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.94,0.08,0.92,0.06,0.83,0.8987
+2026-12-14T01:57:30+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-0,0.37,0.64,0.36,0.63,0.825,0.5383
+2026-12-14T01:57:30+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,5-0,0.95,0.06,0.94,0.05,0.68,0.8538
+2026-12-14T01:57:30+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,5-0,0.94,0.07,0.93,0.06,0.72,0.8754
+2026-12-14T01:58:35+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.93,0.08,0.92,0.07,0.83,0.8987
+2026-12-14T01:58:35+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-0,0.38,0.63,0.37,0.62,0.825,0.5383
+2026-12-14T01:58:35+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,5-1,0.94,0.07,0.93,0.06,0.68,0.8494
+2026-12-14T01:58:35+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-4,0.025,0.985,0.015,0.975,0.06,0.0241
+2026-12-14T01:59:40+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.9,0.12,0.88,0.1,0.83,0.8987
+2026-12-14T01:59:40+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,5-0,0.93,0.08,0.92,0.07,0.72,0.8754
+2026-12-14T01:59:40+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,5-0,0.969,0.041,0.959,0.031,0.915,0.9672
+2026-12-14T02:00:44+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-0,0.4,0.63,0.37,0.6,0.825,0.5383
+2026-12-14T02:00:44+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,5-0,0.93,0.09,0.91,0.07,0.72,0.8754
+2026-12-14T02:01:48+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.92,0.11,0.89,0.08,0.83,0.8987
+2026-12-14T02:01:48+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-0,0.33,0.68,0.32,0.67,0.825,0.5383
+2026-12-14T02:01:48+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,5-0,0.94,0.08,0.92,0.06,0.72,0.8754
+2026-12-14T02:02:53+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-2,0.87,0.15,0.85,0.13,0.83,0.8987
+2026-12-14T02:02:53+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-0,0.35,0.67,0.33,0.65,0.825,0.5383
+2026-12-14T02:02:53+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 0-0,0.94,0.07,0.93,0.06,0.68,0.8575
+2026-12-14T02:02:53+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,5-0,0.94,0.07,0.93,0.06,0.72,0.8754
+2026-12-14T02:02:53+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-5,0.022,0.988,0.012,0.978,0.06,0.0226
+2026-12-14T02:03:57+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-3,0.83,0.19,0.81,0.17,0.83,0.8635
+2026-12-14T02:03:57+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 0-0,0.973,0.041,0.959,0.027,0.915,0.9678
+2026-12-14T02:03:57+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-5,0.01,1.0,0.0,0.99,0.06,0.0226
+2026-12-14T02:05:01+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-1,0.31,0.7,0.3,0.69,0.825,0.447
+2026-12-14T02:05:01+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 0-0,0.94,0.08,0.92,0.06,0.68,0.8575
+2026-12-14T02:05:01+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 0-0,0.94,0.07,0.93,0.06,0.72,0.8784
+2026-12-14T02:05:01+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-3,0.73,0.28,0.72,0.27,0.84,0.7553
+2026-12-14T02:06:06+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-1,0.35,0.68,0.32,0.65,0.825,0.447
+2026-12-14T02:06:06+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 0-0,0.94,0.07,0.93,0.06,0.68,0.8575
+2026-12-14T02:06:06+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-3,0.72,0.31,0.69,0.28,0.84,0.7553
+2026-12-14T02:06:06+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,4-0,0.989,0.019,0.981,0.011,0.92,0.9671
+2026-12-14T02:07:11+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-3,0.8,0.21,0.79,0.2,0.83,0.8635
+2026-12-14T02:07:11+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-1,0.38,0.64,0.36,0.62,0.825,0.447
+2026-12-14T02:07:11+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 0-0,0.96,0.06,0.94,0.04,0.68,0.8575
+2026-12-14T02:07:11+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 0-0,0.985,0.025,0.975,0.015,0.915,0.9678
+2026-12-14T02:07:11+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-3,0.7,0.31,0.69,0.3,0.84,0.7553
+2026-12-14T02:08:16+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-3,0.82,0.2,0.8,0.18,0.83,0.8635
+2026-12-14T02:08:16+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-1,0.38,0.63,0.37,0.62,0.825,0.447
+2026-12-14T02:08:16+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 0-0,0.97,0.04,0.96,0.03,0.68,0.8575
+2026-12-14T02:08:16+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 0-0,0.95,0.07,0.93,0.05,0.72,0.8784
+2026-12-14T02:08:16+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 1-0,0.985,0.024,0.976,0.015,0.915,0.9794
+2026-12-14T02:08:16+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-3,0.74,0.28,0.72,0.26,0.84,0.7553
+2026-12-14T02:08:16+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 0-0,0.01,1.0,0.0,0.99,0.06,0.0222
+2026-12-14T02:08:16+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,3-1,0.89,0.13,0.87,0.11,0.78,0.868
+2026-12-14T02:09:21+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-3,0.8,0.23,0.77,0.19,0.83,0.8635
+2026-12-14T02:09:21+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-1,0.37,0.65,0.35,0.63,0.825,0.447
+2026-12-14T02:09:21+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 1-0,0.97,0.04,0.96,0.03,0.68,0.8988
+2026-12-14T02:09:21+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 0-0,0.96,0.05,0.95,0.04,0.72,0.8784
+2026-12-14T02:09:21+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-3,0.74,0.27,0.73,0.26,0.84,0.7553
+2026-12-14T02:09:21+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 0-0,0.02,1.0,0.0,0.98,0.06,0.0222
+2026-12-14T02:09:21+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,4-1,0.985,0.025,0.975,0.015,0.92,0.9631
+2026-12-14T02:09:21+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,3-1,0.91,0.11,0.89,0.09,0.78,0.868
+2026-12-14T02:10:27+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-3,0.77,0.25,0.75,0.23,0.83,0.8635
+2026-12-14T02:10:27+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-1,0.26,0.75,0.25,0.74,0.825,0.447
+2026-12-14T02:10:27+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 1-0,0.98,0.03,0.97,0.02,0.68,0.8988
+2026-12-14T02:10:27+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 1-0,0.97,0.04,0.96,0.03,0.72,0.9148
+2026-12-14T02:10:27+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 1-0,0.969,0.043,0.957,0.031,0.915,0.9794
+2026-12-14T02:10:27+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-1,0.92,0.1,0.9,0.08,0.78,0.8921
+2026-12-14T02:11:32+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-3,0.82,0.21,0.79,0.18,0.83,0.8635
+2026-12-14T02:11:32+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-2,0.2,0.82,0.18,0.8,0.825,0.3358
+2026-12-14T02:11:32+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 1-0,0.98,0.04,0.96,0.02,0.68,0.8988
+2026-12-14T02:11:32+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 1-0,0.98,0.04,0.96,0.02,0.72,0.9148
+2026-12-14T02:11:32+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 1-0,0.98,0.035,0.965,0.02,0.915,0.9794
+2026-12-14T02:11:32+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-3,0.67,0.34,0.66,0.33,0.84,0.7553
+2026-12-14T02:11:32+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-1,0.92,0.09,0.91,0.08,0.78,0.8921
+2026-12-14T02:12:38+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,4-3,0.86,0.17,0.83,0.13,0.83,0.8635
+2026-12-14T02:12:38+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-2,0.26,0.75,0.25,0.74,0.825,0.3358
+2026-12-14T02:12:38+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 1-0,0.976,0.03,0.97,0.024,0.68,0.8988
+2026-12-14T02:12:38+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 1-0,0.97,0.046,0.954,0.03,0.72,0.9148
+2026-12-14T02:12:38+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-4,0.64,0.39,0.61,0.36,0.84,0.6675
+2026-12-14T02:12:38+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,5-1,0.99,0.019,0.981,0.01,0.92,0.9684
+2026-12-14T02:12:38+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-1,0.91,0.1,0.9,0.09,0.78,0.8921
+2026-12-14T02:13:43+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,5-3,0.88,0.13,0.87,0.12,0.83,0.909
+2026-12-14T02:13:43+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 0-2,0.31,0.7,0.3,0.69,0.825,0.3358
+2026-12-14T02:13:43+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 2-0,0.984,0.02,0.98,0.016,0.68,0.9366
+2026-12-14T02:13:43+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 2-0,0.994,0.017,0.983,0.006,0.915,0.9885
+2026-12-14T02:13:43+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-4,0.67,0.35,0.65,0.33,0.84,0.6675
+2026-12-14T02:13:43+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-1,0.92,0.09,0.91,0.08,0.78,0.8921
+2026-12-14T02:14:48+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,5-3,0.9,0.11,0.89,0.1,0.83,0.909
+2026-12-14T02:14:48+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 1-2,0.31,0.7,0.3,0.69,0.825,0.4217
+2026-12-14T02:14:48+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,2-4,0.67,0.34,0.66,0.33,0.84,0.6675
+2026-12-14T02:15:54+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,5-3,0.9,0.13,0.87,0.1,0.83,0.909
+2026-12-14T02:15:54+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 1-2,0.36,0.65,0.35,0.64,0.825,0.4217
+2026-12-14T02:15:54+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 2-0,0.994,0.01,0.99,0.006,0.68,0.9366
+2026-12-14T02:15:54+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 1-0,0.94,0.077,0.923,0.06,0.72,0.9148
+2026-12-14T02:15:54+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-4,0.7,0.31,0.69,0.3,0.84,0.7326
+2026-12-14T02:15:54+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-1,0.91,0.11,0.89,0.09,0.78,0.8921
+2026-12-14T02:16:59+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,5-3,0.91,0.12,0.88,0.09,0.83,0.909
+2026-12-14T02:16:59+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 1-2,0.39,0.62,0.38,0.61,0.825,0.4217
+2026-12-14T02:16:59+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 2-0,0.994,0.02,0.98,0.006,0.68,0.9366
+2026-12-14T02:16:59+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 1-1,0.949,0.069,0.931,0.051,0.72,0.8744
+2026-12-14T02:16:59+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 3-0,1.0,0.01,0.99,0.0,0.915,0.9946
+2026-12-14T02:16:59+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-4,0.67,0.34,0.63,0.36,0.84,0.7326
+2026-12-14T02:16:59+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-2,0.91,0.12,0.88,0.09,0.78,0.8752
+2026-12-14T02:18:04+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 0-0,0.93,0.09,0.91,0.07,0.83,0.9313
+2026-12-14T02:18:04+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 1-2,0.41,0.61,0.39,0.58,0.825,0.4217
+2026-12-14T02:18:04+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 1-1,0.935,0.08,0.92,0.065,0.72,0.8744
+2026-12-14T02:18:04+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-4,0.7,0.31,0.69,0.3,0.84,0.7326
+2026-12-14T02:18:04+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,5-2,0.984,0.026,0.974,0.016,0.92,0.9657
+2026-12-14T02:18:04+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-2,0.88,0.15,0.85,0.12,0.78,0.8752
+2026-12-14T02:19:10+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 1-2,0.41,0.6,0.4,0.59,0.825,0.4217
+2026-12-14T02:19:10+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 3-0,1.0,0.01,0.99,0.0,0.68,0.9666
+2026-12-14T02:19:10+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-4,0.62,0.39,0.61,0.38,0.84,0.7326
+2026-12-14T02:19:10+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-2,0.9,0.13,0.87,0.1,0.78,0.8752
+2026-12-14T02:20:15+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 0-0,0.94,0.09,0.91,0.06,0.83,0.9313
+2026-12-14T02:20:15+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 2-2,0.46,0.55,0.45,0.54,0.825,0.5126
+2026-12-14T02:20:15+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 2-1,0.96,0.056,0.944,0.04,0.72,0.9153
+2026-12-14T02:20:15+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-5,0.59,0.43,0.57,0.41,0.84,0.6245
+2026-12-14T02:20:15+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,5-2,0.974,0.039,0.961,0.026,0.92,0.9657
+2026-12-14T02:20:15+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,4-2,0.92,0.1,0.9,0.08,0.78,0.8752
+2026-12-14T02:21:21+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 0-0,0.96,0.06,0.94,0.04,0.83,0.9313
+2026-12-14T02:21:21+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 2-2,0.51,0.5,0.5,0.49,0.825,0.5126
+2026-12-14T02:21:21+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-5,0.53,0.49,0.51,0.47,0.84,0.6245
+2026-12-14T02:21:21+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 1-0,0.02,0.988,0.012,0.98,0.06,0.0372
+2026-12-14T02:21:21+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,5-2,0.92,0.1,0.9,0.08,0.78,0.899
+2026-12-14T02:22:26+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 2-2,0.5,0.53,0.46,0.5,0.825,0.5126
+2026-12-14T02:22:26+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 4-0,1.0,0.016,0.984,0.0,0.915,0.9982
+2026-12-14T02:22:26+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-5,0.59,0.42,0.58,0.41,0.84,0.6245
+2026-12-14T02:22:26+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,5-2,0.93,0.09,0.91,0.07,0.78,0.899
+2026-12-14T02:23:31+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 2-2,0.55,0.47,0.53,0.45,0.825,0.5126
+2026-12-14T02:23:31+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 2-1,0.929,0.089,0.911,0.071,0.72,0.9153
+2026-12-14T02:23:31+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,3-5,0.64,0.38,0.62,0.36,0.84,0.6245
+2026-12-14T02:23:31+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,5-2,0.93,0.08,0.92,0.06,0.78,0.899
+2026-12-14T02:24:37+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 0-0,0.95,0.07,0.93,0.05,0.83,0.9313
+2026-12-14T02:24:37+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 3-2,0.58,0.44,0.56,0.42,0.825,0.5986
+2026-12-14T02:24:37+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 2-1,0.939,0.077,0.923,0.061,0.72,0.9153
+2026-12-14T02:24:37+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-5,0.64,0.38,0.62,0.36,0.84,0.7004
+2026-12-14T02:24:37+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 1-0,0.034,0.979,0.021,0.966,0.06,0.0372
+2026-12-14T02:24:37+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,5-2,0.93,0.09,0.91,0.07,0.78,0.899
+2026-12-14T02:25:42+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 1-0,0.96,0.05,0.95,0.04,0.83,0.9539
+2026-12-14T02:25:42+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 3-2,0.6,0.41,0.59,0.4,0.825,0.5986
+2026-12-14T02:25:42+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 2-1,0.959,0.056,0.944,0.041,0.72,0.9153
+2026-12-14T02:25:42+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 4-1,1.0,0.021,0.979,0.0,0.915,0.9956
+2026-12-14T02:25:42+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-5,0.61,0.41,0.59,0.39,0.84,0.7004
+2026-12-14T02:25:42+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 1-0,0.055,0.95,0.05,0.945,0.06,0.0372
+2026-12-14T02:25:42+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 0-0,0.975,0.038,0.962,0.025,0.92,0.9698
+2026-12-14T02:25:42+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-0,0.94,0.08,0.92,0.06,0.78,0.9081
+2026-12-14T02:26:48+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 1-0,0.97,0.05,0.95,0.03,0.83,0.9539
+2026-12-14T02:26:48+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 3-2,0.61,0.41,0.59,0.39,0.825,0.5986
+2026-12-14T02:26:48+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 3-1,0.999,0.013,0.987,0.001,0.68,0.9424
+2026-12-14T02:26:48+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 2-1,0.976,0.04,0.96,0.024,0.72,0.9153
+2026-12-14T02:26:48+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-5,0.6,0.42,0.58,0.4,0.84,0.7004
+2026-12-14T02:26:48+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-0,0.049,0.965,0.035,0.951,0.06,0.0586
+2026-12-14T02:27:53+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 3-2,0.63,0.38,0.62,0.37,0.825,0.5986
+2026-12-14T02:27:53+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-5,0.54,0.48,0.52,0.46,0.84,0.7004
+2026-12-14T02:27:53+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-0,0.039,0.972,0.028,0.961,0.06,0.0586
+2026-12-14T02:28:58+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 1-0,0.96,0.06,0.94,0.04,0.83,0.9539
+2026-12-14T02:28:58+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 4-2,0.68,0.34,0.66,0.32,0.825,0.6706
+2026-12-14T02:28:58+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 2-1,0.96,0.059,0.941,0.04,0.72,0.9153
+2026-12-14T02:28:58+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 0-0,0.52,0.5,0.5,0.48,0.84,0.5575
+2026-12-14T02:28:58+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 0-0,0.985,0.03,0.97,0.015,0.92,0.9698
+2026-12-14T02:30:04+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 1-0,0.94,0.07,0.93,0.06,0.83,0.9539
+2026-12-14T02:30:04+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 4-2,0.66,0.36,0.64,0.34,0.825,0.6706
+2026-12-14T02:30:04+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-1,0.038,0.972,0.028,0.962,0.06,0.0434
+2026-12-14T02:30:04+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-0,0.95,0.07,0.93,0.05,0.78,0.9081
+2026-12-14T02:31:10+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 1-0,0.95,0.06,0.94,0.05,0.83,0.9539
+2026-12-14T02:31:10+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 4-2,0.72,0.29,0.71,0.28,0.825,0.6706
+2026-12-14T02:31:10+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 1-0,0.984,0.029,0.971,0.016,0.92,0.9808
+2026-12-14T02:32:15+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 2-0,0.98,0.04,0.96,0.02,0.83,0.9729
+2026-12-14T02:32:15+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-2,0.74,0.27,0.73,0.26,0.825,0.7158
+2026-12-14T02:32:15+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 4-1,0.999,0.009,0.991,0.001,0.68,0.9743
+2026-12-14T02:32:15+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 2-1,0.984,0.03,0.97,0.016,0.72,0.9153
+2026-12-14T02:32:15+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 0-0,0.51,0.5,0.5,0.49,0.84,0.5575
+2026-12-14T02:32:15+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-0,0.94,0.08,0.92,0.06,0.78,0.9081
+2026-12-14T02:33:21+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 2-0,0.97,0.04,0.96,0.03,0.83,0.9729
+2026-12-14T02:33:21+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-2,0.75,0.27,0.73,0.25,0.825,0.7158
+2026-12-14T02:33:21+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 3-1,0.989,0.028,0.972,0.011,0.72,0.9519
+2026-12-14T02:33:21+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 0-0,0.5,0.52,0.48,0.5,0.84,0.5575
+2026-12-14T02:33:21+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 1-0,0.994,0.019,0.981,0.006,0.92,0.9808
+2026-12-14T02:33:21+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-0,0.93,0.1,0.9,0.07,0.78,0.9081
+2026-12-14T02:34:26+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-2,0.75,0.26,0.74,0.25,0.825,0.7158
+2026-12-14T02:34:26+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 3-1,0.979,0.035,0.965,0.021,0.72,0.9519
+2026-12-14T02:34:26+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 0-0,0.51,0.51,0.49,0.49,0.84,0.5575
+2026-12-14T02:34:26+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-2,0.038,0.974,0.026,0.962,0.06,0.0287
+2026-12-14T02:34:26+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-0,0.92,0.1,0.9,0.08,0.78,0.9081
+2026-12-14T02:35:32+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-2,0.73,0.29,0.71,0.27,0.825,0.7158
+2026-12-14T02:35:32+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 5-1,0.999,0.009,0.991,0.001,0.68,0.9935
+2026-12-14T02:35:32+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 4-2,1.0,0.021,0.979,0.0,0.915,0.9899
+2026-12-14T02:35:32+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 0-0,0.54,0.48,0.52,0.46,0.84,0.5575
+2026-12-14T02:35:32+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-2,0.028,0.984,0.016,0.972,0.06,0.0287
+2026-12-14T02:35:32+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 2-0,1.0,0.009,0.991,0.0,0.92,0.9893
+2026-12-14T02:35:32+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-0,0.9,0.13,0.87,0.1,0.78,0.9081
+2026-12-14T02:36:37+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 2-0,0.981,0.035,0.965,0.019,0.83,0.9729
+2026-12-14T02:36:37+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-2,0.72,0.31,0.69,0.28,0.825,0.7158
+2026-12-14T02:36:37+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 4-1,0.999,0.009,0.991,0.001,0.68,0.9743
+2026-12-14T02:36:37+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 1-0,0.55,0.47,0.53,0.45,0.84,0.6261
+2026-12-14T02:36:37+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.85,0.16,0.84,0.15,0.78,0.8636
+2026-12-14T02:37:42+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-2,0.72,0.3,0.7,0.28,0.825,0.7158
+2026-12-14T02:37:42+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 5-2,1.0,0.021,0.979,0.0,0.915,0.9973
+2026-12-14T02:37:42+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 1-0,0.61,0.4,0.6,0.39,0.84,0.6261
+2026-12-14T02:38:48+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 2-0,0.965,0.053,0.947,0.035,0.83,0.9729
+2026-12-14T02:38:48+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-3,0.7,0.32,0.68,0.3,0.825,0.6905
+2026-12-14T02:38:48+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 1-0,0.63,0.38,0.62,0.37,0.84,0.6261
+2026-12-14T02:38:48+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.83,0.18,0.82,0.17,0.78,0.8636
+2026-12-14T02:39:53+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 2-1,0.949,0.059,0.941,0.051,0.83,0.9528
+2026-12-14T02:39:53+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-3,0.72,0.29,0.71,0.28,0.825,0.6905
+2026-12-14T02:39:53+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 4-1,0.994,0.019,0.981,0.006,0.68,0.9743
+2026-12-14T02:39:53+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 2-0,0.67,0.35,0.65,0.33,0.84,0.6853
+2026-12-14T02:39:53+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-3,0.024,0.987,0.013,0.976,0.06,0.0163
+2026-12-14T02:39:53+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.85,0.17,0.83,0.15,0.78,0.8636
+2026-12-14T02:40:58+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-3,0.69,0.33,0.67,0.31,0.825,0.6905
+2026-12-14T02:40:58+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 4-2,0.994,0.021,0.979,0.006,0.68,0.9516
+2026-12-14T02:40:58+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 3-1,0.99,0.025,0.975,0.01,0.72,0.9519
+2026-12-14T02:40:58+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 2-0,0.66,0.35,0.65,0.34,0.84,0.6853
+2026-12-14T02:40:58+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.83,0.18,0.82,0.17,0.78,0.8636
+2026-12-14T02:42:04+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-3,0.68,0.34,0.66,0.32,0.825,0.6905
+2026-12-14T02:42:04+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 3-1,0.979,0.038,0.962,0.021,0.72,0.9519
+2026-12-14T02:42:04+00:00,itf-kang2-chen21-2026-12-14,itf-kang2-chen21-2026-12-14,women,Na Hyun Kang,YA-CHUN CHEN,6-0 6-2,1.0,0.001,0.999,0.0,0.915,1.0
+2026-12-14T02:42:04+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 2-0,0.69,0.32,0.68,0.31,0.84,0.6853
+2026-12-14T02:42:04+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 3-0,1.0,0.01,0.99,0.0,0.92,0.995
+2026-12-14T02:42:04+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.82,0.21,0.8,0.18,0.78,0.8636
+2026-12-14T02:43:09+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 2-1,0.959,0.058,0.942,0.041,0.83,0.9528
+2026-12-14T02:43:09+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-3,0.7,0.31,0.69,0.3,0.825,0.6905
+2026-12-14T02:43:09+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 4-1,0.993,0.019,0.981,0.007,0.72,0.9789
+2026-12-14T02:43:09+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 3-0,0.7,0.31,0.69,0.3,0.84,0.7186
+2026-12-14T02:43:09+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.85,0.17,0.83,0.15,0.78,0.8636
+2026-12-14T02:44:15+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 2-1,0.969,0.044,0.956,0.031,0.83,0.9528
+2026-12-14T02:44:15+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-3,0.67,0.34,0.66,0.33,0.825,0.6905
+2026-12-14T02:44:15+00:00,itf-russel2-nakash1-2026-12-14,itf-russel2-nakash1-2026-12-14,women,Tori Russell,Miyu Nakashima,6-1 5-2,0.999,0.021,0.979,0.001,0.68,0.9852
+2026-12-14T02:44:15+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-4,0.018,0.989,0.011,0.982,0.06,0.007
+2026-12-14T02:44:15+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.82,0.22,0.78,0.18,0.78,0.8636
+2026-12-14T02:45:20+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 3-1,0.974,0.036,0.964,0.026,0.83,0.9745
+2026-12-14T02:45:20+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-3,0.63,0.39,0.61,0.37,0.825,0.6905
+2026-12-14T02:45:20+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-1,0.81,0.22,0.78,0.2,0.78,0.8636
+2026-12-14T02:46:25+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.6,0.41,0.59,0.4,0.825,0.6239
+2026-12-14T02:46:25+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 3-0,0.73,0.29,0.71,0.27,0.84,0.7186
+2026-12-14T02:46:25+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-2,0.8,0.22,0.78,0.2,0.78,0.8123
+2026-12-14T02:47:29+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 3-1,0.969,0.047,0.953,0.031,0.83,0.9745
+2026-12-14T02:47:29+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.59,0.43,0.55,0.44,0.825,0.6239
+2026-12-14T02:47:29+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 3-0,0.72,0.3,0.7,0.27,0.84,0.7186
+2026-12-14T02:47:29+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-4,0.018,1.0,0.0,0.982,0.06,0.007
+2026-12-14T02:47:29+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-2,0.82,0.21,0.79,0.18,0.78,0.8123
+2026-12-14T02:48:34+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.46,0.55,0.44,0.54,0.825,0.6239
+2026-12-14T02:48:34+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 4-2,0.993,0.019,0.981,0.007,0.72,0.9593
+2026-12-14T02:48:34+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 4-0,0.75,0.27,0.73,0.25,0.84,0.7391
+2026-12-14T02:48:34+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-5,0.01,1.0,0.0,0.99,0.06,0.0018
+2026-12-14T02:48:34+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-2,0.79,0.23,0.77,0.21,0.78,0.8123
+2026-12-14T02:49:39+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 3-1,0.975,0.034,0.966,0.025,0.83,0.9745
+2026-12-14T02:49:39+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.46,0.56,0.44,0.54,0.825,0.6239
+2026-12-14T02:49:39+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 4-0,0.76,0.25,0.75,0.24,0.84,0.7391
+2026-12-14T02:49:39+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 4-0,1.0,0.01,0.99,0.0,0.92,0.9983
+2026-12-14T02:49:39+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-2,0.79,0.22,0.78,0.21,0.78,0.8123
+2026-12-14T02:50:44+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.56,0.46,0.54,0.44,0.825,0.6239
+2026-12-14T02:50:44+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 5-0,0.77,0.24,0.76,0.23,0.84,0.7452
+2026-12-14T02:50:44+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-5,0.02,1.0,0.0,0.98,0.06,0.0018
+2026-12-14T02:50:44+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 0-2,0.8,0.22,0.78,0.2,0.78,0.8123
+2026-12-14T02:51:48+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 4-1,0.99,0.028,0.972,0.01,0.83,0.9894
+2026-12-14T02:51:48+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.49,0.53,0.47,0.51,0.825,0.6239
+2026-12-14T02:51:48+00:00,itf-tran5-reddy3-2026-12-13,itf-tran5-reddy3-2026-12-13,women,Emma Tran,Yashwitha Reddy,6-0 5-2,1.0,0.009,0.991,0.0,0.72,0.9878
+2026-12-14T02:51:48+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 5-0,0.78,0.23,0.77,0.22,0.84,0.7452
+2026-12-14T02:52:52+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 4-1,0.992,0.018,0.982,0.008,0.83,0.9894
+2026-12-14T02:52:52+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.55,0.47,0.52,0.45,0.825,0.6239
+2026-12-14T02:52:52+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 5-0,1.0,0.021,0.979,0.0,0.92,0.9997
+2026-12-14T02:52:52+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 1-2,0.8,0.22,0.78,0.2,0.78,0.8538
+2026-12-14T02:53:56+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-4,0.38,0.63,0.37,0.62,0.825,0.6239
+2026-12-14T02:53:56+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 0-0,0.79,0.22,0.78,0.21,0.84,0.7467
+2026-12-14T02:53:56+00:00,itf-shroff1-lee18-2026-12-14,itf-shroff1-lee18-2026-12-14,women,Sameeksha Shroff,Pei-Chi Lee,0-6 2-5,0.001,1.0,0.0,0.999,0.06,0.0018
+2026-12-14T02:53:56+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 1-2,0.78,0.24,0.76,0.22,0.78,0.8538
+2026-12-14T02:55:01+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-5,0.43,0.58,0.42,0.57,0.825,0.4694
+2026-12-14T02:55:01+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 1-2,0.8,0.24,0.76,0.2,0.78,0.8538
+2026-12-14T02:56:06+00:00,itf-hou1-gale2-2026-12-14,itf-hou1-gale2-2026-12-14,women,Yanan Hou,Emme Gale,6-3 5-1,1.0,0.009,0.991,0.0,0.83,0.9975
+2026-12-14T02:56:06+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-5,0.48,0.53,0.47,0.52,0.825,0.4694
+2026-12-14T02:56:06+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 1-0,0.85,0.17,0.83,0.15,0.84,0.8386
+2026-12-14T02:56:06+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 1-2,0.8,0.21,0.79,0.2,0.78,0.8538
+2026-12-14T02:57:10+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-5,0.55,0.48,0.52,0.46,0.825,0.4694
+2026-12-14T02:57:10+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 2-0,0.91,0.11,0.89,0.09,0.84,0.9177
+2026-12-14T02:57:10+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 1-2,0.77,0.27,0.73,0.26,0.78,0.8538
+2026-12-14T02:58:13+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 5-5,0.56,0.45,0.55,0.44,0.825,0.4694
+2026-12-14T02:58:13+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 3-1,0.93,0.08,0.92,0.07,0.84,0.9247
+2026-12-14T02:58:13+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 5-1,1.0,0.021,0.979,0.0,0.92,0.9991
+2026-12-14T02:58:13+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 1-3,0.75,0.26,0.74,0.25,0.78,0.7958
+2026-12-14T02:59:16+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 6-5,0.56,0.45,0.55,0.44,0.825,0.6147
+2026-12-14T02:59:16+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 4-2,0.89,0.12,0.88,0.11,0.84,0.9374
+2026-12-14T02:59:16+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 1-3,0.77,0.24,0.76,0.23,0.78,0.7958
+2026-12-14T03:00:19+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 6-5,0.61,0.42,0.58,0.39,0.825,0.6147
+2026-12-14T03:00:19+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 4-3,0.84,0.17,0.83,0.16,0.84,0.8382
+2026-12-14T03:00:19+00:00,itf-wang16-woo1-2026-12-14,itf-wang16-woo1-2026-12-14,women,YU-CHING WANG,Caitlin Diane Woo,6-2 5-1,1.0,0.001,0.999,0.0,0.92,0.9991
+2026-12-14T03:01:23+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.71,0.3,0.7,0.29,0.825,0.7337
+2026-12-14T03:01:23+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 4-4,0.79,0.23,0.77,0.21,0.84,0.6719
+2026-12-14T03:01:23+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-3,0.77,0.24,0.76,0.23,0.78,0.8416
+2026-12-14T03:02:27+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.7,0.31,0.69,0.3,0.825,0.7337
+2026-12-14T03:02:27+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 5-5,0.6,0.42,0.58,0.4,0.84,0.6538
+2026-12-14T03:02:27+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-3,0.79,0.25,0.75,0.21,0.78,0.8416
+2026-12-14T03:03:29+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 5-7,0.38,0.63,0.37,0.62,0.84,0.0
+2026-12-14T03:03:29+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-3,0.8,0.22,0.78,0.2,0.78,0.8416
+2026-12-14T03:04:31+00:00,itf-matsuo1-nakaji1-2026-12-14,itf-matsuo1-nakaji1-2026-12-14,men,Shu Matsuoka,Kazuki Nakajima,4-6 6-0 5-7,0.48,0.54,0.46,0.52,0.84,0.0
+2026-12-14T03:04:31+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-3,0.79,0.24,0.76,0.21,0.78,0.8416
+2026-12-14T03:05:33+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.71,0.3,0.7,0.29,0.825,0.7337
+2026-12-14T03:05:33+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-3,0.76,0.26,0.74,0.24,0.78,0.8416
+2026-12-14T03:06:35+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.69,0.32,0.68,0.31,0.825,0.7337
+2026-12-14T03:06:35+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-3,0.78,0.24,0.76,0.22,0.78,0.8416
+2026-12-14T03:07:37+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.6,0.42,0.58,0.4,0.825,0.7337
+2026-12-14T03:07:37+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.73,0.29,0.71,0.27,0.78,0.7742
+2026-12-14T03:08:38+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.61,0.4,0.6,0.39,0.825,0.7337
+2026-12-14T03:08:38+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.7,0.32,0.68,0.3,0.78,0.7742
+2026-12-14T03:09:40+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.62,0.4,0.6,0.38,0.825,0.7337
+2026-12-14T03:09:40+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.7,0.33,0.67,0.3,0.78,0.7742
+2026-12-14T03:10:41+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.68,0.37,0.64,0.32,0.825,0.7337
+2026-12-14T03:10:41+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.72,0.31,0.69,0.28,0.78,0.7742
+2026-12-14T03:11:43+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 0-0,0.75,0.29,0.71,0.25,0.825,0.7337
+2026-12-14T03:11:43+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.69,0.35,0.65,0.31,0.78,0.7742
+2026-12-14T03:12:45+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-0,0.8,0.21,0.79,0.2,0.825,0.8208
+2026-12-14T03:12:45+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.71,0.31,0.69,0.29,0.78,0.7742
+2026-12-14T03:12:45+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,3-0,0.78,0.24,0.76,0.22,0.545,0.7162
+2026-12-14T03:13:47+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-0,0.83,0.18,0.82,0.17,0.825,0.8208
+2026-12-14T03:13:47+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.69,0.33,0.67,0.31,0.78,0.7742
+2026-12-14T03:14:49+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-0,0.75,0.28,0.72,0.25,0.825,0.8208
+2026-12-14T03:14:49+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 2-4,0.71,0.3,0.7,0.29,0.78,0.7742
+2026-12-14T03:14:49+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,3-0,0.75,0.27,0.73,0.25,0.545,0.7162
+2026-12-14T03:15:51+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-0,0.68,0.34,0.66,0.32,0.825,0.8208
+2026-12-14T03:15:51+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.73,0.29,0.71,0.27,0.78,0.8254
+2026-12-14T03:16:53+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-1,0.67,0.35,0.65,0.33,0.825,0.7171
+2026-12-14T03:16:53+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,3-0,0.77,0.25,0.75,0.23,0.545,0.7162
+2026-12-14T03:17:55+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-1,0.71,0.3,0.7,0.29,0.825,0.7171
+2026-12-14T03:17:55+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.77,0.25,0.75,0.23,0.78,0.8254
+2026-12-14T03:17:55+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,3-0,0.79,0.22,0.78,0.21,0.545,0.7162
+2026-12-14T03:17:55+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,3-0,0.8,0.22,0.78,0.2,0.55,0.7202
+2026-12-14T03:18:58+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-1,0.78,0.24,0.76,0.22,0.825,0.7171
+2026-12-14T03:18:58+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.75,0.27,0.73,0.25,0.78,0.8254
+2026-12-14T03:18:58+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,4-0,0.82,0.21,0.79,0.18,0.545,0.7532
+2026-12-14T03:18:58+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,3-0,0.81,0.22,0.78,0.19,0.55,0.7202
+2026-12-14T03:20:00+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 1-1,0.74,0.27,0.73,0.26,0.825,0.7171
+2026-12-14T03:20:00+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.79,0.24,0.76,0.2,0.78,0.8254
+2026-12-14T03:20:00+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,4-0,0.82,0.2,0.8,0.18,0.545,0.7532
+2026-12-14T03:20:00+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,3-0,0.8,0.21,0.79,0.2,0.55,0.7202
+2026-12-14T03:21:03+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-1,0.79,0.22,0.78,0.21,0.825,0.8168
+2026-12-14T03:21:03+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.71,0.3,0.7,0.29,0.78,0.8254
+2026-12-14T03:21:03+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,4-0,0.83,0.19,0.81,0.17,0.545,0.7532
+2026-12-14T03:21:03+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,3-0,0.82,0.21,0.79,0.17,0.55,0.7202
+2026-12-14T03:22:06+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-1,0.76,0.25,0.74,0.25,0.825,0.8168
+2026-12-14T03:22:06+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.75,0.27,0.73,0.25,0.78,0.8254
+2026-12-14T03:22:06+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,4-0,0.84,0.17,0.83,0.16,0.55,0.7568
+2026-12-14T03:22:06+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,0-3,0.09,0.93,0.07,0.91,0.22,0.1186
+2026-12-14T03:23:09+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-1,0.67,0.34,0.66,0.33,0.825,0.8168
+2026-12-14T03:23:09+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.73,0.29,0.71,0.27,0.78,0.8254
+2026-12-14T03:23:09+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,4-0,0.82,0.21,0.79,0.18,0.55,0.7568
+2026-12-14T03:24:12+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-2,0.64,0.38,0.62,0.36,0.825,0.6986
+2026-12-14T03:24:12+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.77,0.26,0.74,0.23,0.78,0.8254
+2026-12-14T03:24:12+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,4-0,0.85,0.18,0.82,0.15,0.545,0.7532
+2026-12-14T03:24:12+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,4-0,0.81,0.21,0.79,0.19,0.55,0.7568
+2026-12-14T03:24:12+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,0-3,0.08,0.93,0.07,0.92,0.22,0.1186
+2026-12-14T03:25:15+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-2,0.53,0.48,0.52,0.47,0.825,0.6986
+2026-12-14T03:25:15+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.78,0.24,0.76,0.22,0.78,0.8254
+2026-12-14T03:25:15+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,5-0,0.85,0.17,0.83,0.15,0.545,0.7729
+2026-12-14T03:25:15+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,4-0,0.83,0.18,0.82,0.17,0.55,0.7568
+2026-12-14T03:25:15+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,0-3,0.09,0.93,0.07,0.91,0.22,0.1186
+2026-12-14T03:26:19+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-2,0.62,0.39,0.61,0.38,0.825,0.6986
+2026-12-14T03:26:19+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 3-4,0.83,0.19,0.81,0.17,0.78,0.8254
+2026-12-14T03:26:19+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,3-2,0.73,0.29,0.71,0.27,0.615,0.6812
+2026-12-14T03:26:19+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,4-0,0.85,0.18,0.82,0.15,0.55,0.7568
+2026-12-14T03:26:19+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,0-3,0.09,0.92,0.08,0.91,0.22,0.1186
+2026-12-14T03:27:22+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-2,0.67,0.41,0.59,0.34,0.825,0.6986
+2026-12-14T03:27:22+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 4-4,0.9,0.13,0.87,0.1,0.78,0.8894
+2026-12-14T03:27:22+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,5-0,0.87,0.16,0.84,0.13,0.545,0.7729
+2026-12-14T03:27:22+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,5-0,0.86,0.15,0.85,0.14,0.55,0.7761
+2026-12-14T03:27:22+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,0-3,0.08,0.93,0.07,0.92,0.22,0.1186
+2026-12-14T03:28:26+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-2,0.48,0.54,0.46,0.52,0.825,0.6986
+2026-12-14T03:28:26+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 4-4,0.89,0.12,0.88,0.11,0.78,0.8894
+2026-12-14T03:28:26+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,5-0,0.85,0.16,0.84,0.15,0.545,0.7729
+2026-12-14T03:28:26+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,3-2,0.68,0.33,0.67,0.32,0.615,0.6812
+2026-12-14T03:28:26+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,5-0,0.86,0.16,0.84,0.14,0.55,0.7761
+2026-12-14T03:28:26+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,0-4,0.08,0.93,0.07,0.92,0.22,0.1018
+2026-12-14T03:29:30+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-3,0.48,0.54,0.46,0.52,0.825,0.5311
+2026-12-14T03:29:30+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 4-4,0.91,0.11,0.89,0.09,0.78,0.8894
+2026-12-14T03:29:30+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,5-0,0.86,0.16,0.84,0.14,0.545,0.7729
+2026-12-14T03:29:30+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,3-3,0.64,0.39,0.61,0.36,0.615,0.6053
+2026-12-14T03:29:30+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,3-2,0.68,0.33,0.67,0.32,0.59,0.6595
+2026-12-14T03:30:34+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-3,0.55,0.48,0.52,0.45,0.825,0.5311
+2026-12-14T03:30:34+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 4-4,0.92,0.1,0.9,0.08,0.78,0.8894
+2026-12-14T03:30:34+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-0,0.87,0.15,0.85,0.13,0.545,0.7791
+2026-12-14T03:30:34+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,3-3,0.63,0.39,0.61,0.37,0.615,0.6053
+2026-12-14T03:30:34+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,3-2,0.71,0.3,0.7,0.29,0.59,0.6595
+2026-12-14T03:30:34+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,1-3,0.08,0.93,0.07,0.92,0.14,0.08
+2026-12-14T03:31:39+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 2-3,0.62,0.39,0.61,0.38,0.825,0.5311
+2026-12-14T03:31:39+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 4-4,0.91,0.1,0.9,0.09,0.78,0.8894
+2026-12-14T03:31:39+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,3-3,0.72,0.29,0.71,0.28,0.615,0.6053
+2026-12-14T03:31:39+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,3-2,0.75,0.28,0.72,0.25,0.59,0.6595
+2026-12-14T03:31:39+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,1-4,0.08,0.93,0.07,0.92,0.22,0.1128
+2026-12-14T03:31:39+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,1-3,0.11,0.91,0.09,0.89,0.14,0.08
+2026-12-14T03:32:43+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.65,0.36,0.64,0.35,0.825,0.6778
+2026-12-14T03:32:43+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 5-4,0.92,0.1,0.9,0.08,0.78,0.9494
+2026-12-14T03:32:43+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,4-3,0.72,0.29,0.71,0.28,0.615,0.6921
+2026-12-14T03:32:43+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,5-0,0.85,0.16,0.84,0.15,0.55,0.7761
+2026-12-14T03:32:43+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,4-2,0.8,0.22,0.78,0.2,0.59,0.7305
+2026-12-14T03:32:43+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,1-3,0.1,0.92,0.08,0.9,0.14,0.08
+2026-12-14T03:33:48+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.71,0.31,0.69,0.29,0.825,0.6778
+2026-12-14T03:33:48+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,4-3,0.76,0.26,0.74,0.24,0.615,0.6921
+2026-12-14T03:33:48+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,4-2,0.83,0.2,0.8,0.17,0.59,0.7305
+2026-12-14T03:33:48+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,1-4,0.07,0.94,0.06,0.93,0.14,0.0648
+2026-12-14T03:34:53+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.66,0.36,0.64,0.34,0.825,0.6778
+2026-12-14T03:34:53+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 5-4,0.94,0.08,0.92,0.06,0.78,0.9494
+2026-12-14T03:34:53+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,4-3,0.77,0.25,0.75,0.23,0.615,0.6921
+2026-12-14T03:34:53+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,5-0,0.86,0.15,0.85,0.14,0.55,0.7761
+2026-12-14T03:34:53+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,5-2,0.85,0.16,0.84,0.15,0.59,0.7825
+2026-12-14T03:35:58+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.65,0.36,0.64,0.35,0.825,0.6778
+2026-12-14T03:35:58+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 5-4,0.97,0.05,0.95,0.03,0.78,0.9494
+2026-12-14T03:35:58+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,4-3,0.81,0.21,0.79,0.19,0.615,0.6921
+2026-12-14T03:35:58+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,5-0,0.85,0.17,0.83,0.15,0.55,0.7761
+2026-12-14T03:35:58+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,1-5,0.08,0.93,0.07,0.92,0.22,0.0969
+2026-12-14T03:35:58+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,1-3,0.6,0.45,0.55,0.39,0.8,0.6474
+2026-12-14T03:37:03+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.57,0.45,0.55,0.43,0.825,0.6778
+2026-12-14T03:37:03+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 5-4,1.0,0.01,0.99,0.0,0.78,0.9494
+2026-12-14T03:37:03+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,5-3,0.85,0.16,0.84,0.15,0.615,0.7736
+2026-12-14T03:37:03+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,5-2,0.84,0.18,0.82,0.16,0.59,0.7825
+2026-12-14T03:37:03+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,1-4,0.08,0.94,0.06,0.92,0.14,0.0648
+2026-12-14T03:37:03+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,1-3,0.62,0.41,0.59,0.38,0.8,0.6474
+2026-12-14T03:38:08+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.67,0.36,0.64,0.33,0.825,0.6778
+2026-12-14T03:38:08+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 5-4,0.97,0.04,0.96,0.03,0.78,0.9494
+2026-12-14T03:38:08+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,5-3,0.89,0.13,0.87,0.11,0.615,0.7736
+2026-12-14T03:38:08+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,5-0,0.84,0.17,0.83,0.16,0.55,0.7761
+2026-12-14T03:38:08+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,5-2,0.86,0.16,0.84,0.14,0.59,0.7825
+2026-12-14T03:38:08+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.08,0.93,0.07,0.92,0.14,0.076
+2026-12-14T03:38:08+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,1-3,0.7,0.33,0.67,0.3,0.8,0.6474
+2026-12-14T03:39:14+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.75,0.28,0.72,0.25,0.825,0.6778
+2026-12-14T03:39:14+00:00,itf-statha1-ganta1-2026-12-14,itf-statha1-ganta1-2026-12-14,men,Mikal Statham,Sai Karteek Reddy Ganta,6-2 5-4,1.0,0.001,0.999,0.0,0.78,0.9494
+2026-12-14T03:39:14+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 0-0,0.89,0.12,0.88,0.11,0.615,0.8213
+2026-12-14T03:39:14+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,5-2,0.86,0.15,0.85,0.14,0.59,0.7825
+2026-12-14T03:39:14+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,2-5,0.08,0.93,0.07,0.92,0.22,0.1041
+2026-12-14T03:39:14+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.09,0.92,0.08,0.91,0.14,0.076
+2026-12-14T03:39:14+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,1-3,0.68,0.35,0.65,0.32,0.8,0.6474
+2026-12-14T03:40:20+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.56,0.45,0.55,0.44,0.825,0.6778
+2026-12-14T03:40:20+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-0,0.85,0.16,0.84,0.15,0.55,0.7823
+2026-12-14T03:40:20+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 0-0,0.86,0.15,0.85,0.14,0.59,0.8067
+2026-12-14T03:40:20+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.09,0.93,0.07,0.91,0.14,0.076
+2026-12-14T03:40:20+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,1-3,0.66,0.37,0.63,0.34,0.8,0.6474
+2026-12-14T03:41:25+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-3,0.62,0.46,0.54,0.42,0.825,0.6778
+2026-12-14T03:41:25+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-0,0.84,0.18,0.82,0.16,0.545,0.7791
+2026-12-14T03:41:25+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 0-0,0.87,0.15,0.85,0.13,0.59,0.8067
+2026-12-14T03:41:25+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.1,0.92,0.08,0.9,0.14,0.076
+2026-12-14T03:41:25+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,2-3,0.7,0.31,0.69,0.3,0.8,0.7094
+2026-12-14T03:42:30+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-4,0.45,0.56,0.44,0.55,0.825,0.4711
+2026-12-14T03:42:30+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-0,0.85,0.18,0.82,0.15,0.545,0.7791
+2026-12-14T03:42:30+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,2-5,0.09,0.93,0.07,0.91,0.22,0.1041
+2026-12-14T03:42:30+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.09,0.92,0.08,0.91,0.14,0.076
+2026-12-14T03:42:30+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,2-3,0.72,0.29,0.71,0.28,0.8,0.7094
+2026-12-14T03:43:35+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-0,0.83,0.19,0.81,0.17,0.545,0.7791
+2026-12-14T03:43:35+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 0-0,0.86,0.15,0.85,0.14,0.59,0.8067
+2026-12-14T03:43:35+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,2-5,0.08,0.93,0.07,0.92,0.22,0.1041
+2026-12-14T03:43:35+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.08,0.93,0.07,0.92,0.14,0.076
+2026-12-14T03:43:35+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,2-3,0.76,0.25,0.75,0.24,0.8,0.7094
+2026-12-14T03:44:40+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-1,0.8,0.22,0.78,0.2,0.545,0.7192
+2026-12-14T03:44:40+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 0-0,0.87,0.16,0.84,0.13,0.59,0.8067
+2026-12-14T03:44:40+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,2-5,0.09,0.93,0.07,0.91,0.22,0.1041
+2026-12-14T03:44:40+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.1,0.91,0.09,0.9,0.14,0.076
+2026-12-14T03:44:40+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,3-3,0.79,0.25,0.75,0.21,0.8,0.7803
+2026-12-14T03:45:44+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 3-4,0.55,0.51,0.49,0.45,0.825,0.4711
+2026-12-14T03:45:44+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-1,0.79,0.23,0.77,0.21,0.545,0.7192
+2026-12-14T03:45:44+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 0-0,0.91,0.11,0.89,0.09,0.615,0.8213
+2026-12-14T03:45:44+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 0-0,0.9,0.11,0.89,0.1,0.59,0.8067
+2026-12-14T03:45:44+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,3-5,0.09,0.92,0.08,0.91,0.22,0.1204
+2026-12-14T03:45:44+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.09,0.92,0.08,0.91,0.14,0.076
+2026-12-14T03:45:44+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,3-3,0.72,0.3,0.7,0.28,0.8,0.7803
+2026-12-14T03:46:50+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 4-4,0.64,0.37,0.63,0.36,0.825,0.655
+2026-12-14T03:46:50+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-1,0.83,0.2,0.8,0.17,0.545,0.7192
+2026-12-14T03:46:50+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 0-0,0.94,0.08,0.92,0.06,0.615,0.8213
+2026-12-14T03:46:50+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-0,0.8,0.21,0.79,0.2,0.55,0.7823
+2026-12-14T03:46:50+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 0-0,0.91,0.1,0.9,0.09,0.59,0.8067
+2026-12-14T03:46:50+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,3-5,0.1,0.92,0.08,0.91,0.22,0.1204
+2026-12-14T03:46:50+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-4,0.08,0.93,0.07,0.92,0.14,0.076
+2026-12-14T03:46:50+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,3-4,0.69,0.32,0.68,0.31,0.8,0.6867
+2026-12-14T03:47:54+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 4-4,0.7,0.33,0.67,0.3,0.825,0.655
+2026-12-14T03:47:54+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-1,0.85,0.17,0.83,0.15,0.545,0.7192
+2026-12-14T03:47:54+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 1-0,0.94,0.07,0.93,0.06,0.615,0.8705
+2026-12-14T03:47:54+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-0,0.84,0.21,0.79,0.16,0.55,0.7823
+2026-12-14T03:47:54+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-0,0.92,0.09,0.91,0.08,0.59,0.8588
+2026-12-14T03:47:54+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,3-5,0.1,0.92,0.09,0.9,0.22,0.1204
+2026-12-14T03:47:54+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-5,0.08,0.94,0.06,0.92,0.14,0.0609
+2026-12-14T03:48:59+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 4-4,0.79,0.23,0.77,0.21,0.825,0.655
+2026-12-14T03:48:59+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-1,0.82,0.19,0.81,0.18,0.545,0.7192
+2026-12-14T03:48:59+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 1-0,0.93,0.08,0.92,0.07,0.615,0.8705
+2026-12-14T03:48:59+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-1,0.79,0.22,0.78,0.21,0.55,0.7226
+2026-12-14T03:48:59+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,3-5,0.12,0.9,0.1,0.88,0.22,0.1204
+2026-12-14T03:48:59+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-5,0.07,0.94,0.06,0.93,0.14,0.0609
+2026-12-14T03:48:59+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,3-4,0.72,0.31,0.69,0.28,0.8,0.6867
+2026-12-14T03:50:04+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 4-4,0.81,0.2,0.8,0.19,0.825,0.655
+2026-12-14T03:50:04+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 0-1,0.85,0.17,0.83,0.15,0.545,0.7192
+2026-12-14T03:50:04+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 1-0,0.94,0.08,0.92,0.06,0.615,0.8705
+2026-12-14T03:50:04+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-1,0.79,0.24,0.76,0.21,0.55,0.7226
+2026-12-14T03:50:04+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-0,0.89,0.14,0.86,0.11,0.59,0.8588
+2026-12-14T03:50:04+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-5,0.12,0.89,0.11,0.88,0.22,0.1617
+2026-12-14T03:50:04+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-5,0.06,0.95,0.05,0.94,0.14,0.0609
+2026-12-14T03:50:04+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,3-4,0.75,0.26,0.74,0.25,0.8,0.6867
+2026-12-14T03:51:09+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 5-4,0.87,0.14,0.86,0.13,0.825,0.8503
+2026-12-14T03:51:09+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-1,0.85,0.16,0.84,0.15,0.545,0.778
+2026-12-14T03:51:09+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 1-0,0.95,0.06,0.94,0.05,0.615,0.8705
+2026-12-14T03:51:09+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-1,0.77,0.26,0.74,0.23,0.55,0.7226
+2026-12-14T03:51:09+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-1,0.85,0.18,0.82,0.15,0.59,0.8046
+2026-12-14T03:51:09+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-5,0.1,0.91,0.09,0.89,0.22,0.1617
+2026-12-14T03:51:09+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-4,0.77,0.26,0.74,0.23,0.8,0.7729
+2026-12-14T03:52:14+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-1,0.84,0.18,0.82,0.16,0.545,0.778
+2026-12-14T03:52:14+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 1-0,0.95,0.07,0.93,0.05,0.615,0.8705
+2026-12-14T03:52:14+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-1,0.81,0.2,0.8,0.19,0.55,0.7226
+2026-12-14T03:52:14+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-1,0.83,0.18,0.82,0.17,0.59,0.8046
+2026-12-14T03:52:14+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-5,0.08,0.93,0.07,0.92,0.22,0.1617
+2026-12-14T03:52:14+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 0-0,0.05,0.96,0.04,0.95,0.14,0.0553
+2026-12-14T03:52:14+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-4,0.71,0.31,0.69,0.29,0.8,0.7729
+2026-12-14T03:53:19+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 5-4,0.97,0.04,0.96,0.03,0.825,0.8503
+2026-12-14T03:53:19+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-1,0.83,0.19,0.81,0.17,0.545,0.778
+2026-12-14T03:53:19+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 1-0,0.94,0.09,0.91,0.06,0.615,0.8705
+2026-12-14T03:53:19+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-1,0.74,0.27,0.73,0.26,0.55,0.7226
+2026-12-14T03:53:19+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-1,0.82,0.21,0.79,0.18,0.59,0.8046
+2026-12-14T03:53:19+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-0,0.08,0.93,0.07,0.92,0.22,0.0919
+2026-12-14T03:53:19+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-4,0.74,0.29,0.71,0.26,0.8,0.7729
+2026-12-14T03:54:24+00:00,itf-kosaka1-shibat1-2026-12-14,itf-kosaka1-shibat1-2026-12-14,women,Rira Kosaka,Shiho Shibata,1-6 7-5 5-4,1.0,0.02,0.98,0.0,0.825,0.8503
+2026-12-14T03:54:24+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-1,0.79,0.23,0.77,0.21,0.545,0.778
+2026-12-14T03:54:24+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 1-0,0.96,0.05,0.95,0.04,0.615,0.8705
+2026-12-14T03:54:24+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-2,0.7,0.33,0.67,0.3,0.55,0.6615
+2026-12-14T03:54:24+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-2,0.79,0.22,0.78,0.21,0.59,0.7413
+2026-12-14T03:54:24+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-4,0.71,0.31,0.69,0.29,0.8,0.7729
+2026-12-14T03:55:29+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-2,0.79,0.24,0.76,0.21,0.545,0.7114
+2026-12-14T03:55:29+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-0,0.96,0.07,0.93,0.04,0.615,0.917
+2026-12-14T03:55:29+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-2,0.67,0.36,0.64,0.33,0.55,0.6615
+2026-12-14T03:55:29+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-0,0.06,0.95,0.05,0.94,0.22,0.0919
+2026-12-14T03:55:29+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 0-0,0.05,0.97,0.03,0.95,0.14,0.0553
+2026-12-14T03:55:29+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-5,0.69,0.33,0.67,0.31,0.8,0.6543
+2026-12-14T03:56:34+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-0,0.97,0.04,0.96,0.03,0.615,0.917
+2026-12-14T03:56:34+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-2,0.66,0.36,0.64,0.34,0.55,0.6615
+2026-12-14T03:56:34+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-2,0.84,0.19,0.81,0.16,0.59,0.7413
+2026-12-14T03:56:34+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-0,0.08,0.93,0.06,0.91,0.22,0.0919
+2026-12-14T03:56:34+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-5,0.69,0.35,0.65,0.31,0.8,0.6543
+2026-12-14T03:57:38+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-2,0.8,0.22,0.78,0.2,0.545,0.7114
+2026-12-14T03:57:38+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-0,0.95,0.07,0.93,0.05,0.615,0.917
+2026-12-14T03:57:38+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-2,0.62,0.39,0.61,0.38,0.55,0.6615
+2026-12-14T03:57:38+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 1-2,0.8,0.23,0.77,0.2,0.59,0.7413
+2026-12-14T03:57:38+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-0,0.07,0.95,0.05,0.93,0.22,0.0919
+2026-12-14T03:57:38+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-5,0.68,0.34,0.66,0.32,0.8,0.6543
+2026-12-14T03:58:43+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-2,0.78,0.25,0.75,0.22,0.545,0.7114
+2026-12-14T03:58:43+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-1,0.93,0.08,0.92,0.07,0.615,0.8735
+2026-12-14T03:58:43+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-3,0.6,0.41,0.59,0.4,0.55,0.6067
+2026-12-14T03:58:43+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 2-2,0.85,0.16,0.84,0.15,0.59,0.8023
+2026-12-14T03:58:43+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-1,0.05,0.96,0.04,0.95,0.22,0.063
+2026-12-14T03:58:43+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-5,0.69,0.32,0.68,0.31,0.8,0.6543
+2026-12-14T03:59:47+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-2,0.74,0.28,0.72,0.26,0.545,0.7114
+2026-12-14T03:59:47+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-1,0.94,0.07,0.93,0.06,0.615,0.8735
+2026-12-14T03:59:47+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-3,0.59,0.42,0.58,0.41,0.55,0.6067
+2026-12-14T03:59:47+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 2-2,0.83,0.2,0.8,0.17,0.59,0.8023
+2026-12-14T03:59:47+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-1,0.04,0.97,0.03,0.96,0.22,0.063
+2026-12-14T03:59:47+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,4-5,0.73,0.3,0.7,0.27,0.8,0.6543
+2026-12-14T04:00:51+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 1-2,0.79,0.23,0.77,0.21,0.545,0.7114
+2026-12-14T04:00:51+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-1,0.95,0.07,0.93,0.05,0.615,0.8735
+2026-12-14T04:00:51+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 2-2,0.83,0.21,0.79,0.17,0.59,0.8023
+2026-12-14T04:00:51+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-1,0.06,0.954,0.046,0.94,0.22,0.063
+2026-12-14T04:00:51+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 0-0,0.06,0.97,0.03,0.94,0.14,0.0553
+2026-12-14T04:00:51+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,5-5,0.74,0.28,0.72,0.26,0.8,0.7665
+2026-12-14T04:01:56+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 2-2,0.82,0.2,0.8,0.18,0.545,0.7768
+2026-12-14T04:01:56+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-1,0.92,0.09,0.91,0.08,0.615,0.8735
+2026-12-14T04:01:56+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-3,0.58,0.44,0.56,0.43,0.55,0.6067
+2026-12-14T04:01:56+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 2-3,0.77,0.24,0.76,0.23,0.59,0.7299
+2026-12-14T04:01:56+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 0-1,0.078,0.939,0.061,0.922,0.22,0.063
+2026-12-14T04:01:56+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 0-0,0.04,0.97,0.03,0.96,0.14,0.0553
+2026-12-14T04:01:56+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,5-5,0.71,0.31,0.69,0.29,0.8,0.7665
+2026-12-14T04:03:00+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 2-2,0.85,0.17,0.83,0.15,0.545,0.7768
+2026-12-14T04:03:00+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-3,0.58,0.45,0.55,0.42,0.55,0.6067
+2026-12-14T04:03:00+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 1-1,0.099,0.928,0.072,0.901,0.22,0.0963
+2026-12-14T04:03:00+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 0-0,0.08,0.94,0.06,0.92,0.14,0.0553
+2026-12-14T04:03:00+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,5-5,0.65,0.36,0.64,0.35,0.8,0.7665
+2026-12-14T04:04:05+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 2-2,0.88,0.14,0.86,0.12,0.545,0.7768
+2026-12-14T04:04:05+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-2,0.86,0.16,0.84,0.14,0.615,0.8159
+2026-12-14T04:04:05+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 0-3,0.6,0.41,0.59,0.4,0.55,0.6067
+2026-12-14T04:04:05+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 2-3,0.71,0.31,0.69,0.29,0.59,0.7299
+2026-12-14T04:04:05+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 1-0,0.09,0.93,0.07,0.91,0.14,0.0881
+2026-12-14T04:04:05+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,5-6,0.65,0.37,0.63,0.35,0.8,0.6484
+2026-12-14T04:04:05+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,3-2,0.78,0.23,0.77,0.22,0.78,0.825
+2026-12-14T04:05:09+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 2-2,0.87,0.15,0.85,0.13,0.545,0.7768
+2026-12-14T04:05:09+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-2,0.85,0.16,0.84,0.15,0.615,0.8159
+2026-12-14T04:05:09+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-3,0.64,0.38,0.62,0.36,0.55,0.6468
+2026-12-14T04:05:09+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 2-3,0.76,0.26,0.74,0.24,0.59,0.7299
+2026-12-14T04:05:09+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 1-0,0.11,0.91,0.09,0.89,0.14,0.0881
+2026-12-14T04:05:09+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,3-2,0.81,0.21,0.79,0.19,0.78,0.825
+2026-12-14T04:06:14+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 2-2,0.89,0.13,0.87,0.11,0.545,0.7768
+2026-12-14T04:06:14+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-2,0.8,0.21,0.79,0.2,0.615,0.8159
+2026-12-14T04:06:14+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-3,0.58,0.43,0.57,0.42,0.55,0.6468
+2026-12-14T04:06:14+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 2-3,0.8,0.22,0.78,0.2,0.59,0.7299
+2026-12-14T04:06:14+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 1-1,0.08,0.939,0.061,0.92,0.22,0.0963
+2026-12-14T04:06:14+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-0,0.14,0.88,0.12,0.86,0.14,0.1285
+2026-12-14T04:06:14+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,5-6,0.63,0.39,0.61,0.37,0.8,0.6484
+2026-12-14T04:06:14+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,3-2,0.82,0.19,0.81,0.18,0.78,0.825
+2026-12-14T04:07:19+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 3-2,0.91,0.11,0.89,0.09,0.545,0.8497
+2026-12-14T04:07:19+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-3,0.78,0.23,0.77,0.22,0.615,0.7459
+2026-12-14T04:07:19+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-4,0.57,0.44,0.56,0.43,0.55,0.5884
+2026-12-14T04:07:19+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 3-3,0.84,0.19,0.81,0.16,0.59,0.7998
+2026-12-14T04:07:19+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 1-1,0.099,0.929,0.071,0.89,0.22,0.0963
+2026-12-14T04:07:19+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-0,0.14,0.87,0.13,0.86,0.14,0.1285
+2026-12-14T04:07:19+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,5-6,0.69,0.32,0.68,0.31,0.8,0.6484
+2026-12-14T04:07:19+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,4-2,0.83,0.18,0.82,0.17,0.78,0.8752
+2026-12-14T04:08:24+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 3-3,0.89,0.12,0.88,0.11,0.59,0.7998
+2026-12-14T04:08:24+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 1-1,0.099,0.909,0.091,0.901,0.22,0.0963
+2026-12-14T04:08:24+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-0,0.12,0.89,0.11,0.88,0.14,0.1285
+2026-12-14T04:08:24+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.71,0.32,0.68,0.28,0.8,0.7562
+2026-12-14T04:08:24+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,4-2,0.85,0.17,0.83,0.15,0.78,0.8752
+2026-12-14T04:09:28+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 3-2,0.93,0.09,0.91,0.07,0.545,0.8497
+2026-12-14T04:09:28+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-3,0.82,0.19,0.81,0.18,0.615,0.7459
+2026-12-14T04:09:28+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-4,0.57,0.46,0.54,0.43,0.55,0.5884
+2026-12-14T04:09:28+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 3-3,0.88,0.17,0.83,0.11,0.59,0.7998
+2026-12-14T04:09:28+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-1,0.14,0.879,0.121,0.86,0.22,0.1402
+2026-12-14T04:09:28+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-1,0.11,0.9,0.1,0.88,0.14,0.097
+2026-12-14T04:09:28+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.76,0.26,0.74,0.24,0.8,0.7562
+2026-12-14T04:09:28+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,4-2,0.87,0.15,0.85,0.13,0.78,0.8752
+2026-12-14T04:10:33+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 3-2,0.96,0.06,0.94,0.04,0.545,0.8497
+2026-12-14T04:10:33+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 2-3,0.83,0.19,0.81,0.17,0.615,0.7459
+2026-12-14T04:10:33+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-4,0.55,0.47,0.53,0.46,0.55,0.5884
+2026-12-14T04:10:33+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 3-3,0.88,0.13,0.87,0.12,0.59,0.7998
+2026-12-14T04:10:33+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-1,0.15,0.878,0.122,0.85,0.22,0.1402
+2026-12-14T04:10:33+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-1,0.1,0.92,0.08,0.9,0.14,0.097
+2026-12-14T04:10:33+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.8,0.21,0.79,0.2,0.8,0.7562
+2026-12-14T04:10:33+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,4-2,0.87,0.14,0.86,0.13,0.78,0.8752
+2026-12-14T04:11:38+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 4-2,0.97,0.05,0.95,0.03,0.545,0.9209
+2026-12-14T04:11:38+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-3,0.9,0.11,0.89,0.1,0.615,0.8129
+2026-12-14T04:11:38+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-4,0.52,0.5,0.5,0.48,0.55,0.5884
+2026-12-14T04:11:38+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 3-3,0.85,0.18,0.82,0.15,0.59,0.7998
+2026-12-14T04:11:38+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-1,0.118,0.899,0.101,0.882,0.22,0.1402
+2026-12-14T04:11:38+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-1,0.1,0.93,0.07,0.9,0.14,0.097
+2026-12-14T04:11:38+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.82,0.2,0.8,0.18,0.8,0.7562
+2026-12-14T04:11:38+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,5-2,0.88,0.13,0.87,0.12,0.78,0.899
+2026-12-14T04:12:43+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 4-2,1.0,0.03,0.97,0.0,0.545,0.9209
+2026-12-14T04:12:43+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-3,0.89,0.16,0.84,0.11,0.615,0.8129
+2026-12-14T04:12:43+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-4,0.55,0.46,0.54,0.45,0.55,0.5884
+2026-12-14T04:12:43+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 3-3,0.89,0.14,0.86,0.11,0.59,0.7998
+2026-12-14T04:12:43+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-2,0.109,0.919,0.081,0.891,0.22,0.1011
+2026-12-14T04:12:43+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-2,0.06,0.95,0.05,0.94,0.14,0.0638
+2026-12-14T04:12:43+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.77,0.24,0.76,0.23,0.8,0.7562
+2026-12-14T04:12:43+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,5-2,0.89,0.12,0.88,0.11,0.78,0.899
+2026-12-14T04:13:48+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-3,0.78,0.24,0.76,0.22,0.615,0.8129
+2026-12-14T04:13:48+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-4,0.51,0.51,0.49,0.49,0.55,0.5884
+2026-12-14T04:13:48+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.92,0.09,0.91,0.08,0.59,0.8793
+2026-12-14T04:13:48+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-2,0.088,0.929,0.07,0.912,0.22,0.1011
+2026-12-14T04:13:48+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-2,0.05,0.97,0.03,0.95,0.14,0.0638
+2026-12-14T04:13:48+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.81,0.29,0.71,0.19,0.8,0.7562
+2026-12-14T04:13:48+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,5-2,0.9,0.11,0.89,0.1,0.78,0.899
+2026-12-14T04:14:52+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 5-2,1.0,0.02,0.98,0.0,0.545,0.9744
+2026-12-14T04:14:52+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-4,0.78,0.24,0.76,0.22,0.615,0.7288
+2026-12-14T04:14:52+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-5,0.51,0.51,0.49,0.49,0.55,0.5487
+2026-12-14T04:14:52+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-2,0.059,0.959,0.041,0.941,0.22,0.1011
+2026-12-14T04:14:52+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-2,0.04,0.976,0.024,0.96,0.14,0.0638
+2026-12-14T04:14:52+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.81,0.21,0.79,0.19,0.8,0.7562
+2026-12-14T04:14:52+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 0-0,0.91,0.1,0.9,0.09,0.78,0.9081
+2026-12-14T04:15:57+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-4,0.82,0.19,0.81,0.18,0.615,0.7288
+2026-12-14T04:15:57+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-5,0.49,0.53,0.47,0.51,0.55,0.5487
+2026-12-14T04:15:57+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.88,0.16,0.84,0.12,0.59,0.8793
+2026-12-14T04:15:57+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-3,0.057,0.959,0.041,0.943,0.22,0.063
+2026-12-14T04:15:57+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-3,0.036,0.979,0.021,0.964,0.14,0.0365
+2026-12-14T04:15:57+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,6-6,0.88,0.13,0.87,0.12,0.8,0.7562
+2026-12-14T04:17:02+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-4,0.83,0.2,0.8,0.17,0.615,0.7288
+2026-12-14T04:17:02+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 0-0,0.46,0.55,0.45,0.54,0.55,0.5334
+2026-12-14T04:17:02+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.87,0.15,0.85,0.13,0.59,0.8793
+2026-12-14T04:17:02+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-3,0.049,0.969,0.031,0.951,0.22,0.063
+2026-12-14T04:17:02+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 0-0,0.9,0.11,0.89,0.1,0.8,0.9176
+2026-12-14T04:18:07+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-4,0.73,0.31,0.69,0.27,0.615,0.7288
+2026-12-14T04:18:07+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 0-0,0.47,0.55,0.45,0.53,0.55,0.5334
+2026-12-14T04:18:07+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.89,0.14,0.86,0.12,0.59,0.8793
+2026-12-14T04:19:11+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 5-2,1.0,0.009,0.991,0.0,0.545,0.9744
+2026-12-14T04:19:11+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-5,0.68,0.35,0.65,0.32,0.615,0.6388
+2026-12-14T04:19:11+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 0-0,0.47,0.57,0.43,0.53,0.55,0.5334
+2026-12-14T04:19:11+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.87,0.14,0.86,0.13,0.59,0.8793
+2026-12-14T04:19:11+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-3,0.035,0.983,0.017,0.965,0.22,0.063
+2026-12-14T04:19:11+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 2-3,0.049,0.975,0.025,0.95,0.14,0.0365
+2026-12-14T04:20:16+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 3-5,0.74,0.28,0.72,0.26,0.615,0.6388
+2026-12-14T04:20:16+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 1-0,0.65,0.41,0.59,0.35,0.55,0.6553
+2026-12-14T04:20:16+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.88,0.14,0.86,0.12,0.59,0.8793
+2026-12-14T04:20:16+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-4,0.035,0.983,0.017,0.965,0.22,0.0301
+2026-12-14T04:20:16+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 0-0,0.93,0.08,0.92,0.07,0.78,0.9081
+2026-12-14T04:21:21+00:00,itf-naswar1-nakao1-2026-12-14,itf-naswar1-nakao1-2026-12-14,women,Lulwa Naswardhani,Kokoa Nakao,6-0 6-2,1.0,0.001,0.999,0.0,0.545,1.0
+2026-12-14T04:21:21+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 4-5,0.75,0.27,0.73,0.25,0.615,0.6985
+2026-12-14T04:21:21+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 1-2,0.39,0.65,0.35,0.61,0.55,0.3887
+2026-12-14T04:21:21+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.93,0.14,0.86,0.07,0.59,0.8793
+2026-12-14T04:21:21+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-3,0.077,0.945,0.055,0.923,0.14,0.0688
+2026-12-14T04:21:21+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 0-0,0.91,0.11,0.89,0.09,0.8,0.9176
+2026-12-14T04:21:21+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 0-0,0.94,0.07,0.93,0.06,0.78,0.9081
+2026-12-14T04:22:26+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 4-5,0.76,0.27,0.73,0.24,0.615,0.6985
+2026-12-14T04:22:26+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 2-2,0.51,0.55,0.45,0.49,0.55,0.5279
+2026-12-14T04:22:26+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.91,0.1,0.9,0.09,0.59,0.8793
+2026-12-14T04:22:26+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-3,0.107,0.917,0.083,0.893,0.14,0.0688
+2026-12-14T04:22:26+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 0-0,0.9,0.12,0.88,0.1,0.8,0.9176
+2026-12-14T04:22:26+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 1-0,0.95,0.06,0.94,0.05,0.78,0.9398
+2026-12-14T04:23:30+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 4-5,0.74,0.27,0.73,0.26,0.615,0.6985
+2026-12-14T04:23:30+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 2-3,0.38,0.64,0.36,0.62,0.55,0.3656
+2026-12-14T04:23:30+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.91,0.11,0.89,0.09,0.59,0.8793
+2026-12-14T04:23:30+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-4,0.013,0.997,0.003,0.987,0.22,0.0301
+2026-12-14T04:23:30+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-3,0.097,0.934,0.066,0.903,0.14,0.0688
+2026-12-14T04:23:30+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 0-0,0.92,0.09,0.91,0.08,0.8,0.9176
+2026-12-14T04:23:30+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 1-0,0.96,0.06,0.94,0.04,0.78,0.9398
+2026-12-14T04:24:35+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 4-5,0.74,0.28,0.72,0.26,0.615,0.6985
+2026-12-14T04:24:35+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 3-3,0.48,0.54,0.46,0.52,0.55,0.5247
+2026-12-14T04:24:35+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.87,0.14,0.86,0.13,0.59,0.8793
+2026-12-14T04:24:35+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 2-5,0.013,0.997,0.003,0.987,0.22,0.0088
+2026-12-14T04:24:35+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-3,0.085,0.946,0.054,0.915,0.14,0.0688
+2026-12-14T04:24:35+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-0,0.92,0.09,0.91,0.08,0.8,0.9465
+2026-12-14T04:24:35+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 1-0,0.96,0.05,0.95,0.04,0.78,0.9398
+2026-12-14T04:25:39+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 4-5,0.81,0.26,0.74,0.18,0.615,0.6985
+2026-12-14T04:25:39+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 4-3,0.59,0.43,0.57,0.41,0.55,0.7099
+2026-12-14T04:25:39+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.94,0.08,0.92,0.06,0.59,0.8793
+2026-12-14T04:25:39+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-0,0.93,0.08,0.92,0.07,0.8,0.9465
+2026-12-14T04:25:39+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 1-0,0.95,0.06,0.94,0.05,0.78,0.9398
+2026-12-14T04:26:43+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 4-5,0.8,0.24,0.76,0.2,0.615,0.6985
+2026-12-14T04:26:43+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 5-3,0.72,0.29,0.71,0.28,0.55,0.8899
+2026-12-14T04:26:43+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.9,0.12,0.88,0.1,0.59,0.8793
+2026-12-14T04:26:43+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-3,0.06,0.954,0.046,0.94,0.14,0.0688
+2026-12-14T04:26:43+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-0,0.94,0.09,0.91,0.06,0.8,0.9465
+2026-12-14T04:26:43+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 1-0,0.96,0.05,0.95,0.04,0.78,0.9398
+2026-12-14T04:27:47+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 5-5,0.87,0.15,0.85,0.13,0.615,0.8075
+2026-12-14T04:27:47+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 6-3,0.86,0.18,0.82,0.14,0.55,1.0
+2026-12-14T04:27:47+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 4-3,0.96,0.05,0.95,0.04,0.59,0.8793
+2026-12-14T04:27:47+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-3,0.077,0.939,0.061,0.923,0.14,0.0688
+2026-12-14T04:27:47+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-0,0.91,0.1,0.9,0.09,0.8,0.9465
+2026-12-14T04:27:47+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 2-0,0.97,0.04,0.96,0.03,0.78,0.968
+2026-12-14T04:28:51+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 5-5,0.9,0.11,0.89,0.1,0.615,0.8075
+2026-12-14T04:28:51+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 6-4,0.76,0.26,0.74,0.24,0.55,1.0
+2026-12-14T04:28:51+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 5-3,0.96,0.06,0.94,0.05,0.59,0.955
+2026-12-14T04:28:51+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 3-5,0.014,0.993,0.007,0.986,0.22,0.0204
+2026-12-14T04:28:51+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-3,0.049,0.965,0.035,0.951,0.14,0.0688
+2026-12-14T04:28:51+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-0,0.9,0.11,0.89,0.1,0.8,0.9465
+2026-12-14T04:28:51+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 2-0,0.985,0.02,0.98,0.015,0.78,0.968
+2026-12-14T04:29:56+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 5-5,0.93,0.08,0.92,0.07,0.615,0.8075
+2026-12-14T04:29:56+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 7-4,0.86,0.15,0.85,0.14,0.55,1.0
+2026-12-14T04:29:56+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 5-3,0.96,0.07,0.94,0.04,0.59,0.955
+2026-12-14T04:29:56+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-4,0.049,0.965,0.035,0.951,0.14,0.0358
+2026-12-14T04:29:56+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-0,0.91,0.11,0.89,0.09,0.8,0.9465
+2026-12-14T04:29:56+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 2-0,1.0,0.006,0.994,0.0,0.78,0.968
+2026-12-14T04:31:00+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.95,0.07,0.93,0.05,0.615,0.9069
+2026-12-14T04:31:00+00:00,itf-choi1-kuwata1-2026-12-14,itf-choi1-kuwata1-2026-12-14,women,Onyu Choi,Hiroko Kuwata,6-0 1-6 7-4,0.95,0.07,0.93,0.05,0.55,1.0
+2026-12-14T04:31:00+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 5-3,0.95,0.07,0.93,0.05,0.59,0.955
+2026-12-14T04:31:00+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 3-5,0.039,0.983,0.017,0.961,0.22,0.0204
+2026-12-14T04:31:00+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.89,0.14,0.86,0.11,0.8,0.9133
+2026-12-14T04:31:00+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 3-0,1.0,0.006,0.994,0.0,0.78,0.985
+2026-12-14T04:32:05+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 5-5,0.93,0.09,0.9,0.07,0.615,0.8075
+2026-12-14T04:32:05+00:00,itf-ha1-kuznet2-2026-12-14,itf-ha1-kuznet2-2026-12-14,women,Sun Min Ha,Ekaterina Kuznetsova,6-2 5-3,0.99,0.04,0.96,0.01,0.59,0.955
+2026-12-14T04:32:05+00:00,itf-deeper1-meshch1-2026-12-14,itf-deeper1-meshch1-2026-12-14,women,Viera Deeperm,Ksenia Meshcheryakova,4-6 3-5,0.015,0.992,0.008,0.985,0.22,0.0204
+2026-12-14T04:32:05+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.86,0.16,0.84,0.14,0.8,0.9133
+2026-12-14T04:33:08+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.95,0.07,0.93,0.05,0.615,0.9069
+2026-12-14T04:33:08+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-4,0.03,0.985,0.015,0.97,0.14,0.0358
+2026-12-14T04:33:08+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.88,0.15,0.85,0.13,0.8,0.9133
+2026-12-14T04:34:12+00:00,itf-thadpo1-jeong2-2026-12-14,itf-thadpo1-jeong2-2026-12-14,men,Kamonpanyakorn Thadpong,Yeongseok Jeong,2-6 3-5,0.01,1.0,0.0,0.99,0.14,0.0087
+2026-12-14T04:34:12+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.8,0.21,0.79,0.19,0.8,0.9133
+2026-12-14T04:34:12+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 4-0,0.999,0.006,0.994,0.001,0.78,0.9957
+2026-12-14T04:35:15+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.97,0.05,0.95,0.03,0.615,0.9069
+2026-12-14T04:35:15+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.83,0.19,0.81,0.17,0.8,0.9133
+2026-12-14T04:36:19+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.96,0.05,0.95,0.03,0.615,0.9069
+2026-12-14T04:36:19+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.86,0.16,0.84,0.14,0.8,0.9133
+2026-12-14T04:37:21+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.97,0.05,0.95,0.03,0.615,0.9069
+2026-12-14T04:37:21+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.82,0.2,0.8,0.18,0.8,0.9133
+2026-12-14T04:37:21+00:00,itf-lee17-li1-2026-12-14,itf-lee17-li1-2026-12-14,men,Duckhee Lee,Wenze Li,6-2 5-0,0.999,0.006,0.994,0.001,0.78,0.9992
+2026-12-14T04:38:24+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.96,0.05,0.95,0.04,0.615,0.9069
+2026-12-14T04:38:24+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.84,0.17,0.83,0.15,0.8,0.9133
+2026-12-14T04:39:26+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.98,0.03,0.96,0.01,0.615,0.9069
+2026-12-14T04:39:26+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-1,0.81,0.2,0.8,0.19,0.8,0.9133
+2026-12-14T04:40:28+00:00,itf-lin1-lan2-2026-12-14,itf-lin1-lan2-2026-12-14,women,Fang An Lin,Xiran Lan,6-3 6-5,0.96,0.05,0.95,0.04,0.615,0.9069
+2026-12-14T04:40:28+00:00,itf-hazli1-fitzpa1-2026-12-14,itf-hazli1-fitzpa1-2026-12-14,men,Imran Daniel Abdul Hazli,Barney Fitzpatrick,7-6 1-2,0.75,0.27,0.73,0.25,0.8,0.8661
