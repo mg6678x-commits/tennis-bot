@@ -28,7 +28,7 @@ API = "https://api.oddspapi.io/v4"
 GAMMA = "https://gamma-api.polymarket.com"
 CATS = [c.strip() for c in os.environ.get("SHARP_CATS", "Challenger,WTA 125K").split(",")]
 SCAN_EVERY = int(os.environ.get("SHARP_SCAN_SECONDS", str(3 * 3600)))
-MONTH_CAP = 235          # keep a few of the 250 spare for manual checks
+MONTH_CAP = 150          # bot share; the other ~100 a month are for matches checked in chat
 MIN_EDGE = 0.03
 MAX_EDGE = 0.15          # bigger gaps are usually a mismatch or bad data
 MOVE_FLAG = 0.04         # Pinnacle move since last scan worth mentioning
@@ -69,7 +69,7 @@ def budget_ok(need=1):
         return False
     now = datetime.now(timezone.utc)
     days = calendar.monthrange(now.year, now.month)[1]
-    allowed = MONTH_CAP * (now.day - 1 + now.hour / 24) / days + 8
+    allowed = MONTH_CAP * (now.day - 1 + now.hour / 24) / days + 6
     return used + need <= min(allowed, MONTH_CAP)
 
 
