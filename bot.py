@@ -43,6 +43,12 @@ FEE = 0.02
 
 SKIP_WORDS = ("next gen", "nextgen", "fast4", "fast 4")
 SIDE_LOG = "data/side_alerts_log.csv"
+# Third-set alert: a 75%+ favorite won set 1, lost set 2, and is now cheap.
+# (favorite's pre-match chance from, how often they won set 3, highest price to pay)
+# From about 7,400 finished matches, Oct-Dec 2026. Prices are 8 points under the win rate.
+DECIDER_LOG = "data/decider_alerts_log.csv"
+DECIDER_BANDS = ((0.90, 0.86, 0.78), (0.83, 0.71, 0.63), (0.75, 0.64, 0.56))
+BEST_OF_5 = ("australian open", "wimbledon", "us open", "french open", "roland garros", "davis cup")
 SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals",
               "tennis_match_totals", "tennis_set_handicap")
 
@@ -264,9 +270,14 @@ class Bot:
         if os.path.exists(SIDE_LOG):
             with open(SIDE_LOG, newline="") as f:
                 self.alerted |= {r.get("game") for r in csv.DictReader(f)}
+        self.decider_alerted = set()
+        if os.path.exists(DECIDER_LOG):
+            with open(DECIDER_LOG, newline="") as f:
+                self.decider_alerted = {r.get("game") for r in csv.DictReader(f)}
+        self.alerted |= self.decider_alerted
         if os.path.exists(ALERT_LOG):
             with open(ALERT_LOG, newline="") as f:
-                self.alerted = {r.get("game") for r in csv.DictReader(f)}
+                self.alerted |= {r.get("game") for r in csv.DictReader(f)}
         if os.path.exists(PRIOR_FILE):
             try:
                 self.priors = json.load(open(PRIOR_FILE))
@@ -384,6 +395,8 @@ class Bot:
         # glitch guard: both sides should roughly sum to 1
         if not (0.92 <= sum(asks) <= 1.10):
             return
+        if self.decider(g, info, sets, prior, tour, home_idx, asks):
+            return
         for side, label_idx in ((0, home_idx), (1, 1 - home_idx)):
             fair = p_home if side == 0 else 1 - p_home
             price = asks[label_idx]
@@ -434,6 +447,52 @@ class Bot:
                 w.writerow([datetime.now(timezone.utc).isoformat(), slug_of(g), name,
                             score_txt, round(fair, 4), price, round(edge, 4), stake])
         self.side_markets(g, info, sets, prior, tour, home_idx)
+
+    # ---- favorite at one set all, going into the third
+    def decider(self, g, info, sets, prior, tour, home_idx, asks):
+        slug = g.get("slug")
+        if slug in self.decider_alerted or slug in closes.OPEN_SLUGS:
+            return False
+        if tour == "men" and any(w in (info["title"] or "").lower() for w in BEST_OF_5):
+            return False
+        if len(sets) < 2 or not (set_done(*sets[0]) and set_done(*sets[1])):
+            return False
+        if len(sets) == 3 and sum(sets[2]) > 1:
+            return False                      # only as the third set starts
+        fav = 0 if prior >= 0.5 else 1        # 0 = home
+        won = [0 if a > b else 1 for a, b in sets[:2]]
+        if won != [fav, 1 - fav]:
+            return False
+        chance = max(prior, 1 - prior)
+        band = next((b for b in DECIDER_BANDS if chance >= b[0]), None)
+        if not band:
+            return False
+        _, rate, limit = band
+        price = asks[home_idx if fav == 0 else 1 - home_idx]
+        if price > limit or rate - price > MAX_EDGE:   # too cheap usually means bad data
+            return False
+        name = g.get("homeTeam") if fav == 0 else g.get("awayTeam")
+        self.decider_alerted.add(slug)
+        self.alerted.add(slug)
+        score_txt = " ".join(f"{a}-{b}" for a, b in sets)
+        body = (f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
+                f"Score (home-away): {score_txt}\n"
+                f"1-1 in sets. Pre-match favorite {name} ({model.american(chance)}).\n"
+                f"BET: {name} to win at {model.american(price)}\n"
+                f"History: wins the third set about {rate*100:.0f}% of the time.\n"
+                f"Stake $1.05. Don't pay more than {model.american(limit)}.\n"
+                f"Skip if already bet on this match, or they look hurt.")
+        push(f"SET 3 $1.05: {name}", body, "high")
+        log("DECIDER", body.replace("\n", " | "))
+        os.makedirs("data", exist_ok=True)
+        new = not os.path.exists(DECIDER_LOG)
+        with open(DECIDER_LOG, "a", newline="") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(["time_utc", "game", "side", "score", "pre_match", "rate", "price", "stake"])
+            w.writerow([datetime.now(timezone.utc).isoformat(), slug, name, score_txt,
+                        round(chance, 4), rate, price, 1.05])
+        return True
 
     # ---- set winner / total sets / total games / set handicap
     def side_market_fair(self, kind, m, probs, home_name):
