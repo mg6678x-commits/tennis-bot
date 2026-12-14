@@ -1,0 +1,30 @@
+name: pinnacle-backtest
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Backtest (resumes from bt/rows.jsonl)
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+        run: timeout 280m python tools/bt_sharp.py || true
+      - name: Report
+        run: python tools/bt_report.py | tee bt/report.txt
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "tennis-bot"
+          git config user.email "tennis-bot@users.noreply.github.com"
+          git add bt/
+          git commit -m "backtest results $(date -u +%Y-%m-%d_%H%M)" || exit 0
+          git pull --rebase --autostash
+          git push
