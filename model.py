@@ -137,12 +137,19 @@ def live_match_prob(prior_match_prob, tour, set_scores, server=None):
 SCORE_BOOST = 1.5
 
 
-def boost_score(prior, p_live):
+def boost_for(slug):
+    """Score boost by level: fitted on ITF matches. Challenger/WTA data did not show it
+    (Challenger favorites who lose set 1 are priced about right or too low), so 1.0 there."""
+    s = str(slug or "").lower()
+    return 1.0 if s.startswith(("atp-", "wta-")) else SCORE_BOOST
+
+
+def boost_score(prior, p_live, k=None):
     import math
     if p_live is None or p_live <= 0.001 or p_live >= 0.999:
         return p_live
     lg = lambda x: math.log(min(max(x, 0.001), 0.999) / (1 - min(max(x, 0.001), 0.999)))
-    z = lg(prior) + SCORE_BOOST * (lg(p_live) - lg(prior))
+    z = lg(prior) + (SCORE_BOOST if k is None else k) * (lg(p_live) - lg(prior))
     return 1 / (1 + math.exp(-z))
 
 

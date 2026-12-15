@@ -5,8 +5,7 @@ marked Sellable? = Yes it compares the model's live fair price (from the set
 score, starting from your bet's closing price) with the price you can sell at:
     LOCK PROFIT  you're up 3+ pts and the price is 2+ pts ABOVE the model's
                  live chance (selling beats holding). Being up alone is no reason.
-    CUT LOSS     you're down and the price is 3+ pts above your real chances
-    STOP         down past your Stop column (default 10 pts)
+    CUT LOSS     you're down and the price is 6+ pts above your real chances
 With no live score it falls back to the Target / Stop columns.
 
 Every minute it checks the bets marked Open in the "Open Bets" tab of your
@@ -431,7 +430,8 @@ def model_fair(b, st, live_lookup):
     # start (looked up once), else the entry (only right for pre-match bets)
     prior = (st.get("close") or st.get("pre") or b["entry"]) / 100
     prior_home = prior if is_home else 1 - prior
-    p_home = model.boost_score(prior_home, model.live_match_prob(prior_home, tour, sets))
+    p_home = model.boost_score(prior_home, model.live_match_prob(prior_home, tour, sets),
+                               model.boost_for(b["slug"]))
     if p_home is None:
         return None, None
     fair = p_home if is_home else 1 - p_home
@@ -465,13 +465,11 @@ def sell_check(b, st, m, idx, live_lookup=None):
                    else f"only {edge_left:g} pts of edge left")
             why = (f"model {fair:g}c vs bid {bid:g}c ({gap}), "
                    f"not worth risking +{profit:g} pts")
-        elif profit < 0 and edge_left <= -3:
+        elif profit < 0 and edge_left <= -6:
             kind = "CUT LOSS"
             why = f"model {fair:g}c is below bid {bid:g}c: price is better than your chances"
-        elif profit <= -b["stop"] and edge_left < 3:
-            # hard stop, unless the model says the price is clearly too low
-            kind = "STOP"
-            why = f"down {profit:g} pts, model {fair:g}c agrees with the price"
+        # no fixed STOP when there is a live score: being down alone is not a reason
+        # to sell (in testing, holding beat selling on the way down)
     else:                                       # no live score: fixed rules
         if profit >= b["target"]:
             kind, why = "SELL (target)", "no live score, fixed target hit"
