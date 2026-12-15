@@ -373,7 +373,6 @@ class Bot:
             if os.path.exists(path):
                 with open(path, newline="") as f:
                     self.set1_alerted |= {r.get("game") for r in csv.DictReader(f)}
-        self.alerted |= self.set1_alerted
         self.px = {}          # slug -> [(time, asks)] for the last ~10 minutes
         self.lag = lagtest.LagLogger(self, log)  # score-lag test, record only
         migrate_alert_log()
@@ -524,8 +523,7 @@ class Bot:
             hist.pop(0)
         if self.decider(g, info, sets, prior, tour, home_idx, asks):
             return
-        if self.set1_winner(g, info, sets, home_idx, asks):
-            return
+        self.set1_winner(g, info, sets, home_idx, asks)   # separate slot, doesn't stop the edge check
         for side, label_idx in ((0, home_idx), (1, 1 - home_idx)):
             fair = p_home if side == 0 else 1 - p_home
             price = asks[label_idx]
@@ -544,8 +542,8 @@ class Bot:
                          "low")
                 continue
             slug = g.get("slug")
-            if slug in self.alerted or slug in closes.OPEN_SLUGS:
-                continue
+            if slug in self.alerted:
+                continue   # one edge alert per match; a set 1 winner bet doesn't block it
             if price < 0.50:
                 # Underdog: no alert any more. Log it silently so we can test
                 # "hold, but sell if the price falls 30% from entry" (grade with tools/grade_dogs.py).
@@ -667,7 +665,7 @@ class Bot:
         """Set 1 winner at 70-95c right after set 1. In testing (80 ITF matches,
         Dec 13-15 2026) set 1 winners at 70-95c went 68-4: the market underrates them."""
         slug = g.get("slug")
-        if slug in self.alerted or slug in self.set1_alerted or slug in closes.OPEN_SLUGS:
+        if slug in self.set1_alerted:      # own slot: other alerts and open bets don't block it
             return False
         if len(sets) != 2 or not set_done(*sets[0]) or sum(sets[1]) > 1:
             return False                      # only as set 2 starts
@@ -678,7 +676,6 @@ class Bot:
             return False
         name = g.get("homeTeam") if lead_home else g.get("awayTeam")
         self.set1_alerted.add(slug)
-        self.alerted.add(slug)
         score_txt = " ".join(f"{a}-{b}" for a, b in sets)
         body = (f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
                 f"Score (home-away): {score_txt}\n"
