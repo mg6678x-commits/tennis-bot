@@ -119,6 +119,9 @@ def push(title, body, priority="default", url=None):
     if not NTFY_TOPIC:
         log("NO NTFY_TOPIC SET:", title, body)
         return
+    # Stamp the send time so a late-arriving alert is easy to spot (Eastern time)
+    sent = datetime.now(timezone.utc) - timedelta(hours=5)
+    body = f"Sent {sent.strftime('%I:%M %p').lstrip('0')} ET. Ignore if more than 5 min old.\n" + body
     headers = {"Title": title.encode("ascii", "ignore").decode(),
                "Priority": priority, "Tags": "tennis"}
     if url:  # tap the alert (or its button) to open the market
