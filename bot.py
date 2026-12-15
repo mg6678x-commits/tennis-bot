@@ -26,6 +26,7 @@ import closes
 import model
 import recorder
 import lagtest
+import shadow
 import sharp
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
@@ -584,6 +585,8 @@ class Bot:
             )
             if not is_silent(slug):
                 push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
+                shadow.order("edge", slug, name, info["tokens"][label_idx], price,
+                             model.price_limit(fair, price), stake, MarketBook.ask, log)
             log("ALERT" if not is_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
             alert_log = log_path(ALERT_LOG, slug)
@@ -649,6 +652,8 @@ class Bot:
                 f"Skip if already bet on this match, or they look hurt.")
         if not is_silent(slug):
             push(f"SET 3 $1.05: {name}", body, "high", closes.market_url(slug))
+            shadow.order("set3", slug, name, info["tokens"][home_idx if fav == 0 else 1 - home_idx],
+                         price, limit, 1.05, MarketBook.ask, log)
         log("DECIDER" if not is_silent(slug) else "SILENT-DECIDER", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         decider_log = log_path(DECIDER_LOG, slug)
@@ -685,6 +690,9 @@ class Bot:
                 f"Skip if they look hurt.")
         if not is_silent(slug):
             push(f"SET 1 WINNER $1.05: {name}", body, "high", closes.market_url(slug))
+            shadow.order("set1", slug, name, info["tokens"][idx], price,
+                         min(price + 0.03, SET1_RANGE[1]), 1.05,
+                         MarketBook.ask, log)
         log("SET1" if not is_silent(slug) else "SILENT-SET1", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         path = log_path(SET1_LOG, slug)
@@ -785,6 +793,8 @@ class Bot:
                         f"{model.american(model.price_limit(fair, price))}.")
                 if not is_silent(slug):
                     push(f"SIDE ${min(stake, TEST_STAKE or stake):.2f}: {outcome}", body, "high", closes.market_url(slug))
+                    shadow.order("side", slug, outcome, m["tokens"][i], price,
+                                 model.price_limit(fair, price), stake, MarketBook.ask, log)
                 log("SIDE" if not is_silent(slug) else "SILENT-SIDE", body.replace("\n", " | "))
                 os.makedirs("data", exist_ok=True)
                 side_log = log_path(SIDE_LOG, slug)
