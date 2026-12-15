@@ -32,7 +32,7 @@ MODE = os.environ.get("MODE", "discover").strip().lower()
 RUN_SECONDS = int(os.environ.get("RUN_SECONDS", str(5 * 3600 + 50 * 60)))
 DISCOVER_SECONDS = int(os.environ.get("DISCOVER_SECONDS", "1200"))
 TENNIS_WORDS = [w.strip() for w in os.environ.get(
-    "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger").lower().split(",")]
+    "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger,utr").lower().split(",")]
 ELO_FILE = os.environ.get("ELO_FILE", "Challenger_Elo_ratings.csv")
 ALERT_LOG = "data/alerts_log.csv"  # paper bets, committed to the repo
 ALERT_COLS = ["time_utc", "game", "side", "score", "fair", "price", "edge", "stake",
@@ -67,8 +67,26 @@ SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals
               "tennis_match_totals", "tennis_set_handicap")
 
 
+# UTR matches: watched and logged like the rest, but never pushed to the phone.
+# Their paper bets go to data/utr_*.csv instead of the normal logs.
+SILENT_PREFIXES = ("utr-",)
+
+
+def is_silent(slug):
+    return str(slug or "").lower().startswith(SILENT_PREFIXES)
+
+
+def log_path(path, slug):
+    """Normal log for real alerts; data/utr_<name> for silent (UTR) matches."""
+    if is_silent(slug):
+        return os.path.join(os.path.dirname(path), "utr_" + os.path.basename(path))
+    return path
+
+
 def level_of(title, slug):
-    """Tournament level: W15/M25/... for ITF, else Challenger/ATP/WTA."""
+    """Tournament level: W15/M25/... for ITF, else Challenger/ATP/WTA/UTR."""
+    if is_silent(slug):
+        return "UTR"
     m = re.match(r"\s*([WM]\d{2,3})\b", title or "")
     if m:
         return m.group(1)
@@ -333,6 +351,17 @@ class Bot:
         if os.path.exists(ALERT_LOG):
             with open(ALERT_LOG, newline="") as f:
                 self.alerted |= {r.get("game") for r in csv.DictReader(f)}
+        for base in (ALERT_LOG, SIDE_LOG, DECIDER_LOG, PAPER_DOG_LOG):
+            utr = log_path(base, "utr-")
+            if os.path.exists(utr):
+                with open(utr, newline="") as f:
+                    games = {r.get("game") for r in csv.DictReader(f)}
+                if base == PAPER_DOG_LOG:
+                    self.paper_dogs |= games
+                else:
+                    self.alerted |= games
+                    if base == DECIDER_LOG:
+                        self.decider_alerted |= games
         if os.path.exists(PRIOR_FILE):
             try:
                 self.priors = json.load(open(PRIOR_FILE))
@@ -467,7 +496,7 @@ class Bot:
                 # Too good to be true: usually a wrong score, a home/away mix-up
                 # or a stale feed. Don't tell you to bet; just flag it once.
                 key = (str(g.get("gameId")), "suspicious")
-                if key not in self.last_alert:
+                if key not in self.last_alert and not is_silent(g.get("slug")):
                     self.last_alert[key] = time.time()
                     push("Check data: huge edge",
                          f"{g.get('homeTeam')} vs {g.get('awayTeam')} score {sets}: model says "
@@ -485,8 +514,9 @@ class Bot:
                     self.paper_dogs.add(slug)
                     dname = g.get("homeTeam") if side == 0 else g.get("awayTeam")
                     os.makedirs("data", exist_ok=True)
-                    newf = not os.path.exists(PAPER_DOG_LOG)
-                    with open(PAPER_DOG_LOG, "a", newline="") as f:
+                    dog_log = log_path(PAPER_DOG_LOG, slug)
+                    newf = not os.path.exists(dog_log)
+                    with open(dog_log, "a", newline="") as f:
                         w = csv.writer(f)
                         if newf:
                             w.writerow(["time_utc", "game", "side", "score", "fair", "price", "edge"])
@@ -514,11 +544,13 @@ class Bot:
                 f"{self.elo_flag(g, info, prior)}"
                 f"Check names, score, fatigue and court speed first."
             )
-            push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
-            log("ALERT", body.replace("\n", " | "))
+            if not is_silent(slug):
+                push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
+            log("ALERT" if not is_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
-            new = not os.path.exists(ALERT_LOG)
-            with open(ALERT_LOG, "a", newline="") as f:
+            alert_log = log_path(ALERT_LOG, slug)
+            new = not os.path.exists(alert_log)
+            with open(alert_log, "a", newline="") as f:
                 w = csv.writer(f)
                 if new:
                     w.writerow(ALERT_COLS)
@@ -577,11 +609,13 @@ class Bot:
                 f"History: wins the third set about {rate*100:.0f}% of the time.\n"
                 f"Stake $1.05. Don't pay more than {model.american(limit)}.\n"
                 f"Skip if already bet on this match, or they look hurt.")
-        push(f"SET 3 $1.05: {name}", body, "high", closes.market_url(slug))
-        log("DECIDER", body.replace("\n", " | "))
+        if not is_silent(slug):
+            push(f"SET 3 $1.05: {name}", body, "high", closes.market_url(slug))
+        log("DECIDER" if not is_silent(slug) else "SILENT-DECIDER", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
-        new = not os.path.exists(DECIDER_LOG)
-        with open(DECIDER_LOG, "a", newline="") as f:
+        decider_log = log_path(DECIDER_LOG, slug)
+        new = not os.path.exists(decider_log)
+        with open(decider_log, "a", newline="") as f:
             w = csv.writer(f)
             if new:
                 w.writerow(["time_utc", "game", "side", "score", "pre_match", "rate", "price", "stake"])
@@ -667,11 +701,13 @@ class Bot:
                         f"{model.american(price)} ({price*100:.0f}%), edge {edge*100:.1f} pts\n"
                         f"{stake_txt(stake)}. Don't pay more than "
                         f"{model.american(model.price_limit(fair, price))}.")
-                push(f"SIDE ${min(stake, TEST_STAKE or stake):.2f}: {outcome}", body, "high", closes.market_url(slug))
-                log("SIDE", body.replace("\n", " | "))
+                if not is_silent(slug):
+                    push(f"SIDE ${min(stake, TEST_STAKE or stake):.2f}: {outcome}", body, "high", closes.market_url(slug))
+                log("SIDE" if not is_silent(slug) else "SILENT-SIDE", body.replace("\n", " | "))
                 os.makedirs("data", exist_ok=True)
-                new = not os.path.exists(SIDE_LOG)
-                with open(SIDE_LOG, "a", newline="") as f:
+                side_log = log_path(SIDE_LOG, slug)
+                new = not os.path.exists(side_log)
+                with open(side_log, "a", newline="") as f:
                     w = csv.writer(f)
                     if new:
                         w.writerow(["time_utc", "game", "market", "outcome", "token",
