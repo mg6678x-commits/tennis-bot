@@ -3,8 +3,8 @@
 Sell alerts (TEST mode, logged for review): once a match is live, for bets
 marked Sellable? = Yes it compares the model's live fair price (from the set
 score, starting from your bet's closing price) with the price you can sell at:
-    LOCK PROFIT  you're up 3+ pts and the edge left is smaller than your
-                 risk cushion (2 pts + 25% of your profit)
+    LOCK PROFIT  you're up 3+ pts and the price is 2+ pts ABOVE the model's
+                 live chance (selling beats holding). Being up alone is no reason.
     CUT LOSS     you're down and the price is 3+ pts above your real chances
     STOP         down past your Stop column (default 10 pts)
 With no live score it falls back to the Target / Stop columns.
@@ -416,7 +416,7 @@ def fair_reached(b, st, bid, fair, score, profit):
 
 RISK_BASE = 2.0      # pts: sell even if the model sees this much edge left...
 RISK_SHARE = 0.25    # ...plus this share of your current profit (more profit = sell sooner)
-REALERT_MOVE = 5.0   # re-alert if the bid moves this many pts since the last alert
+REALERT_MOVE = 10.0  # re-alert if the bid moves this many pts since the last alert
 
 
 def model_fair(b, st, live_lookup):
@@ -427,9 +427,11 @@ def model_fair(b, st, live_lookup):
     if not info:
         return None, None
     sets, is_home, tour = info
-    prior = (st.get("close") or b["entry"]) / 100   # pre-match price for our side
+    # pre-match price for our side: the recorded close, else the last price before the
+    # start (looked up once), else the entry (only right for pre-match bets)
+    prior = (st.get("close") or st.get("pre") or b["entry"]) / 100
     prior_home = prior if is_home else 1 - prior
-    p_home = model.live_match_prob(prior_home, tour, sets)
+    p_home = model.boost_score(prior_home, model.live_match_prob(prior_home, tour, sets))
     if p_home is None:
         return None, None
     fair = p_home if is_home else 1 - p_home
@@ -457,7 +459,7 @@ def sell_check(b, st, m, idx, live_lookup=None):
     elif fair is not None:
         edge_left = round(fair - bid, 1)        # >0: model says holding is worth more
         cushion = RISK_BASE + RISK_SHARE * max(profit, 0)
-        if profit >= 3 and edge_left <= cushion:
+        if profit >= 3 and edge_left <= -2:
             kind = "LOCK PROFIT"
             gap = (f"price is {-edge_left:g} pts above fair" if edge_left <= 0
                    else f"only {edge_left:g} pts of edge left")
@@ -521,6 +523,11 @@ def check(b, state, live_lookup=None):
             st["seen"] = now.isoformat(timespec="seconds")
         return
     # match has started
+    if not st.get("close") and "pre" not in st:
+        # live bets: find the real pre-match price once (the entry is a live price)
+        toks = js(m.get("clobTokenIds"))
+        found = price_before(toks[idx], start - timedelta(minutes=5)) if isinstance(toks, list) else None
+        st["pre"] = found[0] if found else None
     if st.get("done"):
         sell_check(b, st, m, idx, live_lookup)
         return
