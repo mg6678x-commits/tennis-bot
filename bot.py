@@ -25,6 +25,7 @@ import websockets
 import closes
 import model
 import recorder
+import lagtest
 import sharp
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
@@ -352,6 +353,7 @@ class Bot:
                 self.decider_alerted = {r.get("game") for r in csv.DictReader(f)}
         self.alerted |= self.decider_alerted
         self.px = {}          # slug -> [(time, asks)] for the last ~10 minutes
+        self.lag = lagtest.LagLogger(self, log)  # score-lag test, record only
         migrate_alert_log()
         if os.path.exists(ALERT_LOG):
             with open(ALERT_LOG, newline="") as f:
@@ -444,6 +446,7 @@ class Bot:
             if info and info.get("home") and info.get("away"):
                 g["homeTeam"], g["awayTeam"] = info["home"], info["away"]
         self.games[gid] = g
+        self.lag.on_game(g)
         if len(self.samples) < 8 and (not self.samples or json.dumps(g)[:200] not in
                                       [s[:200] for s in self.samples]):
             self.samples.append(json.dumps(g)[:600])
@@ -776,6 +779,7 @@ async def run():
     closer = asyncio.create_task(closes.loop(end, bot.live_lookup))  # closes + sell alerts
     rec = recorder.Recorder(bot, parse_sets, match_side, MarketBook)
     rec_task = asyncio.create_task(rec.loop(end))  # live data for the model (no bets)
+    lag_task = asyncio.create_task(bot.lag.loop(end))  # score-lag test (no bets)
     sharp_task = asyncio.create_task(  # pre-match check against Pinnacle
         sharp.loop(end, bot.markets, match_side, push, log)) if MODE == "alert" else None
     while time.time() < end:
@@ -801,6 +805,7 @@ async def run():
             await asyncio.sleep(5)
     closer.cancel()
     rec_task.cancel()
+    lag_task.cancel()
     if sharp_task:
         sharp_task.cancel()
     closes.save_state(closes.load_state())
