@@ -524,7 +524,7 @@ class Bot:
             hist.pop(0)
         if self.decider(g, info, sets, prior, tour, home_idx, asks):
             return
-        self.set1_winner(g, info, sets, home_idx, asks)   # separate slot, doesn't stop the edge check
+        self.set1_winner(g, info, sets, home_idx, asks, prior)   # separate slot, doesn't stop the edge check
         for side, label_idx in ((0, home_idx), (1, 1 - home_idx)):
             fair = p_home if side == 0 else 1 - p_home
             price = asks[label_idx]
@@ -666,7 +666,7 @@ class Bot:
                         round(chance, 4), rate, price, 1.05])
         return True
 
-    def set1_winner(self, g, info, sets, home_idx, asks):
+    def set1_winner(self, g, info, sets, home_idx, asks, prior=None):
         """Set 1 winner at 70-95c right after set 1. In testing (80 ITF matches,
         Dec 13-15 2026) set 1 winners at 70-95c went 68-4: the market underrates them."""
         slug = g.get("slug")
@@ -675,6 +675,10 @@ class Bot:
         if len(sets) != 2 or not set_done(*sets[0]) or sum(sets[1]) > 1:
             return False                      # only as set 2 starts
         lead_home = sets[0][0] > sets[0][1]
+        if str(slug).startswith("atp-") and prior is not None and (prior >= 0.5) != lead_home:
+            # Challengers (890 past matches): set 1 winners who were pre-match favorites
+            # went 335-37 at 70-95c (+3%); pre-match underdogs who won set 1 lost money.
+            return False
         idx = home_idx if lead_home else 1 - home_idx
         price = asks[idx]
         if not (SET1_RANGE[0] <= price <= SET1_RANGE[1]):
@@ -685,7 +689,7 @@ class Bot:
         body = (f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
                 f"Score (home-away): {score_txt}\n"
                 f"BET: {name} to win at {model.american(price)} ({price*100:.0f}%)\n"
-                f"Won set 1. In testing, set 1 winners at 70-95c won about 94%.\n"
+                f"Won set 1. In testing, set 1 winners in this range won about 90%.\n"
                 f"Stake $1.05. Don't pay more than {model.american(SET1_RANGE[1])}.\n"
                 f"Skip if they look hurt.")
         if not is_silent(slug):
