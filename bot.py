@@ -511,8 +511,7 @@ class Bot:
         if prior is None:
             return
         tour = self.tour_for(g, info)
-        p_home = model.boost_score(prior, model.live_match_prob(prior, tour, sets),
-                                   model.boost_for(g.get("slug")))
+        p_home = model.boost_score(prior, model.live_match_prob(prior, tour, sets))
         if p_home is None:
             return
         asks = [MarketBook.ask(t) for t in info["tokens"]]

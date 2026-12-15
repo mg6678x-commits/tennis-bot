@@ -491,8 +491,67 @@ def sell_check(b, st, m, idx, live_lookup=None):
     msg = (f"TEST {kind} #{b['bet']} {b['side']}"
            + (f" | score {score}" if score else "") +
            f" | {why}. Cashout about ${value:.2f} on ${b['stake']:.2f}.")
-    log(msg)
-    push(f"{kind} #{b['bet']}", msg, market_url(b["slug"]), "high")
+    log("SILENT " + msg)          # regular sell signals: logged only, no push
+    _append_signal({"time_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    "bet": b["bet"], "side": b["side"], "kind": kind, "score": score or "",
+                    "fair": fair if fair is not None else "", "bid": bid, "entry": b["entry"]})
+
+
+SIGNAL_LOG = "data/sell_signals_log.csv"
+SIGNAL_COLS = ["time_utc", "bet", "side", "kind", "score", "fair", "bid", "entry"]
+CRASH_PTS = 15.0        # price drop that the score doesn't explain
+CRASH_WINDOW = 180      # seconds
+CRASH_NO_SCORE_PTS = 20.0
+
+
+def _append_signal(row, path=SIGNAL_LOG):
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        new = not os.path.exists(path)
+        with open(path, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, list(row.keys()))
+            if new:
+                w.writeheader()
+            w.writerow(row)
+    except Exception as e:  # noqa
+        log("signal log error", repr(e))
+
+
+def injury_check(b, st, m, idx, live_lookup=None):
+    """CHECK INJURY? push: the price crashed much more than the score explains
+    (often an injury, medical timeout or a player who looks off)."""
+    if not b["sellable"] or st.get("sell_done") or not b["entry"]:
+        return
+    bid = bid_cents(m, idx)
+    if bid is None or bid >= 99 or bid <= 1:
+        return
+    fair, score = model_fair(b, st, live_lookup)
+    now = time.time()
+    hist = st.setdefault("crash_hist", [])
+    hist.append([now, bid, fair])
+    while hist and now - hist[0][0] > CRASH_WINDOW:
+        hist.pop(0)
+    top = max(hist, key=lambda h: h[1])
+    drop = top[1] - bid
+    if fair is not None and top[2] is not None:
+        unexplained = drop - max(top[2] - fair, 0)
+        hit = drop >= CRASH_PTS and unexplained >= CRASH_PTS * 0.66
+    else:
+        hit = drop >= CRASH_NO_SCORE_PTS
+    last = st.get("crash_alert_bid")
+    if not hit or (last is not None and last - bid < CRASH_PTS):
+        return
+    st["crash_alert_bid"] = bid
+    msg = (f"#{b['bet']} {b['side']}: price fell {drop:g} pts in about 3 min "
+           f"({top[1]:g}c -> {bid:g}c)" + (f", score {score}" if score else "") +
+           (f", model still {fair:g}c" if fair is not None else "") +
+           ". The score doesn't explain it: check for an injury or a medical timeout.")
+    log("CHECK INJURY " + msg)
+    _append_signal({"time_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    "bet": b["bet"], "side": b["side"], "kind": "CHECK INJURY",
+                    "score": score or "", "fair": fair if fair is not None else "",
+                    "bid": bid, "entry": b["entry"]})
+    push(f"CHECK INJURY? #{b['bet']}", msg, market_url(b["slug"]), "high")
 
 
 def check(b, state, live_lookup=None):
@@ -528,6 +587,7 @@ def check(b, state, live_lookup=None):
         st["pre"] = found[0] if found else None
     if st.get("done"):
         sell_check(b, st, m, idx, live_lookup)
+        injury_check(b, st, m, idx, live_lookup)
         return
     # first check after the start: last pre-start price is the close
     st["done"] = True
