@@ -83,6 +83,8 @@ def silent_kind(slug):
     s = str(slug or "").lower()
     if s.startswith(SILENT_PREFIXES):
         return "utr"
+    if s.startswith("wta-"):
+        return "wta"      # WTA silenced Dec 15 2026 until it has its own results
     return _SILENT_SLUGS.get(s)
 
 
@@ -370,7 +372,8 @@ class Bot:
         self.alerted |= self.decider_alerted
         self.set1_alerted = set()
         for path in (SET1_LOG, "data/utr_" + os.path.basename(SET1_LOG),
-                     "data/w15_" + os.path.basename(SET1_LOG)):
+                     "data/w15_" + os.path.basename(SET1_LOG),
+                     "data/wta_" + os.path.basename(SET1_LOG)):
             if os.path.exists(path):
                 with open(path, newline="") as f:
                     self.set1_alerted |= {r.get("game") for r in csv.DictReader(f)}
@@ -381,7 +384,7 @@ class Bot:
             with open(ALERT_LOG, newline="") as f:
                 self.alerted |= {r.get("game") for r in csv.DictReader(f)}
         for base in (ALERT_LOG, SIDE_LOG, DECIDER_LOG, PAPER_DOG_LOG):
-            for kind in ("utr", "w15"):
+            for kind in ("utr", "w15", "wta"):
                 utr = os.path.join(os.path.dirname(base), f"{kind}_" + os.path.basename(base))
                 if not os.path.exists(utr):
                     continue
