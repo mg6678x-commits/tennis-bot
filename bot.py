@@ -277,7 +277,12 @@ class MarketBook:
                     continue
                 if kind and kind != "moneyline":
                     continue
-                info = {"title": ev.get("title", ""), "outcomes": outs,
+                # event name from the description, e.g. "UTR PTT Nashville Women 02"
+                # (UTR titles don't say men's or women's; the description does)
+                desc = ev.get("description") or m.get("description") or ""
+                found = re.search(r"\bin the (.+?)(?:, originally|\.|$)", desc.split("\n")[0])
+                info = {"title": ev.get("title", ""), "event": found.group(1) if found else "",
+                        "outcomes": outs,
                         "tokens": toks, "question": m.get("question", ""),
                         "prices": js(m.get("outcomePrices")),
                         "start": closes.start_of(ev, m)}
@@ -418,7 +423,8 @@ class Bot:
                 f"vs {prior_home*100:.0f}% market\n")
 
     def tour_for(self, g, info):
-        text = f"{g.get('leagueAbbreviation','')} {g.get('slug','')} {info['title']}".lower()
+        text = (f"{g.get('leagueAbbreviation','')} {g.get('slug','')} {info['title']} "
+                f"{info.get('event', '')}").lower()
         if "wta" in text or "women" in text or re.search(r"\bw\d{2,3}\b", text):
             return "women"
         return "men"
