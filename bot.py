@@ -35,6 +35,9 @@ TENNIS_WORDS = [w.strip() for w in os.environ.get(
     "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger").lower().split(",")]
 ELO_FILE = os.environ.get("ELO_FILE", "Challenger_Elo_ratings.csv")
 ALERT_LOG = "data/alerts_log.csv"  # paper bets, committed to the repo
+ALERT_COLS = ["time_utc", "game", "side", "score", "fair", "price", "edge", "stake",
+              "level", "pre_match", "sets_won", "games_diff", "tiebreak", "serving",
+              "price_5m_before"]
 PAPER_DOG_LOG = "data/paper_dogs_log.csv"  # silent test: old underdog rule + 30% stop, no phone alert
 PRIOR_FILE = "prior_cache.json"
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
@@ -62,6 +65,34 @@ DECIDER_BANDS = ((0.90, 0.86, 0.78), (0.83, 0.71, 0.63), (0.75, 0.64, 0.56))
 BEST_OF_5 = ("australian open", "wimbledon", "us open", "french open", "roland garros", "davis cup")
 SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals",
               "tennis_match_totals", "tennis_set_handicap")
+
+
+def level_of(title, slug):
+    """Tournament level: W15/M25/... for ITF, else Challenger/ATP/WTA."""
+    m = re.match(r"\s*([WM]\d{2,3})\b", title or "")
+    if m:
+        return m.group(1)
+    s = (slug or "").lower()
+    if s.startswith("wta-"):
+        return "WTA 125" if "125" in (title or "") else "WTA"
+    return "Challenger" if s.startswith("atp-") else "?"
+
+
+def migrate_alert_log():
+    """Give the old alert log the new columns (old rows get blanks)."""
+    if not os.path.exists(ALERT_LOG):
+        return
+    with open(ALERT_LOG, newline="") as f:
+        rows = list(csv.reader(f))
+    if not rows or rows[0] == ALERT_COLS:
+        return
+    head = rows[0]
+    with open(ALERT_LOG, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(ALERT_COLS)
+        for r in rows[1:]:
+            d = dict(zip(head, r))
+            w.writerow([d.get(c, "") for c in ALERT_COLS])
 
 
 def logit(p):
@@ -294,6 +325,8 @@ class Bot:
             with open(DECIDER_LOG, newline="") as f:
                 self.decider_alerted = {r.get("game") for r in csv.DictReader(f)}
         self.alerted |= self.decider_alerted
+        self.px = {}          # slug -> [(time, asks)] for the last ~10 minutes
+        migrate_alert_log()
         if os.path.exists(ALERT_LOG):
             with open(ALERT_LOG, newline="") as f:
                 self.alerted |= {r.get("game") for r in csv.DictReader(f)}
@@ -414,6 +447,11 @@ class Bot:
         # glitch guard: both sides should roughly sum to 1
         if not (0.92 <= sum(asks) <= 1.10):
             return
+        now_t = time.time()
+        hist = self.px.setdefault(g.get("slug"), [])
+        hist.append((now_t, asks))
+        while hist and now_t - hist[0][0] > 660:
+            hist.pop(0)
         if self.decider(g, info, sets, prior, tour, home_idx, asks):
             return
         for side, label_idx in ((0, home_idx), (1, 1 - home_idx)):
@@ -480,10 +518,27 @@ class Bot:
             with open(ALERT_LOG, "a", newline="") as f:
                 w = csv.writer(f)
                 if new:
-                    w.writerow(["time_utc", "game", "side", "score", "fair", "price", "edge", "stake"])
+                    w.writerow(ALERT_COLS)
                 w.writerow([datetime.now(timezone.utc).isoformat(), slug_of(g), name,
-                            score_txt, round(fair, 4), price, round(edge, 4), stake])
+                            score_txt, round(fair, 4), price, round(edge, 4), stake]
+                           + self.alert_extras(g, info, sets, prior, side, label_idx))
         self.side_markets(g, info, sets, prior, tour, home_idx)
+
+    def alert_extras(self, g, info, sets, prior, side, label_idx):
+        """Extra details saved with each alert, to find what losing alerts share."""
+        mine = [(a, b) if side == 0 else (b, a) for a, b in sets]
+        done, cur = mine[:-1], mine[-1]
+        won = sum(a > b for a, b in done)
+        pre = prior if side == 0 else 1 - prior
+        serving = g.get("serving", g.get("server", g.get("serve", "")))
+        before = ""
+        hist = self.px.get(g.get("slug")) or []
+        old = [h for h in hist if time.time() - h[0] >= 300]
+        if old:
+            before = old[-1][1][label_idx]
+        return [level_of(info.get("title", ""), g.get("slug")), round(pre, 4),
+                f"{won}-{len(done) - won}", cur[0] - cur[1],
+                "yes" if cur[0] >= 6 and cur[1] >= 6 else "no", serving, before]
 
     # ---- favorite at one set all, going into the third
     def decider(self, g, info, sets, prior, tour, home_idx, asks):
