@@ -35,7 +35,12 @@ def main():
         pass
     tot = {"hold": 0.0, "stop": 0.0, "fair": 0.0}
     n = 0
-    for a in csv.DictReader(open("data/paper_dogs_log.csv")):
+    try:
+        dogs = list(csv.DictReader(open("data/paper_dogs_log.csv")))
+    except FileNotFoundError:
+        print("no paper underdog bets logged yet")
+        return
+    for a in dogs:
         w = win.get(a["game"])
         if not w:
             continue
