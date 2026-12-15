@@ -265,5 +265,36 @@ def side_probs(prior_match_prob, tour, set_scores):
     return res
 
 
+# Pre-match correction for sets/games markets. The point model treats every game as
+# independent, so it overrates 3-setters and overs (real matches are more lopsided).
+# Fitted on 993 settled men's Challenger matches, Nov 17 - Dec 15 2026:
+# calibrated = 1 / (1 + exp(-(a + b * logit(model))))
+SIDE_CAL = {"three": (-0.378, 1.53), "over": (-0.779, 1.583)}
+
+
+def _cal(p, ab):
+    import math
+    p = min(max(p, 0.01), 0.99)
+    a, b = ab
+    return 1 / (1 + math.exp(-(a + b * math.log(p / (1 - p)))))
+
+
+def calibrate_side(kind, p, probs):
+    """Corrected pre-match chance for outcome 0 of a sets/games market."""
+    if p is None:
+        return None
+    if kind == "tennis_set_totals":
+        return _cal(p, SIDE_CAL["three"])
+    if kind == "tennis_match_totals":
+        return _cal(p, SIDE_CAL["over"])
+    if kind == "tennis_set_handicap":
+        three = probs.get("three_sets")
+        if three is None or three >= 0.99:
+            return p
+        new3 = _cal(three, SIDE_CAL["three"])
+        return min(p * (1 - new3) / (1 - three), 0.99)   # fewer 3-setters = more 2-0 wins
+    return p
+
+
 def p_over(games, line):
     return sum(p for t, p in games.items() if t > line)

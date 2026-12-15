@@ -687,7 +687,16 @@ class Bot:
                 continue                          # already decided
             # keep the market's own pre-match view (sets are correlated etc.),
             # move it only by what the score has changed since then
-            fair0 = unlogit(logit(mkt0) + logit(raw_live) - logit(raw_pre))
+            anchor = logit(mkt0)
+            if slug.startswith("atp-") and kind in ("tennis_set_totals", "tennis_match_totals",
+                                                     "tennis_set_handicap"):
+                # Challenger: blend the market's pre-match price with the corrected model
+                # (these markets often sit at a stale ~50c); stale prices are ignored.
+                model_pre = model.calibrate_side(kind, raw_pre, pre)
+                if model_pre is not None:
+                    stale = 0.47 <= mkt0 <= 0.52
+                    anchor = logit(model_pre) if stale else 0.5 * (logit(mkt0) + logit(model_pre))
+            fair0 = unlogit(anchor + logit(raw_live) - logit(raw_pre))
             self.side_seen = getattr(self, "side_seen", 0) + 1
             asks = [MarketBook.ask(t) for t in m["tokens"]]
             if None in asks or not (0.95 <= sum(asks) <= 1.06):
