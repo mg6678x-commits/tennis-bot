@@ -439,6 +439,11 @@ class Bot:
         self.seen_leagues[lg] = self.seen_leagues.get(lg, 0) + 1
         if not self.is_tennis(g):
             return
+        if not g.get("slug"):
+            slug = slug_for_game(g)
+            if not slug:
+                return
+            g["slug"] = slug
         gid = str(g.get("gameId") or g.get("slug"))
         # the sports feed no longer sends player names: take them from the market
         if g.get("slug") and not (g.get("homeTeam") and g.get("awayTeam")):
@@ -766,12 +771,44 @@ class Bot:
         return text[:3900]
 
 
+# The sports feed sends Challenger (and some WTA) games without a market slug,
+# only a gameId. Polymarket's event list has the gameId, so map it back.
+SLUG_SERIES = ("atp", "wta")
+_GAME_SLUGS = {}
+_slugs_at = [0.0]
+
+
+def refresh_game_slugs(force=False):
+    if not force and time.time() - _slugs_at[0] < 120:
+        return
+    _slugs_at[0] = time.time()
+    for series in SLUG_SERIES:
+        try:
+            r = requests.get(f"{GAMMA}/events", params={"series_slug": series, "closed": "false",
+                                                        "limit": 500}, timeout=15)
+            for ev in r.json() if r.status_code == 200 else []:
+                if ev.get("gameId") and ev.get("slug"):
+                    _GAME_SLUGS[str(ev["gameId"])] = ev["slug"]
+        except Exception as e:
+            log("slug map error", series, repr(e))
+
+
+def slug_for_game(g):
+    gid = str(g.get("gameId") or "")
+    if not gid:
+        return None
+    if gid not in _GAME_SLUGS:
+        refresh_game_slugs()
+    return _GAME_SLUGS.get(gid)
+
+
 def slug_of(g):
     return g.get("slug") or g.get("gameId")
 
 
 async def run():
     bot = Bot()
+    refresh_game_slugs(force=True)
     duration = DISCOVER_SECONDS if MODE == "discover" else RUN_SECONDS
     end = time.time() + duration
     push(f"Tennis bot started ({MODE})", f"Running up to {duration//60} min. Tap to test the link.",
