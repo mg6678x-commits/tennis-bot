@@ -72,17 +72,28 @@ SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals
 
 # UTR matches: watched and logged like the rest, but never pushed to the phone.
 # Their paper bets go to data/utr_*.csv instead of the normal logs.
+# W15 matches: also silent for now (user skips W15 until there is more data).
 SILENT_PREFIXES = ("utr-",)
+SILENT_LEVELS = ("W15",)
+_SILENT_SLUGS = {}   # slug -> "w15" (filled when the market is looked up)
+
+
+def silent_kind(slug):
+    s = str(slug or "").lower()
+    if s.startswith(SILENT_PREFIXES):
+        return "utr"
+    return _SILENT_SLUGS.get(s)
 
 
 def is_silent(slug):
-    return str(slug or "").lower().startswith(SILENT_PREFIXES)
+    return silent_kind(slug) is not None
 
 
 def log_path(path, slug):
-    """Normal log for real alerts; data/utr_<name> for silent (UTR) matches."""
-    if is_silent(slug):
-        return os.path.join(os.path.dirname(path), "utr_" + os.path.basename(path))
+    """Normal log for real alerts; data/<utr|w15>_<name> for silent matches."""
+    kind = silent_kind(slug)
+    if kind:
+        return os.path.join(os.path.dirname(path), f"{kind}_" + os.path.basename(path))
     return path
 
 
@@ -294,6 +305,8 @@ class MarketBook:
                     if t.get("ordering") in ("home", "away"):
                         info[t["ordering"]] = t.get("name")
                 break
+        if info and level_of(info.get("title", ""), slug) in SILENT_LEVELS:
+            _SILENT_SLUGS[str(slug).lower()] = level_of(info["title"], slug).lower()
         self.cache[slug] = info
         return info
 
@@ -355,7 +368,8 @@ class Bot:
                 self.decider_alerted = {r.get("game") for r in csv.DictReader(f)}
         self.alerted |= self.decider_alerted
         self.set1_alerted = set()
-        for path in (SET1_LOG, log_path(SET1_LOG, "utr-")):
+        for path in (SET1_LOG, "data/utr_" + os.path.basename(SET1_LOG),
+                     "data/w15_" + os.path.basename(SET1_LOG)):
             if os.path.exists(path):
                 with open(path, newline="") as f:
                     self.set1_alerted |= {r.get("game") for r in csv.DictReader(f)}
@@ -367,8 +381,10 @@ class Bot:
             with open(ALERT_LOG, newline="") as f:
                 self.alerted |= {r.get("game") for r in csv.DictReader(f)}
         for base in (ALERT_LOG, SIDE_LOG, DECIDER_LOG, PAPER_DOG_LOG):
-            utr = log_path(base, "utr-")
-            if os.path.exists(utr):
+            for kind in ("utr", "w15"):
+                utr = os.path.join(os.path.dirname(base), f"{kind}_" + os.path.basename(base))
+                if not os.path.exists(utr):
+                    continue
                 with open(utr, newline="") as f:
                     games = {r.get("game") for r in csv.DictReader(f)}
                 if base == PAPER_DOG_LOG:
