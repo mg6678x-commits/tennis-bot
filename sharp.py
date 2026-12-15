@@ -1,6 +1,7 @@
 """Pre-match check against Pinnacle (the sharp book) through OddsPapi.
 
-Every few hours: read Pinnacle's moneyline for upcoming Challenger matches,
+Shortly before matches start: read Pinnacle's moneyline for Challenger matches
+starting in the next 10-120 minutes (when Pinnacle's line is firmest),
 remove its margin to get a fair chance, find the same match on Polymarket and
 push an alert when Polymarket's ask is 3+ points cheaper than that fair chance.
 Also notes when Pinnacle's line has moved 4+ points since the last scan
@@ -31,7 +32,10 @@ CATS = [c.strip() for c in os.environ.get("SHARP_CATS", "Challenger,WTA 125K").s
 # Only used to fill spare slots in a 5-tournament request (costs nothing extra)
 FILLER_CATS = ["ITF Men", "ITF Women"]
 SNAP_DIR = "data/pinnacle"
-SCAN_EVERY = int(os.environ.get("SHARP_SCAN_SECONDS", str(3 * 3600)))
+CHECK_EVERY = 300        # look every 5 minutes for matches about to start (free)
+NEAR = (10, 120)         # minutes before start that count as "near start"
+BATCH_MIN = 5            # scan once 5+ unchecked matches are near start...
+LAST_CALL = 25           # ...or one is under 25 minutes away
 MONTH_CAP = 150          # bot share; the other ~100 a month are for matches checked in chat
 MIN_EDGE = 0.03
 MAX_EDGE = 0.15          # bigger gaps are usually a mismatch or bad data
@@ -209,17 +213,57 @@ LOG_COLS = ["time_utc", "fixture", "start", "p1", "p2", "pin_fair_p1", "pin_odds
             "pin_odds_p2", "slug", "ask_p1", "ask_p2", "edge_p1", "edge_p2"]
 
 
-def scan(market_book, match_side, push, log):
+def _start(f):
+    try:
+        return datetime.fromisoformat(f["start"].replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def checked_near_start():
+    """Fixtures that already had a Pinnacle read within NEAR[1] minutes of their start."""
+    out = set()
+    for r in _read(LOG):
+        try:
+            t = datetime.fromisoformat(r["time_utc"])
+            st = datetime.fromisoformat(r["start"].replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if timedelta(0) <= st - t <= timedelta(minutes=NEAR[1] + 5):
+            out.add(r["fixture"])
+    return out
+
+
+def due(now):
+    """Challenger matches near start and not yet checked, if it's worth a request now."""
+    done = checked_near_start()
+    near = []
+    for f in fixtures():
+        st = _start(f)
+        if (st and f["cat"] in CATS and f["id"] not in done
+                and now + timedelta(minutes=NEAR[0]) <= st <= now + timedelta(minutes=NEAR[1])):
+            near.append(f)
+    if not near:
+        return []
+    soonest = min(_start(f) for f in near)
+    if len(near) >= BATCH_MIN or soonest - now <= timedelta(minutes=LAST_CALL):
+        return near
+    return []
+
+
+def scan(market_book, match_side, push, log, only=None):
     if not KEY:
         return
     now = datetime.now(timezone.utc)
     soon = []
     for f in fixtures():
-        try:
-            st = datetime.fromisoformat(f["start"].replace("Z", "+00:00"))
-        except Exception:
+        st = _start(f)
+        if not st:
             continue
-        if now + timedelta(minutes=10) <= st <= now + timedelta(hours=12):
+        if only is not None:
+            if f["id"] in only:
+                soon.append(f)
+        elif now + timedelta(minutes=10) <= st <= now + timedelta(hours=12):
             soon.append(f)
     if not soon:
         log("sharp: no upcoming fixtures")
@@ -322,7 +366,11 @@ async def loop(end_time, market_book, match_side, push, log):
     import time
     while time.time() < end_time:
         try:
-            await asyncio.to_thread(scan, market_book, match_side, push, log)
+            near = await asyncio.to_thread(due, datetime.now(timezone.utc))
+            if near:
+                log(f"sharp: {len(near)} Challenger match(es) starting soon, checking Pinnacle")
+                await asyncio.to_thread(scan, market_book, match_side, push, log,
+                                        {f["id"] for f in near})
         except Exception as e:  # never kill the main bot
             log("sharp error", repr(e))
-        await asyncio.sleep(SCAN_EVERY)
+        await asyncio.sleep(CHECK_EVERY)
