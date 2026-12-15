@@ -152,7 +152,9 @@ def american(p):
 def stake_for(edge, price, live=True):
     """Current stake rules. edge and price are probabilities (0-1)."""
     edge = round(edge, 4)
-    if live and (price < 0.45 or price >= 0.75):  # the biggest leaks
+    if live and price < 0.50:  # live underdogs: 3-18 on alerts to Dec 14, model overrates them
+        return None
+    if live and price >= 0.75:  # big live favorites: only with a big edge
         return 1.05 if edge >= 0.08 else None
     if edge < (0.02 if live else 0.03):
         return None

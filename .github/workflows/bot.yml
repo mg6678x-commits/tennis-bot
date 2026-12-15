@@ -41,6 +41,10 @@ jobs:
           MODE: ${{ github.event.inputs.mode || vars.BOT_MODE || 'discover' }}
           RUN_SECONDS: "20400"  # 5h40m, leaves time to save data before the 355-min limit
         run: python bot.py
+      - name: Fill in missing winners from Polymarket
+        if: always()
+        continue-on-error: true
+        run: python resolve.py
       - name: Save recorded data to the repo
         if: always()
         run: |
@@ -49,8 +53,15 @@ jobs:
           if [ -d data ]; then git add data/; fi
           if git diff --cached --quiet; then
             echo "nothing new to save"
-          else
-            git commit -m "data $(date -u +%Y-%m-%d_%H%M)"
-            git pull --rebase --autostash
-            git push
+            exit 0
           fi
+          git commit -m "data $(date -u +%Y-%m-%d_%H%M)"
+          # If another run pushed first, keep both; on a clash keep this run's copy
+          # so a run's data is never thrown away again.
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs --autostash && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          # last resort: save this run on its own branch instead of losing it
+          git push origin HEAD:refs/heads/data-rescue-$(date -u +%Y%m%d%H%M)
