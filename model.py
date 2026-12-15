@@ -283,9 +283,29 @@ def side_probs(prior_match_prob, tour, set_scores):
 
 # Pre-match correction for sets/games markets. The point model treats every game as
 # independent, so it overrates 3-setters and overs (real matches are more lopsided).
-# Fitted on 993 settled men's Challenger matches, Nov 17 - Dec 15 2026:
+# Fitted separately for each level on its own settled matches (Nov 17 - Dec 15 2026;
+# Challenger 775, M15 409, M25 164, W15 330, W35 144, W50/WTA 256; stale 50c prices left out):
 # calibrated = 1 / (1 + exp(-(a + b * logit(model))))
-SIDE_CAL = {"three": (-0.378, 1.53), "over": (-0.779, 1.583)}
+SIDE_CAL = {
+    "Challenger": {"three": (-0.378, 1.530), "over": (-0.779, 1.583)},
+    "M15": {"three": (-0.572, 1.048), "over": (-1.130, 0.788)},
+    "M25": {"three": (-0.861, 0.669), "over": (-1.151, 0.806)},
+    "W15": {"three": (-0.539, 1.024), "over": (-0.969, 1.003)},
+    "W35": {"three": (-0.291, 2.641), "over": (-1.420, 3.087)},
+    "W50+WTA": {"three": (-0.551, 1.467), "over": (-0.887, 1.780)},
+}
+
+
+def cal_group(level):
+    """Map a tournament level (bot.level_of) to its correction, or None."""
+    lv = (level or "").upper()
+    if lv == "CHALLENGER":
+        return "Challenger"
+    if lv in ("M15", "M25", "W15", "W35"):
+        return lv
+    if lv.startswith("WTA") or lv in ("W50", "W60", "W75", "W100"):
+        return "W50+WTA"
+    return None
 
 
 def _cal(p, ab):
@@ -295,19 +315,20 @@ def _cal(p, ab):
     return 1 / (1 + math.exp(-(a + b * math.log(p / (1 - p)))))
 
 
-def calibrate_side(kind, p, probs):
+def calibrate_side(kind, p, probs, group="Challenger"):
     """Corrected pre-match chance for outcome 0 of a sets/games market."""
-    if p is None:
-        return None
+    if p is None or group not in SIDE_CAL:
+        return p
+    cal = SIDE_CAL[group]
     if kind == "tennis_set_totals":
-        return _cal(p, SIDE_CAL["three"])
+        return _cal(p, cal["three"])
     if kind == "tennis_match_totals":
-        return _cal(p, SIDE_CAL["over"])
+        return _cal(p, cal["over"])
     if kind == "tennis_set_handicap":
         three = probs.get("three_sets")
         if three is None or three >= 0.99:
             return p
-        new3 = _cal(three, SIDE_CAL["three"])
+        new3 = _cal(three, cal["three"])
         return min(p * (1 - new3) / (1 - three), 0.99)   # fewer 3-setters = more 2-0 wins
     return p
 

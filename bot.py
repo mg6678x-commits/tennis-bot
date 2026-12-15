@@ -755,11 +755,12 @@ class Bot:
             # keep the market's own pre-match view (sets are correlated etc.),
             # move it only by what the score has changed since then
             anchor = logit(mkt0)
-            if slug.startswith("atp-") and kind in ("tennis_set_totals", "tennis_match_totals",
-                                                     "tennis_set_handicap"):
-                # Challenger: blend the market's pre-match price with the corrected model
-                # (these markets often sit at a stale ~50c); stale prices are ignored.
-                model_pre = model.calibrate_side(kind, raw_pre, pre)
+            group = model.cal_group(level_of(info.get("title", ""), slug))
+            if group and kind in ("tennis_set_totals", "tennis_match_totals",
+                                  "tennis_set_handicap"):
+                # blend the market's pre-match price with the model corrected on this
+                # level's own results (these markets often sit at a stale ~50c)
+                model_pre = model.calibrate_side(kind, raw_pre, pre, group)
                 if model_pre is not None:
                     stale = 0.47 <= mkt0 <= 0.52
                     anchor = logit(model_pre) if stale else 0.5 * (logit(mkt0) + logit(model_pre))

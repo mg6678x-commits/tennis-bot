@@ -18,3 +18,10 @@ Data and scripts from the Dec 15 test session. Results:
 Files: feats.json (one row per Challenger match with features and results),
 live_snapshot_rows.json, score_change_events.json, and the scripts that made them.
 Big raw downloads (events.json, price histories) were not kept; build.py / pull_events.py recreate them.
+
+## Per-level sets/games correction (later Dec 15)
+Each level fitted on its own settled matches (fitlvl.py, itf_wta_rows.json): Challenger 775,
+M15 409, M25 164, W15 330, W35 144, W50+WTA 256. Matches whose pre-match price sat at a stale
+50c were left out (many ITF markets never trade before the start). ITF third sets are often a
+match tiebreak (counted as 1 game), which lowers ITF game totals. Note: on Polymarket only
+Challenger and WTA events have set/games markets; ITF events are moneyline only.
