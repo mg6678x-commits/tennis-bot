@@ -35,6 +35,7 @@ TENNIS_WORDS = [w.strip() for w in os.environ.get(
     "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger").lower().split(",")]
 ELO_FILE = os.environ.get("ELO_FILE", "Challenger_Elo_ratings.csv")
 ALERT_LOG = "data/alerts_log.csv"  # paper bets, committed to the repo
+PAPER_DOG_LOG = "data/paper_dogs_log.csv"  # silent test: old underdog rule + 30% stop, no phone alert
 PRIOR_FILE = "prior_cache.json"
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
 # Testing phase: every alert says $1.05 until we have 30-40 graded bot bets.
@@ -284,6 +285,10 @@ class Bot:
         if os.path.exists(SIDE_LOG):
             with open(SIDE_LOG, newline="") as f:
                 self.alerted |= {r.get("game") for r in csv.DictReader(f)}
+        self.paper_dogs = set()   # silent underdog paper test (never pushes)
+        if os.path.exists(PAPER_DOG_LOG):
+            with open(PAPER_DOG_LOG, newline="") as f:
+                self.paper_dogs = {r.get("game") for r in csv.DictReader(f)}
         self.decider_alerted = set()
         if os.path.exists(DECIDER_LOG):
             with open(DECIDER_LOG, newline="") as f:
@@ -430,6 +435,24 @@ class Bot:
                 continue
             slug = g.get("slug")
             if slug in self.alerted or slug in closes.OPEN_SLUGS:
+                continue
+            if price < 0.50:
+                # Underdog: no alert any more. Log it silently so we can test
+                # "hold, but sell if the price falls 30% from entry" (grade with tools/grade_dogs.py).
+                if slug not in self.paper_dogs and slug not in self.alerted \
+                        and edge >= (0.08 if price < 0.45 else 0.02):
+                    self.paper_dogs.add(slug)
+                    dname = g.get("homeTeam") if side == 0 else g.get("awayTeam")
+                    os.makedirs("data", exist_ok=True)
+                    newf = not os.path.exists(PAPER_DOG_LOG)
+                    with open(PAPER_DOG_LOG, "a", newline="") as f:
+                        w = csv.writer(f)
+                        if newf:
+                            w.writerow(["time_utc", "game", "side", "score", "fair", "price", "edge"])
+                        w.writerow([datetime.now(timezone.utc).isoformat(), slug_of(g), dname,
+                                    " ".join(f"{a}-{b}" for a, b in sets),
+                                    round(fair, 4), price, round(edge, 4)])
+                    log("PAPER-DOG", dname, f"price {price:.2f} fair {fair:.2f}")
                 continue
             stake = model.stake_for(edge, price, live=True)
             if stake is None:
