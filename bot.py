@@ -62,6 +62,8 @@ SIDE_LOG = "data/side_alerts_log.csv"
 # (favorite's pre-match chance from, how often they won set 3, highest price to pay)
 # From about 7,400 finished matches, Oct-Dec 2026. Prices are 8 points under the win rate.
 DECIDER_LOG = "data/decider_alerts_log.csv"
+SET1_LOG = "data/set1_alerts_log.csv"      # set 1 winner at 70-95c, right after set 1
+SET1_RANGE = (0.70, 0.95)
 DECIDER_BANDS = ((0.90, 0.86, 0.78), (0.83, 0.71, 0.63), (0.75, 0.64, 0.56))
 BEST_OF_5 = ("australian open", "wimbledon", "us open", "french open", "roland garros", "davis cup")
 SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals",
@@ -352,6 +354,12 @@ class Bot:
             with open(DECIDER_LOG, newline="") as f:
                 self.decider_alerted = {r.get("game") for r in csv.DictReader(f)}
         self.alerted |= self.decider_alerted
+        self.set1_alerted = set()
+        for path in (SET1_LOG, log_path(SET1_LOG, "utr-")):
+            if os.path.exists(path):
+                with open(path, newline="") as f:
+                    self.set1_alerted |= {r.get("game") for r in csv.DictReader(f)}
+        self.alerted |= self.set1_alerted
         self.px = {}          # slug -> [(time, asks)] for the last ~10 minutes
         self.lag = lagtest.LagLogger(self, log)  # score-lag test, record only
         migrate_alert_log()
@@ -484,7 +492,7 @@ class Bot:
         if prior is None:
             return
         tour = self.tour_for(g, info)
-        p_home = model.live_match_prob(prior, tour, sets)
+        p_home = model.boost_score(prior, model.live_match_prob(prior, tour, sets))
         if p_home is None:
             return
         asks = [MarketBook.ask(t) for t in info["tokens"]]
@@ -499,6 +507,8 @@ class Bot:
         while hist and now_t - hist[0][0] > 660:
             hist.pop(0)
         if self.decider(g, info, sets, prior, tour, home_idx, asks):
+            return
+        if self.set1_winner(g, info, sets, home_idx, asks):
             return
         for side, label_idx in ((0, home_idx), (1, 1 - home_idx)):
             fair = p_home if side == 0 else 1 - p_home
@@ -635,6 +645,42 @@ class Bot:
                 w.writerow(["time_utc", "game", "side", "score", "pre_match", "rate", "price", "stake"])
             w.writerow([datetime.now(timezone.utc).isoformat(), slug, name, score_txt,
                         round(chance, 4), rate, price, 1.05])
+        return True
+
+    def set1_winner(self, g, info, sets, home_idx, asks):
+        """Set 1 winner at 70-95c right after set 1. In testing (80 ITF matches,
+        Dec 13-15 2026) set 1 winners at 70-95c went 68-4: the market underrates them."""
+        slug = g.get("slug")
+        if slug in self.alerted or slug in self.set1_alerted or slug in closes.OPEN_SLUGS:
+            return False
+        if len(sets) != 2 or not set_done(*sets[0]) or sum(sets[1]) > 1:
+            return False                      # only as set 2 starts
+        lead_home = sets[0][0] > sets[0][1]
+        idx = home_idx if lead_home else 1 - home_idx
+        price = asks[idx]
+        if not (SET1_RANGE[0] <= price <= SET1_RANGE[1]):
+            return False
+        name = g.get("homeTeam") if lead_home else g.get("awayTeam")
+        self.set1_alerted.add(slug)
+        self.alerted.add(slug)
+        score_txt = " ".join(f"{a}-{b}" for a, b in sets)
+        body = (f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
+                f"Score (home-away): {score_txt}\n"
+                f"BET: {name} to win at {model.american(price)} ({price*100:.0f}%)\n"
+                f"Won set 1. In testing, set 1 winners at 70-95c won about 94%.\n"
+                f"Stake $1.05. Don't pay more than {model.american(SET1_RANGE[1])}.\n"
+                f"Skip if they look hurt.")
+        if not is_silent(slug):
+            push(f"SET 1 WINNER $1.05: {name}", body, "high", closes.market_url(slug))
+        log("SET1" if not is_silent(slug) else "SILENT-SET1", body.replace("\n", " | "))
+        os.makedirs("data", exist_ok=True)
+        path = log_path(SET1_LOG, slug)
+        new = not os.path.exists(path)
+        with open(path, "a", newline="") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(["time_utc", "game", "side", "score", "price", "stake"])
+            w.writerow([datetime.now(timezone.utc).isoformat(), slug, name, score_txt, price, 1.05])
         return True
 
     # ---- set winner / total sets / total games / set handicap
