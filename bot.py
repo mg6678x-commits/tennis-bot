@@ -859,7 +859,7 @@ class Bot:
 
 # The sports feed sends Challenger (and some WTA) games without a market slug,
 # only a gameId. Polymarket's event list has the gameId, so map it back.
-SLUG_SERIES = ("atp", "wta")
+SLUG_SERIES = ("atp", "wta", "utr-games")   # utr-games added Dec 16 2026: UTR was being dropped
 _GAME_SLUGS = {}
 _slugs_at = [0.0]
 
@@ -870,11 +870,16 @@ def refresh_game_slugs(force=False):
     _slugs_at[0] = time.time()
     for series in SLUG_SERIES:
         try:
-            r = requests.get(f"{GAMMA}/events", params={"series_slug": series, "closed": "false",
-                                                        "limit": 500}, timeout=15)
-            for ev in r.json() if r.status_code == 200 else []:
-                if ev.get("gameId") and ev.get("slug"):
-                    _GAME_SLUGS[str(ev["gameId"])] = ev["slug"]
+            # Polymarket returns at most 100 events a page (UTR has 300+ open), so page through
+            for offset in range(0, 1000, 100):
+                r = requests.get(f"{GAMMA}/events", params={"series_slug": series, "closed": "false",
+                                                            "limit": 100, "offset": offset}, timeout=15)
+                evs = r.json() if r.status_code == 200 else []
+                for ev in evs:
+                    if ev.get("gameId") and ev.get("slug"):
+                        _GAME_SLUGS[str(ev["gameId"])] = ev["slug"]
+                if len(evs) < 100:
+                    break
         except Exception as e:
             log("slug map error", series, repr(e))
 

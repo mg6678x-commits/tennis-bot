@@ -19,7 +19,11 @@ GAMMA = "https://gamma-api.polymarket.com"
 OUT = "data/resolved.csv"
 COLS = ["slug", "match", "winner", "loser", "source"]
 ALERT_LOGS = ["data/alerts_log.csv", "data/decider_alerts_log.csv",
-              "data/side_alerts_log.csv", "data/recovered/alerts_log.csv"]
+              "data/side_alerts_log.csv", "data/recovered/alerts_log.csv",
+              # silent UTR logs, so their winners get filled in too
+              "data/utr_alerts_log.csv", "data/utr_set1_alerts_log.csv",
+              "data/utr_side_alerts_log.csv", "data/utr_decider_alerts_log.csv",
+              "data/utr_paper_dogs_log.csv"]
 
 
 def js(v):
