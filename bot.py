@@ -45,8 +45,8 @@ PRIOR_FILE = "prior_cache.json"
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
 # Testing phase: every alert says $1.05 until we have 30-40 graded bot bets.
 TEST_STAKE = float(os.environ.get("TEST_STAKE", "1.05"))
-# Levels held at a flat $1.05 whatever the edge (M15 added Dec 17 2026).
-FLAT_STAKE_LEVELS = ("M15",)
+# Levels held at a flat $1.05 whatever the edge (M15 and W15 added Dec 17 2026).
+FLAT_STAKE_LEVELS = ("M15", "W15")
 
 
 def cap_stake(stake, title, slug):
@@ -79,7 +79,7 @@ SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals
 
 # UTR matches: watched and logged like the rest, but never pushed to the phone.
 # Their paper bets go to data/utr_*.csv instead of the normal logs.
-# W15 matches: also silent for now (user skips W15 until there is more data).
+# W15 matches: silent except edge alerts, which push again from Dec 17 2026.
 SILENT_PREFIXES = ("utr-",)
 SILENT_LEVELS = ("W15",)
 _SILENT_SLUGS = {}   # slug -> "w15" (filled when the market is looked up)
@@ -98,6 +98,11 @@ def is_silent(slug):
     return silent_kind(slug) is not None
 
 
+def edge_silent(slug):
+    """Edge alerts push for W15 too; every other W15 alert type stays silent."""
+    return silent_kind(slug) not in (None, "w15")
+
+
 def log_path(path, slug):
     """Normal log for real alerts; data/<utr|w15>_<name> for silent matches."""
     kind = silent_kind(slug)
@@ -108,7 +113,10 @@ def log_path(path, slug):
 
 def level_of(title, slug):
     """Tournament level: W15/M25/... for ITF, else Challenger/ATP/WTA/UTR."""
-    if is_silent(slug):
+    kind = silent_kind(slug)
+    if kind == "w15":
+        return "W15"
+    if kind:
         return "UTR"
     m = re.match(r"\s*([WM]\d{2,3})\b", title or "")
     if m:
@@ -593,13 +601,13 @@ class Bot:
                 f"{self.elo_flag(g, info, prior)}"
                 f"Check names, score, fatigue and court speed first."
             )
-            if not is_silent(slug):
+            if not edge_silent(slug):
                 push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log)
-            log("ALERT" if not is_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
+            log("ALERT" if not edge_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
-            alert_log = log_path(ALERT_LOG, slug)
+            alert_log = ALERT_LOG if not edge_silent(slug) else log_path(ALERT_LOG, slug)
             new = not os.path.exists(alert_log)
             with open(alert_log, "a", newline="") as f:
                 w = csv.writer(f)
