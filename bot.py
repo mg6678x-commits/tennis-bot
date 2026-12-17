@@ -45,6 +45,12 @@ PRIOR_FILE = "prior_cache.json"
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
 # Testing phase: every alert says $1.05 until we have 30-40 graded bot bets.
 TEST_STAKE = float(os.environ.get("TEST_STAKE", "1.05"))
+# Levels held at a flat $1.05 whatever the edge (M15 added Dec 17 2026).
+FLAT_STAKE_LEVELS = ("M15",)
+
+
+def cap_stake(stake, title, slug):
+    return min(stake, 1.05) if level_of(title, slug) in FLAT_STAKE_LEVELS else stake
 
 
 def stake_txt(stake):
@@ -570,6 +576,7 @@ class Bot:
             stake = model.stake_for(edge, price, live=True)
             if stake is None:
                 continue
+            stake = cap_stake(stake, (info or {}).get("title", ""), slug)
             name = g.get("homeTeam") if side == 0 else g.get("awayTeam")
             self.alerted.add(slug)
             payout = (1 - price) / price
@@ -790,6 +797,7 @@ class Bot:
                     stake = model.stake_for(edge, price, live=True)
                 if stake is None:
                     continue
+                stake = cap_stake(stake, info.get("title", ""), slug)
                 self.alerted.add(slug)
                 outcome = m["outcomes"][i]
                 body = (f"TEST side market\n{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
