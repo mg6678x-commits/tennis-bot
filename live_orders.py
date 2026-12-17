@@ -22,7 +22,7 @@ import requests
 
 API = "https://api.polymarket.us"
 MODE = os.environ.get("LIVE_MODE", "off").strip().lower()
-LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "2"))   # hard ceiling per order, $
+LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "3"))   # hard ceiling per order, $ (rule stakes go up to $3)
 _KEY_ID = os.environ.get("PM_US_KEY_ID", "")
 _SECRET = os.environ.get("PM_US_SECRET", "")
 _signer = None
@@ -52,10 +52,20 @@ def _post(path, body):
     return r.status_code, data
 
 
-def build(us_slug, us_side, limit, stake):
-    """Order body: buy `stake` dollars of the side at no more than `limit`, fill now or cancel."""
+def qty_for(stake, limit, whole=False):
+    """Shares for `stake` dollars at `limit`: to 0.01 of a share so the order spends the
+    stake (tennis markets trade partial shares), or whole shares if `whole`."""
     stake = min(stake, LIVE_MAX_STAKE)
-    qty = math.floor(stake / limit) if limit > 0 else 0
+    if limit <= 0:
+        return 0
+    if whole:
+        return math.floor(stake / limit + 1e-9)
+    return math.floor(stake / limit * 100 + 1e-9) / 100
+
+
+def build(us_slug, us_side, limit, stake, whole=False):
+    """Order body: buy `stake` dollars of the side at no more than `limit`, fill now or cancel."""
+    qty = qty_for(stake, limit, whole)
     return {
         "marketSlug": us_slug,
         "type": "ORDER_TYPE_LIMIT",
@@ -75,16 +85,28 @@ def send(us_slug, us_side, limit, stake, log=print):
         return ""
     try:
         body = build(us_slug, us_side, limit, stake)
-        if body["quantity"] < 1:
-            return "skipped: under 1 share"
+        if body["quantity"] <= 0:
+            return "skipped: stake too small"
+        path = "/v1/order/preview" if MODE == "preview" else "/v1/orders"
+        wrap = (lambda b: {"request": b}) if MODE == "preview" else (lambda b: b)
+        if MODE not in ("preview", "live"):
+            return ""
+        code, data = _post(path, wrap(body))
+        note = ""
+        if 400 <= code < 500 and code not in (401, 403):
+            # Rejected (nothing filled). If partial shares were the problem, try whole shares once.
+            whole = build(us_slug, us_side, limit, stake, whole=True)
+            if whole["quantity"] >= 1 and whole["quantity"] != body["quantity"]:
+                note = f"partial qty rejected ({code}), whole shares: "
+                body = whole
+                code, data = _post(path, wrap(body))
         if MODE == "preview":
-            code, data = _post("/v1/order/preview", {"request": body})
-            return f"preview {code} {json.dumps(data)[:400]}"
+            return f"preview {note}{code} qty={body['quantity']} {json.dumps(data)[:400]}"
         if MODE == "live":
-            code, data = _post("/v1/orders", body)
             fills = [e for e in data.get("executions") or [] if e.get("type") == "EXECUTION_TYPE_FILL"]
             shares = sum(float(e.get("lastShares") or 0) for e in fills)
-            return f"live {code} id={data.get('id', '')} filled_shares={shares} {json.dumps(data)[:300]}"
+            return (f"live {note}{code} qty={body['quantity']} id={data.get('id', '')} "
+                    f"filled_shares={shares} {json.dumps(data)[:300]}")
     except Exception as e:
         log("live order error", type(e).__name__)
         return f"error {type(e).__name__}"

@@ -13,7 +13,7 @@ after the alert. The global ask is kept beside it for comparison.
 Rows go to data/shadow_us_orders.csv (the old global-only log is kept as is).
 Real orders go through live_orders.py, only when LIVE_MODE is preview/live.
 The open-bet cap and daily loss stop count each bet at its real order size
-(whole shares, capped at LIVE_MAX_STAKE), and once live they use the real fills:
+(the rule stake, capped at LIVE_MAX_STAKE), and once live they use the real fills:
 an order Polymarket did not fill is not counted as open and has no P&L.
 """
 import csv
@@ -88,7 +88,7 @@ def _placed(r):
 
 def _shares(r, price):
     """Shares bought: the real fill once live, else what a real order would buy
-    (whole shares of min(rule stake, LIVE_MAX_STAKE) at the limit)."""
+    (min(rule stake, LIVE_MAX_STAKE) at the limit, to 0.01 of a share)."""
     live = _live_shares(r)
     if live is not None:
         return live
@@ -96,7 +96,7 @@ def _shares(r, price):
     limit = float(r.get("limit") or price or 0)
     if limit <= 0:
         return 0.0
-    return float(math.floor(min(stake, live_orders.LIVE_MAX_STAKE) / limit + 1e-9))
+    return float(live_orders.qty_for(stake, limit))
 
 
 def _risk_state():
