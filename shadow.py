@@ -4,7 +4,9 @@ Every phone alert also writes one row to data/shadow_orders.csv: which token,
 the limit price, the stake, and the ask 2 seconds later (about when a real order
 would land). Fill rule: filled if that ask is at or under the limit.
 Risk limits are applied exactly as a live bot would (orders past a limit are
-logged as blocked). Grade later with results.csv / resolved.csv.
+logged as blocked). From Dec 17 2026 the limits are: at most 15 bets open at once,
+and a pause for the rest of the day (Eastern) once the day's settled bets are
+down $15 from where the day started. No cap on total bets per day. Grade later with results.csv / resolved.csv.
 From Dec 17 2026 the fill is judged on Polymarket US (where real orders would go):
 the same match is looked up on gateway.polymarket.us and its ask is checked ~2 s
 after the alert. The global ask is kept beside it for comparison.
@@ -17,29 +19,78 @@ import threading
 import time
 
 import us_market
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 SHADOW_LOG = "data/shadow_us_orders.csv"
 COLS = ["time_utc", "kind", "slug", "outcome", "token", "alert_price", "limit", "stake",
         "rule_stake", "ask_2s", "filled", "blocked",
         "us_slug", "us_side", "us_ask", "us_bid_long", "us_offer_long", "us_found", "us_filled"]
 MAX_STAKE = float(os.environ.get("SHADOW_MAX_STAKE", "1.05"))   # test phase
-MAX_ORDERS_PER_DAY = int(os.environ.get("SHADOW_MAX_ORDERS", "40"))
-MAX_DAILY_SPEND = float(os.environ.get("SHADOW_MAX_SPEND", "40"))
+MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "15"))            # bets open at once
+DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ down on the day
+FEE = 0.02
+RESULT_FILES = ("data/results.csv", "data/resolved.csv")
 LATENCY = 2.0
 _lock = threading.Lock()
 
 
-def _today_totals():
-    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    n = spend = 0
-    if os.path.exists(SHADOW_LOG):
-        with open(SHADOW_LOG, newline="") as f:
+def _winners():
+    """slug -> winning player name, from matches the bot has seen finish."""
+    out = {}
+    for path in RESULT_FILES:
+        if not os.path.exists(path):
+            continue
+        with open(path, newline="") as f:
             for r in csv.DictReader(f):
-                if r["time_utc"].startswith(day) and r["blocked"] == "" and r["us_filled"] == "yes":
-                    n += 1
-                    spend += float(r["stake"] or 0)
-    return n, spend
+                w = r.get("winner", "")
+                if w in ("home", "away"):
+                    w = r.get(w, "")
+                if w and w != "unclear":
+                    out[r.get("slug", "")] = w
+    return out
+
+
+def _et_day(ts):
+    """Eastern date (fixed UTC-5) of an ISO UTC timestamp."""
+    return (datetime.fromisoformat(ts[:19]) - timedelta(hours=5)).date()
+
+
+def _placed(r):
+    """Would a live order have gone through? Judged on Polymarket US when the match was found there."""
+    if r["blocked"]:
+        return False
+    if r.get("us_found") == "yes":
+        return r.get("us_filled") == "yes"
+    return r.get("filled") == "yes"
+
+
+def _risk_state():
+    """(open bets, today's settled P&L in $) for placed test orders."""
+    if not os.path.exists(SHADOW_LOG):
+        return 0, 0.0
+    now = datetime.now(timezone.utc)
+    today = (now - timedelta(hours=5)).date()
+    wins = _winners()
+    open_n, pnl = 0, 0.0
+    with open(SHADOW_LOG, newline="") as f:
+        for r in csv.DictReader(f):
+            if not _placed(r):
+                continue
+            w = wins.get(r["slug"])
+            if not w:
+                # unsettled: counts as open unless it is over a day old (stale or lost result)
+                if now - datetime.fromisoformat(r["time_utc"][:19]).replace(tzinfo=timezone.utc) < timedelta(hours=24):
+                    open_n += 1
+                continue
+            if r["kind"] == "side" or _et_day(r["time_utc"]) != today:
+                continue        # side markets can't be graded from the match winner
+            stake = float(r["stake"] or 0)
+            price = float(r.get("us_ask") or r.get("ask_2s") or r["alert_price"])
+            if w.strip().lower() == r["outcome"].strip().lower():
+                pnl += stake * (1 / price - 1) * (1 - FEE)
+            else:
+                pnl -= stake
+    return open_n, pnl
 
 
 def _write(row):
@@ -59,12 +110,13 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
     home/away: player names, used to find the match on Polymarket US."""
     try:
         stake = round(min(rule_stake, MAX_STAKE), 2)
-        n, spend = _today_totals()
+        with _lock:
+            open_n, pnl = _risk_state()
         blocked = ""
-        if n >= MAX_ORDERS_PER_DAY:
-            blocked = "max orders per day"
-        elif spend + stake > MAX_DAILY_SPEND:
-            blocked = "max daily spend"
+        if pnl <= -DAILY_LOSS_STOP:
+            blocked = "daily loss stop"
+        elif open_n >= MAX_OPEN:
+            blocked = "max open bets"
         row = {"time_utc": datetime.now(timezone.utc).isoformat(), "kind": kind, "slug": slug,
                "outcome": outcome, "token": token, "alert_price": alert_price,
                "limit": round(limit, 4), "stake": stake, "rule_stake": rule_stake,
