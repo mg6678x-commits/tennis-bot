@@ -71,6 +71,9 @@ SIDE_LOG = "data/side_alerts_log.csv"
 DECIDER_LOG = "data/decider_alerts_log.csv"
 SET1_LOG = "data/set1_alerts_log.csv"      # set 1 winner at 70-95c, right after set 1
 SET1_RANGE = (0.70, 0.95)
+# Set 1 winner phone alerts turned off Dec 17 2026 (priced about right: won 86.5% at 87c).
+# Still logged silently for the record; no push and no test order.
+SET1_PUSH = False
 DECIDER_BANDS = ((0.90, 0.86, 0.78), (0.83, 0.71, 0.63), (0.75, 0.64, 0.56))
 BEST_OF_5 = ("australian open", "wimbledon", "us open", "french open", "roland garros", "davis cup")
 SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals",
@@ -712,13 +715,13 @@ class Bot:
                 f"Won set 1. In testing, set 1 winners in this range won about 90%.\n"
                 f"Stake $1.05. Don't pay more than {model.american(SET1_RANGE[1])}.\n"
                 f"Skip if they look hurt.")
-        if not is_silent(slug):
+        if SET1_PUSH and not is_silent(slug):
             push(f"SET 1 WINNER $1.05: {name}", body, "high", closes.market_url(slug))
             shadow.order("set1", slug, name, info["tokens"][idx], price,
                          min(price + 0.03, SET1_RANGE[1]), 1.05,
                          MarketBook.ask, log,
                          home=g.get("homeTeam"), away=g.get("awayTeam"))
-        log("SET1" if not is_silent(slug) else "SILENT-SET1", body.replace("\n", " | "))
+        log("SET1" if SET1_PUSH and not is_silent(slug) else "SILENT-SET1", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         path = log_path(SET1_LOG, slug)
         new = not os.path.exists(path)
