@@ -38,6 +38,10 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          PM_US_KEY_ID: ${{ secrets.PM_US_KEY_ID }}
+          PM_US_SECRET: ${{ secrets.PM_US_SECRET }}
+          LIVE_MODE: ${{ vars.LIVE_MODE || 'off' }}
+          LIVE_MAX_STAKE: ${{ vars.LIVE_MAX_STAKE || '2' }}
           MODE: ${{ github.event.inputs.mode || vars.BOT_MODE || 'discover' }}
           RUN_SECONDS: "20400"  # 5h40m, leaves time to save data before the 355-min limit
         run: python bot.py

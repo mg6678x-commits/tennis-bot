@@ -18,13 +18,15 @@ import os
 import threading
 import time
 
+import live_orders
 import us_market
 from datetime import datetime, timedelta, timezone
 
 SHADOW_LOG = "data/shadow_us_orders.csv"
 COLS = ["time_utc", "kind", "slug", "outcome", "token", "alert_price", "limit", "stake",
         "rule_stake", "ask_2s", "filled", "blocked",
-        "us_slug", "us_side", "us_ask", "us_bid_long", "us_offer_long", "us_found", "us_filled"]
+        "us_slug", "us_side", "us_ask", "us_bid_long", "us_offer_long", "us_found", "us_filled",
+        "live"]
 MAX_STAKE = float(os.environ.get("SHADOW_MAX_STAKE", "1.05"))   # test phase
 MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "25"))            # bets open at once
 DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ down on the day
@@ -122,7 +124,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                "limit": round(limit, 4), "stake": stake, "rule_stake": rule_stake,
                "ask_2s": "", "filled": "", "blocked": blocked,
                "us_slug": "", "us_side": "", "us_ask": "", "us_bid_long": "",
-               "us_offer_long": "", "us_found": "", "us_filled": ""}
+               "us_offer_long": "", "us_found": "", "us_filled": "", "live": ""}
         # US prices are checked for blocked orders too, so the test sees every alert.
 
         def later():
@@ -149,6 +151,9 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                            us_bid_long="" if bid is None else bid,
                            us_offer_long="" if offer is None else offer)
                 row["us_filled"] = "yes" if us_ask is not None and us_ask <= limit + 1e-9 else "no"
+                # Real (or preview) order: only when every rule passed. Off unless LIVE_MODE is set.
+                if not blocked and row["us_filled"] == "yes" and kind != "side":
+                    row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log)
             _write(row)
             log("SHADOW", kind, outcome, f"limit {limit:.2f} global ask {ask} "
                 f"US ask {row['us_ask'] or '-'} US filled={row['us_filled'] or '-'}")
