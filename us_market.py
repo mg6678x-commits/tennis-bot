@@ -10,12 +10,17 @@ That mapping is checked against the US sides' own prices and logged, so the
 test data can confirm it before any real order.
 """
 import re
+import threading
+import time
 import unicodedata
 
 import requests
 
 GATEWAY = "https://gateway.polymarket.us"
-_cache = {}   # global slug -> US market info (or None)
+_cache = {}   # global slug -> (US market info or None, time looked up)
+MISS_TTL = 600  # re-search a match not found on US after 10 min (it may be listed later)
+_warming = set()
+_wlock = threading.Lock()
 
 
 def _norm(s):
@@ -40,8 +45,9 @@ def _get(path, params=None):
 
 def find(slug, home, away):
     """US moneyline market for this match: {'slug', 'long', 'short'} or None."""
-    if slug in _cache:
-        return _cache[slug]
+    hit = _cache.get(slug)
+    if hit and (hit[0] is not None or time.time() - hit[1] < MISS_TTL):
+        return hit[0]
     date = (re.search(r"(\d{4}-\d{2}-\d{2})$", slug or "") or [None])[0]
     best = None
     for q in {(_norm(home) or [""])[-1], (_norm(away) or [""])[-1]} - {""}:
@@ -73,8 +79,30 @@ def find(slug, home, away):
         if best:
             break
     found = best
-    _cache[slug] = found
+    _cache[slug] = (found, time.time())
     return found
+
+
+def warm(slug, home, away):
+    """Look the match up on US in the background before any alert, so an order
+    doesn't have to wait for the search. Safe to call on every update."""
+    hit = _cache.get(slug)
+    if hit and (hit[0] is not None or time.time() - hit[1] < MISS_TTL):
+        return
+    with _wlock:
+        if slug in _warming:
+            return
+        _warming.add(slug)
+
+    def run():
+        try:
+            find(slug, home, away)
+        except Exception:
+            pass
+        finally:
+            with _wlock:
+                _warming.discard(slug)
+    threading.Thread(target=run, daemon=True).start()
 
 
 def ask_for(us, player):

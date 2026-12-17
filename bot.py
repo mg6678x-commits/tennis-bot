@@ -524,6 +524,8 @@ class Bot:
         home_idx = match_side(g.get("homeTeam", ""), info["outcomes"])
         if home_idx is None:
             return  # can't safely map players to outcomes (lookalike names etc.)
+        if not is_silent(g.get("slug", "")) or not edge_silent(g.get("slug", "")):
+            shadow.prewarm(g.get("slug"), g.get("homeTeam"), g.get("awayTeam"))   # US lookup ready before alerts
         prior = self.prior_for(g, info, home_idx)
         if prior is None:
             return

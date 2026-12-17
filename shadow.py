@@ -1,15 +1,15 @@
 """Shadow trading: the orders the bot WOULD place, with no real money.
 
 Every phone alert also writes one row to data/shadow_orders.csv: which token,
-the limit price, the stake, and the ask 2 seconds later (about when a real order
-would land). Fill rule: filled if that ask is at or under the limit.
+the limit price, the stake, and the ask when the order is checked (right away
+since Dec 17 2026 evening; 2 seconds later in the test phase). Fill rule: filled if that ask is at or under the limit.
 Risk limits are applied exactly as a live bot would (orders past a limit are
 logged as blocked). From Dec 17 2026 the limits are: at most 25 bets open at once,
 and a pause for the rest of the day (Eastern) once the day's settled bets are
 down $15 from where the day started. No cap on total bets per day. Grade later with results.csv / resolved.csv.
 From Dec 17 2026 the fill is judged on Polymarket US (where real orders would go):
-the same match is looked up on gateway.polymarket.us and its ask is checked ~2 s
-after the alert. The global ask is kept beside it for comparison.
+the same match is looked up on gateway.polymarket.us (found ahead of time in the
+background) and its ask is checked right after the alert. The global ask is kept beside it for comparison.
 Rows go to data/shadow_us_orders.csv (the old global-only log is kept as is).
 Real orders go through live_orders.py, only when LIVE_MODE is preview/live.
 The open-bet cap and daily loss stop count each bet at its real order size
@@ -37,7 +37,7 @@ MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "25"))            # bets open a
 DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ down on the day
 FEE = 0.02
 RESULT_FILES = ("data/results.csv", "data/resolved.csv")
-LATENCY = 2.0
+LATENCY = float(os.environ.get("SHADOW_LATENCY", "0"))   # s; was 2.0 in the test phase, 0 = order right away
 _lock = threading.Lock()
 
 
@@ -158,9 +158,18 @@ def _write(row):
             w.writerow(row)
 
 
+def prewarm(slug, home, away):
+    """Find the match on Polymarket US ahead of any alert (background, cached)."""
+    try:
+        if slug and home and away:
+            us_market.warm(slug, home, away)
+    except Exception:
+        pass
+
+
 def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, log=print,
           home=None, away=None):
-    """Record a would-be buy. ask_fn(token) -> current global ask (called ~2 s later).
+    """Record a would-be buy. ask_fn(token) -> current global ask (read after the US order).
     home/away: player names, used to find the match on Polymarket US."""
     try:
         stake = round(min(rule_stake, MAX_STAKE), 2)
@@ -180,12 +189,8 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
         # US prices are checked for blocked orders too, so the test sees every alert.
 
         def later():
-            try:
-                ask = ask_fn(token)
-            except Exception:
-                ask = None
-            row["ask_2s"] = ask if ask is not None else ""
-            row["filled"] = "yes" if ask is not None and ask <= limit + 1e-9 else "no"
+            # Polymarket US first: price check and (if on) the real order go out right away.
+            # The global ask is read afterwards, only for comparison.
             us = None
             if kind != "side" and home and away:      # side markets: moneyline only for now
                 try:
@@ -206,9 +211,17 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 # Real (or preview) order: only when every rule passed. Off unless LIVE_MODE is set.
                 if not blocked and row["us_filled"] == "yes" and kind != "side":
                     row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log)
+            try:
+                ask = ask_fn(token)
+            except Exception:
+                ask = None
+            row["ask_2s"] = ask if ask is not None else ""
+            row["filled"] = "yes" if ask is not None and ask <= limit + 1e-9 else "no"
             _write(row)
             log("SHADOW", kind, outcome, f"limit {limit:.2f} global ask {ask} "
-                f"US ask {row['us_ask'] or '-'} US filled={row['us_filled'] or '-'}")
-        threading.Timer(LATENCY, later).start()
+                f"US ask {row['us_ask'] or '-'} US filled={row['us_filled'] or '-'} "
+                f"{(row['live'] or '')[:40]}")
+        threading.Timer(LATENCY, later).start() if LATENCY > 0 else \
+            threading.Thread(target=later, daemon=True).start()
     except Exception as e:   # never break the bot
         log("shadow error", repr(e))
