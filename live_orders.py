@@ -63,6 +63,17 @@ def qty_for(stake, limit, whole=False):
     return math.floor(stake / limit * 100 + 1e-9) / 100
 
 
+def order_price(us_side, limit):
+    """Price sent to Polymarket US. The book is quoted for the long side: a short buy is
+    sent as a sell of the long side, so its price is the LONG price (1 - our limit).
+    Found Dec 17 2026: a short order sent at our player's price (0.63) went out as a sell
+    of the long side at 0.63, above the long bid, and did not fill.
+    Rounded to whole cents on the safe side (never pay more than the limit)."""
+    if us_side == "long":
+        return f"{math.floor(limit * 100 + 1e-9) / 100:.2f}"
+    return f"{math.ceil((1 - limit) * 100 - 1e-9) / 100:.2f}"
+
+
 def build(us_slug, us_side, limit, stake, whole=False):
     """Order body: buy `stake` dollars of the side at no more than `limit`, fill now or cancel."""
     qty = qty_for(stake, limit, whole)
@@ -70,7 +81,7 @@ def build(us_slug, us_side, limit, stake, whole=False):
         "marketSlug": us_slug,
         "type": "ORDER_TYPE_LIMIT",
         "intent": "ORDER_INTENT_BUY_LONG" if us_side == "long" else "ORDER_INTENT_BUY_SHORT",
-        "price": {"value": f"{limit:.3f}", "currency": "USD"},
+        "price": {"value": order_price(us_side, limit), "currency": "USD"},
         "quantity": qty,
         "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
         "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
@@ -103,10 +114,12 @@ def send(us_slug, us_side, limit, stake, log=print):
         if MODE == "preview":
             return f"preview {note}{code} qty={body['quantity']} {json.dumps(data)[:400]}"
         if MODE == "live":
-            fills = [e for e in data.get("executions") or [] if e.get("type") == "EXECUTION_TYPE_FILL"]
+            execs = data.get("executions") or []
+            fills = [e for e in execs if "FILL" in str(e.get("type", "")) or "TRADE" in str(e.get("type", ""))]
             shares = sum(float(e.get("lastShares") or 0) for e in fills)
-            return (f"live {note}{code} qty={body['quantity']} id={data.get('id', '')} "
-                    f"filled_shares={shares} {json.dumps(data)[:300]}")
+            types = ",".join(str(e.get("type", "")).replace("EXECUTION_TYPE_", "") for e in execs)
+            return (f"live {note}{code} qty={body['quantity']} px={body['price']['value']} "
+                    f"id={data.get('id', '')} filled_shares={shares} exec={types} {json.dumps(data)[:600]}")
     except Exception as e:
         log("live order error", type(e).__name__)
         return f"error {type(e).__name__}"
