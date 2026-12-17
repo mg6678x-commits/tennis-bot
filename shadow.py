@@ -4,7 +4,7 @@ Every phone alert also writes one row to data/shadow_orders.csv: which token,
 the limit price, the stake, and the ask 2 seconds later (about when a real order
 would land). Fill rule: filled if that ask is at or under the limit.
 Risk limits are applied exactly as a live bot would (orders past a limit are
-logged as blocked). From Dec 17 2026 the limits are: at most 15 bets open at once,
+logged as blocked). From Dec 17 2026 the limits are: at most 25 bets open at once,
 and a pause for the rest of the day (Eastern) once the day's settled bets are
 down $15 from where the day started. No cap on total bets per day. Grade later with results.csv / resolved.csv.
 From Dec 17 2026 the fill is judged on Polymarket US (where real orders would go):
@@ -26,7 +26,7 @@ COLS = ["time_utc", "kind", "slug", "outcome", "token", "alert_price", "limit", 
         "rule_stake", "ask_2s", "filled", "blocked",
         "us_slug", "us_side", "us_ask", "us_bid_long", "us_offer_long", "us_found", "us_filled"]
 MAX_STAKE = float(os.environ.get("SHADOW_MAX_STAKE", "1.05"))   # test phase
-MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "15"))            # bets open at once
+MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "25"))            # bets open at once
 DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ down on the day
 FEE = 0.02
 RESULT_FILES = ("data/results.csv", "data/resolved.csv")
