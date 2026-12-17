@@ -11,10 +11,15 @@ From Dec 17 2026 the fill is judged on Polymarket US (where real orders would go
 the same match is looked up on gateway.polymarket.us and its ask is checked ~2 s
 after the alert. The global ask is kept beside it for comparison.
 Rows go to data/shadow_us_orders.csv (the old global-only log is kept as is).
-Nothing here can place an order: there are no API keys and no order endpoint.
+Real orders go through live_orders.py, only when LIVE_MODE is preview/live.
+The open-bet cap and daily loss stop count each bet at its real order size
+(whole shares, capped at LIVE_MAX_STAKE), and once live they use the real fills:
+an order Polymarket did not fill is not counted as open and has no P&L.
 """
 import csv
+import math
 import os
+import re
 import threading
 import time
 
@@ -57,13 +62,41 @@ def _et_day(ts):
     return (datetime.fromisoformat(ts[:19]) - timedelta(hours=5)).date()
 
 
+def _live_shares(r):
+    """Shares a real order filled (None if no real order was sent for this row)."""
+    txt = r.get("live") or ""
+    if txt.startswith("live "):
+        m = re.search(r"filled_shares=([\d.]+)", txt)
+        return float(m.group(1)) if m else 0.0
+    if txt.startswith("error"):
+        return 0.0        # the order may not have reached Polymarket: not counted
+    return None
+
+
 def _placed(r):
-    """Would a live order have gone through? Judged on Polymarket US when the match was found there."""
+    """Would a live order have gone through? Judged on Polymarket US when the match was found there.
+    Once live, only orders Polymarket actually filled count."""
     if r["blocked"]:
         return False
+    live = _live_shares(r)
+    if live is not None:
+        return live > 0
     if r.get("us_found") == "yes":
         return r.get("us_filled") == "yes"
     return r.get("filled") == "yes"
+
+
+def _shares(r, price):
+    """Shares bought: the real fill once live, else what a real order would buy
+    (whole shares of min(rule stake, LIVE_MAX_STAKE) at the limit)."""
+    live = _live_shares(r)
+    if live is not None:
+        return live
+    stake = float(r.get("rule_stake") or r.get("stake") or 0)
+    limit = float(r.get("limit") or price or 0)
+    if limit <= 0:
+        return 0.0
+    return float(math.floor(min(stake, live_orders.LIVE_MAX_STAKE) / limit + 1e-9))
 
 
 def _risk_state():
@@ -86,13 +119,32 @@ def _risk_state():
                 continue
             if r["kind"] == "side" or _et_day(r["time_utc"]) != today:
                 continue        # side markets can't be graded from the match winner
-            stake = float(r["stake"] or 0)
             price = float(r.get("us_ask") or r.get("ask_2s") or r["alert_price"])
+            shares = _shares(r, price)
             if w.strip().lower() == r["outcome"].strip().lower():
-                pnl += stake * (1 / price - 1) * (1 - FEE)
+                pnl += shares * (1 - price) * (1 - FEE)
             else:
-                pnl -= stake
+                pnl -= shares * price
     return open_n, pnl
+
+
+def _fix_header():
+    """Older files were started before the "live" column existed: rewrite the header
+    line so every row reads with the right column names. Rows are left as they are."""
+    try:
+        if not os.path.exists(SHADOW_LOG):
+            return
+        with open(SHADOW_LOG, newline="") as f:
+            lines = f.read().split("\n")
+        if lines and lines[0].strip() != ",".join(COLS):
+            lines[0] = ",".join(COLS) + ("\r" if lines[0].endswith("\r") else "")
+            with open(SHADOW_LOG, "w", newline="") as f:
+                f.write("\n".join(lines))
+    except Exception:
+        pass
+
+
+_fix_header()
 
 
 def _write(row):
