@@ -119,7 +119,7 @@ def level_of(title, slug):
     kind = silent_kind(slug)
     if kind == "w15":
         return "W15"
-    if kind:
+    if kind == "utr":
         return "UTR"
     m = re.match(r"\s*([WM]\d{2,3})\b", title or "")
     if m:
