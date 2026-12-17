@@ -32,6 +32,11 @@ def enabled():
     return MODE in ("preview", "live") and bool(_KEY_ID and _SECRET)
 
 
+def orders_only():
+    """Live trading on: phone pushes only for bets actually placed (user's choice, Dec 17 2026)."""
+    return MODE == "live" and enabled()
+
+
 def _sign(method, path):
     global _signer
     if _signer is None:
@@ -74,9 +79,12 @@ def order_price(us_side, limit):
     return f"{math.ceil((1 - limit) * 100 - 1e-9) / 100:.2f}"
 
 
-def build(us_slug, us_side, limit, stake, whole=False):
-    """Order body: buy `stake` dollars of the side at no more than `limit`, fill now or cancel."""
-    qty = qty_for(stake, limit, whole)
+def build(us_slug, us_side, limit, stake, whole=False, ask=None):
+    """Order body: buy `stake` dollars of the side at no more than `limit`, fill now or cancel.
+    Shares are sized at the current US ask (when known) so the bet costs the stake;
+    it can only cost more if the price moves up before the fill, and never above the limit."""
+    size_px = ask if ask and 0 < ask <= limit else limit
+    qty = qty_for(stake, size_px, whole)
     return {
         "marketSlug": us_slug,
         "type": "ORDER_TYPE_LIMIT",
@@ -90,12 +98,12 @@ def build(us_slug, us_side, limit, stake, whole=False):
     }
 
 
-def send(us_slug, us_side, limit, stake, log=print):
+def send(us_slug, us_side, limit, stake, log=print, ask=None):
     """Returns a short text result for the log. Never raises."""
     if not enabled() or us_side not in ("long", "short"):
         return ""
     try:
-        body = build(us_slug, us_side, limit, stake)
+        body = build(us_slug, us_side, limit, stake, ask=ask)
         if body["quantity"] <= 0:
             return "skipped: stake too small"
         path = "/v1/order/preview" if MODE == "preview" else "/v1/orders"
@@ -106,7 +114,7 @@ def send(us_slug, us_side, limit, stake, log=print):
         note = ""
         if 400 <= code < 500 and code not in (401, 403):
             # Rejected (nothing filled). If partial shares were the problem, try whole shares once.
-            whole = build(us_slug, us_side, limit, stake, whole=True)
+            whole = build(us_slug, us_side, limit, stake, whole=True, ask=ask)
             if whole["quantity"] >= 1 and whole["quantity"] != body["quantity"]:
                 note = f"partial qty rejected ({code}), whole shares: "
                 body = whole

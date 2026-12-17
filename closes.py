@@ -117,6 +117,13 @@ def market_url(slug, title=None):
 
 
 def push(title, body, url=None, priority="default"):
+    try:
+        import live_orders
+        if live_orders.orders_only():       # live trading: only placed bets go to the phone
+            log("MUTED (live):", title)
+            return
+    except Exception:
+        pass
     if not NTFY_TOPIC:
         log("NO NTFY_TOPIC:", title, body)
         return

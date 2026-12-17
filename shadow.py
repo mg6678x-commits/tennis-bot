@@ -39,6 +39,36 @@ FEE = 0.02
 RESULT_FILES = ("data/results.csv", "data/resolved.csv")
 LATENCY = float(os.environ.get("SHADOW_LATENCY", "0"))   # s; was 2.0 in the test phase, 0 = order right away
 _lock = threading.Lock()
+notify = None   # set by bot.py: notify(title, body, url) pushes a "bet placed" alert
+
+
+def _american(p):
+    if p <= 0 or p >= 1:
+        return "-"
+    return f"-{round(100 * p / (1 - p))}" if p >= 0.5 else f"+{round(100 * (1 - p) / p)}"
+
+
+def _fill_price(live_txt, us_ask, side):
+    """Average price paid for our player, from the order reply (falls back to the US ask).
+    Short fills may be quoted as the long price: take whichever reading is near the ask."""
+    try:
+        import json as _j
+        data = _j.loads(live_txt[live_txt.index("{"):])
+        tot = cost = 0.0
+        for e in data.get("executions") or []:
+            sh = float(e.get("lastShares") or 0)
+            px = e.get("lastPx") or e.get("price") or {}
+            px = float(px.get("value") if isinstance(px, dict) else px or 0)
+            if sh > 0 and 0 < px < 1:
+                if side == "short" and us_ask and abs((1 - px) - us_ask) < abs(px - us_ask):
+                    px = 1 - px
+                tot += sh
+                cost += sh * px
+        if tot > 0:
+            return cost / tot
+    except Exception:
+        pass
+    return us_ask
 
 
 def _winners():
@@ -93,10 +123,10 @@ def _shares(r, price):
     if live is not None:
         return live
     stake = float(r.get("rule_stake") or r.get("stake") or 0)
-    limit = float(r.get("limit") or price or 0)
-    if limit <= 0:
+    px = price if price and price > 0 else float(r.get("limit") or 0)
+    if px <= 0:
         return 0.0
-    return float(live_orders.qty_for(stake, limit))
+    return float(live_orders.qty_for(stake, px))
 
 
 def _risk_state():
@@ -168,7 +198,7 @@ def prewarm(slug, home, away):
 
 
 def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, log=print,
-          home=None, away=None):
+          home=None, away=None, score="", url=None):
     """Record a would-be buy. ask_fn(token) -> current global ask (read after the US order).
     home/away: player names, used to find the match on Polymarket US."""
     try:
@@ -210,7 +240,20 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 row["us_filled"] = "yes" if us_ask is not None and us_ask <= limit + 1e-9 else "no"
                 # Real (or preview) order: only when every rule passed. Off unless LIVE_MODE is set.
                 if not blocked and row["us_filled"] == "yes" and kind != "side":
-                    row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log)
+                    row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log, ask=us_ask)
+                    filled = _live_shares(row) or 0
+                    if filled > 0 and notify:
+                        try:
+                            px = _fill_price(row["live"], us_ask, side)
+                            cost = filled * px
+                            win = (filled - cost) * (1 - FEE)
+                            notify(f"BET PLACED ${cost:.2f}: {outcome}",
+                                   f"{home} vs {away}\n"
+                                   f"Score (home-away): {score or '-'}\n"
+                                   f"Bought {outcome} at {_american(px)} ({px*100:.0f}c)\n"
+                                   f"${cost:.2f} on {filled:g} shares, to win ${win:.2f}", url)
+                        except Exception as e:
+                            log("notify error", repr(e))
             try:
                 ask = ask_fn(token)
             except Exception:

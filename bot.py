@@ -26,6 +26,7 @@ import closes
 import model
 import recorder
 import lagtest
+import live_orders
 import shadow
 import sharp
 
@@ -167,13 +168,20 @@ def norm(s):
     return re.sub(r"[^a-z ]", " ", s).split()
 
 
-def push(title, body, priority="default", url=None):
+def push(title, body, priority="default", url=None, order=False):
+    """Phone push. With live trading on, only placed bets are pushed (order=True);
+    every other alert is still logged and recorded, just not sent to the phone."""
+    if live_orders.orders_only() and not order:
+        log("MUTED (live: only placed bets are pushed):", title)
+        return
     if not NTFY_TOPIC:
         log("NO NTFY_TOPIC SET:", title, body)
         return
     # Stamp the send time so a late-arriving alert is easy to spot (Eastern time)
     sent = datetime.now(timezone.utc) - timedelta(hours=5)
-    body = f"Sent {sent.strftime('%I:%M %p').lstrip('0')} ET. Ignore if more than 5 min old.\n" + body
+    stamp = sent.strftime('%I:%M %p').lstrip('0')
+    body = (f"Placed {stamp} ET.\n" if order else
+            f"Sent {stamp} ET. Ignore if more than 5 min old.\n") + body
     headers = {"Title": title.encode("ascii", "ignore").decode(),
                "Priority": priority, "Tags": "tennis"}
     if url:  # tap the alert (or its button) to open the market
@@ -610,7 +618,7 @@ class Bot:
                 push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
             log("ALERT" if not edge_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
             alert_log = ALERT_LOG if not edge_silent(slug) else log_path(ALERT_LOG, slug)
@@ -678,7 +686,7 @@ class Bot:
             push(f"SET 3 $1.05: {name}", body, "high", closes.market_url(slug))
             shadow.order("set3", slug, name, info["tokens"][home_idx if fav == 0 else 1 - home_idx],
                          price, limit, 1.05, MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
         log("DECIDER" if not is_silent(slug) else "SILENT-DECIDER", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         decider_log = log_path(DECIDER_LOG, slug)
@@ -722,7 +730,7 @@ class Bot:
             shadow.order("set1", slug, name, info["tokens"][idx], price,
                          min(price + 0.03, SET1_RANGE[1]), 1.05,
                          MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
         log("SET1" if SET1_PUSH and not is_silent(slug) else "SILENT-SET1", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         path = log_path(SET1_LOG, slug)
@@ -827,7 +835,7 @@ class Bot:
                     push(f"SIDE ${min(stake, TEST_STAKE or stake):.2f}: {outcome}", body, "high", closes.market_url(slug))
                     shadow.order("side", slug, outcome, m["tokens"][i], price,
                                  model.price_limit(fair, price), stake, MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
                 log("SIDE" if not is_silent(slug) else "SILENT-SIDE", body.replace("\n", " | "))
                 os.makedirs("data", exist_ok=True)
                 side_log = log_path(SIDE_LOG, slug)
@@ -923,6 +931,7 @@ def slug_of(g):
 
 
 async def run():
+    shadow.notify = lambda title, body, url=None: push(title, body, "high", url, order=True)
     bot = Bot()
     refresh_game_slugs(force=True)
     duration = DISCOVER_SECONDS if MODE == "discover" else RUN_SECONDS
