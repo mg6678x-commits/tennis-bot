@@ -551,6 +551,7 @@ class Bot:
     def on_game(self, g):
         if not isinstance(g, dict):
             return
+        rx = time.monotonic()     # when this score update arrived (for the speed log)
         lg = str(g.get("leagueAbbreviation", "")).lower()
         self.seen_leagues[lg] = self.seen_leagues.get(lg, 0) + 1
         if not self.is_tennis(g):
@@ -578,6 +579,7 @@ class Bot:
             return
         if not g.get("live") or g.get("ended"):
             return
+        g["_rx"] = rx
         self.schedule(g)
 
     def evaluate(self, g):
@@ -675,7 +677,7 @@ class Bot:
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log,
                              home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt,
-                             url=closes.market_url(slug), retry=True)
+                             url=closes.market_url(slug), rx=g.get("_rx"), retry=True)
                 continue
             self.alerted.add(slug)
             if not edge_silent(slug):
@@ -698,7 +700,7 @@ class Bot:
                 push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug), rx=g.get("_rx"))
             log("ALERT" if not edge_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
             alert_log = ALERT_LOG if not edge_silent(slug) else log_path(ALERT_LOG, slug)
@@ -766,7 +768,7 @@ class Bot:
             shadow.order("set3", slug, name, info["tokens"][home_idx if fav == 0 else 1 - home_idx],
                          price, limit, 1.05, MarketBook.ask, log,
                          home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt,
-                         url=closes.market_url(slug), retry=True)
+                         url=closes.market_url(slug), rx=g.get("_rx"), retry=True)
             return True
         self.decider_alerted.add(slug)
         self.alerted.add(slug)
@@ -783,7 +785,7 @@ class Bot:
             push(f"SET 3 $1.05: {name}", body, "high", closes.market_url(slug))
             shadow.order("set3", slug, name, info["tokens"][home_idx if fav == 0 else 1 - home_idx],
                          price, limit, 1.05, MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug), rx=g.get("_rx"))
         log("DECIDER" if not is_silent(slug) else "SILENT-DECIDER", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         decider_log = log_path(DECIDER_LOG, slug)
@@ -827,7 +829,7 @@ class Bot:
             shadow.order("set1", slug, name, info["tokens"][idx], price,
                          min(price + 0.03, SET1_RANGE[1]), 1.05,
                          MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug), rx=g.get("_rx"))
         log("SET1" if SET1_PUSH and not is_silent(slug) else "SILENT-SET1", body.replace("\n", " | "))
         os.makedirs("data", exist_ok=True)
         path = log_path(SET1_LOG, slug)
@@ -932,7 +934,7 @@ class Bot:
                     push(f"SIDE ${min(stake, TEST_STAKE or stake):.2f}: {outcome}", body, "high", closes.market_url(slug))
                     shadow.order("side", slug, outcome, m["tokens"][i], price,
                                  model.price_limit(fair, price), stake, MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug), rx=g.get("_rx"))
                 log("SIDE" if not is_silent(slug) else "SILENT-SIDE", body.replace("\n", " | "))
                 os.makedirs("data", exist_ok=True)
                 side_log = log_path(SIDE_LOG, slug)

@@ -31,7 +31,7 @@ SHADOW_LOG = "data/shadow_us_orders.csv"
 COLS = ["time_utc", "kind", "slug", "outcome", "token", "alert_price", "limit", "stake",
         "rule_stake", "ask_2s", "filled", "blocked",
         "us_slug", "us_side", "us_ask", "us_bid_long", "us_offer_long", "us_found", "us_filled",
-        "live"]
+        "live", "speed_ms"]
 MAX_STAKE = float(os.environ.get("SHADOW_MAX_STAKE", "1.05"))   # test phase
 MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "25"))            # bets open at once
 DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ down on the day
@@ -191,9 +191,10 @@ def prewarm(slug, home, away):
 
 
 def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, log=print,
-          home=None, away=None, score="", url=None, retry=False):
+          home=None, away=None, score="", url=None, retry=False, rx=None):
     """Record a would-be buy. ask_fn(token) -> current global ask (read after the US order).
     home/away: player names, used to find the match on Polymarket US."""
+    t_edge = time.monotonic()    # edge found
     try:
         stake = round(min(rule_stake, MAX_STAKE), 2)
         with _lock:
@@ -209,7 +210,8 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                "limit": round(limit, 4), "stake": stake, "rule_stake": rule_stake,
                "ask_2s": "", "filled": "", "blocked": blocked,
                "us_slug": "", "us_side": "", "us_ask": "", "us_bid_long": "",
-               "us_offer_long": "", "us_found": "", "us_filled": "", "live": ""}
+               "us_offer_long": "", "us_found": "", "us_filled": "", "live": "",
+               "speed_ms": ""}
         # US prices are checked for blocked orders too, so the test sees every alert.
 
         def later():
@@ -224,6 +226,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
             row["us_found"] = "yes" if us else ("n/a" if kind == "side" else "no")
             if us:
                 row["us_slug"] = us["slug"]
+                t_book = time.monotonic()
                 try:
                     us_ask, bid, offer, side = us_market.ask_for(us, outcome)
                 except Exception as e:
@@ -237,7 +240,14 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 # exchange fills it only at or under the limit (fill now or cancel). The public
                 # US ask can lag the real book, so it no longer decides whether to try.
                 if not blocked and kind != "side" and side in ("long", "short"):
+                    t_send = time.monotonic()
                     row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log, ask=us_ask)
+                    t_done = time.monotonic()
+                    ms = lambda a, b: round((b - a) * 1000)
+                    # score update -> edge found -> US price read -> order sent -> Polymarket replied
+                    row["speed_ms"] = (f"feed_to_edge={ms(rx, t_edge) if rx else '-'} "
+                                       f"edge_to_send={ms(t_edge, t_send)} "
+                                       f"us_price={ms(t_book, t_send)} reply={ms(t_send, t_done)}")
                     filled = _live_shares(row) or 0
                     if filled > 0:
                         FILLED.add(slug)
