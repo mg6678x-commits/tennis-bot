@@ -50,9 +50,16 @@ def _american(p):
 
 
 def _fill_price(live_txt, fallback):
-    """Average price paid, as reported by Polymarket (logged as fill_px=); else `fallback`."""
-    m = re.search(r"fill_px=([\d.]+)", live_txt or "")
-    return float(m.group(1)) if m else fallback
+    """Average price paid, as reported by Polymarket (fill_px=, share-weighted over every
+    order sent for this alert); else `fallback`."""
+    tot = cost = 0.0
+    for part in (live_txt or "").split(" || "):
+        sh = re.search(r"filled_shares=([\d.]+)", part)
+        px = re.search(r"fill_px=([\d.]+)", part)
+        if sh and px and float(sh.group(1)) > 0:
+            tot += float(sh.group(1))
+            cost += float(sh.group(1)) * float(px.group(1))
+    return cost / tot if tot else fallback
 
 
 def _winners():
@@ -80,8 +87,8 @@ def _live_shares(r):
     """Shares a real order filled (None if no real order was sent for this row)."""
     txt = r.get("live") or ""
     if txt.startswith("live "):
-        m = re.search(r"filled_shares=([\d.]+)", txt)
-        return float(m.group(1)) if m else 0.0
+        # one alert can send two orders (short side: near the US price, then the limit)
+        return sum(float(x) for x in re.findall(r"filled_shares=([\d.]+)", txt))
     if txt.startswith("error"):
         return 0.0        # the order may not have reached Polymarket: not counted
     return None
@@ -241,7 +248,18 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 # US ask can lag the real book, so it no longer decides whether to try.
                 if not blocked and kind != "side" and side in ("long", "short"):
                     t_send = time.monotonic()
-                    row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log, ask=us_ask)
+                    first_px = limit
+                    if side == "short" and us_ask is not None and us_ask + 0.01 < limit - 1e-9:
+                        # Short buys fill at the price we send, not the market (Dec 17 2026: Shao
+                        # paid the 74c limit with the US price at 69c). Try just above the US
+                        # price first; whatever doesn't fill goes in again at the full limit.
+                        first_px = round(us_ask + 0.01, 2)
+                    row["live"] = live_orders.send(us["slug"], side, first_px, rule_stake, log)
+                    if first_px < limit and row["live"].startswith("live "):
+                        got = _live_shares(row) or 0
+                        left = rule_stake - got * _fill_price(row["live"], first_px)
+                        if left >= 0.10:
+                            row["live"] += " || " + live_orders.send(us["slug"], side, limit, left, log)
                     t_done = time.monotonic()
                     ms = lambda a, b: round((b - a) * 1000)
                     # score update -> edge found -> US price read -> order sent -> Polymarket replied
