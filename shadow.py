@@ -39,6 +39,7 @@ FEE = 0.02
 RESULT_FILES = ("data/results.csv", "data/resolved.csv")
 LATENCY = float(os.environ.get("SHADOW_LATENCY", "0"))   # s; was 2.0 in the test phase, 0 = order right away
 _lock = threading.Lock()
+FILLED = set()  # matches with a real order that filled this run (no more retries on them)
 notify = None   # set by bot.py: notify(title, body, url) pushes a "bet placed" alert
 
 
@@ -174,6 +175,12 @@ def _write(row):
             w.writerow(row)
 
 
+def on_us(slug):
+    """False only when the match was looked up on Polymarket US recently and not found."""
+    hit = us_market._cache.get(slug)
+    return not (hit and hit[0] is None)
+
+
 def prewarm(slug, home, away):
     """Find the match on Polymarket US ahead of any alert (background, cached)."""
     try:
@@ -184,7 +191,7 @@ def prewarm(slug, home, away):
 
 
 def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, log=print,
-          home=None, away=None, score="", url=None):
+          home=None, away=None, score="", url=None, retry=False):
     """Record a would-be buy. ask_fn(token) -> current global ask (read after the US order).
     home/away: player names, used to find the match on Polymarket US."""
     try:
@@ -196,7 +203,8 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
             blocked = "daily loss stop"
         elif open_n >= MAX_OPEN:
             blocked = "max open bets"
-        row = {"time_utc": datetime.now(timezone.utc).isoformat(), "kind": kind, "slug": slug,
+        row = {"time_utc": datetime.now(timezone.utc).isoformat(),
+               "kind": kind + ("-retry" if retry else ""), "slug": slug,
                "outcome": outcome, "token": token, "alert_price": alert_price,
                "limit": round(limit, 4), "stake": stake, "rule_stake": rule_stake,
                "ask_2s": "", "filled": "", "blocked": blocked,
@@ -231,6 +239,8 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 if not blocked and kind != "side" and side in ("long", "short"):
                     row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log, ask=us_ask)
                     filled = _live_shares(row) or 0
+                    if filled > 0:
+                        FILLED.add(slug)
                     if filled > 0 and notify:
                         try:
                             px = _fill_price(row["live"], None)

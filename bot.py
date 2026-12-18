@@ -15,8 +15,10 @@ import json
 import math
 import os
 import re
+import threading
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
 import requests
@@ -368,6 +370,15 @@ def match_side(name, outcomes):
     return hits[0] if len(hits) == 1 else None
 
 
+# Retry after a miss (live only, user OK Dec 17 2026): if a real order on an alert did
+# not fill, try the same match again on later score updates while the edge lasts.
+RETRY_GAP = 60          # s between tries on one match
+RETRY_MAX = 5           # tries per match (first one included)
+RETRY_WINDOW = 30 * 60  # s after the first try
+EVAL_WORKERS = 6        # matches checked side by side, so price lookups don't hold up the score feed
+_PX_POOL = ThreadPoolExecutor(max_workers=8)   # both players' prices fetched at once
+
+
 # ------------------------------------------------------------------- bot
 class Bot:
     def __init__(self):
@@ -381,6 +392,11 @@ class Bot:
         self.sample_slugs = []
         self.unparsed = {}
         self.alerted = set()  # matches already alerted (also from earlier runs)
+        self.retry = {}       # (kind, slug) -> {"first", "last", "tries"}: live retries after a miss
+        self._pool = ThreadPoolExecutor(max_workers=EVAL_WORKERS)
+        self._busy = {}       # match -> newest waiting update (None if none)
+        self._plock = threading.Lock()
+        self._io = threading.Lock()
         self.side_checked = {}
         self.side_pre = {}    # (game, market question) -> pre-match price of outcome 0
         if os.path.exists(SIDE_LOG):
@@ -434,9 +450,57 @@ class Bot:
 
     def save_priors(self):
         try:
-            json.dump(self.priors, open(PRIOR_FILE, "w"))
+            with self._io:
+                data = dict(self.priors)
+                with open(PRIOR_FILE, "w") as f:
+                    json.dump(data, f)
         except Exception:
             pass
+
+    # ---- live retries after a miss
+    def can_retry(self, kind, slug, name=None):
+        """True if this match already had a try that did not fill and may be tried again
+        (same player only: never the other side of a match we tried)."""
+        if not live_orders.orders_only():
+            return False
+        r = self.retry.get((kind, slug))
+        if not r or slug in shadow.FILLED or not shadow.on_us(slug):
+            return False
+        if name is not None and r.get("name") != name:
+            return False
+        now = time.time()
+        return (now - r["last"] >= RETRY_GAP and r["tries"] < RETRY_MAX
+                and now - r["first"] <= RETRY_WINDOW)
+
+    def note_try(self, kind, slug, name=None):
+        now = time.time()
+        r = self.retry.setdefault((kind, slug), {"first": now, "last": now, "tries": 0, "name": name})
+        r["last"] = now
+        r["tries"] += 1
+
+    # ---- checks run off the score feed, one at a time per match, newest update first
+    def schedule(self, g):
+        key = g.get("slug") or str(g.get("gameId"))
+        with self._plock:
+            if key in self._busy:
+                self._busy[key] = g        # still checking this match: keep only the newest update
+                return
+            self._busy[key] = None
+        self._pool.submit(self._run_eval, key, g)
+
+    def _run_eval(self, key, g):
+        while True:
+            try:
+                self.evaluate(g)
+            except Exception as e:  # noqa
+                log("evaluate error", repr(e))
+            with self._plock:
+                nxt = self._busy.get(key)
+                if nxt is None:
+                    self._busy.pop(key, None)
+                    return
+                self._busy[key] = None
+            g = nxt
 
     # ---- prior (pre-match fair probability that home wins)
     def prior_for(self, g, info, home_idx):
@@ -514,7 +578,7 @@ class Bot:
             return
         if not g.get("live") or g.get("ended"):
             return
-        self.evaluate(g)
+        self.schedule(g)
 
     def evaluate(self, g):
         text = f"{g.get('slug','')} {g.get('homeTeam','')} {g.get('awayTeam','')}".lower()
@@ -541,7 +605,7 @@ class Bot:
         p_home = model.boost_score(prior, model.live_match_prob(prior, tour, sets))
         if p_home is None:
             return
-        asks = [MarketBook.ask(t) for t in info["tokens"]]
+        asks = list(_PX_POOL.map(MarketBook.ask, info["tokens"]))
         if None in asks:
             return
         # glitch guard: both sides should roughly sum to 1
@@ -573,8 +637,11 @@ class Bot:
                          "low")
                 continue
             slug = g.get("slug")
+            retrying = False
             if slug in self.alerted:
-                continue   # one edge alert per match; a set 1 winner bet doesn't block it
+                if not self.can_retry("edge", slug):
+                    continue   # one edge alert per match; a set 1 winner bet doesn't block it
+                retrying = True    # live: the earlier try didn't fill, try again
             if price < 0.50:
                 # Underdog: no alert any more. Log it silently so we can test
                 # "hold, but sell if the price falls 30% from entry" (grade with tools/grade_dogs.py).
@@ -599,7 +666,20 @@ class Bot:
                 continue
             stake = cap_stake(stake, (info or {}).get("title", ""), slug)
             name = g.get("homeTeam") if side == 0 else g.get("awayTeam")
+            if retrying:
+                if edge_silent(slug) or not self.can_retry("edge", slug, name):
+                    continue
+                score_txt = " ".join(f"{a}-{b}" for a, b in sets)
+                self.note_try("edge", slug, name)
+                log("RETRY", name, f"price {price:.2f} fair {fair:.2f} score {score_txt}")
+                shadow.order("edge", slug, name, info["tokens"][label_idx], price,
+                             model.price_limit(fair, price), stake, MarketBook.ask, log,
+                             home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt,
+                             url=closes.market_url(slug), retry=True)
+                continue
             self.alerted.add(slug)
+            if not edge_silent(slug):
+                self.note_try("edge", slug, name)
             payout = (1 - price) / price
             ev = fair * payout * (1 - FEE) - (1 - fair)
             score_txt = " ".join(f"{a}-{b}" for a, b in sets)
@@ -651,8 +731,13 @@ class Bot:
     # ---- favorite at one set all, going into the third
     def decider(self, g, info, sets, prior, tour, home_idx, asks):
         slug = g.get("slug")
-        if slug in self.decider_alerted or slug in closes.OPEN_SLUGS:
+        retrying = False
+        if slug in closes.OPEN_SLUGS:
             return False
+        if slug in self.decider_alerted:
+            if not self.can_retry("set3", slug):
+                return False
+            retrying = True
         if tour == "men" and any(w in (info["title"] or "").lower() for w in BEST_OF_5):
             return False
         if len(sets) < 2 or not (set_done(*sets[0]) and set_done(*sets[1])):
@@ -672,9 +757,21 @@ class Bot:
         if price > limit or rate - price > MAX_EDGE:   # too cheap usually means bad data
             return False
         name = g.get("homeTeam") if fav == 0 else g.get("awayTeam")
+        score_txt = " ".join(f"{a}-{b}" for a, b in sets)
+        if retrying:
+            if is_silent(slug) or not self.can_retry("set3", slug, name):
+                return False
+            self.note_try("set3", slug, name)
+            log("RETRY set3", name, f"price {price:.2f} score {score_txt}")
+            shadow.order("set3", slug, name, info["tokens"][home_idx if fav == 0 else 1 - home_idx],
+                         price, limit, 1.05, MarketBook.ask, log,
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt,
+                         url=closes.market_url(slug), retry=True)
+            return True
         self.decider_alerted.add(slug)
         self.alerted.add(slug)
-        score_txt = " ".join(f"{a}-{b}" for a, b in sets)
+        if not is_silent(slug):
+            self.note_try("set3", slug, name)
         body = (f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"
                 f"Score (home-away): {score_txt}\n"
                 f"1-1 in sets. Pre-match favorite {name} ({model.american(chance)}).\n"
