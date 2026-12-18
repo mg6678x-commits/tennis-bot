@@ -81,10 +81,10 @@ def order_price(us_side, limit):
 
 def build(us_slug, us_side, limit, stake, whole=False, ask=None):
     """Order body: buy `stake` dollars of the side at no more than `limit`, fill now or cancel.
-    Shares are sized at the current US ask (when known) so the bet costs the stake;
-    it can only cost more if the price moves up before the fill, and never above the limit."""
-    size_px = ask if ask and 0 < ask <= limit else limit
-    qty = qty_for(stake, size_px, whole)
+    Shares are sized at the limit, so the bet never costs more than the stake (it costs a
+    little less when it fills under the limit). Sizing at the public US ask was dropped on
+    Dec 17 2026: that ask can lag the real book (Chen Dong: read 47c, filled at 55c)."""
+    qty = qty_for(stake, limit, whole)
     return {
         "marketSlug": us_slug,
         "type": "ORDER_TYPE_LIMIT",
@@ -96,6 +96,42 @@ def build(us_slug, us_side, limit, stake, whole=False, ask=None):
         "synchronousExecution": True,
         "maxBlockTime": "5",
     }
+
+
+def _brief(execs):
+    """Executions without the echoed order: type, shares and any price fields."""
+    out = []
+    for e in execs:
+        out.append({k: v for k, v in e.items() if k != "order"})
+    return out
+
+
+def _exec_price(execs, us_side):
+    """Average price paid for OUR player from the fills (None if not reported).
+    A short buy trades as a sell of the long side, so its fill price is 1 - long price."""
+    tot = cost = 0.0
+    for e in execs:
+        if "FILL" not in str(e.get("type", "")) and "TRADE" not in str(e.get("type", "")):
+            continue
+        sh = float(e.get("lastShares") or 0)
+        px = None
+        for k in ("lastPx", "avgPx", "px", "price", "fillPx"):
+            v = e.get(k)
+            if isinstance(v, dict):
+                v = v.get("value")
+            try:
+                v = float(v)
+            except (TypeError, ValueError):
+                continue
+            if 0 < v < 1:
+                px = v
+                break
+        if sh > 0 and px is not None:
+            if us_side == "short":
+                px = 1 - px
+            tot += sh
+            cost += sh * px
+    return round(cost / tot, 4) if tot else None
 
 
 def send(us_slug, us_side, limit, stake, log=print, ask=None):
@@ -123,11 +159,13 @@ def send(us_slug, us_side, limit, stake, log=print, ask=None):
             return f"preview {note}{code} qty={body['quantity']} {json.dumps(data)[:400]}"
         if MODE == "live":
             execs = data.get("executions") or []
+            fill_px = _exec_price(execs, us_side)
             fills = [e for e in execs if "FILL" in str(e.get("type", "")) or "TRADE" in str(e.get("type", ""))]
             shares = sum(float(e.get("lastShares") or 0) for e in fills)
             types = ",".join(str(e.get("type", "")).replace("EXECUTION_TYPE_", "") for e in execs)
             return (f"live {note}{code} qty={body['quantity']} px={body['price']['value']} "
-                    f"id={data.get('id', '')} filled_shares={shares} exec={types} {json.dumps(data)[:600]}")
+                    f"id={data.get('id', '')} filled_shares={shares} fill_px={fill_px} exec={types} "
+                    f"{json.dumps(_brief(execs))[:500]} {json.dumps(data)[:300]}")
     except Exception as e:
         log("live order error", type(e).__name__)
         return f"error {type(e).__name__}"

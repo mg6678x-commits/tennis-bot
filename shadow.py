@@ -48,27 +48,10 @@ def _american(p):
     return f"-{round(100 * p / (1 - p))}" if p >= 0.5 else f"+{round(100 * (1 - p) / p)}"
 
 
-def _fill_price(live_txt, us_ask, side):
-    """Average price paid for our player, from the order reply (falls back to the US ask).
-    Short fills may be quoted as the long price: take whichever reading is near the ask."""
-    try:
-        import json as _j
-        data = _j.loads(live_txt[live_txt.index("{"):])
-        tot = cost = 0.0
-        for e in data.get("executions") or []:
-            sh = float(e.get("lastShares") or 0)
-            px = e.get("lastPx") or e.get("price") or {}
-            px = float(px.get("value") if isinstance(px, dict) else px or 0)
-            if sh > 0 and 0 < px < 1:
-                if side == "short" and us_ask and abs((1 - px) - us_ask) < abs(px - us_ask):
-                    px = 1 - px
-                tot += sh
-                cost += sh * px
-        if tot > 0:
-            return cost / tot
-    except Exception:
-        pass
-    return us_ask
+def _fill_price(live_txt, fallback):
+    """Average price paid, as reported by Polymarket (logged as fill_px=); else `fallback`."""
+    m = re.search(r"fill_px=([\d.]+)", live_txt or "")
+    return float(m.group(1)) if m else fallback
 
 
 def _winners():
@@ -149,7 +132,10 @@ def _risk_state():
                 continue
             if r["kind"] == "side" or _et_day(r["time_utc"]) != today:
                 continue        # side markets can't be graded from the match winner
-            price = float(r.get("us_ask") or r.get("ask_2s") or r["alert_price"])
+            if _live_shares(r) is not None:       # real order: its fill price, else the limit
+                price = _fill_price(r.get("live"), float(r.get("limit") or r["alert_price"]))
+            else:
+                price = float(r.get("us_ask") or r.get("ask_2s") or r["alert_price"])
             shares = _shares(r, price)
             if w.strip().lower() == r["outcome"].strip().lower():
                 pnl += shares * (1 - price) * (1 - FEE)
@@ -239,19 +225,26 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                            us_offer_long="" if offer is None else offer)
                 row["us_filled"] = "yes" if us_ask is not None and us_ask <= limit + 1e-9 else "no"
                 # Real (or preview) order: only when every rule passed. Off unless LIVE_MODE is set.
-                if not blocked and row["us_filled"] == "yes" and kind != "side":
+                # The order goes in whenever the match is on US and no risk rule blocks it: the
+                # exchange fills it only at or under the limit (fill now or cancel). The public
+                # US ask can lag the real book, so it no longer decides whether to try.
+                if not blocked and kind != "side" and side in ("long", "short"):
                     row["live"] = live_orders.send(us["slug"], side, limit, rule_stake, log, ask=us_ask)
                     filled = _live_shares(row) or 0
                     if filled > 0 and notify:
                         try:
-                            px = _fill_price(row["live"], us_ask, side)
+                            px = _fill_price(row["live"], None)
+                            known = px is not None
+                            px = px if known else limit
                             cost = filled * px
-                            win = (filled - cost) * (1 - FEE)
+                            price_txt = (f"at {_american(px)} ({px*100:.0f}c)" if known else
+                                         f"at {_american(limit)} ({limit*100:.0f}c) or better")
                             notify(f"BET PLACED ${cost:.2f}: {outcome}",
                                    f"{home} vs {away}\n"
                                    f"Score (home-away): {score or '-'}\n"
-                                   f"Bought {outcome} at {_american(px)} ({px*100:.0f}c)\n"
-                                   f"${cost:.2f} on {filled:g} shares, to win ${win:.2f}", url)
+                                   f"Bought {outcome} {price_txt}\n"
+                                   f"{'' if known else 'Up to '}${cost:.2f} on {filled:g} shares, "
+                                   f"pays ${filled:.2f} if they win", url)
                         except Exception as e:
                             log("notify error", repr(e))
             try:
