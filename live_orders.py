@@ -130,7 +130,7 @@ def _save_held(rows):
 
 
 # ---- Bankroll-scaled stakes: 1/4 Kelly from the live account balance (user, Dec 19 2026)
-KELLY_FRACTION = float(os.environ.get("KELLY_FRACTION", "0.25"))   # 0 = off (fixed stakes)
+KELLY_FRACTION = float(os.environ.get("KELLY_FRACTION", "0"))   # 0 = off: fixed $6/$4/$2.10 (user, Dec 19 2026: backtest 11% vs 26% drawdown); 0.25 = 1/4 Kelly
 KELLY_MAX_PCT = 0.08     # never more than 8% of the bankroll on one bet
 FLAT_PCT = 0.0225        # flat-stake spots (M15/W15, big favorites, set 3): ~2.25% (= $2.10 at $93)
 MIN_BET = 1.00
