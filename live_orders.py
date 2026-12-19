@@ -91,6 +91,8 @@ def refresh_held(log=print):
                     net = 0.0
                 if net != 0 and not pos.get("expired"):
                     found[slug] = net
+                    meta = pos.get("marketMetadata") or {}
+                    log("HELD", slug, "net", net, "outcome", meta.get("outcome"))
             cursor = data.get("nextCursor")
             if data.get("eof", True) or not cursor:
                 break
@@ -102,14 +104,27 @@ def refresh_held(log=print):
         log("positions read error", repr(e))
 
 
-def holds(us_slug):
-    with _held_lock:
-        return us_slug in HELD
+# Same-player add-ons: allowed only once the sign of netPositionDecimal is confirmed
+# (assumed + = long side, - = short side). Off until checked against a known position.
+SAME_SIDE_ADDS = os.environ.get("SAME_SIDE_ADDS", "0") == "1"
 
 
-def mark_held(us_slug, shares):
+def holds(us_slug, us_side=None):
+    """True if this bet must be skipped: we hold the match and (unless same-side add-ons are
+    on and the position is on the same side) a buy here would net against it."""
     with _held_lock:
-        HELD[us_slug] = HELD.get(us_slug, 0) + shares
+        net = HELD.get(us_slug)
+    if net is None:
+        return False
+    if SAME_SIDE_ADDS and us_side in ("long", "short"):
+        same = (net > 0) == (us_side == "long")
+        return not same
+    return True
+
+
+def mark_held(us_slug, shares, us_side="long"):
+    with _held_lock:
+        HELD[us_slug] = HELD.get(us_slug, 0) + (shares if us_side == "long" else -shares)
 
 
 def qty_for(stake, limit, whole=False):

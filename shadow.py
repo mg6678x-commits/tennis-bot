@@ -247,7 +247,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 # exchange fills it only at or under the limit (fill now or cancel). The public
                 # US ask can lag the real book, so it no longer decides whether to try.
                 if (not blocked and kind != "side" and side in ("long", "short")
-                        and live_orders.enabled() and live_orders.holds(us["slug"])):
+                        and live_orders.enabled() and live_orders.holds(us["slug"], side)):
                     row["live"] = "skipped: already holding this match"
                 elif not blocked and kind != "side" and side in ("long", "short"):
                     t_send = time.monotonic()
@@ -272,7 +272,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                     filled = _live_shares(row) or 0
                     if filled > 0:
                         FILLED.add(slug)
-                        live_orders.mark_held(us["slug"], filled)
+                        live_orders.mark_held(us["slug"], filled, side)
                     if filled > 0 and notify:
                         try:
                             px = _fill_price(row["live"], None)
