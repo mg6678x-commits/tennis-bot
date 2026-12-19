@@ -104,9 +104,9 @@ def refresh_held(log=print):
         log("positions read error", repr(e))
 
 
-# Same-player add-ons: allowed only once the sign of netPositionDecimal is confirmed
-# (assumed + = long side, - = short side). Off until checked against a known position.
-SAME_SIDE_ADDS = os.environ.get("SAME_SIDE_ADDS", "0") == "1"
+# Same-player add-ons: netPositionDecimal is + for the long side, - for the short side
+# (confirmed Dec 18 2026: Hayden Jones, the short side of isabec-hayjon, showed net -1.81).
+SAME_SIDE_ADDS = os.environ.get("SAME_SIDE_ADDS", "1") == "1"
 
 
 def holds(us_slug, us_side=None):
