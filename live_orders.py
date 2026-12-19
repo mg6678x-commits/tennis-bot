@@ -57,6 +57,61 @@ def _post(path, body):
     return r.status_code, data
 
 
+def _get(path, params=None):
+    r = requests.get(API + path, headers=_sign("GET", path), params=params, timeout=10)
+    try:
+        return r.status_code, r.json()
+    except ValueError:
+        return r.status_code, {"text": r.text[:300]}
+
+
+# Markets the account already holds a position in (US market slug -> net shares).
+# On Polymarket US a buy of the other player in the same match nets against what we
+# hold (Dec 18 2026: a Becroft buy cut a Hayden Jones position after a restart), so the
+# bot never bets a match it already holds. Read from the account, so restarts can't miss it.
+HELD = {}
+_held_lock = __import__("threading").Lock()
+
+
+def refresh_held(log=print):
+    """Reload open positions from the account. Keeps the old set if the call fails."""
+    if not enabled():
+        return
+    try:
+        found, cursor = {}, None
+        for _ in range(10):
+            code, data = _get("/v1/portfolio/positions", {"cursor": cursor} if cursor else None)
+            if code != 200:
+                log("positions read failed", code, str(data)[:200])
+                return
+            for slug, pos in (data.get("positions") or {}).items():
+                try:
+                    net = float(pos.get("netPositionDecimal") or pos.get("netPosition") or 0)
+                except (TypeError, ValueError):
+                    net = 0.0
+                if net != 0 and not pos.get("expired"):
+                    found[slug] = net
+            cursor = data.get("nextCursor")
+            if data.get("eof", True) or not cursor:
+                break
+        with _held_lock:
+            HELD.clear()
+            HELD.update(found)
+        log("positions held:", len(found))
+    except Exception as e:  # noqa
+        log("positions read error", repr(e))
+
+
+def holds(us_slug):
+    with _held_lock:
+        return us_slug in HELD
+
+
+def mark_held(us_slug, shares):
+    with _held_lock:
+        HELD[us_slug] = HELD.get(us_slug, 0) + shares
+
+
 def qty_for(stake, limit, whole=False):
     """Shares for `stake` dollars at `limit`: to 0.01 of a share so the order spends the
     stake (tennis markets trade partial shares), or whole shares if `whole`."""

@@ -1035,7 +1035,15 @@ def slug_of(g):
     return g.get("slug") or g.get("gameId")
 
 
+def _held_loop():
+    """Keep the list of matches the account holds fresh (start, then every 2 min)."""
+    while True:
+        live_orders.refresh_held(log)
+        time.sleep(120)
+
+
 async def run():
+    threading.Thread(target=_held_loop, daemon=True).start()
     shadow.notify = lambda title, body, url=None: push(title, body, "high", url, order=True)
     bot = Bot()
     refresh_game_slugs(force=True)
