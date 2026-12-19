@@ -2264,3 +2264,463 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-19T17:08:45+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 0-0,0.88,0.13,0.87,0.12,0.725,0.8809
 2026-12-19T17:09:47+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 4-5,0.57,0.44,0.56,0.43,0.54,0.6507
 2026-12-19T17:09:47+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-1,0.88,0.14,0.86,0.12,0.42,0.7848
+2026-12-19T17:11:15+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-1,0.88,0.14,0.86,0.12,0.42,0.7848
+2026-12-19T17:11:15+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 0-0,0.86,0.15,0.85,0.14,0.725,0.8809
+2026-12-19T17:11:15+00:00,itf-cinall1-ce1-2026-12-19,itf-cinall1-ce1-2026-12-19,women,Luna Maria Cinalli,Gabriela Ce,4-6 1-5,0.009,0.999,0.001,0.991,0.21,0.0033
+2026-12-19T17:11:15+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 4-5,0.61,0.4,0.6,0.39,0.54,0.6507
+2026-12-19T17:11:15+00:00,6909017,atp-kicker-fuente-2026-12-19,men,Nicolas Kicker,Santiago De La Fuente,7-6 4-1,0.97,0.034,0.967,0.031,0.745,0.9858
+2026-12-19T17:12:19+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-1,0.87,0.15,0.85,0.13,0.42,0.7848
+2026-12-19T17:12:19+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 4-5,0.57,0.44,0.56,0.43,0.54,0.6507
+2026-12-19T17:13:21+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-1,0.88,0.13,0.87,0.12,0.42,0.7848
+2026-12-19T17:13:21+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 0-0,0.89,0.12,0.88,0.11,0.725,0.8809
+2026-12-19T17:13:21+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 4-5,0.63,0.38,0.62,0.37,0.54,0.6507
+2026-12-19T17:13:21+00:00,6909017,atp-kicker-fuente-2026-12-19,men,Nicolas Kicker,Santiago De La Fuente,7-6 4-1,0.985,0.022,0.98,0.015,0.745,0.9858
+2026-12-19T17:14:24+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-1,0.85,0.18,0.82,0.15,0.42,0.7848
+2026-12-19T17:14:24+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 4-5,0.72,0.3,0.7,0.28,0.54,0.6507
+2026-12-19T17:14:24+00:00,6909017,atp-kicker-fuente-2026-12-19,men,Nicolas Kicker,Santiago De La Fuente,7-6 4-1,0.998,0.008,0.993,0.002,0.745,0.9858
+2026-12-19T17:15:26+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-1,0.81,0.22,0.78,0.19,0.42,0.7848
+2026-12-19T17:15:26+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 0-0,0.94,0.06,0.94,0.05,0.725,0.8809
+2026-12-19T17:15:26+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 5-5,0.79,0.22,0.78,0.21,0.54,0.7709
+2026-12-19T17:15:26+00:00,6909017,atp-kicker-fuente-2026-12-19,men,Nicolas Kicker,Santiago De La Fuente,7-6 5-1,0.996,0.006,0.994,0.004,0.745,0.9975
+2026-12-19T17:16:29+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-2,0.76,0.25,0.75,0.24,0.42,0.6982
+2026-12-19T17:16:29+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.95,0.06,0.94,0.05,0.725,0.9204
+2026-12-19T17:16:29+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 5-5,0.83,0.18,0.82,0.17,0.54,0.7709
+2026-12-19T17:17:31+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-2,0.74,0.28,0.72,0.26,0.42,0.6982
+2026-12-19T17:17:31+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 5-5,0.85,0.16,0.84,0.15,0.54,0.7709
+2026-12-19T17:18:33+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-2,0.7,0.32,0.68,0.3,0.42,0.6982
+2026-12-19T17:18:33+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.92,0.09,0.91,0.08,0.725,0.9204
+2026-12-19T17:18:33+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 5-5,0.84,0.17,0.83,0.16,0.54,0.7709
+2026-12-19T17:18:33+00:00,6909017,atp-kicker-fuente-2026-12-19,men,Nicolas Kicker,Santiago De La Fuente,7-6 5-2,0.997,0.005,0.995,0.003,0.745,0.992
+2026-12-19T17:19:35+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-3,0.68,0.33,0.67,0.32,0.42,0.6062
+2026-12-19T17:19:35+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.89,0.12,0.88,0.11,0.725,0.9204
+2026-12-19T17:19:35+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 5-5,0.88,0.13,0.87,0.12,0.54,0.7709
+2026-12-19T17:20:37+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-3,0.67,0.34,0.66,0.33,0.42,0.6062
+2026-12-19T17:20:37+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.93,0.08,0.92,0.07,0.725,0.9204
+2026-12-19T17:20:37+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 6-5,0.88,0.13,0.87,0.12,0.54,0.8865
+2026-12-19T17:21:39+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-3,0.7,0.31,0.69,0.3,0.42,0.6062
+2026-12-19T17:21:39+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.94,0.07,0.93,0.06,0.725,0.9204
+2026-12-19T17:22:41+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-3,0.73,0.28,0.72,0.27,0.42,0.6062
+2026-12-19T17:22:41+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.93,0.08,0.92,0.07,0.725,0.9204
+2026-12-19T17:22:41+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 6-5,0.89,0.14,0.86,0.11,0.54,0.8865
+2026-12-19T17:23:43+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-3,0.75,0.26,0.74,0.25,0.42,0.6062
+2026-12-19T17:23:43+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.9,0.11,0.89,0.1,0.725,0.9204
+2026-12-19T17:23:43+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 6-5,0.96,0.05,0.95,0.04,0.54,0.8865
+2026-12-19T17:24:45+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 2-3,0.72,0.29,0.71,0.28,0.42,0.6062
+2026-12-19T17:24:45+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.93,0.08,0.92,0.07,0.725,0.9204
+2026-12-19T17:24:45+00:00,itf-lopez4-crivel1-2026-12-19,itf-lopez4-crivel1-2026-12-19,men,Noah Lopez,Gabriele Crivellaro,6-1 6-5,0.99,0.03,0.98,0.01,0.54,0.8865
+2026-12-19T17:25:47+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.92,0.09,0.91,0.08,0.725,0.9204
+2026-12-19T17:26:48+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 3-3,0.75,0.26,0.74,0.25,0.42,0.7008
+2026-12-19T17:26:48+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.89,0.12,0.88,0.11,0.725,0.9204
+2026-12-19T17:27:49+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.92,0.09,0.91,0.08,0.725,0.9204
+2026-12-19T17:28:50+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 3-3,0.71,0.3,0.7,0.29,0.42,0.7008
+2026-12-19T17:28:50+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.88,0.13,0.87,0.12,0.725,0.9204
+2026-12-19T17:29:51+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 3-3,0.67,0.34,0.66,0.33,0.42,0.7008
+2026-12-19T17:29:51+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.92,0.09,0.91,0.08,0.725,0.9204
+2026-12-19T17:30:52+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 3-3,0.71,0.32,0.68,0.29,0.42,0.7008
+2026-12-19T17:30:52+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.91,0.1,0.9,0.09,0.725,0.9204
+2026-12-19T17:31:53+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 3-3,0.81,0.21,0.79,0.19,0.42,0.7008
+2026-12-19T17:31:53+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 1-0,0.93,0.08,0.92,0.07,0.725,0.9204
+2026-12-19T17:32:54+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-3,0.88,0.13,0.87,0.12,0.42,0.8184
+2026-12-19T17:32:54+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-0,0.95,0.06,0.94,0.05,0.725,0.9563
+2026-12-19T17:33:55+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-3,0.89,0.12,0.88,0.11,0.42,0.8184
+2026-12-19T17:34:56+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-0,0.93,0.08,0.92,0.07,0.725,0.9563
+2026-12-19T17:35:57+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-3,0.89,0.13,0.87,0.11,0.42,0.8184
+2026-12-19T17:35:57+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-1,0.93,0.08,0.92,0.07,0.725,0.9211
+2026-12-19T17:36:58+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-3,0.85,0.18,0.82,0.15,0.42,0.8184
+2026-12-19T17:36:58+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-1,0.92,0.09,0.91,0.08,0.725,0.9211
+2026-12-19T17:37:59+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-3,0.83,0.18,0.82,0.17,0.42,0.8184
+2026-12-19T17:37:59+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-1,0.93,0.08,0.92,0.07,0.725,0.9211
+2026-12-19T17:39:00+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-4,0.75,0.26,0.74,0.25,0.42,0.7033
+2026-12-19T17:39:00+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-1,0.94,0.07,0.93,0.06,0.725,0.9211
+2026-12-19T17:40:01+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-4,0.78,0.23,0.77,0.22,0.42,0.7033
+2026-12-19T17:40:01+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-1,0.89,0.12,0.88,0.11,0.725,0.9211
+2026-12-19T17:41:02+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-4,0.84,0.18,0.82,0.16,0.42,0.7033
+2026-12-19T17:41:02+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-1,0.92,0.09,0.91,0.08,0.725,0.9211
+2026-12-19T17:42:03+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-4,0.9,0.11,0.89,0.1,0.42,0.7033
+2026-12-19T17:42:03+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-1,0.83,0.18,0.82,0.17,0.725,0.9211
+2026-12-19T17:43:05+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-4,0.9,0.12,0.88,0.1,0.42,0.7033
+2026-12-19T17:43:05+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-2,0.85,0.16,0.84,0.15,0.725,0.8729
+2026-12-19T17:44:06+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 4-4,0.92,0.09,0.91,0.08,0.42,0.7033
+2026-12-19T17:44:06+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-2,0.82,0.19,0.81,0.18,0.725,0.8729
+2026-12-19T17:45:07+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-4,0.92,0.09,0.91,0.08,0.42,0.8481
+2026-12-19T17:45:07+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-2,0.88,0.13,0.87,0.12,0.725,0.8729
+2026-12-19T17:46:08+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-2,0.85,0.16,0.84,0.15,0.725,0.8729
+2026-12-19T17:47:09+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-4,0.88,0.14,0.86,0.12,0.42,0.8481
+2026-12-19T17:47:09+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 2-2,0.94,0.07,0.93,0.06,0.725,0.8729
+2026-12-19T17:48:10+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-4,0.92,0.12,0.88,0.14,0.42,0.8481
+2026-12-19T17:48:10+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 3-2,0.94,0.07,0.93,0.06,0.725,0.9231
+2026-12-19T17:49:11+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-4,0.79,0.22,0.78,0.21,0.42,0.8481
+2026-12-19T17:50:12+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-5,0.76,0.27,0.73,0.24,0.42,0.7056
+2026-12-19T17:50:12+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 3-2,0.96,0.05,0.95,0.04,0.725,0.9231
+2026-12-19T17:51:13+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-5,0.79,0.23,0.77,0.21,0.42,0.7056
+2026-12-19T17:51:13+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 4-2,0.96,0.05,0.95,0.04,0.725,0.9685
+2026-12-19T17:52:14+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-5,0.76,0.25,0.75,0.24,0.42,0.7056
+2026-12-19T17:52:14+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 4-2,0.97,0.04,0.96,0.03,0.725,0.9685
+2026-12-19T17:52:14+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-0,0.87,0.14,0.86,0.13,0.735,0.8597
+2026-12-19T17:53:15+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-5,0.75,0.26,0.74,0.25,0.42,0.7056
+2026-12-19T17:53:15+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 4-2,0.946,0.055,0.945,0.054,0.725,0.9685
+2026-12-19T17:53:15+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-0,0.88,0.13,0.87,0.12,0.735,0.8597
+2026-12-19T17:54:17+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-5,0.68,0.33,0.67,0.32,0.42,0.7056
+2026-12-19T17:54:17+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 4-3,0.947,0.054,0.946,0.051,0.725,0.9275
+2026-12-19T17:54:17+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-0,0.86,0.15,0.85,0.14,0.735,0.8597
+2026-12-19T17:55:18+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.63,0.38,0.62,0.37,0.42,0.5736
+2026-12-19T17:55:18+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 4-3,0.96,0.045,0.955,0.04,0.725,0.9275
+2026-12-19T17:55:18+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-1,0.85,0.16,0.84,0.15,0.735,0.837
+2026-12-19T17:57:21+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.64,0.39,0.61,0.36,0.42,0.5736
+2026-12-19T17:57:21+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 4-3,0.972,0.031,0.97,0.028,0.725,0.9275
+2026-12-19T17:57:21+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,3-2,0.64,0.37,0.63,0.36,0.565,0.6375
+2026-12-19T17:57:21+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-1,0.83,0.18,0.82,0.17,0.735,0.837
+2026-12-19T17:58:23+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.7,0.31,0.69,0.3,0.42,0.5736
+2026-12-19T17:58:23+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 5-3,0.974,0.027,0.973,0.026,0.725,0.9802
+2026-12-19T17:58:23+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,3-2,0.61,0.4,0.6,0.39,0.565,0.6375
+2026-12-19T17:58:23+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-1,0.81,0.2,0.8,0.19,0.735,0.837
+2026-12-19T17:59:25+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.67,0.34,0.66,0.33,0.42,0.5736
+2026-12-19T17:59:25+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,3-2,0.58,0.43,0.57,0.42,0.565,0.6375
+2026-12-19T17:59:25+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-2,0.76,0.25,0.75,0.24,0.735,0.7884
+2026-12-19T18:00:27+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.68,0.33,0.67,0.32,0.42,0.5736
+2026-12-19T18:00:27+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,3-3,0.57,0.44,0.56,0.43,0.565,0.5594
+2026-12-19T18:01:29+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.63,0.39,0.61,0.37,0.42,0.5736
+2026-12-19T18:01:29+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 5-4,0.967,0.034,0.966,0.033,0.725,0.9365
+2026-12-19T18:01:29+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-2,0.74,0.27,0.73,0.26,0.735,0.7884
+2026-12-19T18:02:31+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.55,0.48,0.52,0.45,0.42,0.5736
+2026-12-19T18:02:31+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,3-3,0.56,0.45,0.55,0.44,0.565,0.5594
+2026-12-19T18:02:31+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-2,0.73,0.28,0.72,0.27,0.735,0.7884
+2026-12-19T18:03:33+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.53,0.48,0.52,0.47,0.42,0.5736
+2026-12-19T18:03:33+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 5-4,0.99,0.011,0.989,0.01,0.725,0.9365
+2026-12-19T18:03:33+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,3-3,0.59,0.42,0.58,0.41,0.565,0.5594
+2026-12-19T18:03:33+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-2,0.76,0.25,0.75,0.24,0.735,0.7884
+2026-12-19T18:04:35+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.6,0.41,0.59,0.4,0.42,0.5736
+2026-12-19T18:04:35+00:00,6909025,atp-alve-hernand-2026-12-19,men,Mateus Cardoso Alves,Alex Hernandez,7-6 5-4,1.0,0.001,0.999,0.0,0.725,0.9365
+2026-12-19T18:04:35+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,3-3,0.58,0.43,0.57,0.42,0.565,0.5594
+2026-12-19T18:04:35+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,3-2,0.85,0.16,0.84,0.15,0.735,0.7884
+2026-12-19T18:05:37+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-6,0.52,0.49,0.51,0.48,0.42,0.5736
+2026-12-19T18:05:37+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,4-3,0.61,0.4,0.6,0.39,0.565,0.6505
+2026-12-19T18:05:37+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-2,0.86,0.15,0.85,0.14,0.735,0.8462
+2026-12-19T18:06:39+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-0,0.45,0.56,0.44,0.55,0.42,0.4465
+2026-12-19T18:06:39+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-2,0.85,0.16,0.84,0.15,0.735,0.8462
+2026-12-19T18:07:41+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,4-3,0.55,0.46,0.54,0.45,0.565,0.6505
+2026-12-19T18:07:41+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-2,0.84,0.17,0.83,0.16,0.735,0.8462
+2026-12-19T18:08:42+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-2,0.81,0.21,0.79,0.19,0.735,0.8462
+2026-12-19T18:09:44+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,4-4,0.57,0.44,0.56,0.43,0.565,0.5572
+2026-12-19T18:09:44+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-3,0.76,0.25,0.75,0.24,0.735,0.7938
+2026-12-19T18:10:45+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,4-4,0.59,0.42,0.58,0.41,0.565,0.5572
+2026-12-19T18:11:47+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,4-4,0.6,0.41,0.59,0.4,0.565,0.5572
+2026-12-19T18:11:47+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-3,0.82,0.19,0.81,0.18,0.735,0.7938
+2026-12-19T18:12:48+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-3,0.8,0.21,0.79,0.2,0.735,0.7938
+2026-12-19T18:13:50+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,5-4,0.6,0.41,0.59,0.4,0.565,0.6772
+2026-12-19T18:13:50+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-3,0.78,0.24,0.76,0.22,0.735,0.7938
+2026-12-19T18:14:51+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-0,0.41,0.6,0.4,0.59,0.42,0.4465
+2026-12-19T18:14:51+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,5-4,0.56,0.45,0.55,0.44,0.565,0.6772
+2026-12-19T18:14:51+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-3,0.77,0.24,0.76,0.23,0.735,0.7938
+2026-12-19T18:15:53+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-0,0.37,0.64,0.36,0.63,0.42,0.4465
+2026-12-19T18:15:53+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,5-4,0.58,0.43,0.57,0.42,0.565,0.6772
+2026-12-19T18:15:53+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-3,0.74,0.27,0.73,0.26,0.735,0.7938
+2026-12-19T18:16:54+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-0,0.35,0.66,0.34,0.65,0.42,0.4465
+2026-12-19T18:16:54+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,5-4,0.54,0.47,0.53,0.46,0.565,0.6772
+2026-12-19T18:16:54+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-3,0.74,0.28,0.72,0.27,0.735,0.7938
+2026-12-19T18:17:56+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-1,0.33,0.68,0.32,0.67,0.42,0.3133
+2026-12-19T18:17:56+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,5-5,0.56,0.45,0.55,0.44,0.565,0.5558
+2026-12-19T18:17:56+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-4,0.73,0.28,0.72,0.27,0.735,0.7118
+2026-12-19T18:18:57+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,5-5,0.6,0.41,0.59,0.4,0.565,0.5558
+2026-12-19T18:18:57+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-4,0.7,0.31,0.69,0.3,0.735,0.7118
+2026-12-19T18:19:59+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-1,0.37,0.64,0.36,0.63,0.42,0.3133
+2026-12-19T18:19:59+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-4,0.68,0.33,0.67,0.32,0.735,0.7118
+2026-12-19T18:21:00+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-1,0.33,0.68,0.32,0.67,0.42,0.3133
+2026-12-19T18:21:00+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,6-5,0.6,0.41,0.59,0.4,0.565,0.6759
+2026-12-19T18:21:00+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,4-4,0.73,0.28,0.72,0.27,0.735,0.7118
+2026-12-19T18:22:02+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-1,0.28,0.75,0.25,0.74,0.42,0.3133
+2026-12-19T18:22:02+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,6-5,0.7,0.31,0.69,0.3,0.565,0.6759
+2026-12-19T18:22:02+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-4,0.75,0.26,0.74,0.25,0.735,0.805
+2026-12-19T18:23:04+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-1,0.18,0.83,0.17,0.82,0.42,0.3133
+2026-12-19T18:23:04+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,6-5,0.73,0.28,0.72,0.27,0.565,0.6759
+2026-12-19T18:23:04+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-4,0.73,0.28,0.72,0.27,0.735,0.805
+2026-12-19T18:24:05+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.17,0.85,0.15,0.83,0.42,0.1845
+2026-12-19T18:24:05+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 0-0,0.8,0.21,0.79,0.2,0.565,0.7916
+2026-12-19T18:24:05+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-4,0.7,0.31,0.69,0.3,0.735,0.805
+2026-12-19T18:25:07+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.2,0.82,0.18,0.8,0.42,0.1845
+2026-12-19T18:25:07+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.69,0.32,0.68,0.31,0.735,0.7064
+2026-12-19T18:26:08+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.17,0.84,0.16,0.83,0.42,0.1845
+2026-12-19T18:26:08+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 0-0,0.81,0.2,0.8,0.19,0.565,0.7916
+2026-12-19T18:26:08+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.67,0.34,0.66,0.33,0.735,0.7064
+2026-12-19T18:27:10+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.18,0.83,0.17,0.82,0.42,0.1845
+2026-12-19T18:27:10+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 0-0,0.82,0.19,0.81,0.18,0.565,0.7916
+2026-12-19T18:27:10+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.69,0.32,0.68,0.31,0.735,0.7064
+2026-12-19T18:28:11+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.23,0.78,0.22,0.77,0.42,0.1845
+2026-12-19T18:28:11+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 1-0,0.83,0.18,0.82,0.17,0.565,0.8467
+2026-12-19T18:28:11+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.66,0.35,0.65,0.34,0.735,0.7064
+2026-12-19T18:29:13+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 1-0,0.81,0.2,0.8,0.19,0.565,0.8467
+2026-12-19T18:29:13+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.59,0.42,0.58,0.41,0.735,0.7064
+2026-12-19T18:30:14+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.24,0.77,0.23,0.76,0.42,0.1845
+2026-12-19T18:30:14+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 1-0,0.78,0.23,0.77,0.22,0.565,0.8467
+2026-12-19T18:30:14+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.69,0.32,0.68,0.31,0.735,0.7064
+2026-12-19T18:31:16+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.25,0.76,0.24,0.75,0.42,0.1845
+2026-12-19T18:31:16+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 1-1,0.77,0.24,0.76,0.23,0.565,0.79
+2026-12-19T18:31:16+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.66,0.35,0.64,0.34,0.735,0.7064
+2026-12-19T18:32:17+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.21,0.8,0.2,0.79,0.42,0.1845
+2026-12-19T18:32:17+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 1-1,0.8,0.21,0.79,0.2,0.565,0.79
+2026-12-19T18:32:17+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.57,0.44,0.56,0.43,0.735,0.7064
+2026-12-19T18:33:19+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-2,0.13,0.88,0.12,0.87,0.42,0.1845
+2026-12-19T18:33:19+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 1-1,0.81,0.2,0.8,0.19,0.565,0.79
+2026-12-19T18:33:19+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.64,0.37,0.63,0.36,0.735,0.7064
+2026-12-19T18:34:20+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-3,0.13,0.88,0.12,0.87,0.42,0.0936
+2026-12-19T18:34:20+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-1,0.81,0.2,0.8,0.19,0.565,0.8512
+2026-12-19T18:34:20+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,5-5,0.68,0.33,0.67,0.32,0.735,0.7064
+2026-12-19T18:35:22+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-3,0.15,0.86,0.14,0.85,0.42,0.0936
+2026-12-19T18:35:22+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-1,0.84,0.17,0.83,0.16,0.565,0.8512
+2026-12-19T18:35:22+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-5,0.71,0.3,0.7,0.29,0.735,0.8011
+2026-12-19T18:36:23+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 0-3,0.2,0.81,0.19,0.8,0.42,0.0936
+2026-12-19T18:36:23+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-1,0.85,0.16,0.84,0.15,0.565,0.8512
+2026-12-19T18:36:23+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,3-0,0.92,0.09,0.91,0.08,0.785,0.8901
+2026-12-19T18:37:25+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 1-3,0.21,0.8,0.2,0.79,0.42,0.1612
+2026-12-19T18:37:25+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-1,0.84,0.17,0.83,0.16,0.565,0.8512
+2026-12-19T18:37:25+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-5,0.7,0.31,0.69,0.3,0.735,0.8011
+2026-12-19T18:37:25+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,3-0,0.93,0.08,0.92,0.07,0.785,0.8901
+2026-12-19T18:38:27+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 1-3,0.3,0.72,0.28,0.7,0.42,0.1612
+2026-12-19T18:38:27+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-5,0.66,0.35,0.65,0.34,0.735,0.8011
+2026-12-19T18:38:27+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,4-0,0.93,0.08,0.92,0.07,0.785,0.9047
+2026-12-19T18:39:29+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 1-3,0.31,0.71,0.29,0.69,0.42,0.1612
+2026-12-19T18:39:29+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-1,0.81,0.2,0.8,0.19,0.565,0.8512
+2026-12-19T18:39:29+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.63,0.38,0.62,0.37,0.735,0.6978
+2026-12-19T18:40:31+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 1-3,0.49,0.52,0.48,0.51,0.42,0.1612
+2026-12-19T18:40:31+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-2,0.79,0.22,0.78,0.21,0.565,0.7883
+2026-12-19T18:40:31+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.57,0.44,0.56,0.43,0.735,0.6978
+2026-12-19T18:41:33+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.59,0.42,0.58,0.41,0.42,0.2886
+2026-12-19T18:41:33+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-2,0.82,0.19,0.81,0.18,0.565,0.7883
+2026-12-19T18:41:33+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.48,0.53,0.47,0.52,0.735,0.6978
+2026-12-19T18:41:33+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,4-1,0.93,0.08,0.92,0.07,0.785,0.8949
+2026-12-19T18:42:35+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-2,0.8,0.21,0.79,0.2,0.565,0.7883
+2026-12-19T18:42:35+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.41,0.6,0.4,0.59,0.735,0.6978
+2026-12-19T18:43:37+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.61,0.41,0.59,0.39,0.42,0.2886
+2026-12-19T18:43:37+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 2-2,0.82,0.19,0.81,0.18,0.565,0.7883
+2026-12-19T18:43:37+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.48,0.53,0.47,0.52,0.735,0.6978
+2026-12-19T18:44:40+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.53,0.49,0.51,0.47,0.42,0.2886
+2026-12-19T18:44:40+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 3-2,0.82,0.19,0.81,0.18,0.565,0.8583
+2026-12-19T18:44:40+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.5,0.51,0.49,0.5,0.735,0.6978
+2026-12-19T18:44:40+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,5-1,0.94,0.07,0.93,0.06,0.785,0.9079
+2026-12-19T18:45:42+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.55,0.46,0.54,0.45,0.42,0.2886
+2026-12-19T18:45:42+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 3-2,0.81,0.2,0.8,0.19,0.565,0.8583
+2026-12-19T18:45:42+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.43,0.58,0.42,0.57,0.735,0.6978
+2026-12-19T18:45:42+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 0-0,0.95,0.06,0.94,0.05,0.785,0.9105
+2026-12-19T18:46:44+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.54,0.47,0.53,0.46,0.42,0.2886
+2026-12-19T18:46:44+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 3-2,0.8,0.21,0.79,0.2,0.565,0.8583
+2026-12-19T18:46:44+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-6,0.39,0.62,0.38,0.61,0.735,0.6978
+2026-12-19T18:47:46+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.36,0.65,0.35,0.64,0.42,0.2886
+2026-12-19T18:47:46+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 3-2,0.83,0.18,0.82,0.17,0.565,0.8583
+2026-12-19T18:47:46+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 0-0,0.36,0.65,0.35,0.64,0.735,0.4387
+2026-12-19T18:48:48+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.48,0.53,0.47,0.52,0.42,0.2886
+2026-12-19T18:48:48+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 3-2,0.82,0.19,0.81,0.18,0.565,0.8583
+2026-12-19T18:49:50+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-3,0.41,0.62,0.38,0.59,0.42,0.2886
+2026-12-19T18:49:50+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 3-3,0.81,0.2,0.8,0.19,0.565,0.7864
+2026-12-19T18:49:50+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 0-0,0.96,0.05,0.95,0.04,0.785,0.9105
+2026-12-19T18:50:52+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-4,0.19,0.81,0.19,0.8,0.42,0.1283
+2026-12-19T18:50:52+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 3-3,0.83,0.18,0.82,0.17,0.565,0.7864
+2026-12-19T18:50:52+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 1-0,0.96,0.05,0.95,0.04,0.785,0.9415
+2026-12-19T18:51:54+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-4,0.19,0.82,0.18,0.81,0.42,0.1283
+2026-12-19T18:51:54+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 4-3,0.83,0.18,0.82,0.17,0.565,0.8702
+2026-12-19T18:51:54+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 1-0,0.97,0.04,0.96,0.03,0.785,0.9415
+2026-12-19T18:52:56+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-4,0.32,0.71,0.29,0.68,0.42,0.1283
+2026-12-19T18:52:56+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 1-0,0.953,0.053,0.947,0.049,0.785,0.9415
+2026-12-19T18:53:58+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-4,0.31,0.72,0.31,0.66,0.42,0.1283
+2026-12-19T18:53:58+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 4-3,0.8,0.21,0.79,0.2,0.565,0.8702
+2026-12-19T18:53:58+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 1-1,0.946,0.058,0.943,0.054,0.785,0.9063
+2026-12-19T18:55:00+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-4,0.29,0.72,0.28,0.71,0.42,0.1283
+2026-12-19T18:55:00+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 1-1,0.955,0.046,0.954,0.045,0.785,0.9063
+2026-12-19T18:56:02+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 2-4,0.4,0.62,0.38,0.6,0.42,0.1283
+2026-12-19T18:56:02+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 4-3,0.83,0.18,0.82,0.17,0.565,0.8702
+2026-12-19T18:56:02+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 2-1,0.956,0.045,0.955,0.044,0.785,0.9412
+2026-12-19T18:57:04+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-4,0.47,0.54,0.45,0.54,0.42,0.2655
+2026-12-19T18:57:04+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 4-4,0.82,0.19,0.81,0.18,0.565,0.7844
+2026-12-19T18:57:04+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 0-0,0.4,0.61,0.39,0.6,0.735,0.4387
+2026-12-19T18:58:06+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-4,0.47,0.54,0.46,0.53,0.42,0.2655
+2026-12-19T18:58:06+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 4-4,0.84,0.17,0.83,0.16,0.565,0.7844
+2026-12-19T18:58:06+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 0-0,0.46,0.55,0.45,0.54,0.735,0.4387
+2026-12-19T18:59:08+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-4,0.49,0.52,0.48,0.51,0.42,0.2655
+2026-12-19T18:59:08+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 5-4,0.85,0.16,0.84,0.15,0.565,0.8948
+2026-12-19T18:59:08+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 0-0,0.43,0.58,0.42,0.57,0.735,0.4387
+2026-12-19T18:59:08+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 2-1,0.942,0.059,0.941,0.058,0.785,0.9412
+2026-12-19T19:00:10+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-4,0.31,0.72,0.28,0.69,0.42,0.2655
+2026-12-19T19:00:10+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 5-4,0.86,0.15,0.85,0.13,0.565,0.8948
+2026-12-19T19:00:10+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 1-0,0.52,0.49,0.51,0.48,0.735,0.5134
+2026-12-19T19:00:10+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 2-2,0.945,0.056,0.944,0.055,0.785,0.9017
+2026-12-19T19:01:12+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-4,0.28,0.73,0.27,0.72,0.42,0.2655
+2026-12-19T19:01:12+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 5-4,0.83,0.18,0.82,0.17,0.565,0.8948
+2026-12-19T19:01:12+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 1-0,0.5,0.51,0.49,0.5,0.735,0.5134
+2026-12-19T19:02:14+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-5,0.17,0.84,0.16,0.83,0.42,0.0791
+2026-12-19T19:02:14+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 5-5,0.8,0.21,0.79,0.2,0.565,0.7831
+2026-12-19T19:02:14+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 1-0,0.54,0.47,0.53,0.46,0.735,0.5134
+2026-12-19T19:02:14+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 3-2,0.949,0.054,0.946,0.051,0.785,0.9419
+2026-12-19T19:03:16+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-5,0.22,0.79,0.21,0.78,0.42,0.0791
+2026-12-19T19:03:16+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 5-5,0.83,0.18,0.82,0.17,0.565,0.7831
+2026-12-19T19:03:16+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 1-0,0.52,0.49,0.51,0.48,0.735,0.5134
+2026-12-19T19:04:18+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-5,0.17,0.84,0.16,0.83,0.42,0.0791
+2026-12-19T19:04:18+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 5-5,0.78,0.23,0.77,0.22,0.565,0.7831
+2026-12-19T19:04:18+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 1-0,0.51,0.5,0.5,0.49,0.735,0.5134
+2026-12-19T19:04:18+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 3-2,0.939,0.064,0.936,0.061,0.785,0.9419
+2026-12-19T19:05:20+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-5,0.16,0.85,0.15,0.84,0.42,0.0791
+2026-12-19T19:05:20+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 1-0,0.54,0.47,0.53,0.46,0.735,0.5134
+2026-12-19T19:06:22+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 3-5,0.26,0.75,0.25,0.74,0.42,0.0791
+2026-12-19T19:06:22+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 5-5,0.83,0.18,0.82,0.17,0.565,0.7831
+2026-12-19T19:06:22+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.58,0.43,0.57,0.42,0.735,0.5811
+2026-12-19T19:07:25+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.37,0.64,0.36,0.63,0.42,0.2266
+2026-12-19T19:07:25+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 6-5,0.83,0.18,0.82,0.17,0.565,0.8936
+2026-12-19T19:07:25+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.56,0.45,0.55,0.44,0.735,0.5811
+2026-12-19T19:07:25+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 3-3,0.918,0.089,0.911,0.082,0.785,0.8968
+2026-12-19T19:08:27+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.36,0.65,0.35,0.64,0.42,0.2266
+2026-12-19T19:08:27+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 6-5,0.88,0.13,0.87,0.12,0.565,0.8936
+2026-12-19T19:08:27+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.59,0.42,0.58,0.41,0.735,0.5811
+2026-12-19T19:08:27+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 3-3,0.936,0.065,0.935,0.064,0.785,0.8968
+2026-12-19T19:09:29+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.44,0.57,0.43,0.56,0.42,0.2266
+2026-12-19T19:09:29+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 6-5,0.89,0.12,0.88,0.11,0.565,0.8936
+2026-12-19T19:10:31+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.32,0.7,0.3,0.68,0.42,0.2266
+2026-12-19T19:10:31+00:00,6907957,wta-garland-minnen-2026-12-19,women,Joanna Garland,Greet Minnen,7-5 6-5,0.91,0.1,0.9,0.09,0.565,0.8936
+2026-12-19T19:10:31+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.57,0.44,0.56,0.43,0.735,0.5811
+2026-12-19T19:11:33+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.44,0.57,0.43,0.56,0.42,0.2266
+2026-12-19T19:11:33+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.62,0.39,0.61,0.38,0.735,0.5811
+2026-12-19T19:11:33+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 3-3,0.912,0.096,0.904,0.088,0.785,0.8968
+2026-12-19T19:12:35+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.33,0.75,0.25,0.66,0.42,0.2266
+2026-12-19T19:12:35+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.6,0.41,0.59,0.4,0.735,0.5811
+2026-12-19T19:12:35+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 3-3,0.938,0.063,0.937,0.062,0.785,0.8968
+2026-12-19T19:13:36+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.32,0.69,0.31,0.68,0.42,0.2266
+2026-12-19T19:13:36+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.58,0.43,0.57,0.42,0.735,0.5811
+2026-12-19T19:13:36+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 4-3,0.939,0.063,0.937,0.061,0.785,0.9444
+2026-12-19T19:14:38+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 4-5,0.43,0.58,0.44,0.5,0.42,0.2266
+2026-12-19T19:14:38+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.6,0.41,0.59,0.4,0.735,0.5811
+2026-12-19T19:14:38+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 4-3,0.924,0.079,0.921,0.076,0.785,0.9444
+2026-12-19T19:15:39+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-5,0.56,0.45,0.55,0.44,0.42,0.4681
+2026-12-19T19:15:39+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.61,0.4,0.6,0.39,0.735,0.5811
+2026-12-19T19:16:41+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-5,0.37,0.65,0.35,0.63,0.42,0.4681
+2026-12-19T19:16:41+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-0,0.57,0.44,0.56,0.43,0.735,0.5811
+2026-12-19T19:16:41+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 4-3,0.913,0.089,0.911,0.086,0.785,0.9444
+2026-12-19T19:17:42+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-5,0.32,0.7,0.3,0.68,0.42,0.4681
+2026-12-19T19:17:42+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-1,0.57,0.44,0.56,0.43,0.735,0.5145
+2026-12-19T19:17:42+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 4-4,0.915,0.087,0.913,0.085,0.785,0.8917
+2026-12-19T19:18:44+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-5,0.33,0.68,0.32,0.67,0.42,0.4681
+2026-12-19T19:18:44+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-1,0.56,0.45,0.55,0.44,0.735,0.5145
+2026-12-19T19:19:45+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-1,0.59,0.42,0.58,0.41,0.735,0.5145
+2026-12-19T19:20:46+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.3,0.71,0.3,0.69,0.42,0.2297
+2026-12-19T19:20:46+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 2-1,0.63,0.38,0.62,0.37,0.735,0.5145
+2026-12-19T19:20:46+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 5-4,0.928,0.074,0.926,0.072,0.785,0.9506
+2026-12-19T19:21:48+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.3,0.71,0.29,0.7,0.42,0.2297
+2026-12-19T19:21:48+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 3-1,0.64,0.37,0.63,0.36,0.735,0.5899
+2026-12-19T19:22:49+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.31,0.7,0.3,0.69,0.42,0.2297
+2026-12-19T19:22:49+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 3-1,0.66,0.35,0.65,0.34,0.735,0.5899
+2026-12-19T19:22:49+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 5-4,0.905,0.096,0.904,0.095,0.785,0.9506
+2026-12-19T19:23:51+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.32,0.69,0.31,0.68,0.42,0.2297
+2026-12-19T19:23:51+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 3-1,0.68,0.33,0.67,0.32,0.735,0.5899
+2026-12-19T19:23:51+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 5-4,0.92,0.081,0.919,0.08,0.785,0.9506
+2026-12-19T19:24:53+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.33,0.7,0.3,0.67,0.42,0.2297
+2026-12-19T19:24:53+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 3-1,0.65,0.36,0.64,0.35,0.735,0.5899
+2026-12-19T19:24:53+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 5-5,0.915,0.086,0.914,0.085,0.785,0.8872
+2026-12-19T19:25:54+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.4,0.62,0.37,0.6,0.42,0.2297
+2026-12-19T19:25:54+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 3-1,0.64,0.37,0.63,0.36,0.735,0.5899
+2026-12-19T19:26:56+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.46,0.56,0.44,0.54,0.42,0.2297
+2026-12-19T19:27:57+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 5-6,0.56,0.45,0.55,0.44,0.42,0.2297
+2026-12-19T19:27:57+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 3-1,0.71,0.3,0.7,0.29,0.735,0.5899
+2026-12-19T19:27:57+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-5,0.924,0.077,0.923,0.076,0.785,0.9474
+2026-12-19T19:28:59+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 6-6,0.69,0.32,0.68,0.31,0.42,0.4744
+2026-12-19T19:28:59+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 4-1,0.71,0.3,0.7,0.29,0.735,0.633
+2026-12-19T19:28:59+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-5,0.915,0.087,0.913,0.085,0.785,0.9474
+2026-12-19T19:30:00+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 6-6,0.7,0.31,0.69,0.3,0.42,0.4744
+2026-12-19T19:30:00+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-5,0.892,0.109,0.891,0.108,0.785,0.9474
+2026-12-19T19:31:02+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 6-6,0.82,0.19,0.81,0.18,0.42,0.4744
+2026-12-19T19:31:02+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 4-1,0.7,0.31,0.69,0.3,0.735,0.633
+2026-12-19T19:31:02+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-6,0.89,0.111,0.889,0.11,0.785,0.8801
+2026-12-19T19:32:03+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 6-6,0.94,0.08,0.92,0.06,0.42,0.4744
+2026-12-19T19:32:03+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 4-1,0.69,0.32,0.68,0.31,0.735,0.633
+2026-12-19T19:33:05+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 6-6,0.969,0.039,0.961,0.031,0.42,0.4744
+2026-12-19T19:33:05+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 4-1,0.71,0.3,0.7,0.29,0.735,0.633
+2026-12-19T19:33:05+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-6,0.946,0.055,0.945,0.054,0.785,0.8801
+2026-12-19T19:34:06+00:00,itf-darder1-galleg1-2026-12-19,itf-darder1-galleg1-2026-12-19,men,Vito Antonio Darderi,Juan Ignacio Gallego,7-6 5-7 6-6,0.998,0.009,0.991,0.002,0.42,0.4744
+2026-12-19T19:34:06+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-6,0.967,0.034,0.966,0.033,0.785,0.8801
+2026-12-19T19:35:08+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 4-1,0.73,0.28,0.72,0.27,0.735,0.633
+2026-12-19T19:36:09+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 5-1,0.74,0.27,0.73,0.26,0.735,0.6572
+2026-12-19T19:36:09+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-6,0.926,0.076,0.924,0.074,0.785,0.8801
+2026-12-19T19:37:10+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 5-1,0.75,0.26,0.74,0.25,0.735,0.6572
+2026-12-19T19:37:10+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-6,0.916,0.085,0.915,0.084,0.785,0.8801
+2026-12-19T19:38:11+00:00,6909027,atp-ficovic-fernand-2026-12-19,men,Juan Pablo Ficovich,Bruno Fernandez,6-1 6-6,0.976,0.025,0.975,0.024,0.785,0.8801
+2026-12-19T19:39:12+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 0-0,0.75,0.26,0.74,0.25,0.735,0.6624
+2026-12-19T19:43:15+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 0-0,0.76,0.25,0.75,0.24,0.735,0.6624
+2026-12-19T19:50:18+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 0-0,0.75,0.26,0.74,0.25,0.735,0.6624
+2026-12-19T19:51:19+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 0-0,0.8,0.21,0.79,0.2,0.735,0.6624
+2026-12-19T19:52:19+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 0-0,0.79,0.22,0.78,0.21,0.735,0.6624
+2026-12-19T19:53:20+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 0-0,0.8,0.21,0.79,0.2,0.735,0.6624
+2026-12-19T19:54:20+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 1-0,0.8,0.21,0.79,0.2,0.735,0.7751
+2026-12-19T19:55:21+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 1-0,0.85,0.16,0.84,0.15,0.735,0.7751
+2026-12-19T19:56:21+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 1-0,0.9,0.11,0.89,0.1,0.735,0.7751
+2026-12-19T19:57:22+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 1-0,0.86,0.15,0.85,0.14,0.735,0.7751
+2026-12-19T19:58:22+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 1-0,0.92,0.09,0.91,0.08,0.735,0.7751
+2026-12-19T19:59:23+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-0,0.93,0.08,0.92,0.07,0.735,0.8773
+2026-12-19T20:00:23+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-0,0.94,0.07,0.93,0.06,0.735,0.8773
+2026-12-19T20:01:24+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-0,0.95,0.06,0.94,0.05,0.735,0.8773
+2026-12-19T20:02:24+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-0,0.91,0.1,0.9,0.09,0.735,0.8773
+2026-12-19T20:03:25+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-0,0.87,0.15,0.85,0.14,0.735,0.8773
+2026-12-19T20:04:25+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-1,0.79,0.22,0.78,0.21,0.735,0.7767
+2026-12-19T20:06:26+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-1,0.76,0.25,0.75,0.24,0.735,0.7767
+2026-12-19T20:07:27+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-1,0.78,0.23,0.77,0.22,0.735,0.7767
+2026-12-19T20:08:27+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-1,0.84,0.17,0.83,0.16,0.735,0.7767
+2026-12-19T20:09:28+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 2-1,0.86,0.15,0.85,0.14,0.735,0.7767
+2026-12-19T20:10:28+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-1,0.92,0.09,0.91,0.08,0.735,0.8905
+2026-12-19T20:11:29+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-1,0.93,0.08,0.92,0.07,0.735,0.8905
+2026-12-19T20:12:29+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-1,0.92,0.09,0.91,0.08,0.735,0.8905
+2026-12-19T20:13:30+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-1,0.88,0.13,0.87,0.12,0.735,0.8905
+2026-12-19T20:14:30+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-1,0.83,0.18,0.82,0.17,0.735,0.8905
+2026-12-19T20:15:31+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-2,0.77,0.24,0.76,0.23,0.735,0.7819
+2026-12-19T20:17:32+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-2,0.76,0.25,0.75,0.24,0.735,0.7819
+2026-12-19T20:18:32+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-2,0.85,0.16,0.84,0.15,0.735,0.7819
+2026-12-19T20:19:33+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-2,0.9,0.11,0.89,0.1,0.735,0.7819
+2026-12-19T20:20:33+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 3-2,0.85,0.16,0.84,0.15,0.735,0.7819
+2026-12-19T20:21:34+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-2,0.93,0.08,0.92,0.07,0.735,0.9111
+2026-12-19T20:22:34+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-2,0.96,0.05,0.95,0.04,0.735,0.9111
+2026-12-19T20:23:35+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-2,0.97,0.04,0.96,0.03,0.735,0.9111
+2026-12-19T20:24:35+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-2,0.95,0.06,0.94,0.05,0.735,0.9111
+2026-12-19T20:25:36+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-2,0.9,0.11,0.89,0.1,0.735,0.9111
+2026-12-19T20:26:36+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-2,0.75,0.26,0.74,0.25,0.735,0.9111
+2026-12-19T20:27:37+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-3,0.75,0.26,0.74,0.25,0.735,0.7937
+2026-12-19T20:28:37+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-3,0.7,0.31,0.69,0.3,0.735,0.7937
+2026-12-19T20:29:38+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-3,0.74,0.27,0.73,0.26,0.735,0.7937
+2026-12-19T20:32:39+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-3,0.68,0.33,0.67,0.32,0.735,0.7937
+2026-12-19T20:33:40+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-4,0.61,0.4,0.6,0.39,0.735,0.6105
+2026-12-19T20:35:41+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-4,0.49,0.52,0.48,0.51,0.735,0.6105
+2026-12-19T20:36:41+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 4-4,0.66,0.35,0.65,0.34,0.735,0.6105
+2026-12-19T20:37:42+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-4,0.74,0.27,0.73,0.26,0.735,0.819
+2026-12-19T20:39:43+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-4,0.81,0.2,0.8,0.19,0.735,0.819
+2026-12-19T20:40:43+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-4,0.76,0.25,0.75,0.24,0.735,0.819
+2026-12-19T20:41:44+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-4,0.83,0.18,0.82,0.17,0.735,0.819
+2026-12-19T20:42:44+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-4,0.76,0.25,0.75,0.24,0.735,0.819
+2026-12-19T20:43:45+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-4,0.67,0.34,0.66,0.33,0.735,0.819
+2026-12-19T20:44:45+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-5,0.6,0.41,0.59,0.4,0.735,0.5985
+2026-12-19T20:45:46+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-5,0.57,0.44,0.56,0.43,0.735,0.5985
+2026-12-19T20:46:46+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-5,0.48,0.53,0.47,0.52,0.735,0.5985
+2026-12-19T20:47:47+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-5,0.67,0.34,0.66,0.33,0.735,0.5985
+2026-12-19T20:49:48+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-5,0.57,0.46,0.54,0.45,0.735,0.5985
+2026-12-19T20:50:48+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-5,0.58,0.43,0.57,0.42,0.735,0.5985
+2026-12-19T20:51:49+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 5-5,0.67,0.34,0.66,0.33,0.735,0.5985
+2026-12-19T20:52:49+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 6-5,0.74,0.27,0.73,0.26,0.735,0.8103
+2026-12-19T20:53:50+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 6-5,0.72,0.29,0.71,0.28,0.735,0.8103
+2026-12-19T20:54:50+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 6-5,0.78,0.23,0.77,0.22,0.735,0.8103
+2026-12-19T20:55:51+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 6-5,0.86,0.15,0.85,0.14,0.735,0.8103
+2026-12-19T20:56:51+00:00,6909031,atp-batalla-meza-2026-12-19,men,Oriol Roca Batalla,Alvaro Guillen Meza,6-7 6-1 6-5,1.0,0.01,0.99,0.0,0.735,0.8103
+2026-12-19T22:21:52+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,3-0,0.59,0.42,0.58,0.41,0.305,0.4987
+2026-12-19T22:22:53+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,3-0,0.61,0.4,0.6,0.39,0.305,0.4987
+2026-12-19T22:23:53+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,3-0,0.6,0.41,0.59,0.4,0.305,0.4987
+2026-12-19T22:24:54+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,3-0,0.61,0.4,0.6,0.39,0.305,0.4987
+2026-12-19T22:25:54+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,4-0,0.64,0.37,0.63,0.36,0.305,0.5534
+2026-12-19T22:26:55+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,4-0,0.69,0.32,0.68,0.31,0.305,0.5534
+2026-12-19T22:27:55+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,5-0,0.71,0.3,0.7,0.29,0.305,0.5869
+2026-12-19T22:29:56+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,5-0,0.73,0.28,0.72,0.27,0.305,0.5869
+2026-12-19T22:30:57+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 0-0,0.75,0.26,0.74,0.25,0.305,0.5991
+2026-12-19T22:32:58+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 0-0,0.75,0.26,0.73,0.25,0.305,0.5991
+2026-12-19T22:33:58+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 0-0,0.74,0.27,0.73,0.26,0.305,0.5991
+2026-12-19T22:34:59+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 0-0,0.78,0.23,0.77,0.22,0.305,0.5991
+2026-12-19T22:35:59+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 0-0,0.79,0.22,0.78,0.21,0.305,0.5991
+2026-12-19T22:37:00+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 1-0,0.84,0.17,0.83,0.16,0.305,0.6818
+2026-12-19T22:38:00+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 1-0,0.86,0.15,0.85,0.14,0.305,0.6818
+2026-12-19T22:39:01+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 1-0,0.9,0.11,0.89,0.1,0.305,0.6818
+2026-12-19T22:40:01+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 2-0,0.9,0.11,0.89,0.1,0.305,0.7736
+2026-12-19T22:42:02+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 2-1,0.87,0.14,0.86,0.13,0.305,0.6982
+2026-12-19T22:43:03+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 2-1,0.86,0.15,0.85,0.14,0.305,0.6982
+2026-12-19T22:44:04+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 2-1,0.89,0.12,0.88,0.11,0.305,0.6982
+2026-12-19T22:45:04+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 2-1,0.94,0.07,0.93,0.06,0.305,0.6982
+2026-12-19T22:46:05+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 2-1,0.93,0.08,0.92,0.07,0.305,0.6982
+2026-12-19T22:47:05+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 3-1,0.93,0.08,0.92,0.07,0.305,0.8013
+2026-12-19T22:49:06+00:00,itf-naito1-ito1-2026-12-19,itf-naito1-ito1-2026-12-19,women,Yuki Naito,Aoi Ito,6-0 4-1,0.98,0.03,0.97,0.02,0.305,0.8979
