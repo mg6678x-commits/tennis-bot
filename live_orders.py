@@ -22,7 +22,9 @@ import requests
 
 API = "https://api.polymarket.us"
 MODE = os.environ.get("LIVE_MODE", "off").strip().lower()
-LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "3"))   # hard ceiling per order, $ (rule stakes go up to $3)
+# Real bets = rule stake x STAKE_MULT (user doubled them Dec 19 2026: $6 / $4 / $2.10).
+STAKE_MULT = float(os.environ.get("LIVE_STAKE_MULT", "2"))
+LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "6"))   # hard ceiling per order, $
 _KEY_ID = os.environ.get("PM_US_KEY_ID", "")
 _SECRET = os.environ.get("PM_US_SECRET", "")
 _signer = None
@@ -227,6 +229,7 @@ def send(us_slug, us_side, limit, stake, log=print, ask=None):
     if not enabled() or us_side not in ("long", "short"):
         return ""
     try:
+        stake = round(stake * STAKE_MULT, 2)
         body = build(us_slug, us_side, limit, stake, ask=ask)
         if body["quantity"] <= 0:
             return "skipped: stake too small"

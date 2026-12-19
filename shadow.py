@@ -120,7 +120,7 @@ def _shares(r, price):
     px = price if price and price > 0 else float(r.get("limit") or 0)
     if px <= 0:
         return 0.0
-    return float(live_orders.qty_for(stake, px))
+    return float(live_orders.qty_for(stake * live_orders.STAKE_MULT, px))
 
 
 def _risk_state():
@@ -265,9 +265,10 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                     row["live"] = live_orders.send(us["slug"], side, first_px, rule_stake, log)
                     if first_px < limit and row["live"].startswith("live "):
                         got = _live_shares(row) or 0
-                        left = rule_stake - got * _fill_price(row["live"], first_px)
+                        mult = live_orders.STAKE_MULT
+                        left = rule_stake * mult - got * _fill_price(row["live"], first_px)
                         if left >= 0.10:
-                            row["live"] += " || " + live_orders.send(us["slug"], side, limit, left, log)
+                            row["live"] += " || " + live_orders.send(us["slug"], side, limit, left / mult, log)
                     t_done = time.monotonic()
                     ms = lambda a, b: round((b - a) * 1000)
                     # score update -> edge found -> US price read -> order sent -> Polymarket replied
