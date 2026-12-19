@@ -672,7 +672,9 @@ class Bot:
             lvl = level_of((info or {}).get("title", ""), slug)
             if edge < MIN_EDGE_BY_LEVEL.get(lvl, 0):
                 continue   # weak women's ITF levels need a bigger edge (user OK Dec 18 2026)
-            stake = cap_stake(stake, (info or {}).get("title", ""), slug)
+            capped = cap_stake(stake, (info or {}).get("title", ""), slug)
+            flat = capped < stake or price >= 0.75   # spots the rules hold to the smallest stake
+            stake = capped
             name = g.get("homeTeam") if side == 0 else g.get("awayTeam")
             if retrying:
                 if edge_silent(slug) or not self.can_retry("edge", slug, name):
@@ -683,7 +685,7 @@ class Bot:
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log,
                              home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt,
-                             url=closes.market_url(slug), rx=g.get("_rx"), retry=True)
+                             url=closes.market_url(slug), rx=g.get("_rx"), retry=True, fair=fair, flat=flat)
                 continue
             self.alerted.add(slug)
             if not edge_silent(slug):
@@ -705,7 +707,8 @@ class Bot:
                 push(f"EDGE ${min(stake, TEST_STAKE or stake):.2f}: {name}", body, "high", closes.market_url(g.get("slug")))
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log,
-                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug), rx=g.get("_rx"))
+                         home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug), rx=g.get("_rx"),
+                         fair=fair, flat=flat)
             log("ALERT" if not edge_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
             alert_log = ALERT_LOG if not edge_silent(slug) else log_path(ALERT_LOG, slug)
@@ -1035,9 +1038,10 @@ def slug_of(g):
 
 
 def _held_loop():
-    """Keep the list of matches the account holds fresh (start, then every 2 min)."""
+    """Keep the held matches and the bankroll fresh (start, then every 2 min)."""
     while True:
         live_orders.refresh_held(log)
+        live_orders.refresh_balance(log)
         time.sleep(120)
 
 

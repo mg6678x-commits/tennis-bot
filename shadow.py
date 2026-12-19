@@ -210,7 +210,7 @@ def prewarm(slug, home, away):
 
 
 def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, log=print,
-          home=None, away=None, score="", url=None, retry=False, rx=None):
+          home=None, away=None, score="", url=None, retry=False, rx=None, fair=None, flat=False):
     """Record a would-be buy. ask_fn(token) -> current global ask (read after the US order).
     home/away: player names, used to find the match on Polymarket US."""
     t_edge = time.monotonic()    # edge found
@@ -271,13 +271,16 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                         # paid the 74c limit with the US price at 69c). Try just above the US
                         # price first; whatever doesn't fill goes in again at the full limit.
                         first_px = round(us_ask + 0.01, 2)
-                    row["live"] = live_orders.send(us["slug"], side, first_px, rule_stake, log)
+                    # dollars for this bet: 1/4 Kelly of the live bankroll, else the fixed stakes
+                    target = live_orders.kelly_stake(fair, alert_price, flat)
+                    if target is None:
+                        target = round(rule_stake * live_orders.STAKE_MULT, 2)
+                    row["live"] = live_orders.send(us["slug"], side, first_px, target, log, exact=True)
                     if first_px < limit and row["live"].startswith("live "):
                         got = _live_shares(row) or 0
-                        mult = live_orders.STAKE_MULT
-                        left = rule_stake * mult - got * _fill_price(row["live"], first_px)
+                        left = target - got * _fill_price(row["live"], first_px)
                         if left >= 0.10:
-                            row["live"] += " || " + live_orders.send(us["slug"], side, limit, left / mult, log)
+                            row["live"] += " || " + live_orders.send(us["slug"], side, limit, left, log, exact=True)
                     t_done = time.monotonic()
                     ms = lambda a, b: round((b - a) * 1000)
                     # score update -> edge found -> US price read -> order sent -> Polymarket replied

@@ -24,7 +24,7 @@ API = "https://api.polymarket.us"
 MODE = os.environ.get("LIVE_MODE", "off").strip().lower()
 # Real bets = rule stake x STAKE_MULT (user doubled them Dec 19 2026: $6 / $4 / $2.10).
 STAKE_MULT = float(os.environ.get("LIVE_STAKE_MULT", "2"))
-LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "6"))   # hard ceiling per order, $
+LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "50"))  # hard ceiling per order, $ (Kelly caps at 8% of bankroll)
 _KEY_ID = os.environ.get("PM_US_KEY_ID", "")
 _SECRET = os.environ.get("PM_US_SECRET", "")
 _signer = None
@@ -129,6 +129,50 @@ def _save_held(rows):
         pass
 
 
+# ---- Bankroll-scaled stakes: 1/4 Kelly from the live account balance (user, Dec 19 2026)
+KELLY_FRACTION = float(os.environ.get("KELLY_FRACTION", "0.25"))   # 0 = off (fixed stakes)
+KELLY_MAX_PCT = 0.08     # never more than 8% of the bankroll on one bet
+FLAT_PCT = 0.0225        # flat-stake spots (M15/W15, big favorites, set 3): ~2.25% (= $2.10 at $93)
+MIN_BET = 1.00
+BANKROLL = {"value": None, "cash": None, "time": 0.0}
+
+
+def refresh_balance(log=print):
+    """Bankroll = cash + value of open bets, from GET /v1/account/balances."""
+    if not enabled():
+        return
+    try:
+        code, data = _get("/v1/account/balances")
+        if code != 200:
+            log("balance read failed", code, str(data)[:200])
+            return
+        for b in data.get("balances") or []:
+            if str(b.get("currency", "USD")).upper() != "USD":
+                continue
+            cash = float(b.get("currentBalance") or 0)
+            held = float(b.get("assetNotional") or 0)
+            BANKROLL.update(value=cash + held, cash=cash, time=__import__("time").time())
+            log(f"bankroll ${cash + held:.2f} (cash ${cash:.2f}, open bets ${held:.2f})")
+            return
+    except Exception as e:  # noqa
+        log("balance read error", repr(e))
+
+
+def kelly_stake(fair, price, flat=False):
+    """Dollar stake: 1/4 Kelly of the bankroll for this bet, capped; None if Kelly is off
+    or the balance isn't known yet (then the fixed stakes are used)."""
+    br = BANKROLL.get("value")
+    if KELLY_FRACTION <= 0 or not br or br <= 0:
+        return None
+    if fair is None or flat:
+        st = br * FLAT_PCT if fair is None else min(br * FLAT_PCT,
+                                                     br * KELLY_FRACTION * max(0.0, (fair - price) / (1 - price)))
+    else:
+        st = br * KELLY_FRACTION * max(0.0, (fair - price) / (1 - price))
+    st = min(st, br * KELLY_MAX_PCT)
+    return round(max(MIN_BET, st), 2)
+
+
 def holds(us_slug, us_side=None):
     """True if this bet must be skipped: we hold the match and (unless same-side add-ons are
     on and the position is on the same side) a buy here would net against it."""
@@ -224,12 +268,12 @@ def _exec_price(execs, us_side):
     return round(cost / tot, 4) if tot else None
 
 
-def send(us_slug, us_side, limit, stake, log=print, ask=None):
+def send(us_slug, us_side, limit, stake, log=print, ask=None, exact=False):
     """Returns a short text result for the log. Never raises."""
     if not enabled() or us_side not in ("long", "short"):
         return ""
     try:
-        stake = round(stake * STAKE_MULT, 2)
+        stake = round(stake if exact else stake * STAKE_MULT, 2)
         body = build(us_slug, us_side, limit, stake, ask=ask)
         if body["quantity"] <= 0:
             return "skipped: stake too small"
