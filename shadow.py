@@ -39,6 +39,9 @@ FEE = 0.02
 RESULT_FILES = ("data/results.csv", "data/resolved.csv")
 LATENCY = float(os.environ.get("SHADOW_LATENCY", "0"))   # s; was 2.0 in the test phase, 0 = order right away
 _lock = threading.Lock()
+# Short-side real bets off (user, Dec 19 2026): live shorts went 18-15 -$8.65 vs longs 27-5
+# +$14.33, losing at every edge level. Still logged here, no order sent. LIVE_SHORTS=1 turns them back on.
+LIVE_SHORTS = os.environ.get("LIVE_SHORTS", "0") == "1"
 FILLED = set()  # matches with a real order that filled this run (no more retries on them)
 notify = None   # set by bot.py: notify(title, body, url) pushes a "bet placed" alert
 
@@ -246,7 +249,9 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 # The order goes in whenever the match is on US and no risk rule blocks it: the
                 # exchange fills it only at or under the limit (fill now or cancel). The public
                 # US ask can lag the real book, so it no longer decides whether to try.
-                if (not blocked and kind != "side" and side in ("long", "short")
+                if not blocked and kind != "side" and side == "short" and not LIVE_SHORTS:
+                    row["live"] = "skipped: short side off"
+                elif (not blocked and kind != "side" and side in ("long", "short")
                         and live_orders.enabled() and live_orders.holds(us["slug"], side)):
                     row["live"] = "skipped: already holding this match"
                 elif not blocked and kind != "side" and side in ("long", "short"):
