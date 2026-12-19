@@ -372,6 +372,9 @@ def match_side(name, outcomes):
 
 # Retry after a miss (live only, user OK Dec 17 2026): if a real order on an alert did
 # not fill, try the same match again on later score updates while the edge lasts.
+# Minimum edge by level for edge alerts/bets (Dec 18 2026: W15 14-10 and W35 8-6 lost money;
+# at 5%+ W15 went 8-2). Other levels keep the normal rules.
+MIN_EDGE_BY_LEVEL = {"W15": 0.05, "W35": 0.08}
 RETRY_GAP = 60          # s between tries on one match
 RETRY_MAX = 5           # tries per match (first one included)
 RETRY_WINDOW = 30 * 60  # s after the first try
@@ -666,6 +669,9 @@ class Bot:
             stake = model.stake_for(edge, price, live=True)
             if stake is None:
                 continue
+            lvl = level_of((info or {}).get("title", ""), slug)
+            if edge < MIN_EDGE_BY_LEVEL.get(lvl, 0):
+                continue   # weak women's ITF levels need a bigger edge (user OK Dec 18 2026)
             stake = cap_stake(stake, (info or {}).get("title", ""), slug)
             name = g.get("homeTeam") if side == 0 else g.get("awayTeam")
             if retrying:
