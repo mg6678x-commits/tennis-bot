@@ -629,7 +629,7 @@ class Bot:
             price = asks[label_idx]
             if price >= 0.97 or price <= 0.03:
                 continue
-            edge = fair - price
+            edge = fair - price   # rules use the raw edge: a fee-adjusted cutoff dropped bets that still made money (backtest Dec 19 2026)
             if edge > MAX_EDGE:
                 # Too good to be true: usually a wrong score, a home/away mix-up
                 # or a stale feed. Don't tell you to bet; just flag it once.
@@ -688,8 +688,7 @@ class Bot:
             self.alerted.add(slug)
             if not edge_silent(slug):
                 self.note_try("edge", slug, name)
-            payout = (1 - price) / price
-            ev = fair * payout * (1 - FEE) - (1 - fair)
+            ev = model.net_edge(fair, price) / price   # return per $1 after the real US taker fee
             score_txt = " ".join(f"{a}-{b}" for a, b in sets)
             body = (
                 f"{g.get('homeTeam')} vs {g.get('awayTeam')}\n"

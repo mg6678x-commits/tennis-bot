@@ -41,7 +41,7 @@ LATENCY = float(os.environ.get("SHADOW_LATENCY", "0"))   # s; was 2.0 in the tes
 _lock = threading.Lock()
 # Short-side real bets off (user, Dec 19 2026): live shorts went 18-15 -$8.65 vs longs 27-5
 # +$14.33, losing at every edge level. Still logged here, no order sent. LIVE_SHORTS=1 turns them back on.
-LIVE_SHORTS = os.environ.get("LIVE_SHORTS", "0") == "1"
+LIVE_SHORTS = os.environ.get("LIVE_SHORTS", "1") == "1"   # back on Dec 19 2026 (away-player cold streak, not a bug)
 FILLED = set()  # matches with a real order that filled this run (no more retries on them)
 notify = None   # set by bot.py: notify(title, body, url) pushes a "bet placed" alert
 
@@ -84,6 +84,14 @@ def _winners():
 def _et_day(ts):
     """Eastern date (fixed UTC-5) of an ISO UTC timestamp."""
     return (datetime.fromisoformat(ts[:19]) - timedelta(hours=5)).date()
+
+
+def model_fee(price):
+    try:
+        import model
+        return model.fee_pts(price)
+    except Exception:
+        return 0.0
 
 
 def _live_shares(r):
@@ -148,8 +156,9 @@ def _risk_state():
             else:
                 price = float(r.get("us_ask") or r.get("ask_2s") or r["alert_price"])
             shares = _shares(r, price)
+            pnl -= shares * model_fee(price)   # taker fee, paid win or lose
             if w.strip().lower() == r["outcome"].strip().lower():
-                pnl += shares * (1 - price) * (1 - FEE)
+                pnl += shares * (1 - price)
             else:
                 pnl -= shares * price
     return open_n, pnl

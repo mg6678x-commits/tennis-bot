@@ -172,6 +172,25 @@ def american(p):
     return f"+{round(100 * (1 - p) / p)}"
 
 
+# Polymarket US taker fee per share = THETA x p x (1 - p), paid when the bet fills.
+# API rate 0.0695; 70% of it is rebated daily through Dec 31 2026 (docs.polymarket.us/fees).
+FEE_THETA = 0.0695
+REBATE_UNTIL = (2027, 1, 1, 5)   # 12:00 AM ET Jan 1 2027, in UTC (y, m, d, h)
+
+
+def fee_pts(price, now=None):
+    """Fee as points of win chance (per share), after the rebate while it runs."""
+    from datetime import datetime, timezone
+    now = now or datetime.now(timezone.utc)
+    rebate = 0.70 if now < datetime(*REBATE_UNTIL, tzinfo=timezone.utc) else 0.0
+    return FEE_THETA * (1 - rebate) * price * (1 - price)
+
+
+def net_edge(fair, price, now=None):
+    """Edge after the real Polymarket US fee."""
+    return fair - price - fee_pts(price, now)
+
+
 def stake_for(edge, price, live=True):
     """Current stake rules. edge and price are probabilities (0-1)."""
     edge = round(edge, 4)
