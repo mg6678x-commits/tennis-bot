@@ -78,7 +78,7 @@ def refresh_held(log=print):
     if not enabled():
         return
     try:
-        found, cursor = {}, None
+        found, cursor, raw = {}, None, []
         for _ in range(10):
             code, data = _get("/v1/portfolio/positions", {"cursor": cursor} if cursor else None)
             if code != 200:
@@ -93,6 +93,7 @@ def refresh_held(log=print):
                     found[slug] = net
                     meta = pos.get("marketMetadata") or {}
                     log("HELD", slug, "net", net, "outcome", meta.get("outcome"))
+                    raw.append([slug, net, meta.get("outcome", ""), meta.get("title", "")])
             cursor = data.get("nextCursor")
             if data.get("eof", True) or not cursor:
                 break
@@ -100,6 +101,7 @@ def refresh_held(log=print):
             HELD.clear()
             HELD.update(found)
         log("positions held:", len(found))
+        _save_held(raw)
     except Exception as e:  # noqa
         log("positions read error", repr(e))
 
@@ -107,6 +109,22 @@ def refresh_held(log=print):
 # Same-player add-ons: netPositionDecimal is + for the long side, - for the short side
 # (confirmed Dec 18 2026: Hayden Jones, the short side of isabec-hayjon, showed net -1.81).
 SAME_SIDE_ADDS = os.environ.get("SAME_SIDE_ADDS", "1") == "1"
+
+
+def _save_held(rows):
+    """Write the current positions to data/held_positions.csv (saved with the run's data)."""
+    try:
+        import csv
+        from datetime import datetime, timezone
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "held_positions.csv")
+        with open(path, "w", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(["time_utc", "us_slug", "net", "outcome", "title"])
+            now = datetime.now(timezone.utc).isoformat()
+            for r in rows:
+                w.writerow([now] + r)
+    except Exception:
+        pass
 
 
 def holds(us_slug, us_side=None):
