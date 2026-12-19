@@ -43,6 +43,8 @@ ALERT_LOG = "data/alerts_log.csv"  # paper bets, committed to the repo
 ALERT_COLS = ["time_utc", "game", "side", "score", "fair", "price", "edge", "stake",
               "level", "pre_match", "sets_won", "games_diff", "tiebreak", "serving",
               "price_5m_before"]
+PAPER_PREMATCH_LOG = "data/paper_prematch_log.csv"  # silent test (Dec 19 2026): ITF pre-match favorites at 70-90%
+PAPER_DOG45_LOG = "data/paper_dogs45_log.csv"       # silent test (Dec 19 2026): live underdogs 45-50c with 12%+ edge
 PAPER_DOG_LOG = "data/paper_dogs_log.csv"  # silent test: old underdog rule + 30% stop, no phone alert
 PRIOR_FILE = "prior_cache.json"
 MAX_EDGE = 0.25  # edges above this are treated as bad data, not bets
@@ -409,6 +411,8 @@ class Bot:
             with open(SIDE_LOG, newline="") as f:
                 self.alerted |= {r.get("game") for r in csv.DictReader(f)}
         self.paper_dogs = set()   # silent underdog paper test (never pushes)
+        self.paper_pre = self._logged_games(PAPER_PREMATCH_LOG)
+        self.paper_dog45 = self._logged_games(PAPER_DOG45_LOG)
         if os.path.exists(PAPER_DOG_LOG):
             with open(PAPER_DOG_LOG, newline="") as f:
                 self.paper_dogs = {r.get("game") for r in csv.DictReader(f)}
@@ -453,6 +457,28 @@ class Bot:
         lg = str(g.get("leagueAbbreviation", "")).lower()
         slug = str(g.get("slug", "")).lower()
         return any(w in lg or slug.startswith(w) or f"-{w}-" in slug for w in TENNIS_WORDS)
+
+    @staticmethod
+    def _logged_games(path):
+        try:
+            with open(path) as f:
+                return {r.get("game") for r in csv.DictReader(f)}
+        except Exception:
+            return set()
+
+    @staticmethod
+    def _paper_write(path, cols, row):
+        """Silent paper-test log: never pushes, never bets."""
+        try:
+            os.makedirs("data", exist_ok=True)
+            new = not os.path.exists(path)
+            with open(path, "a", newline="") as f:
+                w = csv.writer(f)
+                if new:
+                    w.writerow(cols)
+                w.writerow(row)
+        except Exception as e:  # noqa
+            log("paper log error", repr(e))
 
     def save_priors(self):
         try:
@@ -609,6 +635,15 @@ class Bot:
         prior = self.prior_for(g, info, home_idx)
         if prior is None:
             return
+        slug0 = g.get("slug", "")
+        if slug0.startswith("itf") and slug0 not in self.paper_pre and not is_silent(slug0):
+            fav_p = max(prior, 1 - prior)
+            if 0.70 <= fav_p < 0.90:
+                self.paper_pre.add(slug0)
+                fav = g.get("homeTeam") if prior >= 0.5 else g.get("awayTeam")
+                self._paper_write(PAPER_PREMATCH_LOG, ["time_utc", "game", "side", "prior", "score"],
+                                  [datetime.now(timezone.utc).isoformat(), slug0, fav, round(fav_p, 4),
+                                   g.get("score")])
         tour = self.tour_for(g, info)
         p_home = model.boost_score(prior, model.live_match_prob(prior, tour, sets))
         if p_home is None:
@@ -650,6 +685,13 @@ class Bot:
                 if not self.can_retry("edge", slug):
                     continue   # one edge alert per match; a set 1 winner bet doesn't block it
                 retrying = True    # live: the earlier try didn't fill, try again
+            if 0.45 <= price < 0.50 and edge >= 0.12 and slug not in self.paper_dog45 \
+                    and not is_silent(slug):
+                self.paper_dog45.add(slug)
+                self._paper_write(PAPER_DOG45_LOG, ["time_utc", "game", "side", "score", "fair", "price", "edge"],
+                                  [datetime.now(timezone.utc).isoformat(), slug,
+                                   g.get("homeTeam") if side == 0 else g.get("awayTeam"),
+                                   " ".join(f"{a}-{b}" for a, b in sets), round(fair, 4), price, round(edge, 4)])
             if price < 0.50:
                 # Underdog: no alert any more. Log it silently so we can test
                 # "hold, but sell if the price falls 30% from entry" (grade with tools/grade_dogs.py).
