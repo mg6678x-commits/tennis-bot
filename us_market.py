@@ -69,7 +69,7 @@ def find(slug, home, away):
                 long_side = next((s for s in sides if s.get("long")), sides[0])
                 short_side = next((s for s in sides if s is not long_side), sides[1])
                 cand = {"slug": m["slug"], "long": long_side.get("description", ""),
-                        "short": short_side.get("description", "")}
+                        "short": short_side.get("description", ""), "event": ev.get("id")}
                 if date and date in m["slug"]:
                     best = cand                   # same date: take it
                     break
@@ -80,6 +80,46 @@ def find(slug, home, away):
             break
     found = best
     _cache[slug] = (found, time.time())
+    return found
+
+
+_set_cache = {}
+
+
+def set_market(us, n):
+    """US 'set n winner' market for a moneyline market found by find():
+    {'slug', 'long', 'short'} with the players named like the moneyline, or None.
+    These are Yes/No props ("Will A win set 2 against B?"): Yes = A."""
+    if not us or not us.get("event"):
+        return None
+    key = (us["slug"], n)
+    if key in _set_cache:
+        return _set_cache[key]
+    found = None
+    try:
+        ev = _get(f"/v1/events/{us['event']}")
+        ev = ev.get("event", ev)
+        for m in ev.get("markets") or []:
+            if m.get("sportsMarketType") != f"tennis_set_{n}_winner" or m.get("closed"):
+                continue
+            q = m.get("question", "")
+            hit = re.search(r"Will (.+?) win set \d+ against (.+?)\?", q)
+            if not hit:
+                continue
+            named, other = hit.group(1), hit.group(2)
+            sides = m.get("marketSides") or []
+            yes = next((x for x in sides if str(x.get("description", "")).lower() == "yes"), None)
+            yes_long = bool(yes.get("long")) if yes is not None else True
+            # map back to the moneyline's full names
+            def full(x):
+                return us["long"] if _same(x, us["long"]) else us["short"] if _same(x, us["short"]) else x
+            named, other = full(named), full(other)
+            found = {"slug": m["slug"], "long": named if yes_long else other,
+                     "short": other if yes_long else named}
+            break
+    except Exception:
+        found = None
+    _set_cache[key] = found
     return found
 
 

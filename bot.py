@@ -82,6 +82,9 @@ SET1_PUSH = False
 # Set 3 (decider) bets off (user, Dec 19 2026): 14-10 -$2.59; alert said ~73%, actual 58% vs 62% price.
 # Still logged; the edge check keeps running for that match.
 SET3_BET = False
+# Set 2 winner bets (user, Dec 20 2026): logged set 2 winner alerts went 17-4 +26% (Challenger
+# and WTA, the matches with set markets on Polymarket US). Flat smallest stake; one per match.
+SET2_BET = True
 DECIDER_BANDS = ((0.90, 0.86, 0.78), (0.83, 0.71, 0.63), (0.75, 0.64, 0.56))
 BEST_OF_5 = ("australian open", "wimbledon", "us open", "french open", "roland garros", "davis cup")
 SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals",
@@ -400,6 +403,7 @@ class Bot:
         self.sample_slugs = []
         self.unparsed = {}
         self.alerted = set()  # matches already alerted (also from earlier runs)
+        self.set2_bet = set()   # matches with a set 2 winner bet this run
         self.retry = {}       # (kind, slug) -> {"first", "last", "tries"}: live retries after a miss
         self._pool = ThreadPoolExecutor(max_workers=EVAL_WORKERS)
         self._busy = {}       # match -> newest waiting update (None if none)
@@ -984,7 +988,17 @@ class Bot:
                         f"{model.american(price)} ({price*100:.0f}%), edge {edge*100:.1f} pts\n"
                         f"{stake_txt(stake)}. Don't pay more than "
                         f"{model.american(model.price_limit(fair, price))}.")
-                if not is_silent(slug):
+                set_n = int(float(m.get("line") or 2)) if kind == "tennis_set_winner" else \
+                    (1 if kind == "tennis_first_set_winner" else None)
+                bet2 = (SET2_BET and set_n == 2 and slug.startswith(("atp", "wta"))
+                        and slug not in self.set2_bet)
+                if bet2:
+                    self.set2_bet.add(slug)
+                    shadow.order("set2", slug, outcome, m["tokens"][i], price,
+                                 model.price_limit(fair, price), 1.05, MarketBook.ask, log,
+                                 home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt,
+                                 url=closes.market_url(slug), rx=g.get("_rx"), set_n=2, flat=True)
+                elif not is_silent(slug):
                     push(f"SIDE ${min(stake, TEST_STAKE or stake):.2f}: {outcome}", body, "high", closes.market_url(slug))
                     shadow.order("side", slug, outcome, m["tokens"][i], price,
                                  model.price_limit(fair, price), stake, MarketBook.ask, log,

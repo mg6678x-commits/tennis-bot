@@ -81,6 +81,21 @@ def _winners():
     return out
 
 
+def _set_winners():
+    """(slug, set number) -> winner name, from final scores."""
+    out = {}
+    for path in RESULT_FILES:
+        if not os.path.exists(path):
+            continue
+        with open(path, newline="") as f:
+            for r in csv.DictReader(f):
+                for i, tok in enumerate((r.get("final_score") or "").split(), start=1):
+                    m = re.match(r"(\d+)-(\d+)", tok)
+                    if m and int(m.group(1)) != int(m.group(2)):
+                        out[(r.get("slug", ""), i)] = r.get("home") if int(m.group(1)) > int(m.group(2)) else r.get("away")
+    return out
+
+
 def _et_day(ts):
     """Eastern date (fixed UTC-5) of an ISO UTC timestamp."""
     return (datetime.fromisoformat(ts[:19]) - timedelta(hours=5)).date()
@@ -138,12 +153,15 @@ def _risk_state():
     now = datetime.now(timezone.utc)
     today = (now - timedelta(hours=5)).date()
     wins = _winners()
+    set_wins = _set_winners()
     open_n, pnl = 0, 0.0
     with open(SHADOW_LOG, newline="") as f:
         for r in csv.DictReader(f):
             if not _placed(r):
                 continue
-            w = wins.get(r["slug"])
+            m_set = re.match(r"set(\d)", r["kind"])
+            w = set_wins.get((r["slug"], int(m_set.group(1)))) if m_set and not r["kind"].startswith("set3") \
+                else wins.get(r["slug"])
             if not w:
                 # unsettled: counts as open unless it is over a day old (stale or lost result)
                 if now - datetime.fromisoformat(r["time_utc"][:19]).replace(tzinfo=timezone.utc) < timedelta(hours=24):
@@ -210,7 +228,8 @@ def prewarm(slug, home, away):
 
 
 def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, log=print,
-          home=None, away=None, score="", url=None, retry=False, rx=None, fair=None, flat=False):
+          home=None, away=None, score="", url=None, retry=False, rx=None, fair=None, flat=False,
+          set_n=None):
     """Record a would-be buy. ask_fn(token) -> current global ask (read after the US order).
     home/away: player names, used to find the match on Polymarket US."""
     t_edge = time.monotonic()    # edge found
@@ -240,6 +259,8 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
             if kind != "side" and home and away:      # side markets: moneyline only for now
                 try:
                     us = us_market.find(slug, home, away)
+                    if set_n:                         # set winner bet: that set's own US market
+                        us = us_market.set_market(us, set_n)
                 except Exception as e:
                     log("US lookup error", repr(e))
             row["us_found"] = "yes" if us else ("n/a" if kind == "side" else "no")
@@ -299,7 +320,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                             cost = filled * px
                             price_txt = (f"at {_american(px)} ({px*100:.0f}c)" if known else
                                          f"at {_american(limit)} ({limit*100:.0f}c) or better")
-                            notify(f"BET PLACED ${cost:.2f}: {outcome}",
+                            notify(f"BET PLACED ${cost:.2f}: {outcome}" + (f" (set {set_n})" if set_n else ""),
                                    f"{home} vs {away}\n"
                                    f"Score (home-away): {score or '-'}\n"
                                    f"Bought {outcome} {price_txt}\n"
