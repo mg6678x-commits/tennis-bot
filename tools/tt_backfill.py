@@ -15,7 +15,8 @@ import requests
 
 GAMMA = "https://gamma-api.polymarket.com"
 CLOB = "https://clob.polymarket.com"
-OUT = "data/tt"
+TAG = os.environ.get("TT_TAG", "table-tennis")      # e.g. table-tennis, valorant
+OUT = "data/tt" if TAG == "table-tennis" else f"data/{TAG}"
 DAYS = int(os.environ.get("TT_DAYS", "30"))
 MAX_MATCHES = int(os.environ.get("TT_MAX", "6000"))
 S = requests.Session()
@@ -62,7 +63,7 @@ def main():
     cutoff = datetime.now(timezone.utc) - timedelta(days=DAYS)
     offset, n, t0 = 0, 0, time.time()
     while n < MAX_MATCHES and time.time() - t0 < 270 * 60:
-        evs = get(f"{GAMMA}/events", {"closed": "true", "tag_slug": "table-tennis", "limit": 100,
+        evs = get(f"{GAMMA}/events", {"closed": "true", "tag_slug": TAG, "limit": 100,
                                        "offset": offset, "order": "endDate", "ascending": "false"})
         if not evs:
             break
@@ -90,7 +91,7 @@ def main():
                 hist = get(f"{CLOB}/prices-history", {
                     "market": toks[0], "fidelity": 1,
                     "startTs": int((start - timedelta(minutes=30)).timestamp()),
-                    "endTs": int((start + timedelta(hours=2)).timestamp())})
+                    "endTs": int((start + timedelta(hours=2 if TAG == "table-tennis" else 6)).timestamp())})
                 pts = (hist or {}).get("history") or []
                 if not pts:
                     continue
