@@ -1049,3 +1049,574 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-20T15:51:00+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 4-2,0.55,0.46,0.54,0.45,0.595,0.4936
 2026-12-20T15:51:00+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,6-6,0.74,0.27,0.73,0.26,0.645,0.6191
 2026-12-20T15:51:00+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-5,0.14,0.87,0.13,0.86,0.305,0.1521
+2026-12-20T15:53:02+00:00,itf-elamin1-hilsen1-2026-12-20,itf-elamin1-hilsen1-2026-12-20,men,Ammar Elamin,Yannick Hilsenstein,6-0 3-2,1.0,0.25,0.75,0.0,0.5,0.8374
+2026-12-20T15:53:02+00:00,itf-knani1-carre1-2026-12-20,itf-knani1-carre1-2026-12-20,men,Omar Knani,Pierre Ngijol Carre,6-4 4-2,1.0,0.5,0.5,0.0,0.5,0.9248
+2026-12-20T15:53:02+00:00,itf-simonc1-schlie1-2026-12-20,itf-simonc1-schlie1-2026-12-20,men,David Simoncelli,Julius Schliemann,4-3,1.0,1.0,0.0,0.0,0.555,0.6486
+2026-12-20T15:53:02+00:00,itf-duarte2-billet1-2026-12-20,itf-duarte2-billet1-2026-12-20,women,Marta Bieniecka Zawerthal Duarte,Line Billeter,6-4,1.0,1.0,0.0,0.0,0.5,0.75
+2026-12-20T15:53:02+00:00,itf-boussa1-bill1-2026-12-20,itf-boussa1-bill1-2026-12-20,women,Sarah Boussaffir,Cosima Bill,6-4 0-1,1.0,0.5,0.5,0.0,0.865,0.9193
+2026-12-20T15:53:02+00:00,itf-soussi1-collig1-2026-12-20,itf-soussi1-collig1-2026-12-20,men,Mohamed Malek Soussia,Kylian Collignon,2-3,1.0,1.0,0.0,0.0,0.49,0.4036
+2026-12-20T15:53:02+00:00,itf-iozzi1-gharbi2-2026-12-20,itf-iozzi1-gharbi2-2026-12-20,women,Alice Iozzi,Rima Gharbi,6-1,1.0,1.0,0.0,0.0,0.5,0.75
+2026-12-20T15:53:02+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.199,0.87,0.13,0.801,0.245,0.1173
+2026-12-20T15:53:02+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.957,0.131,0.869,0.043,0.705,0.914
+2026-12-20T15:53:02+00:00,itf-musick1-zielin2-2026-12-20,itf-musick1-zielin2-2026-12-20,men,Strahinja Musicki,Norbert Zielinski,6-2 2-5,1.0,0.25,0.75,0.0,0.5,0.523
+2026-12-20T15:53:02+00:00,itf-zhang7-salves2-2026-12-20,itf-zhang7-salves2-2026-12-20,men,Minghui Zhang,Mathis Salvestre,3-3,1.0,1.0,0.0,0.0,0.5,0.5
+2026-12-20T15:53:02+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-5,0.13,0.88,0.12,0.87,0.305,0.1521
+2026-12-20T15:53:02+00:00,itf-gakhov1-weis1-2026-12-20,itf-gakhov1-weis1-2026-12-20,men,Ivan Gakhov,Alexander Weis,7-6 5-1,1.0,0.01,0.99,0.0,0.595,0.9944
+2026-12-20T15:53:02+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,6-6,0.87,0.14,0.86,0.13,0.645,0.6191
+2026-12-20T15:53:02+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-2,0.56,0.45,0.55,0.44,0.595,0.5429
+2026-12-20T15:53:02+00:00,itf-efremo2-johnso1-2026-12-20,itf-efremo2-johnso1-2026-12-20,women,Ksenia Efremova,Sofia Johnson,3-6 6-7,0.009,1.0,0.0,0.992,0.42,0.0
+2026-12-20T15:54:11+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.205,0.86,0.14,0.795,0.245,0.1173
+2026-12-20T15:54:11+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-5,0.11,0.9,0.1,0.89,0.305,0.1521
+2026-12-20T15:54:11+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,6-6,0.82,0.19,0.81,0.18,0.645,0.6191
+2026-12-20T15:54:11+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-2,0.57,0.44,0.56,0.43,0.595,0.5429
+2026-12-20T15:55:20+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.211,0.85,0.15,0.789,0.245,0.1173
+2026-12-20T15:55:20+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-0,0.11,0.9,0.1,0.89,0.305,0.1346
+2026-12-20T15:55:20+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,6-6,0.84,0.17,0.83,0.16,0.645,0.6191
+2026-12-20T15:55:20+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-2,0.56,0.45,0.55,0.44,0.595,0.5429
+2026-12-20T15:56:28+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.211,0.84,0.16,0.789,0.245,0.1173
+2026-12-20T15:56:28+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.936,0.14,0.86,0.063,0.705,0.914
+2026-12-20T15:56:28+00:00,itf-gakhov1-weis1-2026-12-20,itf-gakhov1-weis1-2026-12-20,men,Ivan Gakhov,Alexander Weis,7-6 5-1,0.99,0.02,0.98,0.01,0.595,0.9944
+2026-12-20T15:56:28+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,6-6,0.76,0.25,0.75,0.24,0.645,0.6191
+2026-12-20T15:57:36+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.277,0.85,0.15,0.723,0.245,0.1173
+2026-12-20T15:57:36+00:00,itf-gakhov1-weis1-2026-12-20,itf-gakhov1-weis1-2026-12-20,men,Ivan Gakhov,Alexander Weis,7-6 5-2,0.998,0.03,0.97,0.002,0.595,0.9839
+2026-12-20T15:57:36+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 0-0,0.87,0.14,0.86,0.13,0.645,0.8383
+2026-12-20T15:57:36+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-3,0.52,0.49,0.51,0.48,0.595,0.5204
+2026-12-20T15:58:43+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.267,0.849,0.151,0.733,0.245,0.1173
+2026-12-20T15:58:43+00:00,itf-gakhov1-weis1-2026-12-20,itf-gakhov1-weis1-2026-12-20,men,Ivan Gakhov,Alexander Weis,7-6 5-2,0.998,0.141,0.859,0.002,0.595,0.9839
+2026-12-20T15:58:43+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-3,0.54,0.47,0.53,0.46,0.595,0.5204
+2026-12-20T15:59:51+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.243,0.85,0.15,0.757,0.245,0.1173
+2026-12-20T15:59:51+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.937,0.129,0.871,0.063,0.705,0.914
+2026-12-20T15:59:51+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-0,0.1,0.91,0.09,0.9,0.305,0.1346
+2026-12-20T15:59:51+00:00,itf-gakhov1-weis1-2026-12-20,itf-gakhov1-weis1-2026-12-20,men,Ivan Gakhov,Alexander Weis,7-6 5-2,0.998,0.01,0.99,0.002,0.595,0.9839
+2026-12-20T15:59:51+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 0-0,0.83,0.18,0.82,0.17,0.645,0.8383
+2026-12-20T15:59:51+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-3,0.44,0.57,0.43,0.56,0.595,0.5204
+2026-12-20T16:00:59+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.239,0.86,0.14,0.761,0.245,0.1173
+2026-12-20T16:00:59+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.93,0.139,0.861,0.07,0.705,0.914
+2026-12-20T16:00:59+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-0,0.09,0.92,0.08,0.91,0.305,0.1346
+2026-12-20T16:00:59+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 0-0,0.81,0.2,0.8,0.19,0.645,0.8383
+2026-12-20T16:00:59+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-3,0.48,0.53,0.47,0.52,0.595,0.5204
+2026-12-20T16:02:07+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.229,0.86,0.14,0.771,0.245,0.1173
+2026-12-20T16:02:07+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-0,0.1,0.91,0.09,0.9,0.305,0.1346
+2026-12-20T16:02:07+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 0-1,0.79,0.22,0.78,0.21,0.645,0.7858
+2026-12-20T16:03:16+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.21,0.85,0.15,0.79,0.245,0.1173
+2026-12-20T16:03:16+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-0,0.08,0.93,0.07,0.92,0.305,0.1346
+2026-12-20T16:03:16+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 0-1,0.83,0.18,0.82,0.17,0.645,0.7858
+2026-12-20T16:03:16+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-3,0.55,0.46,0.54,0.45,0.595,0.5204
+2026-12-20T16:04:24+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.228,0.86,0.14,0.772,0.245,0.1173
+2026-12-20T16:04:24+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 0-1,0.84,0.17,0.83,0.16,0.645,0.7858
+2026-12-20T16:04:24+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-3,0.52,0.49,0.51,0.48,0.595,0.5204
+2026-12-20T16:05:31+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.218,0.859,0.141,0.782,0.245,0.1173
+2026-12-20T16:05:31+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-1,0.08,0.93,0.07,0.92,0.305,0.0951
+2026-12-20T16:05:31+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 0-1,0.87,0.14,0.86,0.13,0.645,0.7858
+2026-12-20T16:05:31+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 5-3,0.57,0.44,0.56,0.43,0.595,0.5204
+2026-12-20T16:06:39+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.938,0.129,0.871,0.062,0.705,0.914
+2026-12-20T16:06:39+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-1,0.05,0.96,0.04,0.95,0.305,0.0951
+2026-12-20T16:06:39+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-1,0.88,0.13,0.87,0.12,0.645,0.8353
+2026-12-20T16:06:39+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 0-0,0.57,0.44,0.56,0.43,0.595,0.5637
+2026-12-20T16:07:47+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.199,0.86,0.14,0.801,0.245,0.1173
+2026-12-20T16:07:47+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.936,0.139,0.861,0.064,0.705,0.914
+2026-12-20T16:07:47+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-1,0.04,0.97,0.03,0.96,0.305,0.0951
+2026-12-20T16:07:47+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-1,0.87,0.14,0.86,0.13,0.645,0.8353
+2026-12-20T16:07:47+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 0-0,0.58,0.43,0.57,0.42,0.595,0.5637
+2026-12-20T16:08:54+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.815,0.185,0.81,0.245,0.1173
+2026-12-20T16:08:54+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-1,0.05,0.96,0.04,0.95,0.305,0.0951
+2026-12-20T16:08:54+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-1,0.86,0.15,0.85,0.14,0.645,0.8353
+2026-12-20T16:10:02+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.84,0.16,0.81,0.245,0.1173
+2026-12-20T16:10:02+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-2,0.04,0.97,0.03,0.96,0.305,0.0592
+2026-12-20T16:10:02+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-1,0.81,0.2,0.79,0.22,0.645,0.8353
+2026-12-20T16:11:09+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.833,0.167,0.82,0.245,0.1173
+2026-12-20T16:11:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.919,0.14,0.86,0.081,0.705,0.914
+2026-12-20T16:11:09+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-2,0.029,0.981,0.019,0.971,0.305,0.0592
+2026-12-20T16:11:09+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-2,0.77,0.24,0.76,0.23,0.645,0.7767
+2026-12-20T16:11:09+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 0-0,0.57,0.44,0.56,0.43,0.595,0.5637
+2026-12-20T16:12:17+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.168,0.867,0.133,0.832,0.245,0.1173
+2026-12-20T16:12:17+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.14,0.86,0.1,0.705,0.914
+2026-12-20T16:12:17+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-2,0.79,0.22,0.78,0.21,0.645,0.7767
+2026-12-20T16:13:24+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-2,0.82,0.19,0.81,0.18,0.645,0.7767
+2026-12-20T16:14:31+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.168,0.85,0.15,0.832,0.245,0.1173
+2026-12-20T16:14:31+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.926,0.142,0.858,0.074,0.705,0.914
+2026-12-20T16:14:31+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-2,0.036,0.966,0.034,0.964,0.305,0.0592
+2026-12-20T16:14:31+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-2,0.83,0.18,0.82,0.17,0.645,0.7767
+2026-12-20T16:15:39+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.929,0.13,0.87,0.071,0.705,0.914
+2026-12-20T16:15:39+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-2,0.028,0.978,0.022,0.972,0.305,0.0592
+2026-12-20T16:15:39+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 1-2,0.86,0.15,0.85,0.14,0.645,0.7767
+2026-12-20T16:16:46+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-2,0.039,0.966,0.034,0.961,0.305,0.0592
+2026-12-20T16:16:46+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 2-2,0.87,0.14,0.86,0.13,0.645,0.8319
+2026-12-20T16:16:46+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 0-0,0.56,0.45,0.55,0.44,0.595,0.5637
+2026-12-20T16:17:54+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.87,0.13,0.84,0.245,0.1173
+2026-12-20T16:17:54+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.932,0.142,0.858,0.068,0.705,0.914
+2026-12-20T16:17:54+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-2,0.046,0.958,0.042,0.951,0.305,0.0592
+2026-12-20T16:17:54+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 2-2,0.88,0.13,0.87,0.12,0.645,0.8319
+2026-12-20T16:17:54+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 0-0,0.66,0.35,0.65,0.34,0.595,0.5637
+2026-12-20T16:19:01+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 2-2,0.89,0.12,0.88,0.11,0.645,0.8319
+2026-12-20T16:19:01+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 1-0,0.76,0.25,0.75,0.24,0.595,0.6953
+2026-12-20T16:20:09+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-2,0.03,0.975,0.025,0.97,0.305,0.0592
+2026-12-20T16:20:09+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 3-2,0.89,0.12,0.88,0.11,0.645,0.8902
+2026-12-20T16:20:09+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 1-0,0.81,0.2,0.8,0.19,0.595,0.6953
+2026-12-20T16:21:16+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.12,0.88,0.09,0.705,0.914
+2026-12-20T16:21:16+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-3,0.024,0.98,0.02,0.976,0.305,0.031
+2026-12-20T16:21:16+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 3-2,0.88,0.13,0.87,0.12,0.645,0.8902
+2026-12-20T16:21:16+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 2-0,0.84,0.17,0.83,0.16,0.595,0.8218
+2026-12-20T16:22:24+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.919,0.11,0.89,0.08,0.705,0.914
+2026-12-20T16:22:24+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 2-0,0.82,0.19,0.81,0.18,0.595,0.8218
+2026-12-20T16:23:32+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.14,0.86,0.1,0.705,0.914
+2026-12-20T16:23:32+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 3-2,0.86,0.15,0.85,0.14,0.645,0.8902
+2026-12-20T16:23:32+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 2-0,0.79,0.22,0.78,0.21,0.595,0.8218
+2026-12-20T16:24:39+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 3-3,0.88,0.13,0.87,0.12,0.645,0.8282
+2026-12-20T16:24:39+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 2-1,0.79,0.22,0.78,0.21,0.595,0.7044
+2026-12-20T16:25:46+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 2-1,0.83,0.18,0.82,0.17,0.595,0.7044
+2026-12-20T16:26:54+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.13,0.87,0.09,0.705,0.914
+2026-12-20T16:26:54+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-3,0.89,0.12,0.88,0.11,0.645,0.8983
+2026-12-20T16:26:54+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 2-1,0.86,0.15,0.85,0.14,0.595,0.7044
+2026-12-20T16:28:01+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.869,0.131,0.83,0.245,0.1173
+2026-12-20T16:28:01+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-3,0.88,0.13,0.87,0.12,0.645,0.8983
+2026-12-20T16:28:01+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 3-1,0.9,0.11,0.89,0.1,0.595,0.844
+2026-12-20T16:29:09+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.87,0.13,0.82,0.245,0.1173
+2026-12-20T16:29:09+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-4,0.01,0.994,0.006,0.99,0.305,0.012
+2026-12-20T16:29:09+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-3,0.86,0.15,0.85,0.14,0.645,0.8983
+2026-12-20T16:29:09+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 3-1,0.96,0.05,0.95,0.04,0.595,0.844
+2026-12-20T16:30:17+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.176,0.86,0.14,0.824,0.245,0.1173
+2026-12-20T16:30:17+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.14,0.86,0.09,0.705,0.914
+2026-12-20T16:30:17+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-4,0.81,0.2,0.8,0.19,0.645,0.8243
+2026-12-20T16:30:17+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-1,0.98,0.03,0.97,0.02,0.595,0.9336
+2026-12-20T16:31:24+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.87,0.13,0.82,0.245,0.1173
+2026-12-20T16:31:24+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-4,0.75,0.26,0.74,0.21,0.645,0.8243
+2026-12-20T16:31:24+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-1,0.982,0.019,0.981,0.018,0.595,0.9336
+2026-12-20T16:32:32+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.883,0.117,0.821,0.245,0.1173
+2026-12-20T16:32:32+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-4,0.82,0.19,0.81,0.18,0.645,0.8243
+2026-12-20T16:32:32+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,2-3,0.42,0.59,0.41,0.58,0.455,0.3726
+2026-12-20T16:33:40+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.909,0.15,0.85,0.091,0.705,0.914
+2026-12-20T16:34:48+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.869,0.131,0.821,0.245,0.1173
+2026-12-20T16:34:48+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.909,0.13,0.87,0.091,0.705,0.914
+2026-12-20T16:34:48+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-5,0.008,0.999,0.001,0.992,0.305,0.0027
+2026-12-20T16:34:48+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-5,0.66,0.35,0.65,0.34,0.645,0.7174
+2026-12-20T16:34:48+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,2-3,0.37,0.64,0.36,0.63,0.455,0.3726
+2026-12-20T16:35:56+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.145,0.855,0.09,0.705,0.914
+2026-12-20T16:35:56+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-5,0.67,0.35,0.65,0.34,0.645,0.7174
+2026-12-20T16:35:56+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-1,0.948,0.053,0.947,0.052,0.595,0.9336
+2026-12-20T16:35:56+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,2-3,0.38,0.63,0.37,0.62,0.455,0.3726
+2026-12-20T16:37:04+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.917,0.12,0.88,0.083,0.705,0.914
+2026-12-20T16:37:04+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-5,0.61,0.4,0.6,0.39,0.645,0.7174
+2026-12-20T16:38:12+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-5,0.62,0.39,0.61,0.38,0.645,0.7174
+2026-12-20T16:38:12+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-1,0.968,0.033,0.967,0.032,0.595,0.9336
+2026-12-20T16:38:12+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,2-3,0.43,0.58,0.42,0.57,0.455,0.3726
+2026-12-20T16:39:21+00:00,itf-sanche3-ce1-2026-12-20,itf-sanche3-ce1-2026-12-20,women,Ana Sofia Sanchez,Gabriela Ce,2-6 0-6,0.001,1.0,0.0,0.999,0.305,0.0
+2026-12-20T16:39:21+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 0-0,0.6,0.41,0.59,0.4,0.645,0.5979
+2026-12-20T16:39:21+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-1,0.921,0.08,0.92,0.079,0.595,0.9336
+2026-12-20T16:39:21+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,3-3,0.42,0.59,0.41,0.58,0.455,0.4586
+2026-12-20T16:40:29+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 0-0,0.59,0.42,0.58,0.41,0.645,0.5979
+2026-12-20T16:40:29+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-2,0.883,0.119,0.881,0.117,0.595,0.8757
+2026-12-20T16:40:29+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,3-3,0.41,0.6,0.4,0.59,0.455,0.4586
+2026-12-20T16:41:37+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.889,0.111,0.82,0.245,0.1173
+2026-12-20T16:41:37+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.925,0.14,0.86,0.075,0.705,0.914
+2026-12-20T16:41:37+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 0-0,0.64,0.37,0.63,0.36,0.645,0.5979
+2026-12-20T16:41:37+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-2,0.898,0.107,0.893,0.102,0.595,0.8757
+2026-12-20T16:41:37+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,3-3,0.44,0.57,0.43,0.56,0.455,0.4586
+2026-12-20T16:42:44+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.169,0.88,0.12,0.831,0.245,0.1173
+2026-12-20T16:42:44+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.917,0.12,0.88,0.083,0.705,0.914
+2026-12-20T16:42:44+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 0-0,0.68,0.33,0.67,0.32,0.645,0.5979
+2026-12-20T16:42:44+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-2,0.884,0.119,0.881,0.116,0.595,0.8757
+2026-12-20T16:42:44+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,3-3,0.46,0.55,0.45,0.54,0.455,0.4586
+2026-12-20T16:43:51+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.919,0.139,0.861,0.081,0.705,0.914
+2026-12-20T16:43:51+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-0,0.68,0.33,0.67,0.32,0.645,0.7113
+2026-12-20T16:43:51+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-3,0.872,0.129,0.871,0.128,0.595,0.7402
+2026-12-20T16:44:59+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.15,0.889,0.111,0.85,0.245,0.1173
+2026-12-20T16:44:59+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-0,0.69,0.32,0.68,0.31,0.645,0.7113
+2026-12-20T16:44:59+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-3,0.897,0.103,0.897,0.102,0.595,0.7402
+2026-12-20T16:44:59+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,3-3,0.53,0.48,0.52,0.47,0.455,0.4586
+2026-12-20T16:46:07+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-0,0.7,0.31,0.69,0.3,0.645,0.7113
+2026-12-20T16:46:07+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,4-3,0.63,0.38,0.62,0.37,0.455,0.5627
+2026-12-20T16:47:14+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.897,0.103,0.84,0.245,0.1173
+2026-12-20T16:47:14+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-0,0.62,0.39,0.61,0.38,0.645,0.7113
+2026-12-20T16:47:14+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-3,0.921,0.081,0.919,0.079,0.595,0.7402
+2026-12-20T16:47:14+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,4-3,0.65,0.36,0.64,0.35,0.455,0.5627
+2026-12-20T16:48:22+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-1,0.56,0.45,0.55,0.44,0.645,0.5903
+2026-12-20T16:48:22+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,4-3,0.64,0.37,0.63,0.36,0.455,0.5627
+2026-12-20T16:49:29+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.168,0.88,0.12,0.832,0.245,0.1173
+2026-12-20T16:49:29+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-1,0.58,0.43,0.57,0.42,0.645,0.5903
+2026-12-20T16:49:29+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 4-3,0.938,0.064,0.936,0.062,0.595,0.7402
+2026-12-20T16:50:36+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.149,0.851,0.09,0.705,0.914
+2026-12-20T16:50:36+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-1,0.59,0.42,0.58,0.41,0.645,0.5903
+2026-12-20T16:50:36+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 5-3,0.934,0.067,0.933,0.066,0.595,0.9233
+2026-12-20T16:50:36+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,4-3,0.67,0.34,0.66,0.33,0.455,0.5627
+2026-12-20T16:51:44+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.169,0.831,0.09,0.705,0.914
+2026-12-20T16:51:44+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 1-1,0.63,0.38,0.62,0.37,0.645,0.5903
+2026-12-20T16:51:44+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,5-3,0.68,0.33,0.67,0.32,0.455,0.6692
+2026-12-20T16:52:51+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.159,0.841,0.09,0.705,0.914
+2026-12-20T16:52:51+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.67,0.34,0.66,0.33,0.645,0.7167
+2026-12-20T16:52:51+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 5-3,0.969,0.034,0.968,0.031,0.595,0.9233
+2026-12-20T16:52:51+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,5-3,0.67,0.34,0.66,0.33,0.455,0.6692
+2026-12-20T16:53:59+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.72,0.29,0.71,0.28,0.645,0.7167
+2026-12-20T16:53:59+00:00,6909571,atp-batalla-kicker-2026-12-20,men,Oriol Roca Batalla,Nicolas Kicker,4-6 6-3 6-3,1.0,0.001,0.999,0.0,0.595,1.0
+2026-12-20T16:53:59+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,5-3,0.7,0.31,0.69,0.3,0.455,0.6692
+2026-12-20T16:55:06+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.169,0.89,0.11,0.831,0.245,0.1173
+2026-12-20T16:55:06+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.189,0.811,0.1,0.705,0.914
+2026-12-20T16:55:06+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.65,0.36,0.64,0.35,0.645,0.7167
+2026-12-20T16:55:06+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-0,0.73,0.28,0.72,0.27,0.455,0.7191
+2026-12-20T16:56:14+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.61,0.4,0.6,0.39,0.645,0.7167
+2026-12-20T16:57:21+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.889,0.111,0.82,0.245,0.1173
+2026-12-20T16:57:21+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.199,0.801,0.11,0.705,0.914
+2026-12-20T16:57:21+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.69,0.32,0.68,0.31,0.645,0.7167
+2026-12-20T16:57:21+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-0,0.74,0.27,0.73,0.26,0.455,0.7191
+2026-12-20T16:58:28+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.183,0.817,0.11,0.705,0.914
+2026-12-20T16:58:28+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.66,0.35,0.65,0.34,0.645,0.7167
+2026-12-20T16:58:28+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-0,0.72,0.29,0.71,0.28,0.455,0.7191
+2026-12-20T16:59:35+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.65,0.36,0.64,0.35,0.645,0.7167
+2026-12-20T16:59:35+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-0,0.69,0.32,0.68,0.31,0.455,0.7191
+2026-12-20T17:00:42+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.69,0.32,0.68,0.31,0.645,0.7167
+2026-12-20T17:00:42+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-0,0.67,0.34,0.66,0.33,0.455,0.7191
+2026-12-20T17:01:49+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.77,0.24,0.76,0.23,0.645,0.7167
+2026-12-20T17:01:49+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-0,0.66,0.35,0.65,0.34,0.455,0.7191
+2026-12-20T17:02:56+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.901,0.091,0.83,0.245,0.1173
+2026-12-20T17:02:56+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.173,0.827,0.1,0.705,0.914
+2026-12-20T17:02:56+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.72,0.29,0.71,0.28,0.645,0.7167
+2026-12-20T17:02:56+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-1,0.6,0.41,0.59,0.4,0.455,0.6467
+2026-12-20T17:04:03+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.89,0.11,0.83,0.245,0.1173
+2026-12-20T17:04:03+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.174,0.826,0.09,0.705,0.914
+2026-12-20T17:04:03+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-1,0.66,0.35,0.65,0.34,0.645,0.7167
+2026-12-20T17:04:03+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-1,0.57,0.44,0.56,0.43,0.455,0.6467
+2026-12-20T17:05:10+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.889,0.111,0.84,0.245,0.1173
+2026-12-20T17:05:10+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-2,0.62,0.39,0.61,0.38,0.645,0.5819
+2026-12-20T17:06:17+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-2,0.64,0.37,0.63,0.36,0.645,0.5819
+2026-12-20T17:06:17+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-1,0.56,0.45,0.55,0.44,0.455,0.6467
+2026-12-20T17:07:24+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.887,0.113,0.83,0.245,0.1173
+2026-12-20T17:07:24+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 2-2,0.68,0.33,0.67,0.32,0.645,0.5819
+2026-12-20T17:07:24+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-2,0.55,0.46,0.54,0.45,0.455,0.5757
+2026-12-20T17:08:31+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 3-2,0.69,0.32,0.68,0.31,0.645,0.727
+2026-12-20T17:08:31+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-2,0.56,0.45,0.55,0.44,0.455,0.5757
+2026-12-20T17:10:45+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 3-2,0.63,0.38,0.62,0.37,0.645,0.727
+2026-12-20T17:10:45+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 0-2,0.55,0.46,0.54,0.45,0.455,0.5757
+2026-12-20T17:11:52+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.121,0.879,0.09,0.705,0.914
+2026-12-20T17:11:52+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 3-2,0.71,0.3,0.7,0.29,0.645,0.727
+2026-12-20T17:11:52+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 1-2,0.56,0.45,0.55,0.44,0.455,0.6404
+2026-12-20T17:12:59+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.163,0.837,0.09,0.705,0.914
+2026-12-20T17:12:59+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 3-2,0.81,0.2,0.8,0.19,0.645,0.727
+2026-12-20T17:14:06+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.898,0.102,0.84,0.245,0.1173
+2026-12-20T17:14:06+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 3-2,0.65,0.36,0.64,0.35,0.645,0.727
+2026-12-20T17:14:06+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 1-2,0.53,0.48,0.52,0.47,0.455,0.6404
+2026-12-20T17:15:13+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.177,0.823,0.09,0.705,0.914
+2026-12-20T17:15:13+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 3-3,0.68,0.33,0.67,0.32,0.645,0.5728
+2026-12-20T17:15:13+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 1-2,0.52,0.49,0.51,0.48,0.455,0.6404
+2026-12-20T17:16:20+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.11,0.919,0.081,0.89,0.245,0.1173
+2026-12-20T17:16:20+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 3-3,0.7,0.31,0.69,0.3,0.645,0.5728
+2026-12-20T17:16:20+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 1-3,0.51,0.5,0.5,0.49,0.455,0.562
+2026-12-20T17:17:27+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.142,0.918,0.082,0.858,0.245,0.1173
+2026-12-20T17:17:27+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.149,0.851,0.09,0.705,0.914
+2026-12-20T17:17:27+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 4-3,0.7,0.31,0.69,0.3,0.645,0.7471
+2026-12-20T17:17:27+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 1-3,0.48,0.53,0.47,0.52,0.455,0.562
+2026-12-20T17:18:34+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.906,0.094,0.84,0.245,0.1173
+2026-12-20T17:18:34+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.173,0.827,0.09,0.705,0.914
+2026-12-20T17:18:34+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 4-3,0.71,0.3,0.7,0.29,0.645,0.7471
+2026-12-20T17:18:34+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 1-3,0.47,0.54,0.46,0.53,0.455,0.562
+2026-12-20T17:19:41+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.897,0.103,0.83,0.245,0.1173
+2026-12-20T17:19:41+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 4-3,0.73,0.28,0.72,0.27,0.645,0.7471
+2026-12-20T17:19:41+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 1-3,0.48,0.53,0.47,0.52,0.455,0.562
+2026-12-20T17:20:48+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 4-3,0.82,0.19,0.81,0.18,0.645,0.7471
+2026-12-20T17:20:48+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 2-3,0.51,0.5,0.5,0.49,0.455,0.6313
+2026-12-20T17:21:55+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.9,0.1,0.84,0.245,0.1173
+2026-12-20T17:21:55+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 5-3,0.97,0.04,0.96,0.03,0.645,0.9079
+2026-12-20T17:21:55+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 2-3,0.52,0.49,0.51,0.48,0.455,0.6313
+2026-12-20T17:23:02+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.15,0.9,0.1,0.85,0.245,0.1173
+2026-12-20T17:23:02+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.929,0.13,0.87,0.071,0.705,0.914
+2026-12-20T17:23:02+00:00,6909565,wta-alexand-garland-2026-12-20,women,Ekaterina Alexandrova,Joanna Garland,7-6 4-6 5-3,0.999,0.003,0.997,0.001,0.645,0.9079
+2026-12-20T17:23:02+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 2-3,0.49,0.52,0.48,0.51,0.455,0.6313
+2026-12-20T17:24:09+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.159,0.89,0.11,0.841,0.245,0.1173
+2026-12-20T17:24:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.928,0.12,0.88,0.072,0.705,0.914
+2026-12-20T17:24:09+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 2-4,0.48,0.53,0.47,0.52,0.455,0.543
+2026-12-20T17:25:16+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.92,0.139,0.861,0.08,0.705,0.914
+2026-12-20T17:25:16+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 2-4,0.49,0.52,0.48,0.51,0.455,0.543
+2026-12-20T17:26:23+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.857,0.152,0.848,0.143,0.705,0.914
+2026-12-20T17:26:23+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-4,0.49,0.52,0.48,0.51,0.455,0.6177
+2026-12-20T17:27:29+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-4,0.48,0.53,0.47,0.52,0.455,0.6177
+2026-12-20T17:28:36+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.157,0.912,0.088,0.843,0.245,0.1173
+2026-12-20T17:28:36+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-4,0.47,0.54,0.46,0.53,0.455,0.6177
+2026-12-20T17:28:36+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-3,0.77,0.24,0.76,0.23,0.825,0.7378
+2026-12-20T17:29:43+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.14,0.91,0.09,0.86,0.245,0.1173
+2026-12-20T17:29:43+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.92,0.109,0.891,0.08,0.705,0.914
+2026-12-20T17:29:43+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-4,0.48,0.53,0.47,0.52,0.455,0.6177
+2026-12-20T17:29:43+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-3,0.78,0.23,0.77,0.22,0.825,0.7378
+2026-12-20T17:30:50+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.138,0.899,0.101,0.862,0.245,0.1173
+2026-12-20T17:30:50+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.933,0.084,0.916,0.065,0.705,0.914
+2026-12-20T17:30:50+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-5,0.47,0.54,0.46,0.53,0.455,0.5148
+2026-12-20T17:31:57+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-5,0.46,0.55,0.45,0.54,0.455,0.5148
+2026-12-20T17:31:57+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-3,0.77,0.24,0.76,0.23,0.825,0.7378
+2026-12-20T17:33:04+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.138,0.889,0.111,0.862,0.245,0.1173
+2026-12-20T17:33:04+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-5,0.45,0.56,0.44,0.55,0.455,0.5148
+2026-12-20T17:33:04+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-3,0.71,0.31,0.69,0.29,0.825,0.7378
+2026-12-20T17:34:11+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.928,0.1,0.9,0.072,0.705,0.914
+2026-12-20T17:34:11+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-5,0.43,0.58,0.42,0.57,0.455,0.5148
+2026-12-20T17:34:11+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-3,0.61,0.4,0.6,0.39,0.825,0.7378
+2026-12-20T17:35:18+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-0,0.41,0.6,0.4,0.59,0.455,0.47
+2026-12-20T17:35:18+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-4,0.58,0.43,0.56,0.43,0.825,0.6481
+2026-12-20T17:36:25+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.148,0.867,0.133,0.852,0.245,0.1173
+2026-12-20T17:36:25+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-4,0.56,0.45,0.55,0.44,0.825,0.6481
+2026-12-20T17:37:32+00:00,itf-elamin1-hilsen1-2026-12-20,itf-elamin1-hilsen1-2026-12-20,men,Ammar Elamin,Yannick Hilsenstein,6-0 3-3,1.0,0.25,0.75,0.0,0.5,0.75
+2026-12-20T17:37:32+00:00,itf-simonc1-schlie1-2026-12-20,itf-simonc1-schlie1-2026-12-20,men,David Simoncelli,Julius Schliemann,4-4,1.0,1.0,0.0,0.0,0.555,0.549
+2026-12-20T17:37:32+00:00,itf-iozzi1-gharbi2-2026-12-20,itf-iozzi1-gharbi2-2026-12-20,women,Alice Iozzi,Rima Gharbi,6-1 2-0,1.0,0.5,0.5,0.0,0.5,0.8752
+2026-12-20T17:37:32+00:00,itf-zhang7-salves2-2026-12-20,itf-zhang7-salves2-2026-12-20,men,Minghui Zhang,Mathis Salvestre,6-4 0-1,1.0,0.5,0.5,0.0,0.5,0.6798
+2026-12-20T17:37:32+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-4,0.62,0.41,0.59,0.38,0.825,0.6481
+2026-12-20T17:38:39+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-4,0.61,0.4,0.6,0.39,0.825,0.6481
+2026-12-20T17:39:45+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-0,0.37,0.64,0.36,0.63,0.455,0.47
+2026-12-20T17:39:45+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-4,0.63,0.38,0.62,0.37,0.825,0.6481
+2026-12-20T17:40:51+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-4,0.59,0.42,0.58,0.41,0.825,0.6481
+2026-12-20T17:41:58+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-1,0.36,0.65,0.35,0.64,0.455,0.3334
+2026-12-20T17:41:58+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-5,0.56,0.45,0.55,0.44,0.825,0.5766
+2026-12-20T17:43:04+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.93,0.09,0.91,0.07,0.705,0.914
+2026-12-20T17:43:04+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-1,0.38,0.63,0.37,0.62,0.455,0.3334
+2026-12-20T17:43:04+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-5,0.57,0.45,0.55,0.43,0.825,0.5766
+2026-12-20T17:44:11+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-1,0.33,0.68,0.32,0.67,0.455,0.3334
+2026-12-20T17:44:11+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-5,0.56,0.45,0.55,0.44,0.825,0.5766
+2026-12-20T17:45:18+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.898,0.159,0.841,0.11,0.705,0.914
+2026-12-20T17:45:18+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-5,0.55,0.46,0.54,0.45,0.825,0.5766
+2026-12-20T17:46:24+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.155,0.845,0.12,0.705,0.914
+2026-12-20T17:46:24+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-1,0.26,0.75,0.25,0.74,0.455,0.3334
+2026-12-20T17:46:24+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 0-0,0.55,0.46,0.54,0.45,0.825,0.5383
+2026-12-20T17:47:31+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-2,0.12,0.89,0.11,0.88,0.455,0.1994
+2026-12-20T17:48:37+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-2,0.11,0.9,0.1,0.89,0.455,0.1994
+2026-12-20T17:49:44+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.158,0.87,0.13,0.842,0.245,0.1173
+2026-12-20T17:49:44+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-2,0.15,0.86,0.14,0.85,0.455,0.1994
+2026-12-20T17:50:50+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-2,0.1,0.91,0.09,0.9,0.455,0.1994
+2026-12-20T17:51:56+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.16,0.84,0.11,0.705,0.914
+2026-12-20T17:51:56+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-3,0.09,0.92,0.08,0.91,0.455,0.1023
+2026-12-20T17:53:03+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.169,0.86,0.14,0.831,0.245,0.1173
+2026-12-20T17:53:03+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-3,0.1,0.91,0.09,0.9,0.455,0.1023
+2026-12-20T17:54:10+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 0-0,0.59,0.41,0.59,0.4,0.825,0.5383
+2026-12-20T17:55:16+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-3,0.08,0.93,0.07,0.92,0.455,0.1023
+2026-12-20T17:55:16+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.67,0.34,0.66,0.33,0.825,0.6083
+2026-12-20T17:56:23+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.168,0.879,0.121,0.832,0.245,0.1173
+2026-12-20T17:56:23+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 0-3,0.1,0.91,0.09,0.9,0.455,0.1023
+2026-12-20T17:56:23+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.68,0.33,0.67,0.32,0.825,0.6083
+2026-12-20T17:57:29+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 1-3,0.1,0.91,0.09,0.9,0.455,0.1736
+2026-12-20T17:57:29+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.65,0.37,0.61,0.38,0.825,0.6083
+2026-12-20T17:58:36+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.889,0.111,0.83,0.245,0.1173
+2026-12-20T17:58:36+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.16,0.84,0.09,0.705,0.914
+2026-12-20T17:58:36+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 1-3,0.08,0.93,0.07,0.92,0.455,0.1736
+2026-12-20T17:58:36+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.63,0.38,0.62,0.37,0.825,0.6083
+2026-12-20T17:59:42+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 1-4,0.08,0.93,0.07,0.92,0.455,0.0752
+2026-12-20T18:00:49+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.162,0.838,0.1,0.705,0.914
+2026-12-20T18:00:49+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.67,0.34,0.66,0.33,0.825,0.6083
+2026-12-20T18:01:55+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.61,0.4,0.6,0.39,0.825,0.6083
+2026-12-20T18:03:02+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.168,0.832,0.09,0.705,0.914
+2026-12-20T18:03:02+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 1-4,0.09,0.92,0.08,0.91,0.455,0.0752
+2026-12-20T18:03:02+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.66,0.35,0.65,0.34,0.825,0.6083
+2026-12-20T18:04:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.161,0.839,0.1,0.705,0.914
+2026-12-20T18:04:09+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-4,0.07,0.94,0.06,0.93,0.455,0.1377
+2026-12-20T18:04:09+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-0,0.56,0.45,0.55,0.44,0.825,0.6083
+2026-12-20T18:05:15+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-4,0.1,0.91,0.09,0.9,0.455,0.1377
+2026-12-20T18:05:15+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-1,0.58,0.43,0.57,0.42,0.825,0.5267
+2026-12-20T18:06:22+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.902,0.098,0.83,0.245,0.1173
+2026-12-20T18:06:22+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-4,0.11,0.9,0.1,0.89,0.455,0.1377
+2026-12-20T18:06:22+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-1,0.55,0.46,0.54,0.45,0.825,0.5267
+2026-12-20T18:07:28+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.902,0.098,0.82,0.245,0.1173
+2026-12-20T18:07:28+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-4,0.07,0.94,0.06,0.93,0.455,0.1377
+2026-12-20T18:07:28+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-1,0.52,0.5,0.5,0.48,0.825,0.5267
+2026-12-20T18:08:35+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.169,0.831,0.09,0.705,0.914
+2026-12-20T18:08:35+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-1,0.51,0.5,0.5,0.49,0.825,0.5267
+2026-12-20T18:09:42+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-5,0.05,0.96,0.04,0.95,0.455,0.0416
+2026-12-20T18:09:42+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.48,0.53,0.47,0.52,0.825,0.407
+2026-12-20T18:10:48+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.889,0.111,0.82,0.245,0.1173
+2026-12-20T18:10:48+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.169,0.831,0.1,0.705,0.914
+2026-12-20T18:10:48+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-5,0.04,0.97,0.03,0.96,0.455,0.0416
+2026-12-20T18:10:48+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.31,0.72,0.28,0.69,0.825,0.407
+2026-12-20T18:11:55+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.889,0.111,0.83,0.245,0.1173
+2026-12-20T18:11:55+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-5,0.02,0.99,0.01,0.98,0.455,0.0416
+2026-12-20T18:11:55+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.34,0.67,0.33,0.66,0.825,0.407
+2026-12-20T18:13:01+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.89,0.11,0.84,0.245,0.1173
+2026-12-20T18:13:01+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.163,0.837,0.12,0.705,0.914
+2026-12-20T18:13:01+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-5,0.031,0.972,0.028,0.969,0.455,0.0416
+2026-12-20T18:13:01+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.33,0.68,0.32,0.67,0.825,0.407
+2026-12-20T18:14:08+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.86,0.16,0.84,0.14,0.705,0.914
+2026-12-20T18:14:08+00:00,6909567,atp-alve-ficovic-2026-12-20,men,Mateus Cardoso Alves,Juan Pablo Ficovich,6-3 3-6 2-5,0.001,1.0,0.0,0.999,0.455,0.0416
+2026-12-20T18:14:08+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.36,0.65,0.35,0.64,0.825,0.407
+2026-12-20T18:15:14+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.159,0.879,0.121,0.841,0.245,0.1173
+2026-12-20T18:15:14+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.31,0.71,0.29,0.69,0.825,0.407
+2026-12-20T18:16:21+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.28,0.73,0.27,0.72,0.825,0.407
+2026-12-20T18:17:27+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.85,0.186,0.814,0.15,0.705,0.914
+2026-12-20T18:17:27+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.24,0.77,0.23,0.76,0.825,0.407
+2026-12-20T18:18:33+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.927,0.18,0.82,0.08,0.705,0.914
+2026-12-20T18:18:33+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.3,0.72,0.28,0.7,0.825,0.407
+2026-12-20T18:19:39+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.908,0.139,0.861,0.092,0.705,0.914
+2026-12-20T18:19:39+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.34,0.67,0.33,0.66,0.825,0.407
+2026-12-20T18:20:45+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.172,0.899,0.101,0.828,0.245,0.1173
+2026-12-20T18:20:45+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.92,0.151,0.849,0.08,0.705,0.914
+2026-12-20T18:20:45+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 1-2,0.37,0.64,0.36,0.63,0.825,0.407
+2026-12-20T18:21:51+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.888,0.112,0.83,0.245,0.1173
+2026-12-20T18:21:51+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 2-2,0.43,0.6,0.4,0.57,0.825,0.5141
+2026-12-20T18:22:57+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.919,0.129,0.871,0.081,0.705,0.914
+2026-12-20T18:22:57+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 2-2,0.45,0.56,0.44,0.55,0.825,0.5141
+2026-12-20T18:24:03+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 2-2,0.5,0.51,0.49,0.49,0.825,0.5141
+2026-12-20T18:25:08+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-2,0.56,0.45,0.55,0.44,0.825,0.606
+2026-12-20T18:27:20+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.889,0.111,0.82,0.245,0.1173
+2026-12-20T18:27:20+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.919,0.119,0.881,0.081,0.705,0.914
+2026-12-20T18:27:20+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-2,0.55,0.46,0.54,0.45,0.825,0.606
+2026-12-20T18:28:26+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-2,0.58,0.43,0.57,0.42,0.825,0.606
+2026-12-20T18:29:32+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.884,0.116,0.81,0.245,0.1173
+2026-12-20T18:29:32+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-2,0.61,0.4,0.6,0.39,0.825,0.606
+2026-12-20T18:30:38+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-2,0.5,0.51,0.49,0.5,0.825,0.606
+2026-12-20T18:31:44+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-2,0.43,0.58,0.42,0.57,0.825,0.606
+2026-12-20T18:32:50+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.92,0.13,0.87,0.08,0.705,0.914
+2026-12-20T18:32:50+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-3,0.45,0.56,0.44,0.55,0.825,0.5002
+2026-12-20T18:33:56+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.86,0.14,0.81,0.245,0.1173
+2026-12-20T18:33:56+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.932,0.136,0.864,0.068,0.705,0.914
+2026-12-20T18:33:56+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-3,0.5,0.51,0.49,0.5,0.825,0.5002
+2026-12-20T18:35:03+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.2,0.859,0.141,0.8,0.245,0.1173
+2026-12-20T18:35:03+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.15,0.85,0.09,0.705,0.914
+2026-12-20T18:35:03+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 3-3,0.53,0.48,0.52,0.47,0.825,0.5002
+2026-12-20T18:36:09+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.209,0.8,0.2,0.791,0.245,0.1173
+2026-12-20T18:36:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.14,0.86,0.09,0.705,0.914
+2026-12-20T18:36:09+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 4-3,0.56,0.45,0.55,0.44,0.825,0.61
+2026-12-20T18:37:15+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.129,0.871,0.09,0.705,0.914
+2026-12-20T18:38:21+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 4-3,0.61,0.4,0.6,0.39,0.825,0.61
+2026-12-20T18:39:27+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 4-3,0.63,0.38,0.62,0.37,0.825,0.61
+2026-12-20T18:40:33+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 5-3,0.68,0.33,0.67,0.32,0.825,0.7026
+2026-12-20T18:41:39+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 5-3,0.7,0.31,0.69,0.3,0.825,0.7026
+2026-12-20T18:42:45+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.2,0.879,0.121,0.8,0.245,0.1173
+2026-12-20T18:42:45+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 5-3,0.71,0.3,0.7,0.29,0.825,0.7026
+2026-12-20T18:43:51+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 0-0,0.74,0.27,0.73,0.26,0.825,0.7337
+2026-12-20T18:44:56+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.879,0.121,0.81,0.245,0.1173
+2026-12-20T18:46:03+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.92,0.119,0.881,0.08,0.705,0.914
+2026-12-20T18:46:03+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 0-0,0.75,0.26,0.74,0.25,0.825,0.7337
+2026-12-20T18:47:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.12,0.88,0.09,0.705,0.914
+2026-12-20T18:47:09+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 0-0,0.74,0.27,0.73,0.26,0.825,0.7337
+2026-12-20T18:48:15+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.859,0.141,0.81,0.245,0.1173
+2026-12-20T18:48:15+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.92,0.13,0.87,0.08,0.705,0.914
+2026-12-20T18:49:21+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.869,0.131,0.82,0.245,0.1173
+2026-12-20T18:49:21+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.13,0.87,0.09,0.705,0.914
+2026-12-20T18:50:27+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 0-0,0.77,0.24,0.76,0.23,0.825,0.7337
+2026-12-20T18:51:33+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 0-0,0.78,0.23,0.77,0.22,0.825,0.7337
+2026-12-20T18:53:45+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.88,0.12,0.82,0.245,0.1173
+2026-12-20T18:53:45+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.179,0.821,0.09,0.705,0.914
+2026-12-20T18:53:45+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 0-0,0.81,0.2,0.8,0.19,0.825,0.7337
+2026-12-20T18:54:51+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.88,0.12,0.81,0.245,0.1173
+2026-12-20T18:54:51+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.91,0.169,0.831,0.1,0.705,0.914
+2026-12-20T18:54:51+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 1-0,0.81,0.2,0.8,0.19,0.825,0.8291
+2026-12-20T18:55:57+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.171,0.829,0.1,0.705,0.914
+2026-12-20T18:55:57+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 1-0,0.84,0.17,0.83,0.16,0.825,0.8291
+2026-12-20T18:57:03+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 1-0,0.81,0.2,0.8,0.19,0.825,0.8291
+2026-12-20T18:58:08+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.87,0.13,0.82,0.245,0.1173
+2026-12-20T18:58:08+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.149,0.851,0.1,0.705,0.914
+2026-12-20T18:58:08+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 1-0,0.85,0.16,0.84,0.15,0.825,0.8291
+2026-12-20T18:59:15+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.889,0.111,0.83,0.245,0.1173
+2026-12-20T18:59:15+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.149,0.851,0.11,0.705,0.914
+2026-12-20T18:59:15+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 1-0,0.91,0.07,0.93,0.06,0.825,0.8291
+2026-12-20T19:00:20+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.172,0.828,0.1,0.705,0.914
+2026-12-20T19:00:20+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 2-0,0.94,0.07,0.93,0.06,0.825,0.9119
+2026-12-20T19:01:27+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.87,0.13,0.84,0.245,0.1173
+2026-12-20T19:01:27+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.159,0.841,0.11,0.705,0.914
+2026-12-20T19:01:27+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 2-0,0.96,0.05,0.95,0.03,0.825,0.9119
+2026-12-20T19:02:33+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.85,0.15,0.81,0.245,0.1173
+2026-12-20T19:02:33+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 2-0,0.949,0.059,0.941,0.051,0.825,0.9119
+2026-12-20T19:03:39+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.2,0.87,0.13,0.8,0.245,0.1173
+2026-12-20T19:03:39+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.899,0.171,0.829,0.101,0.705,0.914
+2026-12-20T19:03:39+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 2-0,0.97,0.031,0.969,0.03,0.825,0.9119
+2026-12-20T19:04:44+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.165,0.87,0.13,0.835,0.245,0.1173
+2026-12-20T19:04:44+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 2-0,0.953,0.057,0.943,0.047,0.825,0.9119
+2026-12-20T19:05:50+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.165,0.86,0.14,0.835,0.245,0.1173
+2026-12-20T19:05:50+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 2-0,0.975,0.034,0.966,0.025,0.825,0.9119
+2026-12-20T19:06:56+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.188,0.86,0.14,0.812,0.245,0.1173
+2026-12-20T19:06:56+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 3-0,0.976,0.033,0.967,0.024,0.825,0.9594
+2026-12-20T19:08:02+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.199,0.84,0.16,0.801,0.245,0.1173
+2026-12-20T19:08:02+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.159,0.841,0.11,0.705,0.914
+2026-12-20T19:09:08+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.899,0.174,0.826,0.101,0.705,0.914
+2026-12-20T19:09:08+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 3-0,0.965,0.043,0.957,0.035,0.825,0.9594
+2026-12-20T19:10:14+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.889,0.111,0.82,0.245,0.1173
+2026-12-20T19:10:14+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 3-0,0.975,0.031,0.969,0.025,0.825,0.9594
+2026-12-20T19:11:20+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.86,0.14,0.82,0.245,0.1173
+2026-12-20T19:12:26+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.889,0.17,0.83,0.111,0.705,0.914
+2026-12-20T19:12:26+00:00,itf-lopez4-darder1-2026-12-20,itf-lopez4-darder1-2026-12-20,men,Noah Lopez,Vito Antonio Darderi,2-6 6-3 3-0,1.0,0.001,0.999,0.0,0.825,0.9594
+2026-12-20T19:15:43+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.88,0.12,0.81,0.245,0.1173
+2026-12-20T19:16:49+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.189,0.87,0.13,0.811,0.245,0.1173
+2026-12-20T19:17:54+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.199,0.87,0.13,0.801,0.245,0.1173
+2026-12-20T19:19:00+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.17,0.83,0.13,0.705,0.914
+2026-12-20T19:20:05+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.199,0.86,0.14,0.801,0.245,0.1173
+2026-12-20T19:21:11+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.185,0.86,0.14,0.815,0.245,0.1173
+2026-12-20T19:21:11+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.18,0.82,0.11,0.705,0.914
+2026-12-20T19:23:22+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.879,0.121,0.821,0.245,0.1173
+2026-12-20T19:26:38+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.85,0.15,0.82,0.245,0.1173
+2026-12-20T19:26:38+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.17,0.83,0.12,0.705,0.914
+2026-12-20T19:27:43+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.86,0.14,0.83,0.245,0.1173
+2026-12-20T19:32:05+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.165,0.85,0.15,0.835,0.245,0.1173
+2026-12-20T19:33:11+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.86,0.14,0.84,0.245,0.1173
+2026-12-20T19:34:16+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.172,0.862,0.138,0.828,0.245,0.1173
+2026-12-20T19:35:22+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.86,0.14,0.81,0.245,0.1173
+2026-12-20T19:36:27+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.185,0.85,0.15,0.815,0.245,0.1173
+2026-12-20T19:37:33+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.869,0.131,0.821,0.245,0.1173
+2026-12-20T19:38:39+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.86,0.14,0.81,0.245,0.1173
+2026-12-20T19:39:44+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.24,0.843,0.16,0.761,0.245,0.1173
+2026-12-20T19:40:49+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.234,0.86,0.14,0.766,0.245,0.1173
+2026-12-20T19:40:49+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.85,0.17,0.83,0.15,0.705,0.914
+2026-12-20T19:41:55+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.859,0.141,0.82,0.245,0.1173
+2026-12-20T19:43:00+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.219,0.868,0.132,0.781,0.245,0.1173
+2026-12-20T19:44:06+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.229,0.855,0.145,0.771,0.245,0.1173
+2026-12-20T19:44:06+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.17,0.83,0.13,0.705,0.914
+2026-12-20T19:46:17+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.196,0.855,0.145,0.804,0.245,0.1173
+2026-12-20T19:47:22+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.239,0.855,0.145,0.761,0.245,0.1173
+2026-12-20T19:48:29+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.21,0.853,0.148,0.79,0.245,0.1173
+2026-12-20T19:49:37+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.244,0.851,0.149,0.756,0.245,0.1173
+2026-12-20T19:50:44+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.222,0.846,0.154,0.778,0.245,0.1173
+2026-12-20T19:50:44+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.889,0.179,0.821,0.111,0.705,0.914
+2026-12-20T19:51:50+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.244,0.849,0.151,0.756,0.245,0.1173
+2026-12-20T19:54:00+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.232,0.841,0.159,0.768,0.245,0.1173
+2026-12-20T19:56:11+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.216,0.84,0.16,0.784,0.245,0.1173
+2026-12-20T19:57:16+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.204,0.84,0.16,0.796,0.245,0.1173
+2026-12-20T19:58:22+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.84,0.16,0.81,0.245,0.1173
+2026-12-20T20:00:32+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.14,0.868,0.132,0.86,0.245,0.1173
+2026-12-20T20:01:38+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.167,0.867,0.133,0.833,0.245,0.1173
+2026-12-20T20:03:49+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.15,0.867,0.133,0.85,0.245,0.1173
+2026-12-20T20:03:49+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.169,0.831,0.11,0.705,0.914
+2026-12-20T20:04:54+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.169,0.831,0.1,0.705,0.914
+2026-12-20T20:06:00+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.179,0.821,0.11,0.705,0.914
+2026-12-20T20:07:05+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.17,0.83,0.13,0.705,0.914
+2026-12-20T20:08:11+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.859,0.141,0.81,0.245,0.1173
+2026-12-20T20:09:16+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.159,0.841,0.13,0.705,0.914
+2026-12-20T20:10:22+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.859,0.141,0.821,0.245,0.1173
+2026-12-20T20:10:22+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.17,0.83,0.12,0.705,0.914
+2026-12-20T20:11:27+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.17,0.83,0.13,0.705,0.914
+2026-12-20T20:15:48+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.169,0.869,0.131,0.831,0.245,0.1173
+2026-12-20T20:15:48+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.167,0.833,0.11,0.705,0.914
+2026-12-20T20:17:59+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.86,0.14,0.82,0.245,0.1173
+2026-12-20T20:17:59+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.86,0.17,0.83,0.14,0.705,0.914
+2026-12-20T20:19:04+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.86,0.14,0.83,0.245,0.1173
+2026-12-20T20:19:04+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.889,0.172,0.828,0.111,0.705,0.914
+2026-12-20T20:20:09+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.869,0.131,0.84,0.245,0.1173
+2026-12-20T20:20:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.9,0.171,0.829,0.1,0.705,0.914
+2026-12-20T20:22:20+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.15,0.879,0.121,0.85,0.245,0.1173
+2026-12-20T20:22:20+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.159,0.841,0.12,0.705,0.914
+2026-12-20T20:23:26+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.869,0.131,0.84,0.245,0.1173
+2026-12-20T20:24:31+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.86,0.14,0.83,0.245,0.1173
+2026-12-20T20:24:31+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.165,0.835,0.11,0.705,0.914
+2026-12-20T20:29:58+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.866,0.134,0.84,0.245,0.1173
+2026-12-20T20:31:04+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.169,0.86,0.14,0.83,0.245,0.1173
+2026-12-20T20:33:15+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.864,0.136,0.84,0.245,0.1173
+2026-12-20T20:34:20+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.867,0.133,0.821,0.245,0.1173
+2026-12-20T20:35:25+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.85,0.15,0.82,0.245,0.1173
+2026-12-20T20:37:36+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.869,0.131,0.84,0.245,0.1173
+2026-12-20T20:39:47+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.859,0.141,0.84,0.245,0.1173
+2026-12-20T20:40:52+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.86,0.14,0.83,0.245,0.1173
+2026-12-20T20:41:58+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.86,0.14,0.84,0.245,0.1173
+2026-12-20T20:41:58+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.17,0.83,0.12,0.705,0.914
+2026-12-20T20:43:03+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.849,0.151,0.821,0.245,0.1173
+2026-12-20T20:43:03+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.159,0.841,0.12,0.705,0.914
+2026-12-20T20:45:15+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.17,0.859,0.141,0.83,0.245,0.1173
+2026-12-20T20:45:15+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.889,0.169,0.831,0.111,0.705,0.914
+2026-12-20T20:47:26+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.159,0.841,0.12,0.705,0.914
+2026-12-20T20:48:31+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.849,0.151,0.821,0.245,0.1173
+2026-12-20T20:56:09+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.16,0.858,0.142,0.84,0.245,0.1173
+2026-12-20T20:56:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.169,0.831,0.12,0.705,0.914
+2026-12-20T20:57:15+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.169,0.831,0.11,0.705,0.914
+2026-12-20T21:03:47+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.88,0.169,0.831,0.12,0.705,0.914
+2026-12-20T21:05:58+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.172,0.859,0.141,0.828,0.245,0.1173
+2026-12-20T21:07:03+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.162,0.86,0.14,0.838,0.245,0.1173
+2026-12-20T21:08:09+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.89,0.169,0.831,0.11,0.705,0.914
+2026-12-20T21:09:14+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.172,0.828,0.13,0.705,0.914
+2026-12-20T21:10:20+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.179,0.86,0.14,0.821,0.245,0.1173
+2026-12-20T21:12:33+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.151,0.86,0.14,0.849,0.245,0.1173
+2026-12-20T21:13:41+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.18,0.86,0.14,0.82,0.245,0.1173
+2026-12-20T21:13:41+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.86,0.169,0.831,0.14,0.705,0.914
+2026-12-20T21:14:47+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.86,0.179,0.821,0.14,0.705,0.914
+2026-12-20T21:18:02+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.19,0.85,0.15,0.81,0.245,0.1173
+2026-12-20T21:18:02+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.849,0.178,0.822,0.151,0.705,0.914
+2026-12-20T21:19:07+00:00,itf-kurnia1-takaha1-2026-12-20,itf-kurnia1-takaha1-2026-12-20,men,Lucky Candra Kurniawan,Riku Takahata,5-7 3-3,0.172,0.85,0.15,0.828,0.245,0.1173
+2026-12-20T21:19:07+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.162,0.838,0.13,0.705,0.914
+2026-12-20T21:20:13+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.86,0.179,0.821,0.14,0.705,0.914
+2026-12-20T21:22:24+00:00,itf-ionel1-werner3-2026-12-20,itf-ionel1-werner3-2026-12-20,men,Nicholas David Ionel,Elias Julian Werner,7-6 2-1,0.87,0.17,0.83,0.13,0.705,0.914
