@@ -1,0 +1,32 @@
+name: tt-backfill
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "how many days back"
+        default: "30"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Download past table tennis markets (resumes)
+        env:
+          TT_DAYS: ${{ github.event.inputs.days }}
+        run: timeout 280m python tools/tt_backfill.py || true
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "tennis-bot"
+          git config user.email "tennis-bot@users.noreply.github.com"
+          git add data/tt/
+          git commit -m "table tennis backfill $(date -u +%Y-%m-%d_%H%M)" || exit 0
+          git pull --rebase --autostash
+          git push
