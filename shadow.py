@@ -34,7 +34,13 @@ COLS = ["time_utc", "kind", "slug", "outcome", "token", "alert_price", "limit", 
         "live", "speed_ms"]
 MAX_STAKE = float(os.environ.get("SHADOW_MAX_STAKE", "1.05"))   # test phase
 MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "25"))            # bets open at once
-DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ down on the day
+DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ floor for the daily stop
+LOSS_STOP_PCT = 0.15     # Dec 21 2026 (user): stop for the day at 15% of the bankroll down (never under $15)
+
+
+def loss_stop():
+    br = live_orders.BANKROLL.get("value")
+    return max(DAILY_LOSS_STOP, LOSS_STOP_PCT * br) if br else DAILY_LOSS_STOP
 FEE = 0.02
 RESULT_FILES = ("data/results.csv", "data/resolved.csv")
 LATENCY = float(os.environ.get("SHADOW_LATENCY", "0"))   # s; was 2.0 in the test phase, 0 = order right away
@@ -238,7 +244,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
         with _lock:
             open_n, pnl = _risk_state()
         blocked = ""
-        if pnl <= -DAILY_LOSS_STOP:
+        if pnl <= -loss_stop():
             blocked = "daily loss stop"
         elif open_n >= MAX_OPEN:
             blocked = "max open bets"
