@@ -1,0 +1,158 @@
+"""Paper recorder for table tennis (and Valorant) on Polymarket US. Never bets, never pushes.
+
+Every ~10 s it lists live events for each tag on gateway.polymarket.us and saves, per match:
+score/period/elapsed and the best bid/offer of the moneyline (quoted for the long player).
+Every 60 s it also saves the price of matches starting within 20 min (pre-match prices).
+When a match ends it writes its final score to results. Files (one per UTC day):
+  data/<sport>/rec_YYYY-MM-DD.csv, data/<sport>/rec_results.csv, data/<sport>/rec_log.txt
+"""
+import csv
+import os
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+
+import requests
+
+GATEWAY = "https://gateway.polymarket.us"
+TAGS = [t.strip() for t in os.environ.get("REC_TAGS", "table-tennis,valorant").split(",") if t.strip()]
+RUN_SECONDS = int(os.environ.get("REC_SECONDS", str(5 * 3600 + 40 * 60)))
+LIVE_EVERY = 10
+PRE_EVERY = 60
+S = requests.Session()
+POOL = ThreadPoolExecutor(max_workers=8)
+COLS = ["ts", "slug", "market", "kind", "start_utc", "long", "short", "live", "period", "elapsed",
+        "score", "bid", "offer", "last"]
+
+
+def folder(tag):
+    return "data/tt" if tag == "table-tennis" else f"data/{tag}"
+
+
+def get(path, params=None):
+    try:
+        r = S.get(GATEWAY + path, params=params, timeout=10)
+        if r.status_code == 200:
+            return r.json()
+    except Exception:
+        pass
+    return None
+
+
+def events(tag, **filters):
+    out, offset = [], 0
+    while offset < 1000:
+        d = get("/v1/events", dict(tagSlug=tag, limit=100, offset=offset, **filters))
+        evs = (d or {}).get("events") if isinstance(d, dict) else d
+        if not evs:
+            break
+        out += evs
+        if len(evs) < 100:
+            break
+        offset += 100
+    return out
+
+
+def moneyline(ev):
+    for m in ev.get("markets") or []:
+        if "MONEYLINE" in str(m.get("sportsMarketTypeV2", "")).upper() or \
+                str(m.get("sportsMarketType", "")).endswith("match_winner"):
+            sides = m.get("marketSides") or []
+            lg = next((s for s in sides if s.get("long")), None)
+            sh = next((s for s in sides if not s.get("long")), None)
+            if lg and sh:
+                return m["slug"], lg.get("description", ""), sh.get("description", "")
+    return None
+
+
+def book(slug):
+    d = get(f"/v1/markets/{slug}/book")
+    md = (d or {}).get("marketData") or {}
+    px = lambda lst, f: f([float(x["px"]["value"]) for x in lst or [] if x.get("px")]) if lst else ""
+    last = ((md.get("stats") or {}).get("lastTradePx") or {}).get("value", "")
+    return px(md.get("bids"), max), px(md.get("offers"), min), last
+
+
+def state(ev):
+    st = ev.get("eventState") or {}
+    g = lambda k: ev.get(k, st.get(k, ""))
+    return g("live"), g("ended"), g("period"), g("elapsed"), g("score")
+
+
+def write(path, row, cols):
+    new = not os.path.exists(path)
+    with open(path, "a", newline="") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(cols)
+        w.writerow(row)
+
+
+def snap(tag, evs, kind, now):
+    day = now.strftime("%Y-%m-%d")
+    path = f"{folder(tag)}/rec_{day}.csv"
+    jobs = []
+    for ev in evs:
+        ml = moneyline(ev)
+        if ml:
+            jobs.append((ev, ml, POOL.submit(book, ml[0])))
+    for ev, (mslug, lg, sh), fut in jobs:
+        bid, offer, last = fut.result()
+        live, ended, period, elapsed, score = state(ev)
+        write(path, [now.isoformat(), ev.get("slug", ""), mslug, kind, ev.get("startTime") or ev.get("startDate", ""),
+                     lg, sh, live, period, elapsed, score, bid, offer, last], COLS)
+    return len(jobs)
+
+
+def main():
+    t0 = time.time()
+    seen_live = {t: {} for t in TAGS}   # slug -> last event (to catch the end)
+    done = {t: set() for t in TAGS}
+    stats = {t: {"live_snaps": 0, "pre_snaps": 0, "results": 0, "errors": 0} for t in TAGS}
+    for t in TAGS:
+        os.makedirs(folder(t), exist_ok=True)
+        rp = f"{folder(t)}/rec_results.csv"
+        if os.path.exists(rp):
+            with open(rp) as f:
+                done[t] = {r["slug"] for r in csv.DictReader(f)}
+    last_pre = 0.0
+    while time.time() - t0 < RUN_SECONDS:
+        loop = time.time()
+        now = datetime.now(timezone.utc)
+        for t in TAGS:
+            try:
+                live = events(t, live="true")
+                stats[t]["live_snaps"] += snap(t, live, "live", now)
+                cur = {e.get("slug"): e for e in live}
+                # matches that left the live list: look them up once for the final score
+                for slug in [s for s in seen_live[t] if s not in cur and s not in done[t]]:
+                    d = events(t, slug=slug)
+                    ev = d[0] if d else seen_live[t][slug]
+                    lv, ended, period, elapsed, score = state(ev)
+                    ml = moneyline(ev)
+                    write(f"{folder(t)}/rec_results.csv",
+                          [slug, ev.get("startTime") or ev.get("startDate", ""), ml[1] if ml else "",
+                           ml[2] if ml else "", ended, score, now.isoformat()],
+                          ["slug", "start_utc", "long", "short", "ended", "final_score", "seen_utc"])
+                    done[t].add(slug)
+                    stats[t]["results"] += 1
+                    seen_live[t].pop(slug, None)
+                seen_live[t].update(cur)
+                if loop - last_pre >= PRE_EVERY:
+                    pre = events(t, live="false", closed="false",
+                                 startTimeMin=now.isoformat(),
+                                 startTimeMax=(now + timedelta(minutes=20)).isoformat())
+                    stats[t]["pre_snaps"] += snap(t, pre, "pre", now)
+            except Exception as e:  # noqa
+                stats[t]["errors"] += 1
+                print("error", t, repr(e), flush=True)
+        if loop - last_pre >= PRE_EVERY:
+            last_pre = loop
+            for t in TAGS:
+                with open(f"{folder(t)}/rec_log.txt", "w") as f:
+                    f.write(f"{now.isoformat()} {stats[t]} live_now={len(seen_live[t])}\n")
+        time.sleep(max(0.5, LIVE_EVERY - (time.time() - loop)))
+
+
+if __name__ == "__main__":
+    main()
