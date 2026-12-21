@@ -61,11 +61,20 @@ def main():
     if pnew:
         pw.writerow(["slug", "ts", "p1_price"])
     cutoff = datetime.now(timezone.utc) - timedelta(days=DAYS)
+    from collections import Counter
+    stats = Counter()
+
+    def diag(n, start=None):
+        with open(f"{OUT}/backfill_log.txt", "w") as f:
+            f.write(f"{datetime.now(timezone.utc).isoformat()} saved={n} pages_offset={offset} "
+                    f"last_start={start} {dict(stats)}\n")
     offset, n, t0 = 0, 0, time.time()
-    while n < MAX_MATCHES and time.time() - t0 < 270 * 60:
+    while n < MAX_MATCHES and time.time() - t0 < 240 * 60:
         evs = get(f"{GAMMA}/events", {"closed": "true", "tag_slug": TAG, "limit": 100,
                                        "offset": offset, "order": "endDate", "ascending": "false"})
+        stats["pages"] += 1
         if not evs:
+            stats["empty_page"] += 1
             break
         offset += len(evs)
         stop = False
@@ -86,15 +95,20 @@ def main():
                 except Exception:
                     continue
                 if len(outs) != 2 or prices not in (["1", "0"], ["0", "1"]):
+                    stats["not_settled"] += 1
                     continue                       # not cleanly settled
                 winner = outs[0] if prices[0] == "1" else outs[1]
-                hist = get(f"{CLOB}/prices-history", {
-                    "market": toks[0], "fidelity": 1,
-                    "startTs": int((start - timedelta(minutes=30)).timestamp()),
-                    "endTs": int((start + timedelta(hours=2 if TAG == "table-tennis" else 6)).timestamp())})
-                pts = (hist or {}).get("history") or []
-                if not pts:
-                    continue
+                lo = int((start - timedelta(minutes=30)).timestamp())
+                hi = int((start + timedelta(hours=2 if TAG == "table-tennis" else 6)).timestamp())
+                pts = []
+                for params in ({"market": toks[0], "fidelity": 1, "startTs": lo, "endTs": hi},
+                               {"market": toks[0], "interval": "max", "fidelity": 1},
+                               {"market": toks[0], "interval": "max", "fidelity": 10}):
+                    hist = get(f"{CLOB}/prices-history", params)
+                    pts = [p for p in ((hist or {}).get("history") or []) if lo <= int(p.get("t", 0)) <= hi]
+                    if pts:
+                        break
+                stats["no_prices" if not pts else "ok"] += 1
                 league = m["slug"].split("-")[0]
                 mw.writerow([m["slug"], league, start.isoformat(), outs[0], outs[1], winner,
                              ev.get("score", ""), m.get("volume", "")])
@@ -102,13 +116,14 @@ def main():
                     pw.writerow([m["slug"], p.get("t"), p.get("p")])
                 done.add(m["slug"])
                 n += 1
-                if n % 100 == 0:
-                    mf.flush(); pf.flush()
-                    print(n, "matches", start.date(), flush=True)
+                mf.flush(); pf.flush()
+                if n % 50 == 0:
+                    diag(n, start)
         if stop:
             break
+    diag(n)
     mf.close(); pf.close()
-    print("done", n, "new matches")
+    print("done", n, "new matches", dict(stats))
 
 
 if __name__ == "__main__":
