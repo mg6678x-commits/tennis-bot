@@ -143,7 +143,7 @@ def _shares(r, price):
     px = price if price and price > 0 else float(r.get("limit") or 0)
     if px <= 0:
         return 0.0
-    return float(live_orders.qty_for(stake * live_orders.STAKE_MULT, px))
+    return float(live_orders.qty_for(live_orders.dollars(stake), px))
 
 
 def _risk_state():
@@ -295,7 +295,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                     # dollars for this bet: 1/4 Kelly of the live bankroll, else the fixed stakes
                     target = live_orders.kelly_stake(fair, alert_price, flat)
                     if target is None:
-                        target = round(rule_stake * live_orders.STAKE_MULT, 2)
+                        target = live_orders.dollars(rule_stake)
                     row["live"] = live_orders.send(us["slug"], side, first_px, target, log, exact=True)
                     if first_px < limit and row["live"].startswith("live "):
                         got = _live_shares(row) or 0

@@ -22,8 +22,12 @@ import requests
 
 API = "https://api.polymarket.us"
 MODE = os.environ.get("LIVE_MODE", "off").strip().lower()
-# Real bets = rule stake x STAKE_MULT (user doubled them Dec 19 2026: $6 / $4 / $2.10).
-STAKE_MULT = float(os.environ.get("LIVE_STAKE_MULT", "2"))
+# Real bets = rule stake x multiplier. Dec 21 2026 (user): 4x at a $100 bankroll ($12 / $8 / $4.20),
+# scaling with the live balance (x2 at $50, x8 at $200), never below 2x ($6 / $4 / $2.10).
+STAKE_MULT = float(os.environ.get("LIVE_STAKE_MULT", "4"))
+SCALE_BANKROLL = float(os.environ.get("LIVE_SCALE_BANKROLL", "100"))   # bankroll where STAKE_MULT applies
+MIN_MULT = 2.0
+MAX_BET_PCT = 0.10       # never more than 10% of the bankroll on one bet
 LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "50"))  # hard ceiling per order, $ (Kelly caps at 8% of bankroll)
 _KEY_ID = os.environ.get("PM_US_KEY_ID", "")
 _SECRET = os.environ.get("PM_US_SECRET", "")
@@ -173,6 +177,23 @@ def kelly_stake(fair, price, flat=False):
     return round(max(MIN_BET, st), 2)
 
 
+def stake_mult():
+    """Multiplier on the rule stakes, scaled to the live bankroll (cash + open bets)."""
+    br = BANKROLL.get("value")
+    if not br or br <= 0 or SCALE_BANKROLL <= 0:
+        return STAKE_MULT
+    return max(MIN_MULT, STAKE_MULT * br / SCALE_BANKROLL)
+
+
+def dollars(rule_stake):
+    """Dollar stake for a rule stake ($3/$2/$1.05), capped at 10% of the bankroll."""
+    st = rule_stake * stake_mult()
+    br = BANKROLL.get("value")
+    if br and br > 0:
+        st = min(st, br * MAX_BET_PCT)
+    return round(st, 2)
+
+
 def holds(us_slug, us_side=None):
     """True if this bet must be skipped: we hold the match and (unless same-side add-ons are
     on and the position is on the same side) a buy here would net against it."""
@@ -273,7 +294,7 @@ def send(us_slug, us_side, limit, stake, log=print, ask=None, exact=False):
     if not enabled() or us_side not in ("long", "short"):
         return ""
     try:
-        stake = round(stake if exact else stake * STAKE_MULT, 2)
+        stake = round(stake if exact else dollars(stake), 2)
         body = build(us_slug, us_side, limit, stake, ask=ask)
         if body["quantity"] <= 0:
             return "skipped: stake too small"
