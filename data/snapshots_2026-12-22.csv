@@ -34,3 +34,929 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-22T01:48:28+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",3-2,1.0,0.54,0.46,0.0,0.62,0.6855
 2026-12-22T01:48:28+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-2,1.0,0.53,0.47,0.0,0.52,0.6053
 2026-12-22T01:48:28+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",5-2,0.9,0.15,0.85,0.1,0.75,0.8794
+2026-12-22T01:50:18+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",3-2,1.0,1.0,0.0,0.0,0.62,0.6855
+2026-12-22T01:50:18+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-2,0.83,0.53,0.47,0.17,0.52,0.6053
+2026-12-22T01:50:18+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",5-3,0.9,0.15,0.85,0.1,0.75,0.8615
+2026-12-22T01:50:18+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,0-3,0.13,0.88,0.12,0.87,0.3,0.1626
+2026-12-22T01:50:18+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-1,0.81,0.32,0.68,0.19,0.56,0.7049
+2026-12-22T01:51:22+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-3,1.0,1.0,0.0,0.0,0.52,0.5184
+2026-12-22T01:51:22+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",5-3,0.9,0.91,0.09,0.1,0.75,0.8615
+2026-12-22T01:51:22+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-1,1.0,0.33,0.67,0.0,0.56,0.7049
+2026-12-22T01:52:25+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",3-3,1.0,0.56,0.45,0.0,0.62,0.6099
+2026-12-22T01:52:25+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-3,0.81,0.53,0.47,0.19,0.52,0.5184
+2026-12-22T01:52:25+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",5-3,0.9,0.14,0.86,0.1,0.75,0.8615
+2026-12-22T01:52:25+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,0-3,0.14,0.87,0.13,0.86,0.3,0.1626
+2026-12-22T01:52:25+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-1,0.82,0.3,0.7,0.18,0.56,0.7049
+2026-12-22T01:53:28+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",3-3,1.0,1.0,0.0,0.0,0.62,0.6099
+2026-12-22T01:53:28+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-3,1.0,1.0,0.0,0.0,0.52,0.5184
+2026-12-22T01:53:28+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 0-0,0.9,0.16,0.84,0.1,0.75,0.8935
+2026-12-22T01:53:28+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,0-3,0.16,0.85,0.15,0.84,0.3,0.1626
+2026-12-22T01:53:28+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-1,1.0,0.33,0.67,0.0,0.56,0.7049
+2026-12-22T01:54:31+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",3-3,0.72,0.51,0.49,0.28,0.62,0.6099
+2026-12-22T01:54:31+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-4,1.0,1.0,0.0,0.32,0.52,0.4154
+2026-12-22T01:54:31+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 0-0,0.9,0.12,0.88,0.1,0.75,0.8935
+2026-12-22T01:54:31+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-3,0.14,0.87,0.13,0.86,0.3,0.1879
+2026-12-22T01:54:31+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.72,0.33,0.67,0.28,0.56,0.6406
+2026-12-22T01:55:34+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",3-3,0.76,0.5,0.5,0.24,0.62,0.6099
+2026-12-22T01:55:34+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-4,0.64,1.0,0.0,0.36,0.52,0.4154
+2026-12-22T01:55:34+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.76,0.34,0.66,0.25,0.56,0.6406
+2026-12-22T01:56:38+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",4-3,0.78,0.47,0.53,0.22,0.62,0.6963
+2026-12-22T01:56:38+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-4,0.69,1.0,0.0,0.31,0.52,0.4154
+2026-12-22T01:56:38+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 0-0,0.95,0.09,0.91,0.05,0.75,0.8935
+2026-12-22T01:56:38+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-3,0.16,0.85,0.15,0.84,0.3,0.1879
+2026-12-22T01:56:38+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.72,0.38,0.62,0.28,0.56,0.6406
+2026-12-22T01:57:41+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",4-3,0.84,0.49,0.51,0.16,0.62,0.6963
+2026-12-22T01:57:41+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-4,0.65,1.0,0.0,0.35,0.52,0.4154
+2026-12-22T01:57:41+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 0-0,0.96,0.09,0.91,0.04,0.75,0.8935
+2026-12-22T01:57:41+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-3,0.13,0.88,0.12,0.87,0.3,0.1879
+2026-12-22T01:57:41+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.74,0.36,0.64,0.26,0.56,0.6406
+2026-12-22T01:58:44+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",4-3,1.0,1.0,0.0,0.0,0.62,0.6963
+2026-12-22T01:58:44+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-4,1.0,1.0,0.0,0.0,0.52,0.4154
+2026-12-22T01:58:44+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,0.96,0.08,0.92,0.04,0.75,0.9262
+2026-12-22T01:58:44+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-4,0.13,0.88,0.12,0.87,0.3,0.1549
+2026-12-22T01:58:44+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.96,0.4,0.6,0.04,0.56,0.6406
+2026-12-22T01:59:47+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",4-3,0.87,0.46,0.54,0.13,0.62,0.6963
+2026-12-22T01:59:47+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-4,0.62,1.0,0.0,0.38,0.52,0.4154
+2026-12-22T01:59:47+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,0.97,0.08,0.92,0.03,0.75,0.9262
+2026-12-22T01:59:47+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-4,0.14,0.88,0.12,0.86,0.3,0.1549
+2026-12-22T01:59:47+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.7,0.4,0.6,0.3,0.56,0.6406
+2026-12-22T02:00:50+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",4-3,1.0,1.0,0.0,0.0,0.62,0.6963
+2026-12-22T02:00:50+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",3-4,1.0,1.0,0.0,0.0,0.52,0.4154
+2026-12-22T02:00:50+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,0.98,0.06,0.94,0.02,0.75,0.9262
+2026-12-22T02:00:50+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-4,0.12,0.89,0.11,0.88,0.3,0.1549
+2026-12-22T02:00:50+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,1.0,0.39,0.61,0.0,0.56,0.6406
+2026-12-22T02:01:54+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",4-3,1.0,0.47,0.53,0.0,0.62,0.6963
+2026-12-22T02:01:54+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",4-4,0.81,1.0,0.0,0.19,0.52,0.5178
+2026-12-22T02:01:54+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,0.98,0.03,0.97,0.02,0.75,0.9262
+2026-12-22T02:01:54+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-4,0.1,0.91,0.09,0.9,0.3,0.1549
+2026-12-22T02:01:54+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.77,0.35,0.65,0.23,0.56,0.6406
+2026-12-22T02:02:57+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-3,1.0,1.0,0.0,0.0,0.62,0.7771
+2026-12-22T02:02:57+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",4-4,0.84,1.0,0.0,0.0,0.52,0.5178
+2026-12-22T02:02:57+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,0.99,0.03,0.97,0.01,0.75,0.9262
+2026-12-22T02:02:57+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-5,0.1,0.91,0.09,0.9,0.3,0.1361
+2026-12-22T02:02:57+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.67,0.39,0.61,0.33,0.56,0.6406
+2026-12-22T02:04:00+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-3,1.0,0.42,0.58,0.0,0.62,0.7771
+2026-12-22T02:04:00+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",4-4,0.89,1.0,0.0,0.11,0.52,0.5178
+2026-12-22T02:04:00+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,0.997,0.05,0.95,0.003,0.75,0.9262
+2026-12-22T02:04:00+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-2,0.6,0.45,0.55,0.4,0.56,0.6406
+2026-12-22T02:05:04+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-3,1.0,1.0,0.0,0.0,0.62,0.7771
+2026-12-22T02:05:04+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,1.0,1.0,0.0,0.0,0.52,0.6412
+2026-12-22T02:05:04+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,1.0,0.08,0.92,0.0,0.75,0.9262
+2026-12-22T02:05:04+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,1-5,0.11,0.9,0.1,0.89,0.3,0.1361
+2026-12-22T02:05:04+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-3,1.0,0.94,0.06,0.0,0.56,0.5552
+2026-12-22T02:06:07+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-3,0.88,0.4,0.6,0.12,0.62,0.7771
+2026-12-22T02:06:07+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,0.89,1.0,0.0,0.11,0.52,0.6412
+2026-12-22T02:06:07+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,0.96,0.08,0.92,0.004,0.75,0.9262
+2026-12-22T02:06:07+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,2-5,0.12,0.89,0.11,0.88,0.3,0.1449
+2026-12-22T02:06:07+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-3,0.67,0.38,0.62,0.33,0.56,0.5552
+2026-12-22T02:07:10+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-4,1.0,1.0,0.0,0.0,0.62,0.7199
+2026-12-22T02:07:10+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,1.0,1.0,0.0,0.0,0.52,0.6412
+2026-12-22T02:07:10+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-0,1.0,0.14,0.86,0.05,0.75,0.9262
+2026-12-22T02:07:10+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-3,0.45,0.56,0.44,0.55,0.555,0.4628
+2026-12-22T02:07:10+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,2-5,0.14,0.87,0.13,0.86,0.3,0.1449
+2026-12-22T02:07:10+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-3,1.0,0.94,0.06,0.0,0.56,0.5552
+2026-12-22T02:08:14+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-4,1.0,0.42,0.58,0.0,0.62,0.7199
+2026-12-22T02:08:14+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-1,0.994,0.125,0.875,0.006,0.75,0.8893
+2026-12-22T02:08:14+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-3,0.46,0.55,0.45,0.54,0.555,0.4628
+2026-12-22T02:08:14+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,2-5,0.12,0.89,0.11,0.88,0.3,0.1449
+2026-12-22T02:08:14+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-3,0.67,0.39,0.61,0.33,0.56,0.5552
+2026-12-22T02:09:18+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-4,0.85,0.53,0.47,0.15,0.62,0.7199
+2026-12-22T02:09:18+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,0.87,1.0,0.0,0.13,0.52,0.6412
+2026-12-22T02:09:18+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 1-1,0.932,0.115,0.885,0.068,0.75,0.8893
+2026-12-22T02:09:18+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.14,0.87,0.13,0.86,0.3,0.1601
+2026-12-22T02:09:18+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-3,0.61,0.44,0.56,0.39,0.56,0.5552
+2026-12-22T02:10:22+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-4,0.74,0.51,0.49,0.26,0.62,0.7199
+2026-12-22T02:10:22+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,0.86,1.0,0.0,0.14,0.52,0.6412
+2026-12-22T02:10:22+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 2-1,0.969,0.109,0.891,0.031,0.75,0.9261
+2026-12-22T02:10:22+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-3,0.43,0.58,0.42,0.57,0.555,0.4628
+2026-12-22T02:10:22+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.17,0.85,0.15,0.83,0.3,0.1601
+2026-12-22T02:10:22+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-3,0.52,0.52,0.48,0.48,0.56,0.5552
+2026-12-22T02:11:26+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-5,0.68,0.54,0.46,0.32,0.62,0.6033
+2026-12-22T02:11:26+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,0.82,1.0,0.0,0.18,0.52,0.6412
+2026-12-22T02:11:26+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 2-1,0.95,0.107,0.893,0.05,0.75,0.9261
+2026-12-22T02:11:26+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.15,0.86,0.14,0.85,0.3,0.1601
+2026-12-22T02:11:26+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-4,0.52,0.52,0.48,0.48,0.56,0.4506
+2026-12-22T02:12:29+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-5,0.71,0.5,0.5,0.29,0.62,0.6033
+2026-12-22T02:12:29+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 2-1,0.996,0.106,0.894,0.004,0.75,0.9261
+2026-12-22T02:12:29+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-3,0.47,0.54,0.46,0.53,0.555,0.4628
+2026-12-22T02:12:29+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.18,0.83,0.17,0.82,0.3,0.1601
+2026-12-22T02:12:29+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-4,0.48,0.57,0.43,0.52,0.56,0.4506
+2026-12-22T02:13:33+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-5,1.0,1.0,0.0,0.0,0.62,0.6033
+2026-12-22T02:13:33+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,1.0,1.0,0.0,0.0,0.52,0.6412
+2026-12-22T02:13:33+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 2-1,0.969,0.06,0.94,0.012,0.75,0.9261
+2026-12-22T02:13:33+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-3,0.53,0.48,0.52,0.47,0.555,0.4628
+2026-12-22T02:13:33+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.13,0.88,0.12,0.87,0.3,0.1601
+2026-12-22T02:13:33+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-4,0.94,0.94,0.06,0.06,0.56,0.4506
+2026-12-22T02:14:37+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-5,0.61,1.0,0.0,0.39,0.62,0.6033
+2026-12-22T02:14:37+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,0.86,1.0,0.0,0.14,0.52,0.6412
+2026-12-22T02:14:37+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 2-1,0.999,0.03,0.97,0.001,0.75,0.9261
+2026-12-22T02:14:37+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-3,0.44,0.57,0.43,0.56,0.555,0.4628
+2026-12-22T02:14:37+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.19,0.82,0.18,0.81,0.3,0.1601
+2026-12-22T02:14:37+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-4,0.4,0.68,0.32,0.6,0.56,0.4506
+2026-12-22T02:15:41+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-5,1.0,1.0,0.0,0.0,0.62,0.6033
+2026-12-22T02:15:41+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,1.0,1.0,0.0,0.0,0.52,0.6412
+2026-12-22T02:15:41+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 2-1,0.969,0.06,0.94,0.031,0.75,0.9261
+2026-12-22T02:15:41+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-4,0.42,0.59,0.41,0.58,0.555,0.371
+2026-12-22T02:15:41+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.16,0.85,0.15,0.84,0.3,0.1601
+2026-12-22T02:15:41+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.89,0.94,0.06,0.11,0.56,0.3428
+2026-12-22T02:16:45+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-6,0.58,0.52,0.48,0.42,0.62,0.475
+2026-12-22T02:16:45+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-1,0.988,0.03,0.97,0.012,0.75,0.9585
+2026-12-22T02:16:45+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,3-5,0.2,0.81,0.19,0.8,0.3,0.1601
+2026-12-22T02:16:45+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.37,0.68,0.32,0.63,0.56,0.3428
+2026-12-22T02:17:49+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-6,0.58,0.55,0.45,0.44,0.62,0.475
+2026-12-22T02:17:49+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-4,1.0,1.0,0.0,0.12,0.52,0.6412
+2026-12-22T02:17:49+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-1,0.96,0.08,0.92,0.04,0.75,0.9585
+2026-12-22T02:17:49+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-4,0.43,0.58,0.42,0.57,0.555,0.371
+2026-12-22T02:17:49+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-5,0.26,0.75,0.25,0.74,0.3,0.2206
+2026-12-22T02:17:49+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.35,0.71,0.29,0.65,0.56,0.3428
+2026-12-22T02:18:52+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-6,1.0,1.0,0.0,0.0,0.62,0.475
+2026-12-22T02:18:52+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-5,1.0,1.0,0.0,0.0,0.52,0.5173
+2026-12-22T02:18:52+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-1,0.969,0.06,0.94,0.031,0.75,0.9585
+2026-12-22T02:18:52+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-4,0.36,0.65,0.35,0.64,0.555,0.371
+2026-12-22T02:18:52+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.89,0.94,0.06,0.11,0.56,0.3428
+2026-12-22T02:19:56+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,0.53,0.52,0.48,0.47,0.62,0.3372
+2026-12-22T02:19:56+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-1,0.999,0.03,0.97,0.001,0.75,0.9585
+2026-12-22T02:19:56+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-4,0.4,0.62,0.38,0.6,0.555,0.371
+2026-12-22T02:19:56+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-5,0.23,0.79,0.21,0.77,0.3,0.2206
+2026-12-22T02:19:56+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.35,0.73,0.27,0.65,0.56,0.3428
+2026-12-22T02:21:00+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",5-5,0.86,1.0,0.0,0.14,0.52,0.5173
+2026-12-22T02:21:00+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-1,0.987,0.027,0.973,0.013,0.75,0.9585
+2026-12-22T02:21:00+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,2-4,0.45,0.56,0.44,0.55,0.555,0.371
+2026-12-22T02:21:00+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-5,0.21,0.8,0.2,0.79,0.3,0.2206
+2026-12-22T02:21:00+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.38,0.67,0.33,0.62,0.56,0.3428
+2026-12-22T02:22:04+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,1.0,0.84,0.16,0.0,0.62,0.3372
+2026-12-22T02:22:04+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",6-5,0.89,1.0,0.0,0.11,0.52,0.6408
+2026-12-22T02:22:04+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-1,0.987,0.059,0.941,0.013,0.75,0.9585
+2026-12-22T02:22:04+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-4,0.45,0.56,0.44,0.55,0.555,0.4462
+2026-12-22T02:22:04+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-5,0.17,0.85,0.15,0.83,0.3,0.2206
+2026-12-22T02:22:04+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.34,0.71,0.29,0.66,0.56,0.3428
+2026-12-22T02:23:08+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,1.0,1.0,0.0,0.0,0.62,0.3372
+2026-12-22T02:23:08+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-2,0.987,0.09,0.91,0.013,0.75,0.9273
+2026-12-22T02:23:08+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-4,0.42,0.59,0.41,0.58,0.555,0.4462
+2026-12-22T02:23:08+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-5,0.13,0.88,0.12,0.87,0.3,0.2206
+2026-12-22T02:23:08+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.47,0.74,0.27,0.56,0.56,0.3428
+2026-12-22T02:24:12+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",6-5,0.9,1.0,0.0,0.1,0.52,0.6408
+2026-12-22T02:24:12+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-2,0.969,0.08,0.92,0.031,0.75,0.9273
+2026-12-22T02:24:12+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 0-0,0.13,0.88,0.12,0.87,0.3,0.132
+2026-12-22T02:24:12+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",3-5,0.47,0.66,0.34,0.53,0.56,0.3428
+2026-12-22T02:25:16+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,1.0,0.89,0.11,0.0,0.62,0.3372
+2026-12-22T02:25:16+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",6-5,1.0,1.0,0.0,0.0,0.52,0.6408
+2026-12-22T02:25:16+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-2,1.0,0.03,0.97,0.0,0.75,0.9273
+2026-12-22T02:25:16+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-4,0.39,0.62,0.38,0.61,0.555,0.4462
+2026-12-22T02:25:16+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-5,0.48,0.58,0.42,0.52,0.56,0.4249
+2026-12-22T02:26:20+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,0.7,1.0,0.0,0.3,0.62,0.3372
+2026-12-22T02:26:20+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-2,0.978,0.05,0.95,0.022,0.75,0.9273
+2026-12-22T02:26:20+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-4,0.47,0.54,0.46,0.53,0.555,0.4462
+2026-12-22T02:26:20+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 0-0,0.11,0.9,0.1,0.89,0.3,0.132
+2026-12-22T02:26:20+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-5,0.53,0.61,0.39,0.48,0.56,0.4249
+2026-12-22T02:27:24+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,0.68,1.0,0.0,0.0,0.62,0.3372
+2026-12-22T02:27:24+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 3-2,1.0,0.03,0.97,0.0,0.75,0.9273
+2026-12-22T02:27:24+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-4,0.49,0.52,0.48,0.51,0.555,0.4462
+2026-12-22T02:27:24+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 0-0,0.12,0.89,0.11,0.88,0.3,0.132
+2026-12-22T02:27:24+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-5,0.46,0.66,0.34,0.54,0.56,0.4249
+2026-12-22T02:28:28+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,0.67,1.0,0.0,0.33,0.62,0.3372
+2026-12-22T02:28:28+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 4-2,0.988,0.028,0.972,0.012,0.75,0.9647
+2026-12-22T02:28:28+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-4,0.44,0.58,0.42,0.56,0.555,0.4462
+2026-12-22T02:28:28+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 0-1,0.1,0.91,0.09,0.9,0.3,0.089
+2026-12-22T02:28:28+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-5,0.33,0.68,0.32,0.67,0.56,0.4249
+2026-12-22T02:29:32+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,1.0,1.0,0.0,0.0,0.62,0.3372
+2026-12-22T02:29:32+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 4-2,1.0,0.019,0.981,0.0,0.75,0.9647
+2026-12-22T02:29:32+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-5,0.4,0.62,0.38,0.6,0.555,0.3388
+2026-12-22T02:29:32+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-5,0.39,0.96,0.04,0.61,0.56,0.4249
+2026-12-22T02:30:36+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,1.0,0.83,0.17,0.0,0.62,0.3372
+2026-12-22T02:30:36+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 0-0,1.0,0.43,0.57,0.0,0.52,0.7632
+2026-12-22T02:30:36+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-5,0.32,0.69,0.31,0.68,0.555,0.3388
+2026-12-22T02:30:36+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 0-1,0.11,0.9,0.1,0.89,0.3,0.089
+2026-12-22T02:30:36+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-5,0.28,0.75,0.25,0.72,0.56,0.4249
+2026-12-22T02:31:40+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,0.72,1.0,0.0,0.28,0.62,0.3372
+2026-12-22T02:31:40+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 4-2,1.0,0.099,0.902,0.0,0.75,0.9647
+2026-12-22T02:31:40+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-5,0.35,0.66,0.33,0.64,0.555,0.3388
+2026-12-22T02:31:40+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-0,0.28,0.77,0.23,0.72,0.56,0.2917
+2026-12-22T02:32:44+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 0-0,0.73,1.0,0.11,0.0,0.62,0.3372
+2026-12-22T02:32:44+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 0-0,1.0,1.0,0.0,0.0,0.52,0.7632
+2026-12-22T02:32:44+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 5-2,1.0,0.099,0.902,0.0,0.75,0.9896
+2026-12-22T02:32:44+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-5,0.35,0.66,0.34,0.65,0.555,0.3388
+2026-12-22T02:32:44+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 0-1,0.1,0.92,0.08,0.9,0.3,0.089
+2026-12-22T02:32:44+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-0,0.31,0.76,0.24,0.69,0.56,0.2917
+2026-12-22T02:33:48+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 1-0,0.67,0.76,0.24,0.33,0.62,0.4045
+2026-12-22T02:33:48+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 0-0,1.0,0.4,0.6,0.0,0.52,0.7632
+2026-12-22T02:33:48+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-0,0.31,0.7,0.3,0.69,0.555,0.2881
+2026-12-22T02:33:48+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-1,0.13,0.88,0.12,0.87,0.3,0.1356
+2026-12-22T02:33:48+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-0,0.32,0.75,0.25,0.68,0.56,0.2917
+2026-12-22T02:34:52+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 1-0,0.65,0.75,0.25,0.37,0.62,0.4045
+2026-12-22T02:34:52+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 1-0,1.0,0.38,0.62,0.0,0.52,0.8307
+2026-12-22T02:34:52+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 5-2,1.0,0.01,0.99,0.0,0.75,0.9896
+2026-12-22T02:34:52+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-1,0.12,0.9,0.1,0.88,0.3,0.1356
+2026-12-22T02:34:52+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-0,0.31,0.76,0.24,0.69,0.56,0.2917
+2026-12-22T02:35:56+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 1-0,0.65,1.0,0.0,0.35,0.62,0.4045
+2026-12-22T02:35:56+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 5-2,1.0,0.9,0.1,0.0,0.75,0.9896
+2026-12-22T02:35:56+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-1,0.13,0.88,0.12,0.87,0.3,0.1356
+2026-12-22T02:35:56+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-0,0.32,0.76,0.24,0.68,0.56,0.2917
+2026-12-22T02:37:00+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 1-0,0.65,0.72,0.28,0.35,0.62,0.4045
+2026-12-22T02:37:00+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 1-0,1.0,0.39,0.61,0.0,0.52,0.8307
+2026-12-22T02:37:00+00:00,77971038,utr-tanaka-yaguchi-2026-12-21,women,"Tanaka, Rena","Yaguchi, Ayana",6-3 5-2,1.0,0.01,0.99,0.0,0.75,0.9896
+2026-12-22T02:37:00+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-1,0.1,0.91,0.09,0.9,0.3,0.1356
+2026-12-22T02:37:00+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-0,0.24,0.82,0.18,0.76,0.56,0.2917
+2026-12-22T02:38:04+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 1-0,1.0,1.0,0.0,0.3,0.62,0.4045
+2026-12-22T02:38:04+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 1-0,1.0,0.36,0.64,0.0,0.52,0.8307
+2026-12-22T02:38:04+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-2,0.09,0.92,0.08,0.91,0.3,0.0878
+2026-12-22T02:38:04+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-1,0.24,0.81,0.19,0.76,0.56,0.2138
+2026-12-22T02:39:08+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 1-0,0.69,1.0,0.0,0.31,0.62,0.4045
+2026-12-22T02:39:08+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 1-0,1.0,0.32,0.68,0.0,0.52,0.8307
+2026-12-22T02:39:08+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-2,0.08,0.93,0.07,0.92,0.3,0.0878
+2026-12-22T02:39:08+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-1,0.29,0.82,0.18,0.71,0.56,0.2138
+2026-12-22T02:40:11+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 2-0,1.0,0.32,0.68,0.0,0.52,0.8976
+2026-12-22T02:40:11+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-0,0.32,0.69,0.31,0.68,0.555,0.2881
+2026-12-22T02:40:11+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-2,0.06,0.96,0.04,0.95,0.3,0.0878
+2026-12-22T02:40:11+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-1,0.23,0.81,0.19,0.77,0.56,0.2138
+2026-12-22T02:41:14+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-0,0.69,1.0,0.25,0.0,0.62,0.468
+2026-12-22T02:41:14+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 2-0,1.0,0.31,0.69,0.0,0.52,0.8976
+2026-12-22T02:41:14+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-2,0.04,0.97,0.03,0.96,0.3,0.0878
+2026-12-22T02:41:14+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-1,0.26,0.92,0.08,0.76,0.56,0.2138
+2026-12-22T02:42:17+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-0,0.65,0.76,0.26,0.35,0.62,0.468
+2026-12-22T02:42:17+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 2-0,1.0,0.29,0.71,0.0,0.52,0.8976
+2026-12-22T02:42:17+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-0,0.33,0.68,0.32,0.67,0.555,0.2881
+2026-12-22T02:42:17+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-3,0.03,0.98,0.02,0.97,0.3,0.0439
+2026-12-22T02:42:17+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-1,0.2,0.92,0.08,0.8,0.56,0.2138
+2026-12-22T02:43:21+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-0,1.0,0.73,0.27,0.0,0.62,0.468
+2026-12-22T02:43:21+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 2-0,1.0,0.33,0.67,0.0,0.52,0.8976
+2026-12-22T02:43:21+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-0,0.28,0.73,0.27,0.72,0.555,0.2881
+2026-12-22T02:43:21+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-2,0.14,0.99,0.01,0.85,0.56,0.1338
+2026-12-22T02:44:24+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-0,0.69,0.72,0.28,0.31,0.62,0.468
+2026-12-22T02:44:24+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 2-0,1.0,0.32,0.68,0.0,0.52,0.8976
+2026-12-22T02:44:24+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-1,0.26,0.75,0.25,0.74,0.555,0.2108
+2026-12-22T02:44:24+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-4,0.018,0.989,0.011,0.982,0.3,0.018
+2026-12-22T02:44:24+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-2,0.1,0.97,0.03,0.9,0.56,0.1338
+2026-12-22T02:45:28+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-0,0.52,0.71,0.29,0.5,0.62,0.468
+2026-12-22T02:45:28+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 2-0,1.0,0.22,0.78,0.0,0.52,0.8976
+2026-12-22T02:45:28+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-1,0.23,0.78,0.22,0.77,0.555,0.2108
+2026-12-22T02:45:28+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-2,0.08,0.97,0.03,0.92,0.56,0.1338
+2026-12-22T02:46:31+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-1,0.49,0.73,0.27,0.51,0.62,0.4085
+2026-12-22T02:46:31+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-0,1.0,0.22,0.78,0.0,0.52,0.947
+2026-12-22T02:46:31+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-1,0.22,0.79,0.21,0.78,0.555,0.2108
+2026-12-22T02:47:34+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-1,0.56,0.73,0.27,0.44,0.62,0.4085
+2026-12-22T02:47:34+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-0,0.98,0.1,0.9,0.02,0.52,0.947
+2026-12-22T02:47:34+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-1,0.17,0.84,0.16,0.83,0.555,0.2108
+2026-12-22T02:47:34+00:00,itf-dzhava1-matsud1-2026-12-22,itf-dzhava1-matsud1-2026-12-22,men,Yurii Dzhavakian,Ryuki Matsuda,4-6 1-5,0.01,1.0,0.0,0.99,0.3,0.0032
+2026-12-22T02:47:34+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-3,0.07,0.97,0.03,0.93,0.56,0.0712
+2026-12-22T02:48:37+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 2-1,0.54,0.66,0.34,0.46,0.62,0.4085
+2026-12-22T02:48:37+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-0,0.98,0.09,0.91,0.02,0.52,0.947
+2026-12-22T02:48:37+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-2,0.14,0.87,0.13,0.86,0.555,0.1316
+2026-12-22T02:48:37+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-3,0.07,0.98,0.02,0.93,0.56,0.0712
+2026-12-22T02:49:41+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 3-1,0.65,0.65,0.34,0.36,0.62,0.4792
+2026-12-22T02:49:41+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-2,0.1,0.91,0.09,0.9,0.555,0.1316
+2026-12-22T02:49:41+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-3,0.07,0.99,0.01,0.93,0.56,0.0712
+2026-12-22T02:50:44+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 3-1,0.66,0.63,0.37,0.35,0.62,0.4792
+2026-12-22T02:50:44+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-0,1.0,0.13,0.89,0.0,0.52,0.947
+2026-12-22T02:50:44+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-2,0.09,0.92,0.08,0.91,0.555,0.1316
+2026-12-22T02:50:44+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-3,0.07,0.96,0.04,0.93,0.56,0.0712
+2026-12-22T02:51:47+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 3-1,0.61,0.62,0.38,0.4,0.62,0.4792
+2026-12-22T02:51:47+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-0,1.0,0.12,0.88,0.0,0.52,0.947
+2026-12-22T02:51:47+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-3,0.08,0.93,0.07,0.92,0.555,0.0699
+2026-12-22T02:51:47+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 0-3,0.06,0.95,0.05,0.94,0.56,0.0712
+2026-12-22T02:52:50+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 3-1,0.69,1.0,0.0,0.31,0.62,0.4792
+2026-12-22T02:52:50+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-0,1.0,0.1,0.9,0.0,0.52,0.947
+2026-12-22T02:52:50+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-3,0.09,0.92,0.08,0.91,0.555,0.0699
+2026-12-22T02:52:50+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 1-3,0.11,0.99,0.01,0.89,0.56,0.1155
+2026-12-22T02:53:52+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 3-1,0.75,0.61,0.39,0.25,0.62,0.4792
+2026-12-22T02:53:52+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-1,0.98,0.1,0.9,0.02,0.52,0.9111
+2026-12-22T02:53:52+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-3,0.11,0.9,0.1,0.89,0.555,0.0699
+2026-12-22T02:53:52+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 1-3,0.15,0.99,0.01,0.86,0.56,0.1155
+2026-12-22T02:54:55+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 4-1,0.74,0.59,0.41,0.26,0.62,0.5344
+2026-12-22T02:54:55+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-1,0.98,0.09,0.91,0.02,0.52,0.9111
+2026-12-22T02:54:55+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 0-3,0.09,0.92,0.08,0.91,0.555,0.0699
+2026-12-22T02:54:55+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 1-3,0.18,0.92,0.08,0.82,0.56,0.1155
+2026-12-22T02:55:58+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 4-1,0.85,0.57,0.43,0.15,0.62,0.5344
+2026-12-22T02:55:58+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 3-1,0.98,0.1,0.9,0.02,0.52,0.9111
+2026-12-22T02:55:58+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-3,0.09,0.92,0.08,0.91,0.555,0.1137
+2026-12-22T02:55:58+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 2-3,0.21,0.85,0.15,0.79,0.56,0.191
+2026-12-22T02:57:00+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 4-1,0.83,0.54,0.46,0.18,0.62,0.5344
+2026-12-22T02:57:00+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,1.0,0.12,0.88,0.0,0.52,0.9611
+2026-12-22T02:57:00+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-3,0.14,0.87,0.13,0.86,0.555,0.1137
+2026-12-22T02:57:00+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 2-3,0.19,0.92,0.08,0.81,0.56,0.191
+2026-12-22T02:58:03+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 4-1,0.81,0.53,0.47,0.19,0.62,0.5344
+2026-12-22T02:58:03+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,1.0,1.0,0.0,0.0,0.52,0.9611
+2026-12-22T02:58:03+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-3,0.08,0.93,0.07,0.92,0.555,0.1137
+2026-12-22T02:58:03+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 2-3,0.15,0.92,0.08,0.85,0.56,0.191
+2026-12-22T02:59:05+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 4-1,1.0,0.58,0.42,0.0,0.62,0.5344
+2026-12-22T02:59:05+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,1.0,0.16,0.86,0.0,0.52,0.9611
+2026-12-22T02:59:05+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-4,0.06,0.95,0.05,0.94,0.555,0.051
+2026-12-22T03:00:08+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,1.0,1.0,0.39,0.0,0.62,0.5687
+2026-12-22T03:00:08+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,1.0,0.1,0.9,0.0,0.52,0.9611
+2026-12-22T03:00:08+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 2-3,0.17,1.0,0.0,0.83,0.56,0.191
+2026-12-22T03:01:11+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,1.0,1.0,0.0,0.0,0.62,0.5687
+2026-12-22T03:01:11+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,1.0,0.14,0.86,0.0,0.52,0.9611
+2026-12-22T03:01:11+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-4,0.03,0.98,0.02,0.97,0.555,0.051
+2026-12-22T03:01:11+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 2-3,0.25,0.87,0.13,0.75,0.56,0.191
+2026-12-22T03:02:13+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,0.82,0.58,0.42,0.18,0.62,0.5687
+2026-12-22T03:02:13+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,0.98,0.1,0.9,0.02,0.52,0.9611
+2026-12-22T03:02:13+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-4,0.04,0.98,0.02,0.96,0.555,0.051
+2026-12-22T03:02:13+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-3,0.29,0.76,0.24,0.71,0.56,0.2865
+2026-12-22T03:03:16+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,0.74,1.0,0.41,0.26,0.62,0.5687
+2026-12-22T03:03:16+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,1.0,0.13,0.89,0.01,0.52,0.9611
+2026-12-22T03:03:16+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-4,0.03,0.98,0.02,0.97,0.555,0.051
+2026-12-22T03:03:16+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-3,0.84,0.99,0.01,0.67,0.56,0.2865
+2026-12-22T03:04:19+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,0.68,0.56,0.44,0.32,0.62,0.5687
+2026-12-22T03:04:19+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-1,0.99,0.09,0.91,0.01,0.52,0.9611
+2026-12-22T03:04:19+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 1-4,0.05,0.97,0.03,0.95,0.555,0.051
+2026-12-22T03:04:19+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-3,0.33,0.72,0.28,0.67,0.56,0.2865
+2026-12-22T03:05:21+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,0.73,0.56,0.44,0.27,0.62,0.5687
+2026-12-22T03:05:21+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 4-2,0.99,0.09,0.91,0.01,0.52,0.9296
+2026-12-22T03:05:21+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 2-4,0.07,0.94,0.06,0.93,0.555,0.0895
+2026-12-22T03:05:21+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-3,0.91,0.7,0.3,0.09,0.56,0.2865
+2026-12-22T03:05:21+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",1-3,1.0,1.0,0.0,0.0,0.495,0.3566
+2026-12-22T03:06:24+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,1.0,0.6,0.4,0.24,0.62,0.5687
+2026-12-22T03:06:24+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 2-4,0.1,0.92,0.08,0.9,0.555,0.0895
+2026-12-22T03:06:24+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-3,0.21,0.84,0.16,0.79,0.56,0.2865
+2026-12-22T03:07:28+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-1,0.77,0.61,0.39,0.23,0.62,0.5687
+2026-12-22T03:07:28+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 2-4,0.11,0.9,0.1,0.89,0.555,0.0895
+2026-12-22T03:07:28+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-4,0.21,0.85,0.15,0.79,0.56,0.1728
+2026-12-22T03:08:31+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-2,0.68,0.57,0.43,0.32,0.62,0.5542
+2026-12-22T03:08:31+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 2-4,0.12,0.89,0.11,0.88,0.555,0.0895
+2026-12-22T03:08:31+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-4,0.17,0.87,0.13,0.83,0.56,0.1728
+2026-12-22T03:09:34+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 5-2,0.99,0.09,0.91,0.01,0.52,0.9786
+2026-12-22T03:09:34+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 3-4,0.18,0.83,0.17,0.82,0.555,0.1706
+2026-12-22T03:09:34+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-4,0.13,0.99,0.01,0.87,0.56,0.1728
+2026-12-22T03:10:37+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-2,0.63,0.56,0.44,0.37,0.62,0.5542
+2026-12-22T03:10:37+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-4,0.1,1.0,0.0,0.9,0.56,0.1728
+2026-12-22T03:11:40+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-2,0.64,0.59,0.41,0.36,0.62,0.5542
+2026-12-22T03:11:40+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 3-4,0.21,0.81,0.19,0.79,0.555,0.1706
+2026-12-22T03:11:40+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-4,0.09,0.96,0.04,0.91,0.56,0.1728
+2026-12-22T03:12:43+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-2,1.0,1.0,0.0,0.0,0.62,0.5542
+2026-12-22T03:12:43+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 3-4,0.21,0.8,0.2,0.79,0.555,0.1706
+2026-12-22T03:12:43+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-5,0.1,0.99,0.01,0.9,0.56,0.0556
+2026-12-22T03:12:43+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",1-4,1.0,1.0,0.0,0.0,0.495,0.2989
+2026-12-22T03:13:47+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-2,0.66,0.6,0.4,0.34,0.62,0.5542
+2026-12-22T03:13:47+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 3-4,0.24,0.77,0.23,0.76,0.555,0.1706
+2026-12-22T03:13:47+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-5,0.04,1.0,0.0,0.96,0.56,0.0556
+2026-12-22T03:14:50+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-3,0.59,0.52,0.48,0.41,0.62,0.5245
+2026-12-22T03:14:50+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 5-3,0.99,0.09,0.91,0.01,0.52,0.9568
+2026-12-22T03:14:50+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 3-4,0.18,0.83,0.17,0.82,0.555,0.1706
+2026-12-22T03:14:50+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-5,0.9,1.0,0.0,0.1,0.56,0.0556
+2026-12-22T03:15:53+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 4-4,0.25,0.76,0.24,0.75,0.555,0.2816
+2026-12-22T03:15:53+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-5,0.84,0.999,0.001,0.829,0.56,0.0556
+2026-12-22T03:16:56+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-3,0.63,0.69,0.32,0.37,0.62,0.5245
+2026-12-22T03:16:56+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 5-3,1.0,0.1,0.91,0.0,0.52,0.9568
+2026-12-22T03:16:56+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 4-4,0.27,0.75,0.25,0.73,0.555,0.2816
+2026-12-22T03:16:56+00:00,77967926,utr-yamamot-wakamat-2026-12-21,men,"Yamamoto, Natsuki","Wakamatsu, Taichi",4-6 3-5,0.01,1.0,0.0,0.99,0.56,0.0556
+2026-12-22T03:17:59+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-3,1.0,1.0,0.0,0.0,0.62,0.5245
+2026-12-22T03:17:59+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 4-4,0.33,0.68,0.32,0.67,0.555,0.2816
+2026-12-22T03:19:02+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.65,0.66,0.34,0.36,0.62,0.4563
+2026-12-22T03:19:02+00:00,77967962,utr-nakamot-yanagi-2026-12-21,men,"Nakamoto, Riku","Yanagi, Koyu",7-5 5-3,1.0,0.18,0.82,0.0,0.52,0.9568
+2026-12-22T03:19:02+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 4-4,0.42,0.61,0.39,0.58,0.555,0.2816
+2026-12-22T03:20:05+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.48,0.73,0.27,0.52,0.62,0.4563
+2026-12-22T03:20:05+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-4,0.47,0.54,0.46,0.53,0.555,0.4112
+2026-12-22T03:20:05+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",1-5,1.0,1.0,0.0,0.0,0.495,0.2609
+2026-12-22T03:21:07+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.59,0.74,0.26,0.41,0.62,0.4563
+2026-12-22T03:21:07+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-4,0.48,0.54,0.46,0.52,0.555,0.4112
+2026-12-22T03:22:09+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.53,0.73,0.27,0.0,0.62,0.4563
+2026-12-22T03:22:09+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-4,0.46,0.55,0.45,0.54,0.555,0.4112
+2026-12-22T03:23:11+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.56,0.61,0.39,0.44,0.62,0.4563
+2026-12-22T03:23:11+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-4,0.41,0.6,0.4,0.59,0.555,0.4112
+2026-12-22T03:24:13+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.43,1.0,0.0,0.57,0.62,0.4563
+2026-12-22T03:24:13+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-4,0.27,0.74,0.26,0.73,0.555,0.4112
+2026-12-22T03:24:13+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-5,1.0,1.0,0.0,0.0,0.495,0.2764
+2026-12-22T03:25:15+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.42,1.0,0.0,0.58,0.62,0.4563
+2026-12-22T03:25:15+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-5,0.24,0.78,0.22,0.76,0.555,0.2801
+2026-12-22T03:26:17+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.46,1.0,0.0,0.54,0.62,0.4563
+2026-12-22T03:26:17+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-5,0.16,0.85,0.15,0.84,0.555,0.2801
+2026-12-22T03:27:19+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.57,0.72,0.29,0.45,0.62,0.4563
+2026-12-22T03:27:19+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.16,0.85,0.15,0.84,0.555,0.1419
+2026-12-22T03:28:20+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-4,0.44,0.73,0.27,0.56,0.62,0.4563
+2026-12-22T03:28:20+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.12,0.89,0.11,0.88,0.555,0.1419
+2026-12-22T03:28:20+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",2-3,1.0,1.0,0.0,0.0,0.505,0.4171
+2026-12-22T03:29:23+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-5,0.34,1.0,0.0,0.66,0.62,0.3173
+2026-12-22T03:29:23+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.1,0.91,0.09,0.9,0.555,0.1419
+2026-12-22T03:29:23+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-5 0-0,1.0,1.0,0.0,0.0,0.495,
+2026-12-22T03:30:25+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.09,0.93,0.07,0.92,0.555,0.1419
+2026-12-22T03:31:28+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-5,0.28,1.0,0.0,0.72,0.62,0.3173
+2026-12-22T03:31:28+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.13,0.88,0.12,0.87,0.555,0.1419
+2026-12-22T03:32:30+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.15,0.95,0.05,0.85,0.62,0.1643
+2026-12-22T03:32:30+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.14,0.87,0.13,0.86,0.555,0.1419
+2026-12-22T03:33:33+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.15,0.96,0.04,0.85,0.62,0.1643
+2026-12-22T03:33:33+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.08,0.93,0.07,0.92,0.555,0.1419
+2026-12-22T03:34:35+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.2,0.89,0.11,0.8,0.62,0.1643
+2026-12-22T03:34:35+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 5-6,0.19,0.82,0.18,0.81,0.555,0.1419
+2026-12-22T03:34:35+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",3-3,1.0,1.0,0.0,0.0,0.505,0.5046
+2026-12-22T03:35:38+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.34,1.0,0.0,0.67,0.62,0.1643
+2026-12-22T03:35:38+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.18,0.83,0.17,0.82,0.555,0.2778
+2026-12-22T03:36:40+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.9,1.0,0.0,0.1,0.62,0.1643
+2026-12-22T03:36:40+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.29,0.72,0.28,0.71,0.555,0.2778
+2026-12-22T03:37:43+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.26,1.0,0.0,0.1,0.62,0.1643
+2026-12-22T03:37:43+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.24,0.77,0.23,0.76,0.555,0.2778
+2026-12-22T03:38:45+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.15,0.95,0.05,0.85,0.62,0.1643
+2026-12-22T03:38:45+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.19,0.82,0.18,0.81,0.555,0.2778
+2026-12-22T03:39:48+00:00,77967750,utr-ueda-goto-2026-12-21,women,"Ueda, Riko","Goto, Riho",5-7 5-6,0.92,1.0,0.0,0.08,0.62,0.1643
+2026-12-22T03:39:48+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.11,0.9,0.1,0.89,0.555,0.2778
+2026-12-22T03:40:50+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.14,0.87,0.13,0.86,0.555,0.2778
+2026-12-22T03:40:50+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 0-0,1.0,1.0,0.0,0.0,0.495,0.2467
+2026-12-22T03:40:50+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",3-4,1.0,1.0,0.0,0.0,0.505,0.4024
+2026-12-22T03:41:53+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.23,0.78,0.22,0.77,0.555,0.2778
+2026-12-22T03:42:54+00:00,itf-oki1-tyagi1-2026-12-22,itf-oki1-tyagi1-2026-12-22,men,Yuto Oki,Kriish Tyagi,3-6 6-6,0.14,0.87,0.13,0.86,0.555,0.2778
+2026-12-22T03:49:03+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 0-0,0.14,0.99,0.01,0.86,0.495,0.2467
+2026-12-22T03:50:04+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 0-0,0.98,1.0,0.0,0.02,0.495,0.2467
+2026-12-22T03:51:06+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 0-0,1.0,1.0,0.0,0.0,0.495,0.2467
+2026-12-22T03:53:08+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-0,1.0,1.0,0.0,0.0,0.495,0.309
+2026-12-22T03:53:08+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",3-5,1.0,1.0,0.0,0.0,0.505,0.2999
+2026-12-22T03:57:13+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-5,1.0,1.0,0.0,0.0,0.505,0.3791
+2026-12-22T04:01:18+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-1,1.0,1.0,0.0,0.0,0.495,0.2468
+2026-12-22T04:02:19+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-1,0.14,0.97,0.03,0.86,0.495,0.2468
+2026-12-22T04:02:19+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 0-0,1.0,1.0,0.0,0.0,0.505,0.2533
+2026-12-22T04:03:20+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-2,0.09,0.97,0.03,0.91,0.495,0.1779
+2026-12-22T04:04:22+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-2,0.09,0.99,0.01,0.91,0.495,0.1779
+2026-12-22T04:05:23+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-2,0.14,0.99,0.01,0.86,0.495,0.1779
+2026-12-22T04:07:25+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-2,0.09,0.99,0.01,0.91,0.495,0.1779
+2026-12-22T04:07:25+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 0-1,1.0,1.0,0.0,0.0,0.505,0.1825
+2026-12-22T04:08:26+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-2,0.14,0.99,0.01,0.86,0.495,0.1779
+2026-12-22T04:09:28+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-2,0.06,0.99,0.01,0.94,0.495,0.1779
+2026-12-22T04:10:29+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-2,0.03,0.99,0.01,0.97,0.495,0.1779
+2026-12-22T04:11:30+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-3,0.06,1.0,0.0,0.94,0.495,0.1092
+2026-12-22T04:12:31+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-3,0.03,0.987,0.013,0.97,0.495,0.1092
+2026-12-22T04:12:31+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",3-2,1.0,1.0,0.0,0.0,0.755,0.8048
+2026-12-22T04:13:33+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-3,0.03,0.999,0.001,0.97,0.495,0.1092
+2026-12-22T04:13:33+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",2-3,1.0,1.0,0.0,0.0,0.535,0.4443
+2026-12-22T04:14:36+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-3,0.03,0.987,0.013,0.97,0.495,0.1092
+2026-12-22T04:14:36+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 1-1,1.0,1.0,0.0,0.0,0.505,0.2532
+2026-12-22T04:15:38+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-4,0.02,1.0,0.0,0.98,0.495,0.0519
+2026-12-22T04:17:43+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",4-2,1.0,1.0,0.0,0.0,0.755,0.8593
+2026-12-22T04:17:43+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",3-3,1.0,1.0,0.0,0.0,0.535,0.5322
+2026-12-22T04:18:46+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,3-0,0.988,0.017,0.983,0.012,0.921,0.9622
+2026-12-22T04:20:52+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 1-4,0.02,0.987,0.013,0.98,0.495,0.0519
+2026-12-22T04:20:52+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,3-0,0.998,0.01,0.99,0.002,0.921,0.9622
+2026-12-22T04:21:55+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 2-4,0.02,0.987,0.013,0.98,0.495,0.0898
+2026-12-22T04:21:55+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",3-4,1.0,1.0,0.0,0.0,0.535,0.4285
+2026-12-22T04:22:58+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 1-2,1.0,1.0,0.0,0.0,0.505,0.175
+2026-12-22T04:22:58+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,4-0,0.997,0.019,0.981,0.004,0.921,0.9675
+2026-12-22T04:24:01+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 2-4,0.02,1.0,0.0,0.98,0.495,0.0898
+2026-12-22T04:25:04+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 2-5,0.01,1.0,0.0,0.99,0.495,0.0295
+2026-12-22T04:26:07+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,4-0,0.98,0.023,0.977,0.02,0.921,0.9675
+2026-12-22T04:27:10+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,4-0,0.99,0.022,0.978,0.01,0.921,0.9675
+2026-12-22T04:28:13+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 2-5,0.51,1.0,0.0,0.49,0.495,0.0295
+2026-12-22T04:28:13+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 2-2,1.0,1.0,0.0,0.0,0.505,0.2531
+2026-12-22T04:28:13+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",4-3,1.0,1.0,0.0,0.0,0.755,0.8093
+2026-12-22T04:28:13+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",4-4,1.0,1.0,0.0,0.0,0.535,0.5312
+2026-12-22T04:28:13+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,5-0,0.99,0.022,0.978,0.01,0.921,0.9697
+2026-12-22T04:29:16+00:00,77967764,utr-okude-horikaw-2026-12-21,women,"Okude, Ayaho Okude","Horikawa, Ichino",2-6 2-5,0.01,1.0,0.0,0.99,0.495,0.0295
+2026-12-22T04:31:23+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",4-4,1.0,1.0,0.0,0.0,0.755,0.7304
+2026-12-22T04:31:23+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,6-0 0-0,0.99,0.022,0.978,0.01,0.921,0.9702
+2026-12-22T04:32:26+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 3-2,1.0,1.0,0.0,0.0,0.505,0.3408
+2026-12-22T04:32:26+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",5-4,1.0,1.0,0.0,0.0,0.535,0.6532
+2026-12-22T04:34:30+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-3,0.15,0.86,0.14,0.85,0.2,0.1633
+2026-12-22T04:35:34+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,2-3,0.67,0.34,0.66,0.33,0.765,0.6796
+2026-12-22T04:35:34+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-3,0.18,0.83,0.17,0.82,0.2,0.1633
+2026-12-22T04:35:34+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,6-0 1-0,0.994,0.009,0.991,0.006,0.921,0.981
+2026-12-22T04:36:37+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",5-4,1.0,1.0,0.0,0.0,0.755,0.8196
+2026-12-22T04:36:37+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,2-3,0.7,0.31,0.69,0.3,0.765,0.6796
+2026-12-22T04:36:37+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-3,0.19,0.82,0.18,0.81,0.2,0.1633
+2026-12-22T04:37:41+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,2-3,0.67,0.35,0.65,0.33,0.765,0.6796
+2026-12-22T04:37:41+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-3,0.16,0.85,0.15,0.84,0.2,0.1633
+2026-12-22T04:38:45+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,2-3,0.66,0.35,0.65,0.34,0.765,0.6796
+2026-12-22T04:38:45+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-3,0.13,0.88,0.12,0.87,0.2,0.1633
+2026-12-22T04:38:45+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,6-0 2-0,1.0,0.009,0.991,0.0,0.921,0.9895
+2026-12-22T04:39:49+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 4-2,1.0,1.0,0.0,0.0,0.505,0.4284
+2026-12-22T04:39:49+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,2-3,0.65,0.36,0.64,0.35,0.765,0.6796
+2026-12-22T04:39:49+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-4,0.11,0.9,0.1,0.89,0.2,0.1207
+2026-12-22T04:40:52+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",5-5,1.0,1.0,0.0,0.0,0.755,0.7247
+2026-12-22T04:40:52+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 0-0,1.0,1.0,0.0,0.0,0.535,0.7728
+2026-12-22T04:40:52+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,2-3,0.73,0.29,0.71,0.27,0.765,0.6796
+2026-12-22T04:40:52+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,6-0 3-0,1.0,0.009,0.991,0.0,0.921,0.9951
+2026-12-22T04:41:56+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,3-3,0.77,0.25,0.75,0.23,0.765,0.7452
+2026-12-22T04:41:56+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.26,0.75,0.25,0.74,0.115,0.1827
+2026-12-22T04:43:00+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 5-2,1.0,1.0,0.0,0.0,0.505,0.4804
+2026-12-22T04:43:00+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",6-5,1.0,1.0,0.0,0.0,0.755,0.8155
+2026-12-22T04:43:00+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,3-3,0.73,0.28,0.72,0.27,0.765,0.7452
+2026-12-22T04:43:00+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-4,0.09,0.92,0.08,0.91,0.2,0.1207
+2026-12-22T04:43:00+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.27,0.75,0.25,0.73,0.115,0.1827
+2026-12-22T04:44:05+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-4,0.11,0.9,0.1,0.89,0.2,0.1207
+2026-12-22T04:44:05+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,6-0 4-0,1.0,0.005,0.995,0.0,0.921,0.9984
+2026-12-22T04:44:05+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.25,0.77,0.23,0.75,0.115,0.1827
+2026-12-22T04:45:09+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-4,0.12,0.89,0.11,0.88,0.2,0.1207
+2026-12-22T04:45:09+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.21,0.8,0.2,0.79,0.115,0.1827
+2026-12-22T04:46:13+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,3-3,0.83,0.18,0.82,0.17,0.765,0.7452
+2026-12-22T04:46:13+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-4,0.09,0.92,0.08,0.91,0.2,0.1207
+2026-12-22T04:46:13+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.26,0.75,0.25,0.74,0.115,0.1827
+2026-12-22T04:47:17+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 1-0,1.0,1.0,0.0,0.0,0.535,0.8383
+2026-12-22T04:47:17+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-3,0.83,0.18,0.82,0.17,0.765,0.8127
+2026-12-22T04:47:17+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-4,0.11,0.9,0.1,0.89,0.2,0.1207
+2026-12-22T04:47:17+00:00,itf-barton1-nulkar1-2026-12-22,itf-barton1-nulkar1-2026-12-22,women,Kamilla Bartone,Sia Nulkar,6-0 5-0,0.999,0.005,0.995,0.001,0.921,0.9997
+2026-12-22T04:47:17+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.27,0.75,0.25,0.73,0.115,0.1827
+2026-12-22T04:48:22+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-3,0.76,0.25,0.75,0.24,0.765,0.8127
+2026-12-22T04:48:22+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.22,0.79,0.21,0.78,0.115,0.1827
+2026-12-22T04:49:26+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-3,0.79,0.22,0.78,0.21,0.765,0.8127
+2026-12-22T04:49:26+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,2-4,0.15,0.86,0.14,0.85,0.2,0.1207
+2026-12-22T04:49:26+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.3,0.71,0.29,0.7,0.115,0.1827
+2026-12-22T04:50:30+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-3,0.77,0.24,0.76,0.23,0.765,0.8127
+2026-12-22T04:50:30+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-4,0.15,0.86,0.14,0.85,0.2,0.1599
+2026-12-22T04:50:30+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.26,0.75,0.25,0.74,0.115,0.1827
+2026-12-22T04:51:34+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",6-5,0.83,0.42,0.58,0.17,0.755,0.8155
+2026-12-22T04:51:34+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-4,0.68,0.33,0.67,0.32,0.765,0.7373
+2026-12-22T04:51:34+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-4,0.18,0.83,0.17,0.82,0.2,0.1599
+2026-12-22T04:51:34+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.22,0.79,0.21,0.78,0.115,0.1827
+2026-12-22T04:52:38+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 0-0,0.84,0.22,0.78,0.16,0.755,0.896
+2026-12-22T04:52:38+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 1-1,1.0,1.0,0.0,0.0,0.535,0.772
+2026-12-22T04:52:38+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-4,0.73,0.29,0.71,0.27,0.765,0.7373
+2026-12-22T04:52:38+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-4,0.16,0.85,0.15,0.84,0.2,0.1599
+2026-12-22T04:53:41+00:00,77967930,utr-mochizu-abe-2026-12-21,men,"Mochizuki, Kotaro","Abe, Kodai",4-6 6-2 0-0,1.0,1.0,0.0,0.0,0.505,0.5033
+2026-12-22T04:53:41+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 0-0,0.98,0.92,0.08,0.02,0.755,0.896
+2026-12-22T04:53:41+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-4,0.63,0.39,0.61,0.37,0.765,0.7373
+2026-12-22T04:54:45+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 0-0,1.0,0.91,0.09,0.0,0.755,0.896
+2026-12-22T04:54:45+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 2-1,1.0,1.0,0.0,0.0,0.535,0.8443
+2026-12-22T04:54:45+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-5,0.11,0.9,0.1,0.89,0.2,0.1085
+2026-12-22T04:54:45+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.23,0.78,0.22,0.77,0.115,0.1827
+2026-12-22T04:55:49+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 0-0,1.0,1.0,0.0,0.0,0.755,0.896
+2026-12-22T04:55:49+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-4,0.76,0.25,0.75,0.24,0.765,0.7373
+2026-12-22T04:55:49+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-5,0.13,0.88,0.12,0.87,0.2,0.1085
+2026-12-22T04:55:49+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.25,0.76,0.24,0.75,0.115,0.1827
+2026-12-22T04:56:52+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 1-0,1.0,1.0,0.0,0.0,0.755,0.9312
+2026-12-22T04:56:52+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-4,0.65,0.36,0.64,0.35,0.765,0.7373
+2026-12-22T04:56:52+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-5,0.11,0.9,0.1,0.89,0.2,0.1085
+2026-12-22T04:56:52+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,3-2,0.29,0.72,0.28,0.71,0.115,0.1827
+2026-12-22T04:57:56+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-5,0.59,0.42,0.58,0.41,0.765,0.6179
+2026-12-22T04:57:56+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-5,0.1,0.91,0.09,0.9,0.2,0.1085
+2026-12-22T04:57:56+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-2,0.34,0.68,0.32,0.66,0.115,0.2539
+2026-12-22T04:58:59+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 1-0,0.93,0.13,0.87,0.07,0.755,0.9312
+2026-12-22T04:58:59+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-5,0.63,0.38,0.62,0.37,0.765,0.6179
+2026-12-22T04:58:59+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-2,0.29,0.72,0.28,0.71,0.115,0.2539
+2026-12-22T05:00:03+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 2-0,0.99,0.08,0.92,0.01,0.755,0.9629
+2026-12-22T05:00:03+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-5,0.68,0.33,0.67,0.32,0.765,0.6179
+2026-12-22T05:00:03+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-0,0.08,0.93,0.07,0.92,0.2,0.0824
+2026-12-22T05:00:03+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-2,0.3,0.71,0.29,0.7,0.115,0.2539
+2026-12-22T05:01:07+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 2-0,0.98,0.05,0.95,0.02,0.755,0.9629
+2026-12-22T05:01:07+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-5,0.64,0.37,0.63,0.36,0.765,0.6179
+2026-12-22T05:01:07+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-2,0.34,0.67,0.33,0.66,0.115,0.2539
+2026-12-22T05:02:10+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 2-0,0.999,0.058,0.942,0.001,0.755,0.9629
+2026-12-22T05:02:10+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 2-2,1.0,1.0,0.0,0.0,0.535,0.7711
+2026-12-22T05:02:10+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,4-5,0.64,0.38,0.62,0.36,0.765,0.6179
+2026-12-22T05:02:10+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-2,0.31,0.7,0.3,0.69,0.115,0.2539
+2026-12-22T05:03:14+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-0,0.999,0.05,0.95,0.001,0.755,0.9824
+2026-12-22T05:03:14+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,5-5,0.72,0.29,0.71,0.28,0.765,0.7321
+2026-12-22T05:03:14+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.28,0.73,0.27,0.72,0.115,0.2049
+2026-12-22T05:04:18+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,5-5,0.69,0.32,0.68,0.31,0.765,0.7321
+2026-12-22T05:04:18+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.29,0.73,0.27,0.71,0.115,0.2049
+2026-12-22T05:05:21+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-0,0.968,0.078,0.922,0.032,0.755,0.9824
+2026-12-22T05:05:21+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.25,0.77,0.23,0.75,0.115,0.2049
+2026-12-22T05:06:25+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-0,0.999,0.078,0.922,0.001,0.755,0.9824
+2026-12-22T05:06:25+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 3-2,1.0,1.0,0.0,0.0,0.535,0.8527
+2026-12-22T05:06:25+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,5-5,0.81,0.2,0.8,0.19,0.765,0.7321
+2026-12-22T05:06:25+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-0,0.08,0.94,0.06,0.92,0.2,0.0824
+2026-12-22T05:06:25+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.27,0.74,0.26,0.73,0.115,0.2049
+2026-12-22T05:07:29+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-0,1.0,0.06,0.94,0.0,0.755,0.9824
+2026-12-22T05:07:29+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,6-5,0.81,0.2,0.8,0.19,0.765,0.8231
+2026-12-22T05:07:29+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-0,0.09,0.92,0.08,0.91,0.2,0.0824
+2026-12-22T05:07:29+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.31,0.7,0.3,0.69,0.115,0.2049
+2026-12-22T05:08:32+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-0,0.996,0.088,0.913,0.004,0.755,0.9824
+2026-12-22T05:08:32+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,6-5,0.72,0.29,0.71,0.28,0.765,0.8231
+2026-12-22T05:08:32+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-0,0.08,0.93,0.07,0.92,0.2,0.0824
+2026-12-22T05:08:32+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.27,0.74,0.26,0.73,0.115,0.2049
+2026-12-22T05:09:36+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-1,0.994,0.149,0.861,0.006,0.755,0.9668
+2026-12-22T05:09:36+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,6-5,0.8,0.21,0.79,0.2,0.765,0.8231
+2026-12-22T05:09:36+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-0,0.1,0.91,0.09,0.9,0.2,0.0824
+2026-12-22T05:09:36+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.24,0.78,0.22,0.76,0.115,0.2049
+2026-12-22T05:10:40+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-1,0.996,0.089,0.911,0.004,0.755,0.9668
+2026-12-22T05:10:40+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.32,0.69,0.31,0.68,0.115,0.2049
+2026-12-22T05:11:43+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 3-1,1.0,0.03,0.97,0.0,0.755,0.9668
+2026-12-22T05:11:43+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 4-2,1.0,1.0,0.0,0.0,0.535,0.933
+2026-12-22T05:11:43+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,6-5,0.85,0.16,0.84,0.14,0.765,0.8231
+2026-12-22T05:11:43+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-0,0.08,0.93,0.07,0.92,0.2,0.0824
+2026-12-22T05:11:43+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.28,0.73,0.27,0.72,0.115,0.2049
+2026-12-22T05:12:47+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 4-1,0.987,0.029,0.971,0.013,0.755,0.9866
+2026-12-22T05:12:47+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,6-5,0.8,0.21,0.79,0.2,0.765,0.8231
+2026-12-22T05:13:51+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 4-1,1.0,0.029,0.971,0.0,0.755,0.9866
+2026-12-22T05:13:51+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-0,0.07,0.94,0.06,0.93,0.2,0.0824
+2026-12-22T05:13:51+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,4-3,0.33,0.68,0.32,0.67,0.115,0.2049
+2026-12-22T05:14:54+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 4-1,1.0,0.01,0.99,0.0,0.755,0.9866
+2026-12-22T05:14:54+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 4-3,1.0,1.0,0.0,0.0,0.535,0.8653
+2026-12-22T05:14:54+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,6-5,0.88,0.13,0.87,0.12,0.765,0.8231
+2026-12-22T05:14:54+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-1,0.06,0.95,0.05,0.94,0.2,0.0561
+2026-12-22T05:14:54+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,5-3,0.37,0.64,0.36,0.63,0.115,0.2964
+2026-12-22T05:15:57+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 0-0,0.88,0.13,0.87,0.12,0.765,0.9009
+2026-12-22T05:15:57+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-1,0.07,0.94,0.06,0.93,0.2,0.0561
+2026-12-22T05:15:57+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,5-3,0.36,0.65,0.35,0.64,0.115,0.2964
+2026-12-22T05:17:00+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 5-1,1.0,0.899,0.101,0.0,0.755,0.9977
+2026-12-22T05:17:00+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-1,0.08,0.93,0.07,0.92,0.2,0.0561
+2026-12-22T05:17:00+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,5-3,0.38,0.63,0.37,0.62,0.115,0.2964
+2026-12-22T05:18:03+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 5-1,1.0,0.02,0.99,0.0,0.755,0.9977
+2026-12-22T05:18:03+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-1,0.07,0.94,0.06,0.93,0.2,0.0561
+2026-12-22T05:18:03+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,5-3,0.37,0.64,0.36,0.63,0.115,0.2964
+2026-12-22T05:19:06+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 5-1,1.0,0.01,0.99,0.0,0.755,0.9977
+2026-12-22T05:19:06+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 0-0,0.91,0.1,0.9,0.09,0.765,0.9009
+2026-12-22T05:19:06+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-1,0.05,0.96,0.04,0.95,0.2,0.0561
+2026-12-22T05:19:06+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,5-3,0.4,0.61,0.39,0.6,0.115,0.2964
+2026-12-22T05:20:09+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 0-0,0.93,0.09,0.91,0.07,0.765,0.9009
+2026-12-22T05:20:09+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 0-1,0.08,0.94,0.06,0.92,0.2,0.0561
+2026-12-22T05:20:09+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,5-3,0.5,0.51,0.49,0.5,0.115,0.2964
+2026-12-22T05:21:12+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 5-2,1.0,0.02,0.98,0.0,0.755,0.9924
+2026-12-22T05:21:12+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.93,0.09,0.92,0.07,0.765,0.9316
+2026-12-22T05:21:12+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 1-1,0.11,0.9,0.1,0.89,0.2,0.0869
+2026-12-22T05:21:12+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.5,0.51,0.49,0.5,0.115,0.3778
+2026-12-22T05:22:15+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 1-1,0.15,0.86,0.14,0.85,0.2,0.0869
+2026-12-22T05:23:18+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 4-4,1.0,1.0,0.0,0.0,0.535,0.7691
+2026-12-22T05:23:18+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.92,0.09,0.91,0.08,0.765,0.9316
+2026-12-22T05:23:18+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-1,0.17,0.84,0.16,0.83,0.2,0.1282
+2026-12-22T05:24:21+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 5-2,0.987,0.02,0.98,0.013,0.755,0.9924
+2026-12-22T05:24:21+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.51,0.51,0.49,0.49,0.115,0.3778
+2026-12-22T05:25:24+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.9,0.11,0.89,0.1,0.765,0.9316
+2026-12-22T05:25:24+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-1,0.15,0.86,0.14,0.85,0.2,0.1282
+2026-12-22T05:25:24+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.5,0.51,0.49,0.5,0.115,0.3778
+2026-12-22T05:26:27+00:00,77967942,utr-maeda-hashimo-2026-12-21,men,"Maeda, Toa","Hashimoto, Ryusei",7-5 5-2,1.0,0.01,0.99,0.0,0.755,0.9924
+2026-12-22T05:26:27+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.93,0.08,0.92,0.07,0.765,0.9316
+2026-12-22T05:26:27+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-1,0.17,0.84,0.16,0.83,0.2,0.1282
+2026-12-22T05:26:27+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.52,0.49,0.51,0.48,0.115,0.3778
+2026-12-22T05:27:30+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.91,0.1,0.9,0.09,0.765,0.9316
+2026-12-22T05:27:30+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.49,0.52,0.48,0.51,0.115,0.3778
+2026-12-22T05:28:33+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-1,0.12,0.89,0.11,0.88,0.2,0.1282
+2026-12-22T05:28:33+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.44,0.57,0.43,0.56,0.115,0.3778
+2026-12-22T05:29:36+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.92,0.1,0.9,0.08,0.765,0.9316
+2026-12-22T05:29:36+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.13,0.88,0.12,0.87,0.2,0.0918
+2026-12-22T05:29:36+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.42,0.59,0.41,0.58,0.115,0.3778
+2026-12-22T05:30:38+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.9,0.11,0.89,0.1,0.765,0.9316
+2026-12-22T05:30:38+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.12,0.89,0.11,0.88,0.2,0.0918
+2026-12-22T05:30:38+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-0,0.38,0.63,0.37,0.62,0.115,0.3778
+2026-12-22T05:31:41+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.88,0.14,0.86,0.12,0.765,0.9316
+2026-12-22T05:31:41+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.37,0.64,0.36,0.63,0.115,0.32
+2026-12-22T05:32:43+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 4-4,1.0,0.99,0.01,0.0,0.535,0.7691
+2026-12-22T05:32:43+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.9,0.11,0.89,0.1,0.765,0.9316
+2026-12-22T05:32:43+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.15,0.86,0.14,0.85,0.2,0.0918
+2026-12-22T05:32:43+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.4,0.61,0.39,0.6,0.115,0.32
+2026-12-22T05:33:46+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 4-4,1.0,1.0,0.0,0.0,0.535,0.7691
+2026-12-22T05:33:46+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 1-0,0.93,0.08,0.92,0.07,0.765,0.9316
+2026-12-22T05:33:46+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.1,0.91,0.09,0.9,0.2,0.0918
+2026-12-22T05:33:46+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.38,0.63,0.37,0.62,0.115,0.32
+2026-12-22T05:34:48+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 4-5,1.0,1.0,0.0,0.0,0.535,0.6475
+2026-12-22T05:34:48+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 2-0,0.91,0.1,0.9,0.09,0.765,0.9586
+2026-12-22T05:34:48+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.12,0.89,0.11,0.88,0.2,0.0918
+2026-12-22T05:34:48+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.42,0.59,0.41,0.58,0.115,0.32
+2026-12-22T05:35:50+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 2-0,0.9,0.11,0.89,0.1,0.765,0.9586
+2026-12-22T05:35:50+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.45,0.56,0.44,0.55,0.115,0.32
+2026-12-22T05:36:53+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 2-1,0.9,0.11,0.89,0.1,0.765,0.9313
+2026-12-22T05:36:53+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.15,0.86,0.14,0.84,0.2,0.0918
+2026-12-22T05:36:53+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.47,0.55,0.45,0.53,0.115,0.32
+2026-12-22T05:37:55+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.13,0.88,0.12,0.87,0.2,0.0918
+2026-12-22T05:37:55+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.4,0.61,0.39,0.6,0.115,0.32
+2026-12-22T05:38:58+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 2-1,0.92,0.1,0.9,0.08,0.765,0.9313
+2026-12-22T05:38:58+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-2,0.08,0.93,0.07,0.92,0.2,0.0918
+2026-12-22T05:40:00+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 2-1,0.92,0.09,0.91,0.08,0.765,0.9313
+2026-12-22T05:40:00+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-3,0.08,0.93,0.07,0.92,0.2,0.0567
+2026-12-22T05:40:00+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.44,0.57,0.43,0.56,0.115,0.32
+2026-12-22T05:40:00+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",3-0,1.0,1.0,0.0,0.0,0.725,0.8534
+2026-12-22T05:41:03+00:00,77967952,utr-nakamae-sakamot-2026-12-21,men,"Nakamae, Koshiro","Sakamoto, Hiiro",6-4 4-6 0-0,1.0,1.0,0.0,0.0,0.535,0.5234
+2026-12-22T05:41:03+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-3,0.1,0.91,0.09,0.9,0.2,0.0567
+2026-12-22T05:41:03+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.4,0.61,0.39,0.6,0.115,0.32
+2026-12-22T05:42:06+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 3-1,0.94,0.07,0.93,0.06,0.765,0.9617
+2026-12-22T05:42:06+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-3,0.06,0.96,0.04,0.94,0.2,0.0567
+2026-12-22T05:42:06+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.41,0.6,0.4,0.59,0.115,0.32
+2026-12-22T05:43:09+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 3-1,0.97,0.04,0.96,0.03,0.765,0.9617
+2026-12-22T05:43:09+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-3,0.05,0.97,0.03,0.95,0.2,0.0567
+2026-12-22T05:43:09+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 0-1,0.51,0.5,0.5,0.49,0.115,0.32
+2026-12-22T05:44:12+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 4-1,0.98,0.022,0.978,0.02,0.765,0.9836
+2026-12-22T05:44:12+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-4,0.03,0.98,0.02,0.97,0.2,0.0268
+2026-12-22T05:44:12+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-1,0.51,0.5,0.5,0.49,0.115,0.3928
+2026-12-22T05:45:15+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-4,0.04,0.97,0.03,0.96,0.2,0.0268
+2026-12-22T05:45:15+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-1,0.48,0.54,0.46,0.52,0.115,0.3928
+2026-12-22T05:45:15+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",3-1,1.0,1.0,0.0,0.0,0.725,0.83
+2026-12-22T05:46:18+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 4-1,0.968,0.039,0.961,0.032,0.765,0.9836
+2026-12-22T05:46:18+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-4,0.023,0.985,0.015,0.977,0.2,0.0268
+2026-12-22T05:46:18+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-1,0.46,0.55,0.45,0.54,0.115,0.3928
+2026-12-22T05:47:21+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 4-2,0.969,0.038,0.962,0.031,0.765,0.9673
+2026-12-22T05:47:21+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-1,0.42,0.59,0.41,0.58,0.115,0.3928
+2026-12-22T05:48:24+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 4-2,0.968,0.049,0.951,0.032,0.765,0.9673
+2026-12-22T05:48:24+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 2-4,0.05,0.962,0.038,0.944,0.2,0.0268
+2026-12-22T05:48:24+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-2,0.36,0.65,0.35,0.64,0.115,0.3253
+2026-12-22T05:49:27+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 4-2,0.988,0.017,0.983,0.012,0.765,0.9673
+2026-12-22T05:49:27+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-4,0.076,0.936,0.064,0.924,0.2,0.0543
+2026-12-22T05:49:27+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",4-1,1.0,1.0,0.0,0.0,0.725,0.8602
+2026-12-22T05:50:30+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 5-2,0.989,0.016,0.984,0.011,0.765,0.9904
+2026-12-22T05:50:30+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-4,0.089,0.917,0.083,0.911,0.2,0.0543
+2026-12-22T05:50:30+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-2,0.41,0.61,0.39,0.59,0.115,0.3253
+2026-12-22T05:51:33+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-4,0.099,0.91,0.09,0.901,0.2,0.0543
+2026-12-22T05:51:33+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-2,0.35,0.66,0.34,0.65,0.115,0.3253
+2026-12-22T05:52:37+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-4,0.117,0.889,0.111,0.883,0.2,0.0543
+2026-12-22T05:52:37+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-2,0.29,0.72,0.28,0.71,0.115,0.3253
+2026-12-22T05:53:40+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-4,0.069,0.936,0.064,0.931,0.2,0.0543
+2026-12-22T05:53:40+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-3,0.29,0.72,0.28,0.71,0.115,0.2708
+2026-12-22T05:53:40+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",3-1,1.0,1.0,0.0,0.0,0.505,0.6434
+2026-12-22T05:54:43+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 5-2,0.999,0.016,0.984,0.001,0.765,0.9904
+2026-12-22T05:54:43+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-3,0.29,0.73,0.27,0.71,0.115,0.2708
+2026-12-22T05:55:47+00:00,itf-uchiji1-sawant1-2026-12-22,itf-uchiji1-sawant1-2026-12-22,women,Maiko Uchijima,Madhurima Sawant,7-5 5-2,0.988,0.016,0.984,0.012,0.765,0.9904
+2026-12-22T05:55:47+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-3,0.26,0.75,0.25,0.74,0.115,0.2708
+2026-12-22T05:55:47+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",4-2,1.0,1.0,0.0,0.0,0.725,0.8396
+2026-12-22T05:56:50+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-4,0.049,0.968,0.032,0.951,0.2,0.0543
+2026-12-22T05:56:50+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-3,0.29,0.72,0.28,0.71,0.115,0.2708
+2026-12-22T05:56:50+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",3-2,1.0,1.0,0.0,0.0,0.505,0.5839
+2026-12-22T05:57:54+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-5,0.023,0.988,0.012,0.977,0.2,0.0183
+2026-12-22T05:57:54+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 1-3,0.32,0.69,0.31,0.68,0.115,0.2708
+2026-12-22T05:58:57+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 2-3,0.35,0.66,0.34,0.65,0.115,0.3288
+2026-12-22T06:00:00+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",5-2,1.0,1.0,0.0,0.0,0.725,0.8692
+2026-12-22T06:01:03+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-5,0.009,0.998,0.002,0.991,0.2,0.0183
+2026-12-22T06:01:03+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 2-3,0.37,0.65,0.35,0.63,0.115,0.3288
+2026-12-22T06:02:05+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-5,0.019,0.989,0.011,0.981,0.2,0.0183
+2026-12-22T06:02:05+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 2-3,0.33,0.68,0.32,0.67,0.115,0.3288
+2026-12-22T06:03:08+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 2-3,0.4,0.61,0.39,0.6,0.115,0.3288
+2026-12-22T06:04:10+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-5,0.009,0.998,0.002,0.991,0.2,0.0183
+2026-12-22T06:04:10+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 2-3,0.38,0.64,0.36,0.63,0.115,0.3288
+2026-12-22T06:04:10+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",4-2,1.0,1.0,0.0,0.0,0.505,0.6629
+2026-12-22T06:05:13+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 3-5,0.037,0.97,0.032,0.963,0.2,0.0183
+2026-12-22T06:05:13+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 2-3,0.45,0.56,0.44,0.55,0.115,0.3288
+2026-12-22T06:05:13+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",5-3,1.0,1.0,0.0,0.0,0.725,0.8551
+2026-12-22T06:06:15+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 4-5,0.067,0.939,0.061,0.933,0.2,0.0455
+2026-12-22T06:06:15+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-3,0.52,0.49,0.5,0.48,0.115,0.4293
+2026-12-22T06:07:17+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-3,0.44,0.57,0.43,0.56,0.115,0.4293
+2026-12-22T06:08:20+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 4-5,0.046,0.967,0.033,0.954,0.2,0.0455
+2026-12-22T06:08:20+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-3,0.39,0.62,0.38,0.61,0.115,0.4293
+2026-12-22T06:09:22+00:00,itf-rao1-goto1-2026-12-22,itf-rao1-goto1-2026-12-22,women,Sandeepti Singh Rao,Reina Goto,3-6 4-5,0.012,0.998,0.002,0.988,0.2,0.0455
+2026-12-22T06:09:22+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-4,0.36,0.65,0.35,0.64,0.115,0.3276
+2026-12-22T06:09:22+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 0-0,1.0,1.0,0.0,0.0,0.725,0.8809
+2026-12-22T06:10:25+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-4,0.35,0.66,0.34,0.65,0.115,0.3276
+2026-12-22T06:11:27+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-4,0.32,0.69,0.31,0.68,0.115,0.3276
+2026-12-22T06:12:29+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-4,0.26,0.75,0.25,0.74,0.115,0.3276
+2026-12-22T06:12:29+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",5-2,1.0,1.0,0.0,0.0,0.505,0.7236
+2026-12-22T06:13:31+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-4,0.27,0.74,0.26,0.73,0.115,0.3276
+2026-12-22T06:14:32+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-5,0.25,0.77,0.23,0.75,0.115,0.248
+2026-12-22T06:15:34+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-5,0.23,0.78,0.22,0.77,0.115,0.248
+2026-12-22T06:16:36+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-5,0.22,0.79,0.21,0.78,0.115,0.248
+2026-12-22T06:16:36+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 1-0,0.98,0.09,0.91,0.02,0.725,0.9204
+2026-12-22T06:17:38+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-5,0.25,0.77,0.23,0.75,0.115,0.248
+2026-12-22T06:17:38+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 1-0,1.0,0.92,0.08,0.0,0.725,0.9204
+2026-12-22T06:17:38+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 0-0,1.0,1.0,0.0,0.0,0.505,0.7533
+2026-12-22T06:18:40+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-5,0.22,0.79,0.21,0.78,0.115,0.248
+2026-12-22T06:18:40+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 1-0,0.96,0.09,0.91,0.04,0.725,0.9204
+2026-12-22T06:19:41+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-5,0.25,0.77,0.23,0.75,0.115,0.248
+2026-12-22T06:19:41+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 1-0,0.99,0.09,0.91,0.01,0.725,0.9204
+2026-12-22T06:20:43+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-5,0.22,0.79,0.21,0.78,0.115,0.248
+2026-12-22T06:20:43+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-0,0.99,0.08,0.92,0.01,0.725,0.9563
+2026-12-22T06:21:45+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-0,0.21,0.8,0.2,0.79,0.115,0.2112
+2026-12-22T06:21:45+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-0,1.0,0.09,0.91,0.0,0.725,0.9563
+2026-12-22T06:22:47+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-0,0.98,0.09,0.91,0.02,0.725,0.9563
+2026-12-22T06:23:49+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-0,0.99,0.06,0.94,0.01,0.725,0.9563
+2026-12-22T06:24:50+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-0,0.98,0.15,0.85,0.02,0.725,0.9563
+2026-12-22T06:25:52+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-1,0.96,0.14,0.86,0.04,0.725,0.9211
+2026-12-22T06:26:54+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-1,1.0,0.9,0.1,0.0,0.725,0.9211
+2026-12-22T06:27:56+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-0,0.23,0.78,0.22,0.77,0.115,0.2112
+2026-12-22T06:27:56+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-1,1.0,1.0,0.0,0.0,0.725,0.9211
+2026-12-22T06:28:57+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-0,0.2,0.81,0.19,0.8,0.115,0.2112
+2026-12-22T06:29:59+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-0,0.18,0.83,0.17,0.82,0.115,0.2112
+2026-12-22T06:29:59+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,1-3,0.05,0.96,0.04,0.95,0.13,0.0796
+2026-12-22T06:31:02+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-0,0.17,0.84,0.16,0.83,0.115,0.2112
+2026-12-22T06:31:02+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-1,1.0,0.09,0.91,0.0,0.725,0.9211
+2026-12-22T06:31:02+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,1-3,0.04,0.97,0.03,0.96,0.13,0.0796
+2026-12-22T06:32:04+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-1,0.15,0.86,0.14,0.85,0.115,0.1379
+2026-12-22T06:32:04+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 2-1,0.99,0.08,0.92,0.01,0.725,0.9211
+2026-12-22T06:33:06+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-1,0.98,0.05,0.95,0.02,0.725,0.9611
+2026-12-22T06:33:06+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 1-0,1.0,1.0,0.0,0.0,0.505,0.8154
+2026-12-22T06:33:06+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,1-4,0.026,0.98,0.02,0.974,0.13,0.0626
+2026-12-22T06:34:09+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-1,0.13,0.88,0.12,0.87,0.115,0.1379
+2026-12-22T06:34:09+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-1,0.98,0.09,0.91,0.0,0.725,0.9611
+2026-12-22T06:35:11+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-1,0.1,0.91,0.09,0.9,0.115,0.1379
+2026-12-22T06:35:11+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-1,0.99,0.09,0.91,0.01,0.725,0.9611
+2026-12-22T06:36:14+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-1,0.07,0.94,0.06,0.93,0.115,0.1379
+2026-12-22T06:36:14+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-2,0.99,0.09,0.91,0.01,0.725,0.9231
+2026-12-22T06:37:16+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.06,0.95,0.05,0.94,0.115,0.0784
+2026-12-22T06:37:16+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 1-1,1.0,1.0,0.0,0.0,0.505,0.7532
+2026-12-22T06:38:18+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-2,1.0,0.928,0.072,0.0,0.725,0.9231
+2026-12-22T06:39:21+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.07,0.94,0.06,0.93,0.115,0.0784
+2026-12-22T06:39:21+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-2,1.0,1.0,0.0,0.0,0.725,0.9231
+2026-12-22T06:39:21+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,1-4,0.04,0.975,0.025,0.96,0.13,0.0626
+2026-12-22T06:40:23+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.05,0.96,0.04,0.95,0.115,0.0784
+2026-12-22T06:40:23+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-4,0.046,0.962,0.035,0.952,0.13,0.0762
+2026-12-22T06:41:26+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.08,0.94,0.06,0.92,0.115,0.0784
+2026-12-22T06:41:26+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-3,1.0,1.0,0.0,0.0,0.725,0.8684
+2026-12-22T06:41:26+00:00,77968662,utr-takahas-kuroda-2026-12-21,men,"Takahashi, Hikaru","Kuroda, Keita",3-1,1.0,1.0,0.0,0.0,0.495,0.6506
+2026-12-22T06:41:26+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-4,0.069,0.941,0.059,0.931,0.13,0.0762
+2026-12-22T06:42:29+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.05,0.96,0.04,0.95,0.115,0.0784
+2026-12-22T06:42:29+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 1-2,1.0,1.0,0.0,0.0,0.505,0.684
+2026-12-22T06:42:29+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-4,0.059,0.954,0.046,0.941,0.13,0.0762
+2026-12-22T06:43:32+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-4,0.047,0.965,0.035,0.953,0.13,0.0762
+2026-12-22T06:44:35+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.07,0.94,0.06,0.93,0.115,0.0784
+2026-12-22T06:45:38+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.11,0.9,0.1,0.89,0.115,0.0784
+2026-12-22T06:45:38+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 2-2,1.0,1.0,0.0,0.0,0.505,0.753
+2026-12-22T06:45:38+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-4,0.04,0.975,0.025,0.96,0.13,0.0762
+2026-12-22T06:46:41+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.08,0.93,0.07,0.92,0.115,0.0784
+2026-12-22T06:46:41+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-5,0.027,0.977,0.023,0.973,0.13,0.058
+2026-12-22T06:47:44+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-2,0.06,0.95,0.05,0.94,0.115,0.0784
+2026-12-22T06:48:47+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-3,0.05,0.96,0.04,0.95,0.115,0.0375
+2026-12-22T06:50:53+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-3,0.04,0.97,0.03,0.96,0.115,0.0375
+2026-12-22T06:50:53+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 0-0,0.026,0.977,0.023,0.974,0.13,0.051
+2026-12-22T06:51:56+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-3,0.017,0.988,0.012,0.983,0.115,0.0375
+2026-12-22T06:51:56+00:00,77968662,utr-takahas-kuroda-2026-12-21,men,"Takahashi, Hikaru","Kuroda, Keita",3-2,1.0,1.0,0.0,0.0,0.495,0.5829
+2026-12-22T06:52:59+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 3-2,1.0,1.0,0.0,0.0,0.505,0.8317
+2026-12-22T06:52:59+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-3,0.08,0.93,0.07,0.92,0.195,0.0982
+2026-12-22T06:54:02+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-4,0.015,0.991,0.009,0.985,0.115,0.013
+2026-12-22T06:55:06+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 3-3,0.978,0.09,0.91,0.022,0.725,0.8684
+2026-12-22T06:55:06+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 0-0,0.02,0.987,0.013,0.977,0.13,0.051
+2026-12-22T06:55:06+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-3,0.08,0.94,0.06,0.92,0.195,0.0982
+2026-12-22T06:56:09+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 4-3,0.994,0.11,0.89,0.006,0.725,0.9275
+2026-12-22T06:56:09+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,2-3,0.78,0.23,0.77,0.22,0.87,0.7988
+2026-12-22T06:56:09+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-3,0.07,0.94,0.06,0.93,0.195,0.0982
+2026-12-22T06:57:13+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 0-1,0.019,0.988,0.012,0.981,0.13,0.0336
+2026-12-22T06:57:13+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-3,0.08,0.94,0.06,0.92,0.195,0.0982
+2026-12-22T06:58:17+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 0-5,0.009,0.999,0.001,0.991,0.115,0.0026
+2026-12-22T06:58:17+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 4-3,0.986,0.08,0.92,0.004,0.725,0.9275
+2026-12-22T06:58:17+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 4-2,1.0,1.0,0.0,0.0,0.505,0.9102
+2026-12-22T06:58:17+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,2-3,0.74,0.27,0.73,0.26,0.87,0.7988
+2026-12-22T06:58:17+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-3,0.06,0.95,0.05,0.94,0.195,0.0982
+2026-12-22T06:59:22+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 4-3,1.0,0.03,0.97,0.0,0.725,0.9275
+2026-12-22T06:59:22+00:00,77968662,utr-takahas-kuroda-2026-12-21,men,"Takahashi, Hikaru","Kuroda, Keita",3-3,1.0,1.0,0.0,0.0,0.495,0.4954
+2026-12-22T06:59:22+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 0-1,0.01,0.993,0.007,0.991,0.13,0.0336
+2026-12-22T06:59:22+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,2-3,0.8,0.21,0.79,0.2,0.87,0.7988
+2026-12-22T06:59:22+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-4,0.06,0.96,0.04,0.94,0.195,0.0851
+2026-12-22T07:00:26+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 5-3,0.986,0.1,0.9,0.014,0.725,0.9802
+2026-12-22T07:00:26+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 0-2,0.01,0.992,0.008,0.99,0.13,0.0193
+2026-12-22T07:00:26+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,2-3,0.8,0.22,0.79,0.18,0.87,0.7988
+2026-12-22T07:00:26+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-4,0.06,0.95,0.05,0.94,0.195,0.0851
+2026-12-22T07:01:30+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 5-3,1.0,0.01,0.99,0.0,0.725,0.9802
+2026-12-22T07:01:30+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,2-3,0.8,0.21,0.79,0.2,0.87,0.7988
+2026-12-22T07:01:30+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-4,0.05,0.96,0.04,0.95,0.195,0.0851
+2026-12-22T07:02:34+00:00,77967928,utr-shibano-miyazat-2026-12-21,men,"Shibano, Kosuke","Miyazato, Ryusei",6-3 5-3,0.986,0.02,0.98,0.014,0.725,0.9802
+2026-12-22T07:02:34+00:00,77967768,utr-teso-nishika-2026-12-21,women,"Teso, Kaili Demi","Nishikawa, Yuki",6-2 5-2,1.0,1.0,0.0,0.0,0.505,0.9705
+2026-12-22T07:02:34+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,3-3,0.83,0.18,0.82,0.17,0.87,0.848
+2026-12-22T07:02:34+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.74,0.28,0.72,0.26,0.645,0.7136
+2026-12-22T07:02:34+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-5,0.05,0.96,0.04,0.95,0.195,0.0811
+2026-12-22T07:03:39+00:00,77968662,utr-takahas-kuroda-2026-12-21,men,"Takahashi, Hikaru","Kuroda, Keita",4-3,1.0,1.0,0.0,0.0,0.495,0.5976
+2026-12-22T07:03:39+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.71,0.3,0.7,0.29,0.645,0.7136
+2026-12-22T07:03:39+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.71,0.31,0.69,0.29,0.59,0.6595
+2026-12-22T07:04:44+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 1-5,0.008,0.995,0.005,0.992,0.115,0.0067
+2026-12-22T07:04:44+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.74,0.29,0.71,0.26,0.645,0.7136
+2026-12-22T07:04:44+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.74,0.27,0.73,0.26,0.59,0.6595
+2026-12-22T07:05:50+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 0-3,0.005,0.997,0.003,0.995,0.13,0.0093
+2026-12-22T07:05:50+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,3-3,0.87,0.15,0.85,0.13,0.87,0.848
+2026-12-22T07:05:50+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.77,0.25,0.75,0.23,0.645,0.7136
+2026-12-22T07:05:50+00:00,itf-chesto1-afanas1-2026-12-22,itf-chesto1-afanas1-2026-12-22,men,Samuil Chestovaliev,Artjoms Afanasjevs,2-3,0.25,0.76,0.24,0.75,0.315,0.2528
+2026-12-22T07:06:55+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,3-3,0.83,0.18,0.82,0.17,0.87,0.848
+2026-12-22T07:06:55+00:00,itf-chesto1-afanas1-2026-12-22,itf-chesto1-afanas1-2026-12-22,men,Samuil Chestovaliev,Artjoms Afanasjevs,2-3,0.25,0.77,0.23,0.75,0.315,0.2528
+2026-12-22T07:06:55+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-6 0-0,0.05,0.96,0.04,0.95,0.195,0.0801
+2026-12-22T07:06:55+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.56,0.45,0.55,0.44,0.645,0.557
+2026-12-22T07:08:01+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,3-3,0.9,0.11,0.89,0.1,0.87,0.848
+2026-12-22T07:08:01+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.77,0.26,0.74,0.23,0.645,0.7136
+2026-12-22T07:08:01+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.57,0.45,0.55,0.43,0.645,0.557
+2026-12-22T07:09:07+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,4-3,0.9,0.11,0.89,0.1,0.87,0.8946
+2026-12-22T07:09:07+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-6 0-0,0.06,0.96,0.04,0.94,0.195,0.0801
+2026-12-22T07:09:07+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.75,0.28,0.72,0.25,0.59,0.6595
+2026-12-22T07:09:07+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.57,0.46,0.54,0.43,0.645,0.557
+2026-12-22T07:10:13+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 0-4,0.005,0.997,0.003,0.995,0.13,0.0033
+2026-12-22T07:10:13+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,4-3,0.91,0.11,0.89,0.09,0.87,0.8946
+2026-12-22T07:10:13+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-6 0-0,0.04,0.97,0.03,0.96,0.195,0.0801
+2026-12-22T07:10:13+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.74,0.29,0.71,0.26,0.59,0.6595
+2026-12-22T07:10:13+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.58,0.45,0.55,0.42,0.645,0.557
+2026-12-22T07:11:19+00:00,itf-desai1-milova2-2026-12-22,itf-desai1-milova2-2026-12-22,women,Zeel Desai,Victoria Milovanova,6-3 3-6 1-6,0.001,1.0,0.0,0.999,0.115,0.0
+2026-12-22T07:11:19+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,4-3,0.93,0.08,0.92,0.07,0.87,0.8946
+2026-12-22T07:11:19+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.79,0.26,0.74,0.21,0.645,0.7136
+2026-12-22T07:11:19+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-6 0-0,0.05,0.96,0.04,0.95,0.195,0.0801
+2026-12-22T07:11:19+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.74,0.28,0.72,0.26,0.59,0.6595
+2026-12-22T07:12:24+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 1-4,0.013,0.997,0.003,0.987,0.13,0.0075
+2026-12-22T07:12:24+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,4-3,0.94,0.07,0.93,0.06,0.87,0.8946
+2026-12-22T07:12:24+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.79,0.24,0.76,0.21,0.645,0.7136
+2026-12-22T07:12:24+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.74,0.29,0.71,0.26,0.59,0.6595
+2026-12-22T07:12:24+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.57,0.45,0.55,0.43,0.645,0.557
+2026-12-22T07:13:30+00:00,77968662,utr-takahas-kuroda-2026-12-21,men,"Takahashi, Hikaru","Kuroda, Keita",4-4,1.0,1.0,0.0,0.0,0.495,0.4956
+2026-12-22T07:13:30+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,5-3,0.95,0.07,0.93,0.05,0.87,0.9316
+2026-12-22T07:13:30+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.74,0.3,0.7,0.26,0.645,0.7136
+2026-12-22T07:13:30+00:00,itf-chesto1-afanas1-2026-12-22,itf-chesto1-afanas1-2026-12-22,men,Samuil Chestovaliev,Artjoms Afanasjevs,2-3,0.26,0.77,0.23,0.74,0.315,0.2528
+2026-12-22T07:13:30+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.58,0.45,0.55,0.42,0.645,0.557
+2026-12-22T07:14:34+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,5-3,0.93,0.08,0.92,0.07,0.87,0.9316
+2026-12-22T07:14:34+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.72,0.32,0.68,0.28,0.645,0.7136
+2026-12-22T07:14:34+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-6 0-0,0.05,0.97,0.03,0.95,0.195,0.0801
+2026-12-22T07:14:34+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.73,0.3,0.7,0.27,0.59,0.6595
+2026-12-22T07:14:34+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.55,0.5,0.5,0.45,0.645,0.557
+2026-12-22T07:15:39+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,5-3,0.91,0.1,0.9,0.09,0.87,0.9316
+2026-12-22T07:15:39+00:00,itf-chesto1-afanas1-2026-12-22,itf-chesto1-afanas1-2026-12-22,men,Samuil Chestovaliev,Artjoms Afanasjevs,2-3,0.26,0.76,0.24,0.74,0.315,0.2528
+2026-12-22T07:15:39+00:00,itf-tuna2-vita1-2026-12-22,itf-tuna2-vita1-2026-12-22,men,Aril Kayra Tuna,Riccardo DI VITA,0-6 0-0,0.04,0.97,0.03,0.96,0.195,0.0801
+2026-12-22T07:15:39+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.54,0.49,0.51,0.46,0.645,0.557
+2026-12-22T07:16:44+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,5-3,0.92,0.09,0.91,0.08,0.87,0.9316
+2026-12-22T07:16:44+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.71,0.33,0.67,0.29,0.645,0.7136
+2026-12-22T07:16:44+00:00,itf-chesto1-afanas1-2026-12-22,itf-chesto1-afanas1-2026-12-22,men,Samuil Chestovaliev,Artjoms Afanasjevs,2-3,0.26,0.77,0.23,0.74,0.315,0.2528
+2026-12-22T07:16:44+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.54,0.5,0.5,0.46,0.645,0.557
+2026-12-22T07:17:49+00:00,77968662,utr-takahas-kuroda-2026-12-21,men,"Takahashi, Hikaru","Kuroda, Keita",5-4,1.0,1.0,0.0,0.0,0.495,0.6209
+2026-12-22T07:17:49+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,5-3,0.93,0.08,0.92,0.07,0.87,0.9316
+2026-12-22T07:17:49+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.72,0.3,0.7,0.28,0.645,0.7136
+2026-12-22T07:17:49+00:00,itf-chesto1-afanas1-2026-12-22,itf-chesto1-afanas1-2026-12-22,men,Samuil Chestovaliev,Artjoms Afanasjevs,2-3,0.26,0.76,0.24,0.74,0.315,0.2528
+2026-12-22T07:17:49+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.55,0.48,0.52,0.45,0.645,0.557
+2026-12-22T07:18:54+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 2-4,0.018,0.987,0.013,0.982,0.13,0.0162
+2026-12-22T07:18:54+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,5-3,0.94,0.07,0.93,0.06,0.87,0.9316
+2026-12-22T07:18:54+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.73,0.29,0.71,0.27,0.645,0.7136
+2026-12-22T07:18:54+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.55,0.47,0.53,0.45,0.645,0.557
+2026-12-22T07:19:59+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.73,0.31,0.69,0.27,0.645,0.7136
+2026-12-22T07:21:03+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 2-4,0.029,0.984,0.016,0.971,0.13,0.0162
+2026-12-22T07:21:03+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,5-3,0.95,0.06,0.94,0.05,0.87,0.9316
+2026-12-22T07:21:03+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.72,0.3,0.7,0.28,0.645,0.7136
+2026-12-22T07:21:03+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.55,0.48,0.52,0.45,0.645,0.557
+2026-12-22T07:22:08+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 3-4,0.035,0.97,0.03,0.965,0.13,0.0351
+2026-12-22T07:22:08+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,6-3 0-0,0.96,0.05,0.95,0.04,0.87,0.949
+2026-12-22T07:22:08+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.73,0.29,0.71,0.27,0.59,0.6595
+2026-12-22T07:23:13+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.73,0.31,0.69,0.27,0.645,0.7136
+2026-12-22T07:24:18+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.72,0.31,0.69,0.28,0.645,0.7136
+2026-12-22T07:24:18+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.74,0.3,0.7,0.26,0.59,0.6595
+2026-12-22T07:24:18+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.53,0.52,0.48,0.47,0.645,0.557
+2026-12-22T07:25:22+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 3-4,0.05,0.959,0.041,0.95,0.13,0.0351
+2026-12-22T07:25:22+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.71,0.31,0.69,0.29,0.645,0.7136
+2026-12-22T07:25:22+00:00,itf-bianch2-sribna1-2026-12-22,itf-bianch2-sribna1-2026-12-22,women,Anja Bianchi,Yaroslava Sribna,3-2,0.74,0.29,0.71,0.26,0.59,0.6595
+2026-12-22T07:25:22+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.54,0.51,0.49,0.46,0.645,0.557
+2026-12-22T07:26:27+00:00,77968662,utr-takahas-kuroda-2026-12-21,men,"Takahashi, Hikaru","Kuroda, Keita",6-4 0-0,1.0,1.0,0.0,0.0,0.495,0.7467
+2026-12-22T07:26:27+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.71,0.32,0.68,0.29,0.645,0.7136
+2026-12-22T07:26:27+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.54,0.49,0.51,0.46,0.645,0.557
+2026-12-22T07:27:32+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 4-4,0.09,0.917,0.083,0.91,0.13,0.0712
+2026-12-22T07:27:32+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.7,0.33,0.67,0.3,0.645,0.7136
+2026-12-22T07:27:32+00:00,itf-chesto1-afanas1-2026-12-22,itf-chesto1-afanas1-2026-12-22,men,Samuil Chestovaliev,Artjoms Afanasjevs,2-3,0.26,0.77,0.23,0.74,0.315,0.2528
+2026-12-22T07:28:37+00:00,itf-patil1-jakupo1-2026-12-22,itf-patil1-jakupo1-2026-12-22,women,Sonal Patil,Dalila Jakupovic,2-6 4-4,0.077,0.934,0.066,0.923,0.13,0.0712
+2026-12-22T07:28:37+00:00,itf-matsum1-jadhav2-2026-12-22,itf-matsum1-jadhav2-2026-12-22,women,Yuka Matsumoto,Aishwarya Jadhav,6-3 0-0,0.97,0.04,0.96,0.03,0.87,0.949
+2026-12-22T07:28:37+00:00,itf-fufygi1-carave1-2026-12-22,itf-fufygi1-carave1-2026-12-22,men,Mikhail Fufygin,Matteo Caravelli,3-2,0.7,0.34,0.66,0.3,0.645,0.7136
+2026-12-22T07:28:37+00:00,itf-glushk1-gospod1-2026-12-22,itf-glushk1-gospod1-2026-12-22,women,Andreya Glushkova,Monika Gospodinova,2-3,0.54,0.48,0.52,0.46,0.645,0.557
