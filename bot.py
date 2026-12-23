@@ -93,7 +93,7 @@ SIDE_KINDS = ("tennis_first_set_winner", "tennis_set_winner", "tennis_set_totals
 
 # UTR matches: watched and logged like the rest, but never pushed to the phone.
 # Their paper bets go to data/utr_*.csv instead of the normal logs.
-# W15 matches: silent except edge alerts, which push again from Dec 17 2026.
+# W15 matches: fully silent again from Dec 23 2026 (user: "Turn w15 off"). Still logged as paper in data/w15_*.
 SILENT_PREFIXES = ("utr-",)
 SILENT_LEVELS = ("W15",)
 _SILENT_SLUGS = {}   # slug -> "w15" (filled when the market is looked up)
@@ -113,8 +113,10 @@ def is_silent(slug):
 
 
 def edge_silent(slug):
-    """Edge alerts push for W15 too; every other W15 alert type stays silent."""
-    return silent_kind(slug) not in (None, "w15")
+    """W15 edge alerts are silent again (no push, no bet) from Dec 23 2026; set W15_EDGE=1 to undo."""
+    if os.environ.get("W15_EDGE", "0") == "1":
+        return silent_kind(slug) not in (None, "w15")
+    return silent_kind(slug) is not None
 
 
 def log_path(path, slug):
