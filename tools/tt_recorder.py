@@ -20,7 +20,7 @@ RUN_SECONDS = int(os.environ.get("REC_SECONDS", str(5 * 3600 + 40 * 60)))
 LIVE_EVERY = 10
 PRE_EVERY = 60
 S = requests.Session()
-POOL = ThreadPoolExecutor(max_workers=8)
+POOL = ThreadPoolExecutor(max_workers=4)
 COLS = ["ts", "slug", "market", "kind", "start_utc", "long", "short", "live", "period", "elapsed",
         "score", "bid", "offer", "last"]
 
@@ -29,14 +29,35 @@ def folder(tag):
     return "data/tt" if tag == "table-tennis" else f"data/{tag}"
 
 
+CALLS = {"ok": 0, "fail": 0, "429": 0}
+
+
 def get(path, params=None):
-    try:
-        r = S.get(GATEWAY + path, params=params, timeout=10)
-        if r.status_code == 200:
-            return r.json()
-    except Exception:
-        pass
+    for i in range(3):
+        try:
+            r = S.get(GATEWAY + path, params=params, timeout=10)
+            if r.status_code == 200:
+                CALLS["ok"] += 1
+                return r.json()
+            if r.status_code == 429:
+                CALLS["429"] += 1
+                time.sleep(1.5 * (i + 1))
+                continue
+            break
+        except Exception:
+            time.sleep(0.5)
+    CALLS["fail"] += 1
     return None
+
+
+def fresh(ev, now, hours):
+    """Live lists also return stale events stuck 'live' for months: keep recent starts only."""
+    st = ev.get("startTime") or ev.get("startDate") or ""
+    try:
+        t = datetime.fromisoformat(st.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    return now - timedelta(hours=hours) <= t <= now + timedelta(minutes=30)
 
 
 def events(tag, **filters):
@@ -121,7 +142,7 @@ def main():
         now = datetime.now(timezone.utc)
         for t in TAGS:
             try:
-                live = events(t, live="true")
+                live = [e for e in events(t, live="true") if fresh(e, now, 4 if t == "table-tennis" else 10)]
                 stats[t]["live_snaps"] += snap(t, live, "live", now)
                 cur = {e.get("slug"): e for e in live}
                 # matches that left the live list: look them up once for the final score
@@ -150,7 +171,7 @@ def main():
             last_pre = loop
             for t in TAGS:
                 with open(f"{folder(t)}/rec_log.txt", "w") as f:
-                    f.write(f"{now.isoformat()} {stats[t]} live_now={len(seen_live[t])}\n")
+                    f.write(f"{now.isoformat()} {stats[t]} live_now={len(seen_live[t])} calls={CALLS}\n")
         time.sleep(max(0.5, LIVE_EVERY - (time.time() - loop)))
 
 
