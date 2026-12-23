@@ -235,7 +235,7 @@ def prewarm(slug, home, away):
 
 def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, log=print,
           home=None, away=None, score="", url=None, retry=False, rx=None, fair=None, flat=False,
-          set_n=None):
+          set_n=None, level=None):
     """Record a would-be buy. ask_fn(token) -> current global ask (read after the US order).
     home/away: player names, used to find the match on Polymarket US."""
     t_edge = time.monotonic()    # edge found
@@ -301,7 +301,7 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                     # dollars for this bet: 1/4 Kelly of the live bankroll, else the fixed stakes
                     target = live_orders.kelly_stake(fair, alert_price, flat)
                     if target is None:
-                        target = live_orders.dollars(rule_stake)
+                        target = live_orders.dollars(rule_stake, level)
                     row["live"] = live_orders.send(us["slug"], side, first_px, target, log, exact=True)
                     if first_px < limit and row["live"].startswith("live "):
                         got = _live_shares(row) or 0

@@ -186,10 +186,16 @@ def stake_mult():
     return max(MIN_MULT, STAKE_MULT * br / SCALE_BANKROLL)
 
 
-def dollars(rule_stake):
+# Stake size by tournament level (Dec 23 2026, user OK): more on the best paper levels,
+# less on the weaker ones. Other levels x1. Still capped at MAX_BET_PCT of the bankroll.
+LEVEL_MULT = {"M25": 1.5, "W50": 1.5, "Challenger": 1.5, "M15": 0.75, "W35": 0.75}
+
+
+def dollars(rule_stake, level=None):
     """Dollar stake for a rule stake. Dec 23 2026 (user): every real bet is a flat $FLAT_STAKE
     (set LIVE_FLAT_STAKE=0 to go back to rule stake x multiplier). Capped at 10% of the bankroll."""
     st = FLAT_STAKE if FLAT_STAKE > 0 else rule_stake * stake_mult()
+    st *= LEVEL_MULT.get(level, 1.0)
     br = BANKROLL.get("value")
     if br and br > 0:
         st = min(st, br * MAX_BET_PCT)

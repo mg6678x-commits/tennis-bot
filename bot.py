@@ -736,7 +736,7 @@ class Bot:
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log,
                              home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt,
-                             url=closes.market_url(slug), rx=g.get("_rx"), retry=True, fair=fair, flat=flat)
+                             url=closes.market_url(slug), rx=g.get("_rx"), retry=True, fair=fair, flat=flat, level=lvl)
                 continue
             self.alerted.add(slug)
             if not edge_silent(slug):
@@ -759,7 +759,7 @@ class Bot:
                 shadow.order("edge", slug, name, info["tokens"][label_idx], price,
                              model.price_limit(fair, price), stake, MarketBook.ask, log,
                          home=g.get("homeTeam"), away=g.get("awayTeam"), score=score_txt, url=closes.market_url(slug), rx=g.get("_rx"),
-                         fair=fair, flat=flat)
+                         fair=fair, flat=flat, level=lvl)
             log("ALERT" if not edge_silent(slug) else "SILENT-ALERT", body.replace("\n", " | "))
             os.makedirs("data", exist_ok=True)
             alert_log = ALERT_LOG if not edge_silent(slug) else log_path(ALERT_LOG, slug)
