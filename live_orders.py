@@ -188,7 +188,7 @@ def stake_mult():
 
 # Stake size by tournament level (Dec 23 2026, user OK): more on the best paper levels,
 # less on the weaker ones. Other levels x1. Still capped at MAX_BET_PCT of the bankroll.
-LEVEL_MULT = {"M25": 1.5, "W50": 1.5, "Challenger": 1.5, "M15": 0.75, "W35": 0.75}
+LEVEL_MULT = {"M25": 1.5, "W50": 1.5, "M15": 0.75, "W35": 0.75}   # Challenger back to x1 (US-price data, Dec 23)
 
 
 def dollars(rule_stake, level=None):
