@@ -27,6 +27,7 @@ MODE = os.environ.get("LIVE_MODE", "off").strip().lower()
 STAKE_MULT = float(os.environ.get("LIVE_STAKE_MULT", "4"))
 SCALE_BANKROLL = float(os.environ.get("LIVE_SCALE_BANKROLL", "100"))   # bankroll where STAKE_MULT applies
 MIN_MULT = 2.0
+FLAT_STAKE = float(os.environ.get("LIVE_FLAT_STAKE", "6"))   # flat $ per real bet; 0 = use rule stake x multiplier
 MAX_BET_PCT = 0.10       # never more than 10% of the bankroll on one bet
 LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "50"))  # hard ceiling per order, $ (Kelly caps at 8% of bankroll)
 _KEY_ID = os.environ.get("PM_US_KEY_ID", "")
@@ -186,8 +187,9 @@ def stake_mult():
 
 
 def dollars(rule_stake):
-    """Dollar stake for a rule stake ($3/$2/$1.05), capped at 10% of the bankroll."""
-    st = rule_stake * stake_mult()
+    """Dollar stake for a rule stake. Dec 23 2026 (user): every real bet is a flat $FLAT_STAKE
+    (set LIVE_FLAT_STAKE=0 to go back to rule stake x multiplier). Capped at 10% of the bankroll."""
+    st = FLAT_STAKE if FLAT_STAKE > 0 else rule_stake * stake_mult()
     br = BANKROLL.get("value")
     if br and br > 0:
         st = min(st, br * MAX_BET_PCT)
