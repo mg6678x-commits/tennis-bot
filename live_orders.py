@@ -27,7 +27,7 @@ MODE = os.environ.get("LIVE_MODE", "off").strip().lower()
 STAKE_MULT = float(os.environ.get("LIVE_STAKE_MULT", "4"))
 SCALE_BANKROLL = float(os.environ.get("LIVE_SCALE_BANKROLL", "100"))   # bankroll where STAKE_MULT applies
 MIN_MULT = 2.0
-FLAT_STAKE = float(os.environ.get("LIVE_FLAT_STAKE", "6"))   # flat $ per real bet; 0 = use rule stake x multiplier
+FLAT_STAKE = float(os.environ.get("LIVE_FLAT_STAKE", "0"))   # 0 = rule stake x multiplier (back on Dec 23 2026 per user); >0 = flat $ per bet
 MAX_BET_PCT = 0.10       # never more than 10% of the bankroll on one bet
 LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "50"))  # hard ceiling per order, $ (Kelly caps at 8% of bankroll)
 _KEY_ID = os.environ.get("PM_US_KEY_ID", "")
