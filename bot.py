@@ -44,6 +44,7 @@ ALERT_COLS = ["time_utc", "game", "side", "score", "fair", "price", "edge", "sta
               "level", "pre_match", "sets_won", "games_diff", "tiebreak", "serving",
               "price_5m_before"]
 PAPER_PREMATCH_LOG = "data/paper_prematch_log.csv"  # silent test (Dec 19 2026): ITF pre-match favorites at 70-90%
+PAPER_SET2_TIGHT_LOG = "data/paper_set2_tight_log.csv"  # skipped (Dec 24 2026): won set 1, level/behind in set 2
 PAPER_DOG45_LOG = "data/paper_dogs45_log.csv"       # silent test (Dec 19 2026): live underdogs 45-50c with 12%+ edge
 PAPER_DOG_LOG = "data/paper_dogs_log.csv"  # silent test: old underdog rule + 30% stop, no phone alert
 PRIOR_FILE = "prior_cache.json"
@@ -405,6 +406,7 @@ class Bot:
         self.sample_slugs = []
         self.unparsed = {}
         self.alerted = set()  # matches already alerted (also from earlier runs)
+        self.set2_tight = set()   # (slug, side) set-2 edge spots skipped this run
         self.set2_bet = set()   # matches with a set 2 winner bet this run
         self.retry = {}       # (kind, slug) -> {"first", "last", "tries"}: live retries after a miss
         self._pool = ThreadPoolExecutor(max_workers=EVAL_WORKERS)
@@ -723,6 +725,22 @@ class Bot:
             lvl = level_of((info or {}).get("title", ""), slug)
             if edge < MIN_EDGE_BY_LEVEL.get(lvl, 0):
                 continue   # weak women's ITF levels need a bigger edge (user OK Dec 18 2026)
+            # Dec 24 2026 (user OK): no match-winner edge bets in set 2 when our player won set 1
+            # but is level or behind in set 2 (39-16, about -7% ROI). Paper-logged only.
+            if os.environ.get("SET2_TIGHT_SKIP", "1") == "1" and len(sets) == 2 and set_done(*sets[0]):
+                my1, op1 = sets[0] if side == 0 else sets[0][::-1]
+                my2, op2 = sets[1] if side == 0 else sets[1][::-1]
+                if my1 > op1 and my2 - op2 <= 0:
+                    if (slug, side) not in self.set2_tight:
+                        self.set2_tight.add((slug, side))
+                        self._paper_write(PAPER_SET2_TIGHT_LOG,
+                                          ["time_utc", "game", "side", "score", "fair", "price", "edge", "level"],
+                                          [datetime.now(timezone.utc).isoformat(), slug,
+                                           g.get("homeTeam") if side == 0 else g.get("awayTeam"),
+                                           " ".join(f"{a}-{b}" for a, b in sets), round(fair, 4), price,
+                                           round(edge, 4), lvl])
+                        log("SKIP-SET2-TIGHT", slug, side, f"edge {edge:.3f}")
+                    continue
             capped = cap_stake(stake, (info or {}).get("title", ""), slug)
             flat = capped < stake or price >= 0.75   # spots the rules hold to the smallest stake
             stake = capped
