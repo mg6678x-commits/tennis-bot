@@ -142,7 +142,13 @@ def main():
         now = datetime.now(timezone.utc)
         for t in TAGS:
             try:
-                live = [e for e in events(t, live="true") if fresh(e, now, 4 if t == "table-tennis" else 10)]
+                hrs = 4 if t == "table-tennis" else 10
+                # ask the API for recent starts only: the plain live list is ~1000 stale events (10 pages
+                # every 10s), which is what got us rate-limited
+                live = [e for e in events(t, live="true",
+                                          startTimeMin=(now - timedelta(hours=hrs)).isoformat(),
+                                          startTimeMax=(now + timedelta(minutes=30)).isoformat())
+                        if fresh(e, now, hrs)]
                 stats[t]["live_snaps"] += snap(t, live, "live", now)
                 cur = {e.get("slug"): e for e in live}
                 # matches that left the live list: look them up once for the final score
