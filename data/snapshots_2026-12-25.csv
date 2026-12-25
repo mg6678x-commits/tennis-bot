@@ -92,3 +92,821 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-25T03:17:14+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 0-0,0.17,0.84,0.16,0.83,0.3,0.132
 2026-12-25T03:17:14+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 0-0,0.63,0.38,0.62,0.37,0.455,0.7191
 2026-12-25T03:17:14+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 1-3,0.019,0.988,0.012,0.981,0.21,0.0271
+2026-12-25T03:19:36+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 0-0,0.17,0.84,0.16,0.83,0.3,0.132
+2026-12-25T03:19:36+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 0-1,0.64,0.37,0.63,0.36,0.455,0.6467
+2026-12-25T03:19:36+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 2-3,0.024,0.98,0.02,0.976,0.21,0.0566
+2026-12-25T03:20:37+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 0-1,0.67,0.35,0.65,0.34,0.455,0.6467
+2026-12-25T03:21:38+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 0-0,0.18,0.83,0.17,0.82,0.3,0.132
+2026-12-25T03:21:38+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 0-1,0.61,0.4,0.6,0.39,0.455,0.6467
+2026-12-25T03:22:40+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 0-1,0.59,0.42,0.58,0.41,0.455,0.6467
+2026-12-25T03:23:41+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 0-1,0.64,0.39,0.61,0.36,0.455,0.6467
+2026-12-25T03:23:41+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 2-4,0.019,0.989,0.011,0.981,0.21,0.0222
+2026-12-25T03:24:42+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 0-0,0.15,0.87,0.13,0.85,0.3,0.132
+2026-12-25T03:24:42+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 1-1,0.64,0.38,0.62,0.36,0.455,0.7203
+2026-12-25T03:25:44+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 0-0,0.19,0.82,0.18,0.81,0.3,0.132
+2026-12-25T03:25:44+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 1-1,0.6,0.41,0.59,0.4,0.455,0.7203
+2026-12-25T03:25:44+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 2-4,0.008,0.999,0.001,0.992,0.21,0.0222
+2026-12-25T03:26:45+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 0-0,0.2,0.81,0.19,0.8,0.3,0.132
+2026-12-25T03:26:45+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 1-2,0.58,0.43,0.57,0.42,0.455,0.6404
+2026-12-25T03:27:46+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 0-0,0.17,0.84,0.16,0.83,0.3,0.132
+2026-12-25T03:27:46+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 2-4,0.018,0.989,0.011,0.982,0.21,0.0222
+2026-12-25T03:28:48+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 1-0,0.21,0.8,0.2,0.79,0.3,0.1859
+2026-12-25T03:28:48+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 1-2,0.54,0.47,0.53,0.46,0.455,0.6404
+2026-12-25T03:28:48+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 3-4,0.019,0.99,0.01,0.981,0.21,0.0543
+2026-12-25T03:29:49+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 1-0,0.2,0.81,0.19,0.8,0.3,0.1859
+2026-12-25T03:29:49+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 1-2,0.56,0.45,0.55,0.44,0.455,0.6404
+2026-12-25T03:30:51+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 1-0,0.17,0.84,0.16,0.83,0.3,0.1859
+2026-12-25T03:30:51+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 1-2,0.63,0.39,0.61,0.37,0.455,0.6404
+2026-12-25T03:30:51+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 3-4,0.039,0.972,0.028,0.961,0.21,0.0543
+2026-12-25T03:31:52+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 1-1,0.14,0.88,0.12,0.86,0.3,0.1356
+2026-12-25T03:31:52+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-2,0.65,0.36,0.64,0.35,0.455,0.7216
+2026-12-25T03:31:52+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 3-4,0.05,0.956,0.044,0.95,0.21,0.0543
+2026-12-25T03:32:53+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 1-1,0.18,0.83,0.17,0.82,0.3,0.1356
+2026-12-25T03:32:53+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 3-4,0.059,0.946,0.054,0.941,0.21,0.0543
+2026-12-25T03:33:55+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 1-1,0.2,0.81,0.19,0.8,0.3,0.1356
+2026-12-25T03:33:55+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.58,0.43,0.57,0.42,0.455,0.6313
+2026-12-25T03:33:55+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 3-4,0.049,0.969,0.031,0.951,0.21,0.0543
+2026-12-25T03:34:56+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 2-1,0.21,0.8,0.2,0.79,0.3,0.1957
+2026-12-25T03:34:56+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 3-5,0.021,0.986,0.014,0.979,0.21,0.0141
+2026-12-25T03:35:58+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.53,0.48,0.52,0.47,0.455,0.6313
+2026-12-25T03:36:59+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 2-1,0.22,0.8,0.2,0.78,0.3,0.1957
+2026-12-25T03:36:59+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.46,0.57,0.43,0.54,0.455,0.6313
+2026-12-25T03:38:00+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.51,0.5,0.5,0.49,0.455,0.6313
+2026-12-25T03:39:02+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 2-1,0.18,0.83,0.17,0.82,0.3,0.1957
+2026-12-25T03:39:02+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.53,0.48,0.52,0.47,0.455,0.6313
+2026-12-25T03:39:02+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 4-5,0.018,0.989,0.011,0.982,0.21,0.0483
+2026-12-25T03:40:03+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 2-2,0.19,0.82,0.18,0.81,0.3,0.1395
+2026-12-25T03:40:03+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 4-5,0.029,0.979,0.021,0.971,0.21,0.0483
+2026-12-25T03:41:04+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 2-2,0.2,0.81,0.19,0.8,0.3,0.1395
+2026-12-25T03:41:04+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.52,0.49,0.51,0.48,0.455,0.6313
+2026-12-25T03:41:04+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 4-5,0.018,0.991,0.009,0.982,0.21,0.0483
+2026-12-25T03:42:06+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 3-2,0.23,0.78,0.22,0.77,0.3,0.2081
+2026-12-25T03:42:06+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.51,0.5,0.5,0.49,0.455,0.6313
+2026-12-25T03:43:07+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-3,0.45,0.56,0.44,0.55,0.455,0.6313
+2026-12-25T03:43:07+00:00,itf-mukund1-stromb2-2026-12-25,itf-mukund1-stromb2-2026-12-25,men,Sasikumar Mukund,Robert Strombachs,4-6 4-6,0.001,1.0,0.0,0.999,0.21,0.0
+2026-12-25T03:44:09+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 3-2,0.26,0.75,0.25,0.74,0.3,0.2081
+2026-12-25T03:44:09+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-4,0.37,0.65,0.35,0.63,0.455,0.543
+2026-12-25T03:45:10+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 3-2,0.3,0.71,0.29,0.7,0.3,0.2081
+2026-12-25T03:45:10+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-4,0.37,0.64,0.36,0.63,0.455,0.543
+2026-12-25T03:46:11+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 3-2,0.33,0.68,0.32,0.67,0.3,0.2081
+2026-12-25T03:46:11+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-4,0.33,0.69,0.31,0.67,0.455,0.543
+2026-12-25T03:47:13+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-2,0.4,0.61,0.39,0.6,0.3,0.284
+2026-12-25T03:47:13+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-4,0.38,0.63,0.37,0.62,0.455,0.543
+2026-12-25T03:48:14+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-2,0.39,0.62,0.38,0.61,0.3,0.284
+2026-12-25T03:49:16+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-2,0.34,0.67,0.33,0.66,0.3,0.284
+2026-12-25T03:49:16+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-4,0.44,0.57,0.43,0.56,0.455,0.543
+2026-12-25T03:50:17+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-2,0.31,0.7,0.3,0.69,0.3,0.284
+2026-12-25T03:50:17+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-4,0.33,0.68,0.32,0.67,0.455,0.543
+2026-12-25T03:51:19+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-3,0.23,0.78,0.22,0.77,0.3,0.2247
+2026-12-25T03:51:19+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-5,0.33,0.68,0.32,0.67,0.455,0.492
+2026-12-25T03:53:20+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-3,0.2,0.81,0.19,0.8,0.3,0.2247
+2026-12-25T03:54:21+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-3,0.18,0.83,0.17,0.82,0.3,0.2247
+2026-12-25T03:55:22+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.18,0.83,0.17,0.82,0.3,0.148
+2026-12-25T03:55:22+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-5,0.32,0.7,0.3,0.68,0.455,0.492
+2026-12-25T03:56:23+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.18,0.84,0.16,0.82,0.3,0.148
+2026-12-25T03:56:23+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-0,0.31,0.7,0.3,0.69,0.455,0.47
+2026-12-25T03:57:24+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.17,0.84,0.16,0.83,0.3,0.148
+2026-12-25T03:58:25+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.12,0.89,0.11,0.88,0.3,0.148
+2026-12-25T03:59:26+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.16,0.85,0.15,0.84,0.3,0.148
+2026-12-25T04:00:27+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.12,0.89,0.11,0.88,0.3,0.148
+2026-12-25T04:00:27+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-0,0.3,0.71,0.29,0.7,0.455,0.47
+2026-12-25T04:01:28+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.17,0.86,0.14,0.83,0.3,0.148
+2026-12-25T04:02:29+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 4-4,0.21,0.81,0.19,0.79,0.3,0.148
+2026-12-25T04:03:30+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.23,0.78,0.22,0.77,0.3,0.2488
+2026-12-25T04:03:30+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-0,0.31,0.7,0.3,0.69,0.455,0.47
+2026-12-25T04:04:30+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.24,0.77,0.23,0.76,0.3,0.2488
+2026-12-25T04:05:31+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.27,0.74,0.26,0.73,0.3,0.2488
+2026-12-25T04:06:32+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.35,0.67,0.33,0.65,0.3,0.2488
+2026-12-25T04:06:32+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-0,0.32,0.69,0.31,0.68,0.455,0.47
+2026-12-25T04:07:33+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.27,0.74,0.26,0.73,0.3,0.2488
+2026-12-25T04:08:34+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.23,0.78,0.22,0.77,0.3,0.2488
+2026-12-25T04:08:34+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-0,0.38,0.64,0.36,0.62,0.455,0.47
+2026-12-25T04:09:35+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.3,0.69,0.32,0.67,0.3,0.2488
+2026-12-25T04:09:35+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-0,0.32,0.69,0.31,0.68,0.455,0.47
+2026-12-25T04:10:36+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.27,0.74,0.26,0.73,0.3,0.2488
+2026-12-25T04:10:36+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-1,0.27,0.74,0.26,0.73,0.455,0.3334
+2026-12-25T04:11:37+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.34,0.67,0.33,0.66,0.3,0.2488
+2026-12-25T04:11:37+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-1,0.28,0.73,0.27,0.72,0.455,0.3334
+2026-12-25T04:12:38+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.28,0.73,0.27,0.72,0.3,0.2488
+2026-12-25T04:12:38+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-1,0.35,0.66,0.34,0.65,0.455,0.3334
+2026-12-25T04:13:39+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.27,0.74,0.26,0.73,0.3,0.2488
+2026-12-25T04:13:39+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 0-1,0.38,0.63,0.37,0.62,0.455,0.3334
+2026-12-25T04:13:39+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,0-3,0.34,0.67,0.33,0.66,0.615,0.4063
+2026-12-25T04:14:40+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-4,0.24,0.77,0.23,0.76,0.3,0.2488
+2026-12-25T04:14:40+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 1-1,0.37,0.66,0.34,0.63,0.455,0.4722
+2026-12-25T04:14:40+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,0-3,0.36,0.65,0.35,0.64,0.615,0.4063
+2026-12-25T04:15:41+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-5,0.21,0.8,0.2,0.79,0.3,0.1517
+2026-12-25T04:15:41+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 1-1,0.36,0.65,0.35,0.64,0.455,0.4722
+2026-12-25T04:15:41+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,0-3,0.39,0.62,0.38,0.61,0.615,0.4063
+2026-12-25T04:16:43+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-5,0.24,0.79,0.21,0.76,0.3,0.1517
+2026-12-25T04:16:43+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 1-2,0.32,0.69,0.31,0.68,0.455,0.3215
+2026-12-25T04:16:43+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,1-3,0.44,0.57,0.43,0.56,0.615,0.4491
+2026-12-25T04:17:44+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 5-5,0.26,0.75,0.25,0.74,0.3,0.1517
+2026-12-25T04:17:44+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,1-3,0.42,0.6,0.4,0.58,0.615,0.4491
+2026-12-25T04:18:45+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 1-2,0.32,0.7,0.31,0.68,0.455,0.3215
+2026-12-25T04:18:45+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,1-3,0.43,0.58,0.42,0.57,0.615,0.4491
+2026-12-25T04:19:47+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-5,0.27,0.74,0.26,0.73,0.3,0.252
+2026-12-25T04:19:47+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 1-2,0.31,0.7,0.3,0.69,0.455,0.3215
+2026-12-25T04:19:47+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,1-4,0.37,0.64,0.36,0.63,0.615,0.3863
+2026-12-25T04:20:48+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 1-2,0.35,0.66,0.34,0.65,0.455,0.3215
+2026-12-25T04:21:50+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-5,0.26,0.75,0.25,0.74,0.3,0.252
+2026-12-25T04:21:50+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 2-2,0.42,0.59,0.41,0.58,0.455,0.4747
+2026-12-25T04:21:50+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,1-4,0.4,0.61,0.39,0.6,0.615,0.3863
+2026-12-25T04:22:51+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-5,0.25,0.76,0.24,0.75,0.3,0.252
+2026-12-25T04:22:51+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 2-2,0.43,0.59,0.41,0.57,0.455,0.4747
+2026-12-25T04:22:51+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,1-4,0.41,0.6,0.4,0.59,0.615,0.3863
+2026-12-25T04:23:52+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-5,0.24,0.77,0.23,0.76,0.3,0.252
+2026-12-25T04:23:52+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 2-2,0.41,0.6,0.4,0.59,0.455,0.4747
+2026-12-25T04:23:52+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-4,0.41,0.61,0.39,0.59,0.615,0.4242
+2026-12-25T04:24:54+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-6,0.22,0.79,0.21,0.78,0.3,0.1575
+2026-12-25T04:24:54+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 2-3,0.32,0.69,0.31,0.68,0.455,0.3045
+2026-12-25T04:24:54+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-4,0.4,0.61,0.39,0.6,0.615,0.4242
+2026-12-25T04:25:55+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-6,0.15,0.86,0.14,0.85,0.3,0.1575
+2026-12-25T04:25:55+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-4,0.38,0.63,0.37,0.62,0.615,0.4242
+2026-12-25T04:26:56+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-6,0.1,0.92,0.08,0.9,0.3,0.1575
+2026-12-25T04:26:56+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-4,0.45,0.56,0.44,0.55,0.615,0.4242
+2026-12-25T04:27:58+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-6,0.05,0.96,0.04,0.95,0.3,0.1575
+2026-12-25T04:27:58+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 2-3,0.39,0.62,0.38,0.61,0.455,0.3045
+2026-12-25T04:27:58+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-4,0.47,0.54,0.46,0.53,0.615,0.4242
+2026-12-25T04:28:59+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-6,0.08,0.93,0.07,0.92,0.3,0.1575
+2026-12-25T04:28:59+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 3-3,0.43,0.58,0.42,0.57,0.455,0.4772
+2026-12-25T04:30:00+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-6,0.02,0.99,0.01,0.98,0.3,0.1575
+2026-12-25T04:30:00+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 3-3,0.52,0.51,0.49,0.48,0.455,0.4772
+2026-12-25T04:30:00+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-5,0.41,0.6,0.4,0.59,0.615,0.3622
+2026-12-25T04:31:02+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 3-3,0.46,0.55,0.45,0.54,0.455,0.4772
+2026-12-25T04:32:03+00:00,itf-taguch1-boogaa1-2026-12-25,itf-taguch1-boogaa1-2026-12-25,men,Ryotaro Taguchi,Thijs Boogaard,6-7 6-6,0.008,0.998,0.002,0.992,0.3,0.1575
+2026-12-25T04:32:03+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-5,0.36,0.65,0.35,0.64,0.615,0.3622
+2026-12-25T04:33:05+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 3-3,0.61,0.41,0.59,0.39,0.455,0.4772
+2026-12-25T04:33:05+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-5,0.37,0.65,0.35,0.63,0.615,0.3622
+2026-12-25T04:34:06+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 4-3,0.75,0.26,0.74,0.25,0.455,0.6862
+2026-12-25T04:34:06+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,2-5,0.4,0.61,0.39,0.6,0.615,0.3622
+2026-12-25T04:35:08+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 4-3,0.76,0.25,0.75,0.24,0.455,0.6862
+2026-12-25T04:36:09+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 4-3,0.83,0.18,0.82,0.17,0.455,0.6862
+2026-12-25T04:36:09+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-5,0.42,0.59,0.41,0.58,0.615,0.3887
+2026-12-25T04:37:09+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 4-3,0.91,0.1,0.9,0.09,0.455,0.6862
+2026-12-25T04:37:09+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-5,0.36,0.65,0.35,0.64,0.615,0.3887
+2026-12-25T04:38:10+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-3,0.93,0.08,0.92,0.07,0.455,0.8999
+2026-12-25T04:38:10+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-5,0.35,0.66,0.34,0.65,0.615,0.3887
+2026-12-25T04:39:11+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-3,0.93,0.09,0.91,0.07,0.455,0.8999
+2026-12-25T04:39:11+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 0-0,0.33,0.68,0.32,0.67,0.615,0.3333
+2026-12-25T04:40:12+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-3,0.96,0.06,0.94,0.04,0.455,0.8999
+2026-12-25T04:40:12+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 0-0,0.34,0.67,0.33,0.66,0.615,0.3333
+2026-12-25T04:41:13+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-3,1.0,0.01,0.99,0.0,0.455,0.8999
+2026-12-25T04:41:13+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 0-0,0.35,0.66,0.34,0.65,0.615,0.3333
+2026-12-25T04:42:14+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-3,0.95,0.07,0.93,0.05,0.455,0.8999
+2026-12-25T04:43:15+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-3,0.93,0.08,0.92,0.07,0.455,0.8999
+2026-12-25T04:44:16+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-4,0.89,0.12,0.88,0.11,0.455,0.7365
+2026-12-25T04:44:16+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 0-0,0.36,0.65,0.35,0.64,0.615,0.3333
+2026-12-25T04:45:17+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-4,0.93,0.08,0.92,0.07,0.455,0.7365
+2026-12-25T04:45:17+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 0-0,0.4,0.61,0.39,0.6,0.615,0.3333
+2026-12-25T04:46:19+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-4,0.87,0.15,0.85,0.13,0.455,0.7365
+2026-12-25T04:46:19+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 0-0,0.39,0.62,0.38,0.61,0.615,0.3333
+2026-12-25T04:47:19+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-4,0.86,0.15,0.85,0.14,0.455,0.7365
+2026-12-25T04:47:19+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 1-0,0.44,0.57,0.43,0.56,0.615,0.4079
+2026-12-25T04:48:20+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-4,0.76,0.26,0.74,0.24,0.455,0.7365
+2026-12-25T04:48:20+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 1-0,0.42,0.59,0.41,0.58,0.615,0.4079
+2026-12-25T04:49:21+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-5,0.47,0.54,0.46,0.53,0.455,0.4821
+2026-12-25T04:49:21+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 1-0,0.41,0.6,0.4,0.59,0.615,0.4079
+2026-12-25T04:49:21+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,3-1,0.92,0.09,0.91,0.08,0.765,0.8484
+2026-12-25T04:50:23+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-5,0.39,0.62,0.38,0.61,0.455,0.4821
+2026-12-25T04:50:23+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 1-0,0.47,0.54,0.46,0.53,0.615,0.4079
+2026-12-25T04:50:23+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,3-1,0.9,0.11,0.89,0.1,0.765,0.8484
+2026-12-25T04:51:24+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-5,0.57,0.44,0.56,0.43,0.455,0.4821
+2026-12-25T04:51:24+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,3-1,0.9,0.12,0.88,0.1,0.765,0.8484
+2026-12-25T04:52:25+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-5,0.75,0.26,0.74,0.25,0.455,0.4821
+2026-12-25T04:52:25+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 1-0,0.4,0.61,0.39,0.6,0.615,0.4079
+2026-12-25T04:52:25+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,3-1,0.89,0.12,0.88,0.11,0.765,0.8484
+2026-12-25T04:53:27+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 5-5,0.86,0.16,0.84,0.16,0.455,0.4821
+2026-12-25T04:53:27+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 1-1,0.45,0.56,0.44,0.55,0.615,0.3299
+2026-12-25T04:53:27+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,3-2,0.86,0.15,0.85,0.14,0.765,0.8079
+2026-12-25T04:54:28+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 6-5,0.89,0.12,0.88,0.11,0.455,0.7383
+2026-12-25T04:54:28+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 1-1,0.48,0.53,0.47,0.52,0.615,0.3299
+2026-12-25T04:55:29+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 6-5,0.88,0.13,0.87,0.12,0.455,0.7383
+2026-12-25T04:55:29+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-1,0.48,0.53,0.47,0.52,0.615,0.4125
+2026-12-25T04:55:29+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,3-2,0.87,0.14,0.86,0.13,0.765,0.8079
+2026-12-25T04:56:31+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 6-5,0.87,0.14,0.86,0.13,0.455,0.7383
+2026-12-25T04:56:31+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,3-2,0.9,0.12,0.88,0.1,0.765,0.8079
+2026-12-25T04:57:32+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 6-5,0.75,0.26,0.74,0.25,0.455,0.7383
+2026-12-25T04:57:32+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-1,0.51,0.5,0.5,0.49,0.615,0.4125
+2026-12-25T04:57:32+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.92,0.09,0.91,0.08,0.765,0.8561
+2026-12-25T04:58:33+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 6-5,0.73,0.3,0.7,0.27,0.455,0.7383
+2026-12-25T04:58:33+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-1,0.5,0.54,0.46,0.5,0.615,0.4125
+2026-12-25T04:58:33+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.89,0.12,0.88,0.11,0.765,0.8561
+2026-12-25T04:59:35+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 6-5,0.69,0.33,0.67,0.3,0.455,0.7383
+2026-12-25T04:59:35+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-1,0.48,0.54,0.46,0.52,0.615,0.4125
+2026-12-25T04:59:35+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.91,0.1,0.9,0.09,0.765,0.8561
+2026-12-25T05:00:36+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 6-5,0.82,0.21,0.78,0.18,0.455,0.7383
+2026-12-25T05:00:36+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-1,0.49,0.52,0.48,0.51,0.615,0.4125
+2026-12-25T05:00:36+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.93,0.08,0.92,0.07,0.765,0.8561
+2026-12-25T05:01:37+00:00,itf-matsud1-fitria1-2026-12-25,itf-matsud1-fitria1-2026-12-25,men,Ryuki Matsuda,M Rifqi Fitriadi,6-4 2-6 7-5,1.0,0.01,0.99,0.0,0.455,1.0
+2026-12-25T05:01:37+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-2,0.41,0.6,0.4,0.59,0.615,0.3263
+2026-12-25T05:01:37+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.91,0.1,0.9,0.09,0.765,0.8561
+2026-12-25T05:02:39+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-2,0.39,0.62,0.38,0.61,0.615,0.3263
+2026-12-25T05:02:39+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.92,0.09,0.91,0.08,0.765,0.8561
+2026-12-25T05:03:40+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-2,0.43,0.58,0.42,0.57,0.615,0.3263
+2026-12-25T05:03:40+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.9,0.11,0.89,0.1,0.765,0.8561
+2026-12-25T05:04:41+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-2,0.3,0.71,0.29,0.7,0.615,0.3263
+2026-12-25T05:04:41+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-2,0.85,0.16,0.84,0.15,0.765,0.8561
+2026-12-25T05:05:42+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 2-2,0.46,0.55,0.45,0.54,0.615,0.3263
+2026-12-25T05:05:42+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-3,0.84,0.17,0.83,0.16,0.765,0.8127
+2026-12-25T05:06:43+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 3-2,0.46,0.55,0.45,0.54,0.615,0.4198
+2026-12-25T05:06:43+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-3,0.78,0.23,0.77,0.22,0.765,0.8127
+2026-12-25T05:07:44+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-3,0.75,0.26,0.74,0.25,0.765,0.8127
+2026-12-25T05:08:45+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-3,0.78,0.23,0.77,0.22,0.765,0.8127
+2026-12-25T05:09:46+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 3-2,0.54,0.47,0.53,0.46,0.615,0.4198
+2026-12-25T05:09:46+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-4,0.76,0.26,0.74,0.25,0.765,0.7373
+2026-12-25T05:10:47+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 4-2,0.6,0.41,0.59,0.4,0.615,0.5085
+2026-12-25T05:10:47+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-4,0.65,0.36,0.64,0.35,0.765,0.7373
+2026-12-25T05:11:48+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-4,0.68,0.33,0.67,0.32,0.765,0.7373
+2026-12-25T05:11:48+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,3-2,0.73,0.28,0.72,0.27,0.625,0.6899
+2026-12-25T05:12:49+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 4-2,0.64,0.37,0.63,0.36,0.615,0.5085
+2026-12-25T05:12:49+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,4-4,0.79,0.22,0.78,0.21,0.765,0.7373
+2026-12-25T05:13:50+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 5-2,0.66,0.35,0.65,0.34,0.615,0.557
+2026-12-25T05:13:50+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,5-4,0.83,0.18,0.82,0.17,0.765,0.8275
+2026-12-25T05:13:50+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,3-2,0.77,0.24,0.76,0.23,0.625,0.6899
+2026-12-25T05:14:52+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,3-2,0.75,0.29,0.71,0.25,0.625,0.6899
+2026-12-25T05:15:53+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 5-2,0.65,0.36,0.64,0.35,0.615,0.557
+2026-12-25T05:15:53+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,5-4,0.81,0.2,0.8,0.19,0.765,0.8275
+2026-12-25T05:15:53+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,3-2,0.77,0.24,0.76,0.23,0.625,0.6899
+2026-12-25T05:16:54+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 5-3,0.65,0.36,0.64,0.35,0.615,0.5348
+2026-12-25T05:16:54+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,5-4,0.87,0.14,0.86,0.13,0.765,0.8275
+2026-12-25T05:16:54+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,3-2,0.78,0.23,0.77,0.22,0.625,0.6899
+2026-12-25T05:17:56+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,5-4,0.91,0.1,0.9,0.09,0.765,0.8275
+2026-12-25T05:17:56+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-2,0.82,0.19,0.81,0.18,0.625,0.757
+2026-12-25T05:18:57+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 5-3,0.69,0.32,0.68,0.31,0.615,0.5348
+2026-12-25T05:18:57+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 0-0,0.92,0.09,0.91,0.08,0.765,0.9009
+2026-12-25T05:18:57+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-2,0.84,0.17,0.83,0.16,0.625,0.757
+2026-12-25T05:19:58+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.7,0.31,0.69,0.3,0.615,0.5773
+2026-12-25T05:19:58+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 0-0,0.91,0.1,0.9,0.09,0.765,0.9009
+2026-12-25T05:19:58+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-2,0.82,0.2,0.8,0.18,0.625,0.757
+2026-12-25T05:21:00+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.66,0.35,0.65,0.34,0.615,0.5773
+2026-12-25T05:21:00+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-2,0.79,0.24,0.76,0.21,0.625,0.757
+2026-12-25T05:22:01+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.64,0.37,0.63,0.36,0.615,0.5773
+2026-12-25T05:22:01+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 0-0,0.88,0.13,0.87,0.12,0.765,0.9009
+2026-12-25T05:22:01+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-2,0.78,0.23,0.77,0.22,0.625,0.757
+2026-12-25T05:23:02+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.63,0.39,0.61,0.37,0.615,0.5773
+2026-12-25T05:23:02+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 0-0,0.91,0.11,0.89,0.09,0.765,0.9009
+2026-12-25T05:23:02+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.73,0.28,0.72,0.27,0.625,0.7004
+2026-12-25T05:24:04+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.64,0.37,0.63,0.36,0.615,0.5773
+2026-12-25T05:24:04+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 0-0,0.9,0.11,0.89,0.1,0.765,0.9009
+2026-12-25T05:25:05+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 0-0,0.91,0.1,0.9,0.09,0.765,0.9009
+2026-12-25T05:25:05+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.67,0.34,0.66,0.33,0.625,0.7004
+2026-12-25T05:26:07+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 1-0,0.91,0.1,0.9,0.09,0.765,0.9316
+2026-12-25T05:26:07+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.64,0.38,0.63,0.36,0.625,0.7004
+2026-12-25T05:27:08+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 1-0,0.94,0.07,0.93,0.06,0.765,0.9316
+2026-12-25T05:27:08+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.68,0.33,0.67,0.32,0.625,0.7004
+2026-12-25T05:28:09+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.65,0.36,0.64,0.35,0.615,0.5773
+2026-12-25T05:28:09+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 1-0,0.96,0.05,0.95,0.04,0.765,0.9316
+2026-12-25T05:28:09+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.73,0.28,0.72,0.27,0.625,0.7004
+2026-12-25T05:29:11+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-0,0.96,0.05,0.95,0.04,0.765,0.9586
+2026-12-25T05:29:11+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.69,0.32,0.68,0.31,0.625,0.7004
+2026-12-25T05:30:12+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.7,0.31,0.69,0.3,0.615,0.5773
+2026-12-25T05:30:12+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-0,0.98,0.03,0.97,0.02,0.765,0.9586
+2026-12-25T05:30:12+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.73,0.28,0.72,0.27,0.625,0.7004
+2026-12-25T05:31:13+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.74,0.27,0.73,0.26,0.615,0.5773
+2026-12-25T05:31:13+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-0,0.954,0.048,0.952,0.046,0.765,0.9586
+2026-12-25T05:31:13+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.74,0.27,0.73,0.26,0.625,0.7004
+2026-12-25T05:32:15+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-0,0.67,0.35,0.65,0.33,0.615,0.5773
+2026-12-25T05:32:15+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-0,0.945,0.058,0.942,0.055,0.765,0.9586
+2026-12-25T05:32:15+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-3,0.69,0.32,0.68,0.31,0.625,0.7004
+2026-12-25T05:33:16+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-1,0.58,0.43,0.57,0.42,0.615,0.4304
+2026-12-25T05:33:16+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-1,0.928,0.078,0.922,0.072,0.765,0.9313
+2026-12-25T05:33:16+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-4,0.64,0.37,0.63,0.36,0.625,0.6104
+2026-12-25T05:34:18+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-1,0.53,0.48,0.52,0.47,0.615,0.4304
+2026-12-25T05:34:18+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-4,0.68,0.35,0.65,0.32,0.625,0.6104
+2026-12-25T05:35:19+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 0-1,0.64,0.37,0.63,0.36,0.615,0.4304
+2026-12-25T05:35:19+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-1,0.897,0.108,0.892,0.103,0.765,0.9313
+2026-12-25T05:35:19+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-4,0.64,0.37,0.63,0.36,0.625,0.6104
+2026-12-25T05:36:20+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 1-1,0.71,0.3,0.7,0.29,0.615,0.5715
+2026-12-25T05:36:20+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-1,0.917,0.088,0.912,0.083,0.765,0.9313
+2026-12-25T05:37:22+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 1-1,0.73,0.29,0.71,0.27,0.615,0.5715
+2026-12-25T05:37:22+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-1,0.9,0.104,0.896,0.1,0.765,0.9313
+2026-12-25T05:37:22+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,4-4,0.69,0.32,0.68,0.31,0.625,0.6104
+2026-12-25T05:38:23+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 2-1,0.92,0.09,0.91,0.08,0.615,0.7146
+2026-12-25T05:38:23+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-1,0.93,0.085,0.915,0.065,0.765,0.9313
+2026-12-25T05:38:23+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-4,0.74,0.27,0.73,0.26,0.625,0.7237
+2026-12-25T05:39:24+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 2-1,1.0,0.02,0.98,0.0,0.615,0.7146
+2026-12-25T05:39:24+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-1,0.909,0.098,0.902,0.091,0.765,0.9313
+2026-12-25T05:40:26+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-2,0.879,0.126,0.874,0.121,0.765,0.8918
+2026-12-25T05:40:26+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-4,0.7,0.31,0.69,0.3,0.625,0.7237
+2026-12-25T05:41:27+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 2-1,0.893,0.116,0.884,0.108,0.615,0.7146
+2026-12-25T05:41:27+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-2,0.909,0.099,0.901,0.091,0.765,0.8918
+2026-12-25T05:41:27+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-4,0.66,0.35,0.65,0.34,0.625,0.7237
+2026-12-25T05:42:29+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 2-1,0.998,0.013,0.987,0.002,0.615,0.7146
+2026-12-25T05:42:29+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 2-2,0.919,0.087,0.913,0.081,0.765,0.8918
+2026-12-25T05:42:29+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-4,0.61,0.4,0.6,0.39,0.625,0.7237
+2026-12-25T05:43:30+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-5,0.65,0.36,0.64,0.35,0.625,0.6077
+2026-12-25T05:44:31+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 2-1,0.885,0.12,0.88,0.115,0.615,0.7146
+2026-12-25T05:44:31+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 3-2,0.919,0.085,0.915,0.081,0.765,0.9322
+2026-12-25T05:44:31+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-5,0.61,0.42,0.58,0.39,0.625,0.6077
+2026-12-25T05:45:32+00:00,itf-weber1-prihod1-2026-12-25,itf-weber1-prihod1-2026-12-25,men,Arthur Weber,Oleg Prihodko,3-6 6-3 2-1,0.995,0.01,0.99,0.005,0.615,0.7146
+2026-12-25T05:45:32+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 3-2,0.915,0.099,0.901,0.085,0.765,0.9322
+2026-12-25T05:45:32+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-5,0.64,0.37,0.63,0.36,0.625,0.6077
+2026-12-25T05:46:34+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 3-2,0.934,0.085,0.915,0.066,0.765,0.9322
+2026-12-25T05:46:34+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,5-5,0.68,0.33,0.67,0.32,0.625,0.6077
+2026-12-25T05:47:35+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 3-2,0.965,0.054,0.946,0.035,0.765,0.9322
+2026-12-25T05:47:35+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.72,0.29,0.71,0.28,0.625,0.7213
+2026-12-25T05:48:36+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 4-2,0.973,0.033,0.967,0.027,0.765,0.9673
+2026-12-25T05:49:37+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.67,0.34,0.66,0.33,0.625,0.7213
+2026-12-25T05:50:38+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.72,0.32,0.69,0.28,0.625,0.7213
+2026-12-25T05:51:39+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.62,0.39,0.61,0.38,0.625,0.7213
+2026-12-25T05:52:40+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.71,0.3,0.7,0.29,0.625,0.7213
+2026-12-25T05:53:41+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.65,0.37,0.63,0.35,0.625,0.7213
+2026-12-25T05:54:42+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 4-2,0.98,0.023,0.977,0.014,0.765,0.9673
+2026-12-25T05:54:42+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.72,0.29,0.71,0.28,0.625,0.7213
+2026-12-25T05:55:43+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 5-2,0.987,0.018,0.982,0.013,0.765,0.9904
+2026-12-25T05:55:43+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-5,0.64,0.4,0.6,0.36,0.625,0.7213
+2026-12-25T05:56:44+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.65,0.36,0.64,0.35,0.625,0.6025
+2026-12-25T05:57:44+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.71,0.3,0.7,0.29,0.625,0.6025
+2026-12-25T05:58:45+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.78,0.23,0.77,0.22,0.625,0.6025
+2026-12-25T05:59:46+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.75,0.28,0.72,0.25,0.625,0.6025
+2026-12-25T06:00:47+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 5-2,0.999,0.01,0.99,0.001,0.765,0.9904
+2026-12-25T06:00:47+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.79,0.22,0.78,0.21,0.625,0.6025
+2026-12-25T06:01:48+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.75,0.26,0.74,0.25,0.625,0.6025
+2026-12-25T06:02:49+00:00,itf-seidel1-goto1-2026-12-25,itf-seidel1-goto1-2026-12-25,women,Ella Seidel,Reina Goto,6-4 6-2,1.0,0.001,0.999,0.0,0.765,1.0
+2026-12-25T06:02:49+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.7,0.31,0.69,0.3,0.625,0.6025
+2026-12-25T06:03:50+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.67,0.34,0.66,0.33,0.625,0.6025
+2026-12-25T06:04:51+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.69,0.32,0.68,0.31,0.625,0.6025
+2026-12-25T06:05:51+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.78,0.23,0.77,0.22,0.625,0.6025
+2026-12-25T06:06:52+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,6-6,0.73,0.28,0.72,0.27,0.625,0.6025
+2026-12-25T06:07:52+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 0-0,0.83,0.18,0.82,0.17,0.625,0.827
+2026-12-25T06:09:53+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 0-0,0.82,0.19,0.81,0.18,0.625,0.827
+2026-12-25T06:12:54+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 0-0,0.84,0.17,0.83,0.16,0.625,0.827
+2026-12-25T06:13:55+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 0-0,0.85,0.16,0.84,0.15,0.625,0.827
+2026-12-25T06:14:55+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 0-0,0.86,0.15,0.85,0.14,0.625,0.827
+2026-12-25T06:15:56+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 1-0,0.89,0.12,0.88,0.11,0.625,0.875
+2026-12-25T06:18:57+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 1-0,0.86,0.15,0.85,0.14,0.625,0.875
+2026-12-25T06:19:58+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 1-0,0.85,0.16,0.84,0.12,0.625,0.875
+2026-12-25T06:20:58+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 1-0,0.9,0.11,0.89,0.1,0.625,0.875
+2026-12-25T06:21:59+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-0,0.93,0.08,0.92,0.07,0.625,0.9202
+2026-12-25T06:22:59+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-0,0.92,0.09,0.91,0.08,0.625,0.9202
+2026-12-25T06:23:59+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-0,0.91,0.1,0.9,0.09,0.625,0.9202
+2026-12-25T06:26:00+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-0,0.94,0.07,0.93,0.06,0.625,0.9202
+2026-12-25T06:27:01+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-1,0.9,0.11,0.89,0.1,0.625,0.8778
+2026-12-25T06:28:01+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-3,0.26,0.75,0.25,0.74,0.475,0.3393
+2026-12-25T06:29:02+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-1,0.89,0.12,0.88,0.11,0.625,0.8778
+2026-12-25T06:29:02+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-3,0.24,0.78,0.22,0.76,0.475,0.3393
+2026-12-25T06:30:03+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-1,0.92,0.09,0.91,0.08,0.625,0.8778
+2026-12-25T06:30:03+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-4,0.21,0.8,0.2,0.79,0.475,0.2835
+2026-12-25T06:31:04+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 2-1,0.93,0.08,0.92,0.07,0.625,0.8778
+2026-12-25T06:32:05+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 3-1,0.94,0.07,0.93,0.06,0.625,0.9281
+2026-12-25T06:33:06+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 3-1,0.97,0.04,0.96,0.03,0.625,0.9281
+2026-12-25T06:33:06+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-4,0.19,0.82,0.18,0.81,0.475,0.2835
+2026-12-25T06:34:07+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 3-1,0.99,0.02,0.98,0.01,0.625,0.9281
+2026-12-25T06:34:07+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-4,0.21,0.8,0.2,0.79,0.475,0.2835
+2026-12-25T06:35:08+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 4-1,0.989,0.019,0.981,0.011,0.625,0.9673
+2026-12-25T06:35:08+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-5,0.16,0.85,0.15,0.84,0.475,0.2471
+2026-12-25T06:37:09+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-5,0.17,0.84,0.16,0.83,0.475,0.2471
+2026-12-25T06:38:10+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-5,0.17,0.85,0.15,0.83,0.475,0.2471
+2026-12-25T06:39:11+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-5,0.17,0.84,0.16,0.83,0.475,0.2471
+2026-12-25T06:40:12+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 4-1,0.994,0.009,0.991,0.006,0.625,0.9673
+2026-12-25T06:40:12+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-5,0.18,0.83,0.17,0.82,0.475,0.2471
+2026-12-25T06:41:13+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 4-1,0.982,0.019,0.981,0.018,0.625,0.9673
+2026-12-25T06:41:13+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-5,0.19,0.82,0.18,0.81,0.475,0.2471
+2026-12-25T06:42:14+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 4-1,0.994,0.012,0.988,0.006,0.625,0.9673
+2026-12-25T06:43:15+00:00,itf-yamala1-bhamid1-2026-12-25,itf-yamala1-bhamid1-2026-12-25,women,Sahaja Yamalapalli,Shrivalli Rashmikaa Bhamidipaty,7-6 5-1,0.994,0.009,0.991,0.006,0.625,0.9915
+2026-12-25T06:43:15+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,1-5,0.21,0.81,0.19,0.79,0.475,0.2471
+2026-12-25T06:44:16+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,2-5,0.22,0.79,0.21,0.78,0.475,0.262
+2026-12-25T06:46:17+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,2-5,0.24,0.77,0.23,0.76,0.475,0.262
+2026-12-25T06:47:18+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,2-5,0.2,0.81,0.19,0.8,0.475,0.262
+2026-12-25T06:48:19+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,2-5,0.24,0.79,0.21,0.76,0.475,0.262
+2026-12-25T06:49:20+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,3-5,0.28,0.73,0.27,0.72,0.475,0.2911
+2026-12-25T06:50:20+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,3-5,0.31,0.7,0.3,0.69,0.475,0.2911
+2026-12-25T06:51:21+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,3-5,0.35,0.66,0.34,0.65,0.475,0.2911
+2026-12-25T06:52:21+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,3-5,0.38,0.63,0.37,0.62,0.475,0.2911
+2026-12-25T06:53:22+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,3-5,0.4,0.61,0.39,0.6,0.475,0.2911
+2026-12-25T06:54:22+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-5,0.51,0.53,0.47,0.49,0.475,0.3547
+2026-12-25T06:55:22+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-5,0.59,0.43,0.57,0.41,0.475,0.3547
+2026-12-25T06:56:23+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-5,0.6,0.41,0.59,0.4,0.475,0.3547
+2026-12-25T06:57:23+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-5,0.57,0.44,0.56,0.43,0.475,0.3547
+2026-12-25T06:58:24+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-5,0.45,0.56,0.44,0.55,0.475,0.3547
+2026-12-25T06:59:24+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-5,0.3,0.71,0.29,0.7,0.475,0.3547
+2026-12-25T07:00:25+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-0,0.25,0.76,0.24,0.75,0.475,0.2336
+2026-12-25T07:01:25+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-0,0.31,0.7,0.3,0.69,0.475,0.2336
+2026-12-25T07:02:26+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-0,0.32,0.69,0.31,0.68,0.475,0.2336
+2026-12-25T07:03:26+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-0,0.39,0.63,0.37,0.61,0.475,0.2336
+2026-12-25T07:04:27+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-0,0.38,0.63,0.37,0.62,0.475,0.2336
+2026-12-25T07:05:27+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-0,0.43,0.6,0.4,0.57,0.475,0.2336
+2026-12-25T07:06:27+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-0,0.35,0.66,0.34,0.65,0.475,0.2336
+2026-12-25T07:07:28+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-1,0.31,0.7,0.3,0.69,0.475,0.1738
+2026-12-25T07:10:29+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-1,0.3,0.71,0.29,0.7,0.475,0.1738
+2026-12-25T07:12:30+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-1,0.25,0.76,0.24,0.75,0.475,0.1738
+2026-12-25T07:13:31+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-1,0.33,0.68,0.32,0.67,0.475,0.1738
+2026-12-25T07:14:31+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-1,0.29,0.73,0.27,0.71,0.475,0.1738
+2026-12-25T07:15:31+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 0-1,0.33,0.7,0.34,0.64,0.475,0.1738
+2026-12-25T07:16:32+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 1-1,0.39,0.62,0.38,0.61,0.475,0.2342
+2026-12-25T07:17:32+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 1-1,0.43,0.58,0.42,0.56,0.475,0.2342
+2026-12-25T07:17:32+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,0-3,0.05,0.96,0.04,0.95,0.18,0.0943
+2026-12-25T07:18:33+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 1-1,0.46,0.55,0.45,0.54,0.475,0.2342
+2026-12-25T07:19:34+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-1,0.5,0.51,0.49,0.5,0.475,0.3022
+2026-12-25T07:20:35+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-1,0.48,0.53,0.47,0.52,0.475,0.3022
+2026-12-25T07:21:36+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-1,0.4,0.61,0.39,0.6,0.475,0.3022
+2026-12-25T07:21:36+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,0-3,0.06,0.95,0.05,0.94,0.18,0.0943
+2026-12-25T07:22:37+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-1,0.34,0.67,0.33,0.66,0.475,0.3022
+2026-12-25T07:22:37+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,0-3,0.07,0.94,0.06,0.93,0.18,0.0943
+2026-12-25T07:23:38+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-2,0.31,0.7,0.3,0.69,0.475,0.2349
+2026-12-25T07:23:38+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-3,0.1,0.91,0.09,0.9,0.18,0.1131
+2026-12-25T07:24:39+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-2,0.27,0.75,0.25,0.73,0.475,0.2349
+2026-12-25T07:24:39+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-3,0.09,0.92,0.08,0.91,0.18,0.1131
+2026-12-25T07:25:39+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-2,0.33,0.69,0.31,0.67,0.475,0.2349
+2026-12-25T07:25:39+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-4,0.06,0.95,0.05,0.94,0.18,0.0899
+2026-12-25T07:26:40+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 2-2,0.3,0.72,0.28,0.7,0.475,0.2349
+2026-12-25T07:27:41+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.39,0.62,0.38,0.61,0.475,0.3125
+2026-12-25T07:27:41+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-4,0.05,0.96,0.04,0.95,0.18,0.0899
+2026-12-25T07:28:42+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.4,0.61,0.39,0.6,0.475,0.3125
+2026-12-25T07:28:42+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,1-3,0.14,0.87,0.13,0.86,0.185,0.1165
+2026-12-25T07:29:43+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.44,0.57,0.43,0.56,0.475,0.3125
+2026-12-25T07:29:43+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,1-3,0.12,0.9,0.1,0.88,0.185,0.1165
+2026-12-25T07:30:45+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.48,0.53,0.47,0.52,0.475,0.3125
+2026-12-25T07:30:45+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-5,0.05,0.97,0.03,0.95,0.18,0.0771
+2026-12-25T07:30:45+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,1-3,0.1,0.92,0.08,0.9,0.185,0.1165
+2026-12-25T07:30:45+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,3-1,0.78,0.23,0.77,0.22,0.58,0.7067
+2026-12-25T07:31:47+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.48,0.55,0.45,0.52,0.475,0.3125
+2026-12-25T07:31:47+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-5,0.04,0.97,0.03,0.96,0.18,0.0771
+2026-12-25T07:31:47+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,1-4,0.09,0.92,0.08,0.91,0.185,0.0927
+2026-12-25T07:31:47+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,2-3,0.67,0.34,0.66,0.33,0.745,0.6497
+2026-12-25T07:31:47+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,3-1,0.83,0.18,0.82,0.17,0.58,0.7067
+2026-12-25T07:31:47+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,2-3,0.65,0.36,0.64,0.35,0.615,0.5192
+2026-12-25T07:32:49+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.49,0.52,0.48,0.51,0.475,0.3125
+2026-12-25T07:32:49+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,1-4,0.1,0.91,0.09,0.9,0.185,0.0927
+2026-12-25T07:32:49+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,2-3,0.68,0.35,0.65,0.32,0.745,0.6497
+2026-12-25T07:32:49+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,3-1,0.83,0.19,0.81,0.17,0.58,0.7067
+2026-12-25T07:32:49+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,2-3,0.64,0.37,0.63,0.36,0.615,0.5192
+2026-12-25T07:33:52+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.43,0.59,0.41,0.57,0.475,0.3125
+2026-12-25T07:33:52+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 0-0,0.039,0.968,0.032,0.961,0.18,0.0732
+2026-12-25T07:33:52+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,2-3,0.66,0.35,0.65,0.34,0.745,0.6497
+2026-12-25T07:33:52+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,3-1,0.77,0.24,0.76,0.23,0.58,0.7067
+2026-12-25T07:33:52+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,2-3,0.65,0.36,0.64,0.35,0.615,0.5192
+2026-12-25T07:34:55+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.42,0.59,0.41,0.58,0.475,0.3125
+2026-12-25T07:34:55+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,1-4,0.12,0.89,0.11,0.88,0.185,0.0927
+2026-12-25T07:34:55+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,2-3,0.69,0.34,0.66,0.3,0.745,0.6497
+2026-12-25T07:34:55+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,3-1,0.83,0.18,0.82,0.17,0.58,0.7067
+2026-12-25T07:34:55+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,2-3,0.69,0.32,0.68,0.31,0.615,0.5192
+2026-12-25T07:35:58+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,2-4,0.13,0.88,0.12,0.87,0.185,0.111
+2026-12-25T07:35:58+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,2-3,0.71,0.3,0.7,0.29,0.745,0.6497
+2026-12-25T07:35:58+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.83,0.18,0.82,0.17,0.58,0.7572
+2026-12-25T07:35:58+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-3,0.72,0.31,0.69,0.28,0.615,0.6059
+2026-12-25T07:37:00+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.35,0.67,0.33,0.65,0.475,0.3125
+2026-12-25T07:37:00+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,2-4,0.15,0.87,0.13,0.85,0.185,0.111
+2026-12-25T07:37:00+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-3,0.78,0.25,0.75,0.22,0.745,0.7276
+2026-12-25T07:37:00+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.85,0.17,0.83,0.15,0.58,0.7572
+2026-12-25T07:37:00+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-3,0.75,0.26,0.74,0.25,0.615,0.6059
+2026-12-25T07:38:03+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.44,0.57,0.43,0.56,0.475,0.3125
+2026-12-25T07:38:03+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,2-4,0.16,0.86,0.14,0.84,0.185,0.111
+2026-12-25T07:38:03+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-3,0.74,0.29,0.71,0.26,0.745,0.7276
+2026-12-25T07:38:03+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.83,0.18,0.82,0.17,0.58,0.7572
+2026-12-25T07:38:03+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-3,0.74,0.31,0.69,0.26,0.615,0.6059
+2026-12-25T07:39:06+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.35,0.66,0.34,0.65,0.475,0.3125
+2026-12-25T07:39:06+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-3,0.68,0.33,0.67,0.32,0.745,0.7276
+2026-12-25T07:39:06+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.81,0.21,0.79,0.19,0.58,0.7572
+2026-12-25T07:39:06+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-3,0.72,0.29,0.71,0.28,0.615,0.6059
+2026-12-25T07:39:06+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-3,0.24,0.77,0.23,0.76,0.27,0.2157
+2026-12-25T07:40:09+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.39,0.62,0.38,0.61,0.475,0.3125
+2026-12-25T07:40:09+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,3-4,0.19,0.83,0.17,0.81,0.185,0.1482
+2026-12-25T07:40:09+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-3,0.78,0.24,0.76,0.22,0.745,0.7276
+2026-12-25T07:40:09+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.8,0.21,0.79,0.2,0.58,0.7572
+2026-12-25T07:40:09+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-3,0.21,0.8,0.2,0.79,0.27,0.2157
+2026-12-25T07:41:12+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-2,0.33,0.69,0.31,0.67,0.475,0.3125
+2026-12-25T07:41:12+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 0-0,0.027,0.976,0.024,0.973,0.18,0.0732
+2026-12-25T07:41:12+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,3-4,0.19,0.84,0.16,0.81,0.185,0.1482
+2026-12-25T07:41:12+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-3,0.72,0.29,0.71,0.28,0.745,0.7276
+2026-12-25T07:41:12+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.83,0.2,0.8,0.17,0.58,0.7572
+2026-12-25T07:41:12+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-3,0.68,0.33,0.67,0.32,0.615,0.6059
+2026-12-25T07:41:12+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-3,0.19,0.85,0.15,0.81,0.27,0.2157
+2026-12-25T07:42:15+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-3,0.29,0.72,0.28,0.71,0.475,0.2357
+2026-12-25T07:42:15+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 0-1,0.029,0.977,0.023,0.971,0.18,0.0494
+2026-12-25T07:42:15+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,3-4,0.14,0.87,0.13,0.86,0.185,0.1482
+2026-12-25T07:42:15+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-3,0.67,0.34,0.66,0.33,0.745,0.7276
+2026-12-25T07:42:15+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.82,0.19,0.81,0.18,0.58,0.7572
+2026-12-25T07:42:15+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-4,0.65,0.36,0.64,0.35,0.615,0.5006
+2026-12-25T07:42:15+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-3,0.17,0.86,0.14,0.83,0.27,0.2157
+2026-12-25T07:43:18+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,3-5,0.11,0.91,0.09,0.89,0.185,0.0997
+2026-12-25T07:43:18+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-4,0.64,0.37,0.63,0.36,0.745,0.6276
+2026-12-25T07:43:18+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,4-1,0.86,0.15,0.85,0.14,0.58,0.7572
+2026-12-25T07:43:18+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-4,0.66,0.37,0.63,0.34,0.615,0.5006
+2026-12-25T07:43:18+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-4,0.16,0.85,0.15,0.84,0.27,0.1571
+2026-12-25T07:44:21+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-3,0.23,0.78,0.22,0.77,0.475,0.2357
+2026-12-25T07:44:21+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,3-5,0.14,0.86,0.15,0.84,0.185,0.0997
+2026-12-25T07:44:21+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-4,0.62,0.39,0.61,0.38,0.745,0.6276
+2026-12-25T07:44:21+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-1,0.84,0.17,0.83,0.16,0.58,0.7892
+2026-12-25T07:44:21+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-4,0.64,0.37,0.63,0.36,0.615,0.5006
+2026-12-25T07:44:21+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-4,0.15,0.88,0.11,0.88,0.27,0.1571
+2026-12-25T07:45:24+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 3-3,0.34,0.67,0.33,0.66,0.475,0.2357
+2026-12-25T07:45:24+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-5,0.17,0.84,0.16,0.83,0.185,0.1366
+2026-12-25T07:45:24+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-4,0.68,0.33,0.67,0.32,0.745,0.6276
+2026-12-25T07:45:24+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-1,0.82,0.19,0.81,0.18,0.58,0.7892
+2026-12-25T07:45:24+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,3-4,0.71,0.3,0.7,0.29,0.615,0.5006
+2026-12-25T07:45:24+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-4,0.14,0.87,0.13,0.86,0.27,0.1571
+2026-12-25T07:46:27+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-3,0.42,0.6,0.4,0.58,0.475,0.3286
+2026-12-25T07:46:27+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,3-4,0.69,0.32,0.68,0.31,0.745,0.6276
+2026-12-25T07:46:27+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-1,0.84,0.18,0.82,0.16,0.58,0.7892
+2026-12-25T07:46:27+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-4,0.71,0.32,0.68,0.29,0.615,0.6026
+2026-12-25T07:46:27+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-4,0.13,0.89,0.12,0.87,0.27,0.1571
+2026-12-25T07:47:30+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-3,0.41,0.6,0.4,0.59,0.475,0.3286
+2026-12-25T07:47:30+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 0-1,0.038,0.966,0.034,0.962,0.18,0.0494
+2026-12-25T07:47:30+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-5,0.12,0.89,0.11,0.88,0.185,0.1366
+2026-12-25T07:47:30+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,4-4,0.67,0.34,0.66,0.33,0.745,0.7211
+2026-12-25T07:47:30+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-2,0.82,0.19,0.81,0.18,0.58,0.7758
+2026-12-25T07:47:30+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-4,0.79,0.22,0.78,0.21,0.615,0.6026
+2026-12-25T07:47:30+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-4,0.13,0.88,0.12,0.87,0.27,0.1571
+2026-12-25T07:48:34+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-3,0.33,0.68,0.32,0.67,0.475,0.3286
+2026-12-25T07:48:34+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 1-1,0.038,0.972,0.028,0.962,0.18,0.0776
+2026-12-25T07:48:34+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-5,0.14,0.87,0.13,0.86,0.185,0.1366
+2026-12-25T07:48:34+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,4-4,0.61,0.4,0.6,0.39,0.745,0.7211
+2026-12-25T07:48:34+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-2,0.8,0.21,0.79,0.2,0.58,0.7758
+2026-12-25T07:48:34+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-4,0.77,0.29,0.71,0.23,0.615,0.6026
+2026-12-25T07:48:34+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-5,0.11,0.9,0.1,0.89,0.27,0.128
+2026-12-25T07:49:37+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-3,0.37,0.65,0.35,0.63,0.475,0.3286
+2026-12-25T07:49:37+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 1-1,0.049,0.956,0.044,0.951,0.18,0.0776
+2026-12-25T07:49:37+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-5,0.1,0.91,0.09,0.9,0.185,0.1366
+2026-12-25T07:49:37+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,4-5,0.61,0.4,0.6,0.39,0.745,0.5959
+2026-12-25T07:49:37+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-2,0.82,0.19,0.81,0.18,0.58,0.7758
+2026-12-25T07:49:37+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-4,0.73,0.32,0.68,0.27,0.615,0.6026
+2026-12-25T07:50:40+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-4,0.28,0.74,0.26,0.72,0.475,0.2365
+2026-12-25T07:50:40+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 0-0,0.09,0.92,0.08,0.91,0.185,0.0755
+2026-12-25T07:50:40+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,4-5,0.62,0.4,0.6,0.38,0.745,0.5959
+2026-12-25T07:50:40+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-2,0.81,0.2,0.8,0.19,0.58,0.7758
+2026-12-25T07:50:40+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-4,0.73,0.31,0.71,0.27,0.615,0.6026
+2026-12-25T07:50:40+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,2-5,0.12,0.89,0.11,0.88,0.27,0.128
+2026-12-25T07:51:43+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-4,0.23,0.79,0.21,0.77,0.475,0.2365
+2026-12-25T07:51:43+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-1,0.078,0.927,0.073,0.922,0.18,0.1162
+2026-12-25T07:51:43+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,4-5,0.64,0.38,0.62,0.36,0.745,0.5959
+2026-12-25T07:51:43+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-2,0.83,0.18,0.82,0.17,0.58,0.7758
+2026-12-25T07:51:43+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-5,0.69,0.32,0.68,0.31,0.615,0.4726
+2026-12-25T07:51:43+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-5,0.14,0.87,0.13,0.86,0.27,0.1419
+2026-12-25T07:52:46+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-4,0.18,0.83,0.17,0.82,0.475,0.2365
+2026-12-25T07:52:46+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,4-5,0.69,0.32,0.68,0.31,0.745,0.5959
+2026-12-25T07:52:46+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,5-2,0.84,0.17,0.83,0.16,0.58,0.7758
+2026-12-25T07:52:46+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-5,0.58,0.43,0.57,0.42,0.615,0.4726
+2026-12-25T07:52:46+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-5,0.19,0.82,0.18,0.81,0.27,0.1419
+2026-12-25T07:53:49+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-4,0.17,0.85,0.15,0.84,0.475,0.2365
+2026-12-25T07:53:49+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-1,0.069,0.939,0.061,0.931,0.18,0.1162
+2026-12-25T07:53:49+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 0-0,0.1,0.91,0.09,0.9,0.185,0.0755
+2026-12-25T07:53:49+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,4-5,0.68,0.33,0.67,0.32,0.745,0.5959
+2026-12-25T07:53:49+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-5,0.56,0.45,0.55,0.44,0.615,0.4726
+2026-12-25T07:53:49+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-5,0.2,0.84,0.16,0.8,0.27,0.1419
+2026-12-25T07:54:52+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-5,0.14,0.87,0.13,0.86,0.475,0.1172
+2026-12-25T07:54:52+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-1,0.088,0.929,0.071,0.912,0.18,0.1162
+2026-12-25T07:54:52+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-5,0.69,0.33,0.67,0.31,0.745,0.7155
+2026-12-25T07:54:52+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-0,0.84,0.17,0.83,0.16,0.58,0.8007
+2026-12-25T07:54:52+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.44,0.57,0.43,0.56,0.615,0.3333
+2026-12-25T07:54:52+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-5,0.19,0.82,0.18,0.81,0.27,0.1419
+2026-12-25T07:55:56+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-1,0.09,0.917,0.083,0.91,0.18,0.1162
+2026-12-25T07:55:56+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-0,0.15,0.86,0.14,0.85,0.185,0.1099
+2026-12-25T07:55:56+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-5,0.62,0.39,0.61,0.38,0.745,0.7155
+2026-12-25T07:55:56+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.46,0.55,0.45,0.54,0.615,0.3333
+2026-12-25T07:55:56+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-5,0.15,0.86,0.14,0.85,0.27,0.1419
+2026-12-25T07:56:59+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-5,0.2,0.81,0.19,0.8,0.475,0.1172
+2026-12-25T07:56:59+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-1,0.09,0.928,0.072,0.91,0.18,0.1162
+2026-12-25T07:56:59+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-0,0.17,0.84,0.16,0.83,0.185,0.1099
+2026-12-25T07:56:59+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.61,0.4,0.6,0.39,0.745,0.5909
+2026-12-25T07:56:59+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.48,0.53,0.47,0.52,0.615,0.3333
+2026-12-25T07:56:59+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-5,0.13,0.89,0.11,0.87,0.27,0.1419
+2026-12-25T07:58:02+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-5,0.14,0.87,0.13,0.86,0.475,0.1172
+2026-12-25T07:58:02+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-2,0.05,0.955,0.045,0.95,0.18,0.0825
+2026-12-25T07:58:02+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-0,0.2,0.81,0.19,0.8,0.185,0.1099
+2026-12-25T07:58:02+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.61,0.42,0.58,0.39,0.745,0.5909
+2026-12-25T07:58:02+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.49,0.52,0.48,0.51,0.615,0.3333
+2026-12-25T07:58:02+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 0-0,0.1,0.91,0.09,0.9,0.27,0.1165
+2026-12-25T07:59:05+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 4-5,0.21,0.8,0.2,0.79,0.475,0.1172
+2026-12-25T07:59:05+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-2,0.06,0.958,0.042,0.94,0.18,0.0825
+2026-12-25T07:59:05+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-0,0.16,0.85,0.15,0.84,0.185,0.1099
+2026-12-25T07:59:05+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.65,0.39,0.61,0.35,0.745,0.5909
+2026-12-25T07:59:05+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-0,0.88,0.13,0.87,0.12,0.58,0.8007
+2026-12-25T07:59:05+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.51,0.5,0.5,0.49,0.615,0.3333
+2026-12-25T08:00:08+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 5-5,0.27,0.74,0.26,0.73,0.475,0.237
+2026-12-25T08:00:08+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-2,0.079,0.926,0.074,0.921,0.18,0.0825
+2026-12-25T08:00:08+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-0,0.14,0.88,0.12,0.86,0.185,0.1099
+2026-12-25T08:00:08+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.62,0.41,0.59,0.38,0.745,0.5909
+2026-12-25T08:00:08+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-0,0.89,0.12,0.88,0.11,0.58,0.8007
+2026-12-25T08:00:08+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.55,0.46,0.54,0.44,0.615,0.3333
+2026-12-25T08:01:11+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 2-2,0.106,0.909,0.091,0.894,0.18,0.0825
+2026-12-25T08:01:11+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-1,0.12,0.9,0.1,0.88,0.185,0.0799
+2026-12-25T08:01:11+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.56,0.47,0.53,0.44,0.745,0.5909
+2026-12-25T08:01:11+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-0,0.85,0.17,0.83,0.15,0.58,0.8007
+2026-12-25T08:01:11+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.57,0.46,0.54,0.43,0.615,0.3333
+2026-12-25T08:02:14+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 5-5,0.45,0.56,0.44,0.55,0.475,0.237
+2026-12-25T08:02:14+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-2,0.106,0.898,0.102,0.894,0.18,0.1279
+2026-12-25T08:02:14+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-1,0.16,0.85,0.15,0.84,0.185,0.0799
+2026-12-25T08:02:14+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.48,0.53,0.47,0.52,0.745,0.5909
+2026-12-25T08:02:14+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-1,0.78,0.23,0.77,0.22,0.58,0.7431
+2026-12-25T08:02:14+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-0,0.52,0.49,0.51,0.48,0.615,0.3333
+2026-12-25T08:02:14+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 0-0,0.13,0.88,0.12,0.87,0.27,0.1165
+2026-12-25T08:03:17+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 6-5,0.48,0.53,0.47,0.52,0.475,0.3593
+2026-12-25T08:03:17+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-1,0.17,0.84,0.16,0.83,0.185,0.0799
+2026-12-25T08:03:17+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.52,0.49,0.51,0.48,0.745,0.5909
+2026-12-25T08:03:17+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-1,0.79,0.23,0.77,0.21,0.58,0.7431
+2026-12-25T08:03:17+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-1,0.44,0.57,0.43,0.56,0.615,0.2485
+2026-12-25T08:03:17+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 1-0,0.15,0.86,0.14,0.85,0.27,0.1671
+2026-12-25T08:04:20+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-1,0.14,0.88,0.12,0.86,0.185,0.0799
+2026-12-25T08:04:20+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-6,0.47,0.58,0.42,0.53,0.745,0.5909
+2026-12-25T08:04:20+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-1,0.8,0.21,0.79,0.2,0.58,0.7431
+2026-12-25T08:04:20+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-1,0.49,0.56,0.44,0.51,0.615,0.2485
+2026-12-25T08:05:23+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 6-5,0.4,0.62,0.38,0.6,0.475,0.3593
+2026-12-25T08:05:23+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-2,0.076,0.929,0.071,0.924,0.18,0.1279
+2026-12-25T08:05:23+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-1,0.1,0.92,0.08,0.9,0.185,0.0799
+2026-12-25T08:05:23+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-0,0.4,0.61,0.39,0.6,0.745,0.4487
+2026-12-25T08:05:23+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-1,0.81,0.21,0.79,0.19,0.58,0.7431
+2026-12-25T08:05:23+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-1,0.57,0.49,0.51,0.43,0.615,0.2485
+2026-12-25T08:05:23+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 1-0,0.27,0.74,0.26,0.73,0.27,0.1671
+2026-12-25T08:06:26+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 6-5,0.51,0.5,0.5,0.49,0.475,0.3593
+2026-12-25T08:06:26+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-2,0.086,0.921,0.079,0.914,0.18,0.1279
+2026-12-25T08:06:26+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-1,0.1,0.91,0.09,0.9,0.185,0.0799
+2026-12-25T08:06:26+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-0,0.42,0.59,0.41,0.58,0.745,0.4487
+2026-12-25T08:06:26+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-1,0.8,0.22,0.78,0.2,0.58,0.7431
+2026-12-25T08:06:26+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-1,0.6,0.41,0.59,0.4,0.615,0.2485
+2026-12-25T08:06:26+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 1-0,0.28,0.74,0.26,0.72,0.27,0.1671
+2026-12-25T08:07:29+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 6-5,0.54,0.47,0.53,0.46,0.475,0.3593
+2026-12-25T08:07:29+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-3,0.067,0.938,0.062,0.933,0.18,0.0881
+2026-12-25T08:07:29+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-2,0.07,0.94,0.06,0.93,0.185,0.052
+2026-12-25T08:07:29+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-0,0.43,0.58,0.42,0.57,0.745,0.4487
+2026-12-25T08:07:29+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-1,0.77,0.24,0.76,0.23,0.58,0.7431
+2026-12-25T08:07:29+00:00,itf-jianu1-madara1-2026-12-25,itf-jianu1-madara1-2026-12-25,men,Filip Cristian Jianu,Dragos Nicolae Madaras,4-6 0-1,0.65,0.36,0.64,0.35,0.615,0.2485
+2026-12-25T08:07:29+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 1-0,0.34,0.68,0.32,0.66,0.27,0.1671
+2026-12-25T08:08:33+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.54,0.47,0.53,0.46,0.475,0.4833
+2026-12-25T08:08:33+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-0,0.4,0.61,0.39,0.6,0.745,0.4487
+2026-12-25T08:08:33+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 1-0,0.46,0.56,0.44,0.54,0.27,0.1671
+2026-12-25T08:09:36+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-2,0.05,0.96,0.04,0.95,0.185,0.052
+2026-12-25T08:09:36+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-0,0.35,0.66,0.34,0.65,0.745,0.4487
+2026-12-25T08:09:36+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-2,0.68,0.33,0.67,0.32,0.58,0.6831
+2026-12-25T08:09:36+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 1-0,0.45,0.58,0.42,0.55,0.27,0.1671
+2026-12-25T08:10:38+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.57,0.45,0.55,0.43,0.475,0.4833
+2026-12-25T08:10:38+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-3,0.062,0.953,0.047,0.94,0.18,0.0881
+2026-12-25T08:10:38+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 1-3,0.04,0.97,0.03,0.96,0.185,0.0283
+2026-12-25T08:10:38+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-1,0.37,0.64,0.36,0.63,0.745,0.3496
+2026-12-25T08:10:38+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-2,0.62,0.39,0.61,0.38,0.58,0.6831
+2026-12-25T08:10:38+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-0,0.5,0.51,0.49,0.5,0.27,0.2237
+2026-12-25T08:11:41+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.57,0.44,0.56,0.43,0.475,0.4833
+2026-12-25T08:11:41+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-3,0.074,0.929,0.071,0.926,0.18,0.0881
+2026-12-25T08:11:41+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-1,0.35,0.68,0.32,0.64,0.745,0.3496
+2026-12-25T08:11:41+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-2,0.61,0.4,0.6,0.39,0.58,0.6831
+2026-12-25T08:11:41+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-0,0.39,0.64,0.36,0.61,0.27,0.2237
+2026-12-25T08:12:44+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.55,0.46,0.54,0.45,0.475,0.4833
+2026-12-25T08:12:44+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-4,0.038,0.967,0.033,0.962,0.18,0.0487
+2026-12-25T08:12:44+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-1,0.34,0.68,0.32,0.66,0.745,0.3496
+2026-12-25T08:12:44+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-3,0.6,0.41,0.59,0.4,0.58,0.6285
+2026-12-25T08:12:44+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-0,0.35,0.66,0.34,0.65,0.27,0.2237
+2026-12-25T08:13:46+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.56,0.45,0.55,0.44,0.475,0.4833
+2026-12-25T08:13:46+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-1,0.29,0.76,0.24,0.71,0.745,0.3496
+2026-12-25T08:13:46+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-3,0.57,0.44,0.56,0.43,0.58,0.6285
+2026-12-25T08:13:46+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-1,0.3,0.71,0.29,0.7,0.27,0.177
+2026-12-25T08:14:49+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-4,0.034,0.979,0.021,0.966,0.18,0.0487
+2026-12-25T08:14:49+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.19,0.82,0.18,0.81,0.745,0.2378
+2026-12-25T08:14:49+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-3,0.6,0.41,0.59,0.4,0.58,0.6285
+2026-12-25T08:15:52+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.52,0.49,0.51,0.48,0.475,0.4833
+2026-12-25T08:15:52+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-4,0.038,0.969,0.031,0.962,0.18,0.0487
+2026-12-25T08:15:52+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 0-3,0.63,0.38,0.62,0.37,0.58,0.6285
+2026-12-25T08:15:52+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-1,0.32,0.69,0.31,0.68,0.27,0.177
+2026-12-25T08:16:54+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.46,0.55,0.45,0.54,0.475,0.4833
+2026-12-25T08:16:54+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-5,0.017,0.992,0.008,0.983,0.18,0.0162
+2026-12-25T08:16:54+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-3,0.05,0.959,0.041,0.95,0.185,0.0521
+2026-12-25T08:16:54+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.16,0.85,0.15,0.84,0.745,0.2378
+2026-12-25T08:16:54+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 1-3,0.68,0.33,0.67,0.32,0.58,0.668
+2026-12-25T08:16:54+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-1,0.27,0.74,0.26,0.73,0.27,0.177
+2026-12-25T08:17:57+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-0,0.54,0.47,0.53,0.46,0.475,0.4833
+2026-12-25T08:17:57+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-3,0.069,0.939,0.061,0.931,0.185,0.0521
+2026-12-25T08:17:57+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.13,0.88,0.12,0.87,0.745,0.2378
+2026-12-25T08:17:57+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 1-3,0.66,0.36,0.64,0.34,0.58,0.668
+2026-12-25T08:17:57+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-2,0.24,0.77,0.23,0.76,0.27,0.1246
+2026-12-25T08:18:59+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-1,0.42,0.59,0.41,0.58,0.475,0.3597
+2026-12-25T08:18:59+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-3,0.049,0.959,0.041,0.951,0.185,0.0521
+2026-12-25T08:18:59+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.2,0.81,0.19,0.8,0.745,0.2378
+2026-12-25T08:18:59+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 1-3,0.73,0.28,0.72,0.27,0.58,0.668
+2026-12-25T08:18:59+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-2,0.2,0.81,0.19,0.8,0.27,0.1246
+2026-12-25T08:20:02+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-1,0.46,0.56,0.44,0.54,0.475,0.3597
+2026-12-25T08:20:02+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-3,0.059,0.948,0.052,0.941,0.185,0.0521
+2026-12-25T08:20:02+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.18,0.85,0.15,0.82,0.745,0.2378
+2026-12-25T08:20:02+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 2-3,0.76,0.25,0.75,0.24,0.58,0.7235
+2026-12-25T08:20:02+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-2,0.09,0.92,0.08,0.91,0.27,0.1246
+2026-12-25T08:21:05+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-1,0.49,0.52,0.48,0.51,0.475,0.3597
+2026-12-25T08:21:05+00:00,itf-bednar1-milova2-2026-12-25,itf-bednar1-milova2-2026-12-25,women,Zuzanna Bednarz,Victoria Milovanova,1-6 3-6,0.001,1.0,0.0,0.999,0.18,0.0
+2026-12-25T08:21:05+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.22,0.81,0.19,0.78,0.745,0.2378
+2026-12-25T08:21:05+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 2-3,0.79,0.22,0.78,0.21,0.58,0.7235
+2026-12-25T08:21:05+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-2,0.14,0.88,0.12,0.86,0.27,0.1246
+2026-12-25T08:22:08+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-1,0.41,0.6,0.4,0.59,0.475,0.3597
+2026-12-25T08:22:08+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-4,0.039,0.969,0.031,0.961,0.185,0.0245
+2026-12-25T08:22:08+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.23,0.78,0.22,0.77,0.745,0.2378
+2026-12-25T08:22:08+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 2-3,0.81,0.2,0.8,0.19,0.58,0.7235
+2026-12-25T08:22:08+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-2,0.17,0.84,0.16,0.83,0.27,0.1246
+2026-12-25T08:23:10+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-2,0.26,0.75,0.25,0.74,0.475,0.2375
+2026-12-25T08:23:10+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-4,0.029,0.976,0.024,0.971,0.185,0.0245
+2026-12-25T08:23:10+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 0-2,0.31,0.7,0.29,0.69,0.745,0.2378
+2026-12-25T08:23:10+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 2-3,0.83,0.18,0.82,0.17,0.58,0.7235
+2026-12-25T08:23:10+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-3,0.08,0.93,0.07,0.92,0.27,0.0753
+2026-12-25T08:24:12+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-2,0.31,0.71,0.29,0.69,0.475,0.2375
+2026-12-25T08:24:12+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-4,0.02,0.988,0.012,0.98,0.185,0.0245
+2026-12-25T08:24:12+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 1-2,0.38,0.63,0.37,0.62,0.745,0.3295
+2026-12-25T08:24:12+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-3,0.84,0.17,0.83,0.16,0.58,0.7945
+2026-12-25T08:24:12+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-3,0.07,0.94,0.06,0.93,0.27,0.0753
+2026-12-25T08:25:15+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-2,0.31,0.7,0.3,0.69,0.475,0.2375
+2026-12-25T08:25:15+00:00,itf-spasov1-yoruk1-2026-12-25,itf-spasov1-yoruk1-2026-12-25,women,Beatris Spasova,Ilay Yoruk,4-6 2-5,0.008,1.0,0.0,0.992,0.185,0.007
+2026-12-25T08:25:15+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 1-2,0.41,0.62,0.38,0.59,0.745,0.3295
+2026-12-25T08:25:15+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-3,0.82,0.2,0.8,0.18,0.58,0.7945
+2026-12-25T08:25:15+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-3,0.06,0.95,0.05,0.94,0.27,0.0753
+2026-12-25T08:26:17+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 0-2,0.36,0.65,0.35,0.64,0.475,0.2375
+2026-12-25T08:26:17+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 1-2,0.39,0.63,0.37,0.61,0.745,0.3295
+2026-12-25T08:26:17+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-3,0.84,0.18,0.82,0.16,0.58,0.7945
+2026-12-25T08:27:19+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.36,0.65,0.35,0.64,0.475,0.3473
+2026-12-25T08:27:19+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 1-2,0.37,0.64,0.36,0.63,0.745,0.3295
+2026-12-25T08:27:19+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-3,0.82,0.21,0.79,0.18,0.58,0.7945
+2026-12-25T08:27:19+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-3,0.08,0.93,0.07,0.92,0.27,0.0753
+2026-12-25T08:28:21+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.37,0.64,0.36,0.63,0.475,0.3473
+2026-12-25T08:28:21+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 1-2,0.43,0.59,0.41,0.57,0.745,0.3295
+2026-12-25T08:28:21+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-3,0.85,0.17,0.83,0.15,0.58,0.7945
+2026-12-25T08:28:21+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-3,0.07,0.96,0.04,0.93,0.27,0.0753
+2026-12-25T08:29:24+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.36,0.66,0.34,0.64,0.475,0.3473
+2026-12-25T08:29:24+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 1-2,0.42,0.6,0.4,0.58,0.745,0.3295
+2026-12-25T08:29:24+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-3,0.84,0.17,0.83,0.16,0.58,0.7945
+2026-12-25T08:29:24+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-4,0.06,0.95,0.05,0.94,0.27,0.0308
+2026-12-25T08:30:26+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.34,0.67,0.33,0.66,0.475,0.3473
+2026-12-25T08:30:26+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-2,0.4,0.61,0.39,0.6,0.745,0.4318
+2026-12-25T08:30:26+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-3,0.8,0.21,0.79,0.2,0.58,0.7945
+2026-12-25T08:30:26+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 2-4,0.08,0.93,0.07,0.92,0.27,0.0308
+2026-12-25T08:31:28+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-2,0.41,0.6,0.4,0.59,0.745,0.4318
+2026-12-25T08:31:28+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-4,0.76,0.25,0.75,0.24,0.58,0.7067
+2026-12-25T08:31:28+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 3-4,0.09,0.92,0.08,0.91,0.27,0.0711
+2026-12-25T08:32:30+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.35,0.67,0.33,0.65,0.475,0.3473
+2026-12-25T08:32:30+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-2,0.37,0.64,0.36,0.63,0.745,0.4318
+2026-12-25T08:32:30+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-4,0.75,0.26,0.74,0.25,0.58,0.7067
+2026-12-25T08:32:30+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 3-4,0.1,0.91,0.09,0.9,0.27,0.0711
+2026-12-25T08:33:32+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.28,0.73,0.27,0.72,0.475,0.3473
+2026-12-25T08:33:32+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-2,0.36,0.65,0.35,0.64,0.745,0.4318
+2026-12-25T08:34:33+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.33,0.68,0.32,0.67,0.475,0.3473
+2026-12-25T08:34:33+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-3,0.36,0.65,0.35,0.64,0.745,0.3044
+2026-12-25T08:34:33+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-4,0.81,0.2,0.8,0.19,0.58,0.7067
+2026-12-25T08:35:35+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 1-2,0.42,0.61,0.39,0.59,0.475,0.3473
+2026-12-25T08:35:35+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-3,0.41,0.62,0.38,0.59,0.745,0.3044
+2026-12-25T08:35:35+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-4,0.8,0.22,0.78,0.2,0.58,0.7067
+2026-12-25T08:35:35+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 3-4,0.04,0.97,0.03,0.96,0.27,0.0711
+2026-12-25T08:36:37+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 2-2,0.48,0.55,0.45,0.51,0.475,0.4861
+2026-12-25T08:36:37+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-3,0.37,0.65,0.35,0.63,0.745,0.3044
+2026-12-25T08:36:37+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-4,0.78,0.23,0.77,0.22,0.58,0.7067
+2026-12-25T08:36:37+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 3-5,0.04,0.97,0.03,0.96,0.27,0.0193
+2026-12-25T08:37:39+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 2-2,0.37,0.65,0.35,0.63,0.475,0.4861
+2026-12-25T08:37:39+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 2-3,0.45,0.56,0.44,0.55,0.745,0.3044
+2026-12-25T08:38:40+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 2-2,0.33,0.68,0.32,0.67,0.475,0.4861
+2026-12-25T08:38:40+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 3-3,0.47,0.57,0.43,0.53,0.745,0.4223
+2026-12-25T08:38:40+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 3-4,0.76,0.27,0.73,0.24,0.58,0.7067
+2026-12-25T08:39:42+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 2-3,0.32,0.69,0.31,0.68,0.475,0.3293
+2026-12-25T08:39:42+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 3-3,0.51,0.51,0.49,0.49,0.745,0.4223
+2026-12-25T08:39:42+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.82,0.19,0.81,0.18,0.58,0.7921
+2026-12-25T08:39:42+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 3-5,0.029,0.979,0.021,0.971,0.27,0.0193
+2026-12-25T08:40:44+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 3-3,0.59,0.44,0.56,0.41,0.745,0.4223
+2026-12-25T08:40:44+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.86,0.15,0.85,0.14,0.58,0.7921
+2026-12-25T08:40:44+00:00,itf-yazdan1-mashta1-2026-12-25,itf-yazdan1-mashta1-2026-12-25,men,Ali Yazdani,Nikita Mashtakov,3-6 3-5,0.009,1.0,0.0,0.999,0.27,0.0193
+2026-12-25T08:41:46+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 2-3,0.41,0.6,0.4,0.59,0.475,0.3293
+2026-12-25T08:41:46+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 3-3,0.61,0.41,0.59,0.39,0.745,0.4223
+2026-12-25T08:41:46+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.84,0.2,0.8,0.16,0.58,0.7921
+2026-12-25T08:42:48+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 2-3,0.37,0.65,0.35,0.63,0.475,0.3293
+2026-12-25T08:42:48+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 4-3,0.64,0.37,0.63,0.36,0.745,0.5344
+2026-12-25T08:42:48+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.87,0.14,0.85,0.12,0.58,0.7921
+2026-12-25T08:43:49+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 2-3,0.38,0.63,0.37,0.62,0.475,0.3293
+2026-12-25T08:43:49+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 4-3,0.64,0.38,0.62,0.36,0.745,0.5344
+2026-12-25T08:43:49+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.83,0.19,0.81,0.17,0.58,0.7921
+2026-12-25T08:44:50+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-3,0.46,0.55,0.45,0.54,0.475,0.4877
+2026-12-25T08:44:50+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 4-3,0.66,0.38,0.62,0.34,0.745,0.5344
+2026-12-25T08:44:50+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.84,0.17,0.83,0.16,0.58,0.7921
+2026-12-25T08:45:52+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-3,0.56,0.46,0.54,0.44,0.475,0.4877
+2026-12-25T08:45:52+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 4-3,0.71,0.3,0.7,0.29,0.745,0.5344
+2026-12-25T08:45:52+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.79,0.22,0.78,0.21,0.58,0.7921
+2026-12-25T08:46:53+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-3,0.65,0.38,0.62,0.35,0.475,0.4877
+2026-12-25T08:46:53+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 4-3,0.68,0.33,0.67,0.32,0.745,0.5344
+2026-12-25T08:46:53+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.84,0.17,0.83,0.16,0.58,0.7921
+2026-12-25T08:47:55+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-3,0.56,0.47,0.53,0.44,0.475,0.4877
+2026-12-25T08:47:55+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 4-3,0.64,0.4,0.61,0.36,0.745,0.5344
+2026-12-25T08:47:55+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.85,0.18,0.82,0.15,0.58,0.7921
+2026-12-25T08:48:56+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-3,0.39,0.63,0.37,0.61,0.475,0.4877
+2026-12-25T08:48:56+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 4-3,0.69,0.34,0.66,0.31,0.745,0.5344
+2026-12-25T08:48:56+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 4-4,0.91,0.13,0.87,0.09,0.58,0.7921
+2026-12-25T08:48:56+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.4,0.72,0.28,0.6,0.4,0.3247
+2026-12-25T08:49:58+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-4,0.32,0.69,0.31,0.68,0.475,0.3
+2026-12-25T08:49:58+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 5-3,0.71,0.31,0.69,0.29,0.745,0.6335
+2026-12-25T08:49:58+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 5-4,0.95,0.06,0.94,0.05,0.58,0.8991
+2026-12-25T08:49:58+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.52,0.7,0.3,0.48,0.4,0.3247
+2026-12-25T08:51:00+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-4,0.25,0.76,0.24,0.75,0.475,0.3
+2026-12-25T08:51:00+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 5-3,0.69,0.32,0.68,0.31,0.745,0.6335
+2026-12-25T08:51:00+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 5-4,0.97,0.04,0.96,0.03,0.58,0.8991
+2026-12-25T08:51:00+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.56,0.7,0.3,0.44,0.4,0.3247
+2026-12-25T08:52:01+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-4,0.31,0.71,0.29,0.69,0.475,0.3
+2026-12-25T08:52:01+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 5-3,0.68,0.33,0.67,0.32,0.745,0.6335
+2026-12-25T08:52:01+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 5-4,0.98,0.03,0.97,0.02,0.58,0.8991
+2026-12-25T08:52:01+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.48,0.7,0.3,0.52,0.4,0.3247
+2026-12-25T08:53:03+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-4,0.45,0.56,0.44,0.55,0.475,0.3
+2026-12-25T08:53:03+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 5-3,0.67,0.35,0.65,0.33,0.745,0.6335
+2026-12-25T08:53:03+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.45,0.69,0.31,0.55,0.4,0.3247
+2026-12-25T08:54:05+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 3-4,0.49,0.52,0.48,0.51,0.475,0.3
+2026-12-25T08:54:05+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 5-4,0.65,0.36,0.64,0.35,0.745,0.5507
+2026-12-25T08:54:05+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.48,0.7,0.3,0.52,0.4,0.3247
+2026-12-25T08:55:07+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 4-4,0.49,0.52,0.48,0.51,0.475,0.4893
+2026-12-25T08:55:07+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 5-4,0.71,0.31,0.69,0.29,0.745,0.5507
+2026-12-25T08:55:07+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 5-4,0.948,0.054,0.946,0.052,0.58,0.8991
+2026-12-25T08:55:07+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.48,0.69,0.31,0.52,0.4,0.3247
+2026-12-25T08:56:09+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 5-4,0.72,0.29,0.71,0.28,0.745,0.5507
+2026-12-25T08:56:09+00:00,itf-prisac1-pawlak1-2026-12-25,itf-prisac1-pawlak1-2026-12-25,women,Andreea Prisacariu,Lucie Pawlak,6-2 5-4,0.978,0.029,0.971,0.022,0.58,0.8991
+2026-12-25T08:56:09+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.48,0.74,0.27,0.52,0.4,0.3247
+2026-12-25T08:57:11+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 4-4,0.42,0.6,0.4,0.58,0.475,0.4893
+2026-12-25T08:57:11+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 6-4 0-0,0.72,0.29,0.71,0.28,0.745,0.6699
+2026-12-25T08:57:11+00:00,78147760,utr-nakamot-takamis-2026-12-24,men,"Nakamoto, Riku","Takamisawa, Taketo",2-3,0.49,0.71,0.29,0.51,0.4,0.3247
+2026-12-25T08:58:12+00:00,itf-szieda1-ariful1-2026-12-25,itf-szieda1-ariful1-2026-12-25,women,Franziska Sziedat,Arina Arifullina,4-6 7-5 4-4,0.52,0.51,0.49,0.48,0.475,0.4893
+2026-12-25T08:58:12+00:00,itf-shylov1-stepan2-2026-12-25,itf-shylov1-stepan2-2026-12-25,men,Heorhii Shylov,Daniil Stepanov,5-7 6-4 0-0,0.71,0.3,0.7,0.29,0.745,0.6699
+2026-12-25T08:58:12+00:00,78147766,utr-dejager-nakamae-2026-12-24,men,"de Jager, Jesse","Nakamae, Koshiro",3-1,0.97,0.1,0.9,0.03,0.71,0.8193
