@@ -1,0 +1,520 @@
+time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,prior_home,fair_home
+2026-12-26T00:28:08+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",3-2,0.97,0.58,0.42,0.03,0.5,0.5794
+2026-12-26T00:29:08+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",3-2,0.85,0.93,0.07,0.15,0.5,0.5794
+2026-12-26T00:30:09+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",3-2,0.75,0.96,0.04,0.25,0.5,0.5794
+2026-12-26T00:30:09+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-3,0.56,0.52,0.48,0.44,0.785,0.5852
+2026-12-26T00:31:10+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",3-2,0.69,0.92,0.08,0.31,0.5,0.5794
+2026-12-26T00:31:10+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-3,0.55,0.55,0.45,0.45,0.785,0.5852
+2026-12-26T00:32:11+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.96,0.45,0.55,0.04,0.5,0.6588
+2026-12-26T00:32:11+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-3,0.52,0.54,0.46,0.48,0.785,0.5852
+2026-12-26T00:33:12+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.96,0.87,0.06,0.04,0.5,0.6588
+2026-12-26T00:33:12+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-3,0.53,0.56,0.44,0.47,0.785,0.5852
+2026-12-26T00:34:13+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.97,0.42,0.58,0.03,0.5,0.6588
+2026-12-26T00:34:13+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-4,0.49,0.58,0.42,0.51,0.785,0.5286
+2026-12-26T00:34:13+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-3,0.3,1.0,0.0,0.7,0.48,0.2913
+2026-12-26T00:35:15+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-4,0.42,0.88,0.12,0.58,0.785,0.5286
+2026-12-26T00:35:15+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-3,0.35,1.0,0.0,0.66,0.48,0.2913
+2026-12-26T00:36:17+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.85,0.87,0.13,0.15,0.5,0.6588
+2026-12-26T00:36:17+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-4,0.43,0.65,0.35,0.57,0.785,0.5286
+2026-12-26T00:36:17+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-3,0.89,1.0,0.1,0.11,0.48,0.2913
+2026-12-26T00:37:19+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.96,0.96,0.04,0.04,0.5,0.6588
+2026-12-26T00:37:19+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-4,0.48,0.59,0.41,0.52,0.785,0.5286
+2026-12-26T00:37:19+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",3-1,1.0,0.22,0.78,0.0,0.66,0.7828
+2026-12-26T00:37:19+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-3,0.42,1.0,0.0,0.58,0.48,0.2913
+2026-12-26T00:38:21+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.87,0.92,0.08,0.13,0.5,0.6588
+2026-12-26T00:38:21+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-4,0.45,0.63,0.37,0.56,0.785,0.5286
+2026-12-26T00:38:21+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",3-1,1.0,0.19,0.81,0.0,0.66,0.7828
+2026-12-26T00:38:21+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.34,0.89,0.11,0.66,0.48,0.2549
+2026-12-26T00:39:23+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.81,0.91,0.09,0.19,0.5,0.6588
+2026-12-26T00:39:23+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-4,0.39,0.63,0.37,0.61,0.785,0.5286
+2026-12-26T00:39:23+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",3-1,1.0,0.21,0.79,0.0,0.66,0.7828
+2026-12-26T00:39:23+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.5,0.83,0.17,0.5,0.48,0.2549
+2026-12-26T00:40:26+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.96,0.96,0.04,0.04,0.5,0.6588
+2026-12-26T00:40:26+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",0-4,0.51,0.58,0.42,0.16,0.785,0.5286
+2026-12-26T00:40:26+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",3-1,0.83,0.22,0.78,0.17,0.66,0.7828
+2026-12-26T00:40:26+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.49,1.0,0.0,0.52,0.48,0.2549
+2026-12-26T00:41:28+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",4-2,0.96,0.97,0.03,0.04,0.5,0.6588
+2026-12-26T00:41:28+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.47,0.58,0.42,0.53,0.785,0.5591
+2026-12-26T00:41:28+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",3-1,0.84,0.21,0.79,0.16,0.66,0.7828
+2026-12-26T00:41:28+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.54,0.87,0.14,0.47,0.48,0.2549
+2026-12-26T00:42:31+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-2,0.96,0.91,0.09,0.04,0.5,0.72
+2026-12-26T00:42:31+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.86,0.6,0.4,0.14,0.785,0.5591
+2026-12-26T00:42:31+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",3-1,0.87,0.14,0.86,0.13,0.66,0.7828
+2026-12-26T00:42:31+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.38,0.83,0.17,0.63,0.48,0.2549
+2026-12-26T00:43:33+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-2,0.97,0.37,0.63,0.03,0.5,0.72
+2026-12-26T00:43:33+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.47,0.59,0.41,0.53,0.785,0.5591
+2026-12-26T00:43:33+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",4-1,0.96,0.18,0.82,0.04,0.66,0.82
+2026-12-26T00:43:33+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.53,1.0,0.0,0.47,0.48,0.2549
+2026-12-26T00:44:35+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.52,0.54,0.46,0.48,0.785,0.5591
+2026-12-26T00:44:35+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",4-1,0.96,0.45,0.55,0.06,0.66,0.82
+2026-12-26T00:44:35+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.91,1.0,0.0,0.09,0.48,0.2549
+2026-12-26T00:45:38+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-2,0.96,0.94,0.06,0.04,0.5,0.72
+2026-12-26T00:45:38+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.53,0.59,0.41,0.47,0.785,0.5591
+2026-12-26T00:45:38+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",4-1,0.96,0.18,0.82,0.04,0.66,0.82
+2026-12-26T00:45:38+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.49,1.0,0.0,0.51,0.48,0.2549
+2026-12-26T00:46:40+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-2,0.97,0.25,0.75,0.03,0.5,0.72
+2026-12-26T00:46:40+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.52,0.57,0.43,0.48,0.785,0.5591
+2026-12-26T00:46:40+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",4-1,0.94,0.15,0.85,0.08,0.66,0.82
+2026-12-26T00:46:40+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",0-4,0.52,0.83,0.17,0.49,0.48,0.2549
+2026-12-26T00:47:43+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.52,0.61,0.4,0.5,0.785,0.5591
+2026-12-26T00:47:43+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",5-1,0.87,0.15,0.85,0.13,0.66,0.8417
+2026-12-26T00:47:43+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-4,0.42,1.0,0.1,0.59,0.48,0.2767
+2026-12-26T00:48:45+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-3,0.97,0.89,0.11,0.03,0.5,0.69
+2026-12-26T00:48:45+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.87,0.7,0.31,0.13,0.785,0.5591
+2026-12-26T00:48:45+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-4,0.91,0.88,0.12,0.09,0.48,0.2767
+2026-12-26T00:49:47+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-3,0.97,0.96,0.04,0.03,0.5,0.69
+2026-12-26T00:49:47+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-4,0.45,0.61,0.39,0.55,0.785,0.5591
+2026-12-26T00:49:47+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",5-1,0.9,0.11,0.89,0.1,0.66,0.8417
+2026-12-26T00:49:47+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-4,0.49,0.76,0.24,0.51,0.48,0.2767
+2026-12-26T00:50:50+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-3,0.97,0.25,0.75,0.03,0.5,0.69
+2026-12-26T00:50:50+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.43,0.62,0.38,0.57,0.785,0.5077
+2026-12-26T00:50:50+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",5-1,0.93,0.1,0.9,0.07,0.66,0.8417
+2026-12-26T00:50:50+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-4,0.91,1.0,0.0,0.54,0.48,0.2767
+2026-12-26T00:51:52+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-3,0.84,0.92,0.08,0.16,0.5,0.69
+2026-12-26T00:51:52+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.45,0.63,0.37,0.55,0.785,0.5077
+2026-12-26T00:51:52+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.92,0.13,0.88,0.08,0.66,0.8466
+2026-12-26T00:51:52+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-4,0.91,1.0,0.0,0.09,0.48,0.2767
+2026-12-26T00:52:54+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-3,0.88,0.92,0.08,0.12,0.5,0.69
+2026-12-26T00:52:54+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.45,0.61,0.39,0.55,0.785,0.5077
+2026-12-26T00:52:54+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.93,0.12,0.88,0.07,0.66,0.8466
+2026-12-26T00:52:54+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-4,0.87,1.0,0.0,0.72,0.48,0.2767
+2026-12-26T00:53:57+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",5-3,0.96,0.94,0.06,0.04,0.5,0.69
+2026-12-26T00:53:57+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.4,0.66,0.36,0.6,0.785,0.5077
+2026-12-26T00:53:57+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.9,0.12,0.88,0.1,0.66,0.8466
+2026-12-26T00:53:57+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.26,1.0,0.0,0.74,0.48,0.2448
+2026-12-26T00:54:59+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-0,0.86,0.9,0.1,0.14,0.5,0.75
+2026-12-26T00:54:59+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.4,0.64,0.36,0.6,0.785,0.5077
+2026-12-26T00:54:59+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.89,0.13,0.87,0.11,0.66,0.8466
+2026-12-26T00:54:59+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.89,0.77,0.23,0.11,0.48,0.2448
+2026-12-26T00:56:02+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-0,0.83,0.29,0.71,0.17,0.5,0.75
+2026-12-26T00:56:02+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.42,0.61,0.39,0.58,0.785,0.5077
+2026-12-26T00:56:02+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.93,0.1,0.9,0.07,0.66,0.8466
+2026-12-26T00:56:02+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.45,0.67,0.33,0.55,0.48,0.2448
+2026-12-26T00:57:04+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-0,0.97,0.29,0.71,0.03,0.5,0.75
+2026-12-26T00:57:04+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.39,0.69,0.31,0.61,0.785,0.5077
+2026-12-26T00:57:04+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.95,0.12,0.88,0.05,0.66,0.8466
+2026-12-26T00:57:04+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.46,0.66,0.34,0.54,0.48,0.2448
+2026-12-26T00:58:06+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-0,0.97,0.28,0.09,0.04,0.5,0.75
+2026-12-26T00:58:06+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",1-5,0.39,0.62,0.38,0.61,0.785,0.5077
+2026-12-26T00:58:06+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.95,0.11,0.89,0.05,0.66,0.8466
+2026-12-26T00:58:06+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.49,0.76,0.24,0.52,0.48,0.2448
+2026-12-26T00:59:09+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-0,0.84,0.85,0.15,0.16,0.5,0.75
+2026-12-26T00:59:09+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",2-5,0.46,0.58,0.42,0.54,0.785,0.5281
+2026-12-26T00:59:09+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.95,0.1,0.9,0.05,0.66,0.8466
+2026-12-26T00:59:09+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.48,0.73,0.27,0.52,0.48,0.2448
+2026-12-26T01:00:11+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-1,0.96,0.9,0.1,0.04,0.5,0.6874
+2026-12-26T01:00:11+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",2-5,0.47,0.62,0.38,0.57,0.785,0.5281
+2026-12-26T01:00:11+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.95,0.09,0.91,0.05,0.66,0.8466
+2026-12-26T01:00:11+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.52,0.76,0.24,0.48,0.48,0.2448
+2026-12-26T01:01:13+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-1,0.93,0.85,0.5,0.04,0.5,0.6874
+2026-12-26T01:01:13+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",2-5,0.43,0.61,0.39,0.57,0.785,0.5281
+2026-12-26T01:01:13+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.94,0.14,0.86,0.06,0.66,0.8466
+2026-12-26T01:01:13+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.46,0.98,0.02,0.55,0.48,0.2448
+2026-12-26T01:02:16+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-1,0.7,0.42,0.58,0.3,0.5,0.6874
+2026-12-26T01:02:16+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",2-5,0.41,0.66,0.34,0.59,0.785,0.5281
+2026-12-26T01:02:16+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 0-0,0.95,0.13,0.87,0.11,0.66,0.8466
+2026-12-26T01:02:16+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.43,0.72,0.28,0.57,0.48,0.2448
+2026-12-26T01:03:18+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-1,0.71,0.46,0.54,0.29,0.5,0.6874
+2026-12-26T01:03:18+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",2-5,0.45,0.62,0.38,0.55,0.785,0.5281
+2026-12-26T01:03:18+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-0,0.96,0.09,0.91,0.04,0.66,0.8951
+2026-12-26T01:03:18+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.46,0.62,0.38,0.54,0.48,0.2448
+2026-12-26T01:04:20+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-1,0.71,0.43,0.57,0.29,0.5,0.6874
+2026-12-26T01:04:20+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",2-5,0.46,0.59,0.41,0.54,0.785,0.5281
+2026-12-26T01:04:20+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-0,0.95,0.1,0.9,0.05,0.66,0.8951
+2026-12-26T01:04:20+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.44,0.7,0.31,0.56,0.48,0.2448
+2026-12-26T01:05:23+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-1,0.71,0.41,0.59,0.29,0.5,0.6874
+2026-12-26T01:05:23+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",2-5,0.49,0.57,0.43,0.51,0.785,0.5281
+2026-12-26T01:05:23+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-0,0.92,0.11,0.89,0.08,0.66,0.8951
+2026-12-26T01:05:23+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-5,0.39,0.74,0.26,0.61,0.48,0.2448
+2026-12-26T01:06:25+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 0-1,0.73,0.41,0.59,0.27,0.5,0.6874
+2026-12-26T01:06:25+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",3-5,0.53,0.54,0.46,0.47,0.785,0.5569
+2026-12-26T01:06:25+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-0,0.93,0.11,0.89,0.07,0.66,0.8951
+2026-12-26T01:06:25+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.39,0.73,0.27,0.61,0.48,0.2368
+2026-12-26T01:07:28+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-1,1.0,0.32,0.68,0.0,0.5,0.75
+2026-12-26T01:07:28+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",3-5,0.51,0.55,0.45,0.49,0.785,0.5569
+2026-12-26T01:07:28+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-0,0.94,0.09,0.91,0.06,0.66,0.8951
+2026-12-26T01:07:28+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.41,0.72,0.28,0.59,0.48,0.2368
+2026-12-26T01:08:30+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-2,0.73,0.41,0.59,0.27,0.5,0.6805
+2026-12-26T01:08:30+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",3-5,0.5,0.56,0.44,0.49,0.785,0.5569
+2026-12-26T01:08:30+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-0,0.91,0.12,0.88,0.09,0.66,0.8951
+2026-12-26T01:08:30+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.4,0.81,0.19,0.6,0.48,0.2368
+2026-12-26T01:09:32+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-2,0.72,0.41,0.59,0.28,0.5,0.6805
+2026-12-26T01:09:32+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",3-5,0.55,0.5,0.5,0.45,0.785,0.5569
+2026-12-26T01:09:32+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-1,0.94,0.1,0.9,0.06,0.66,0.8435
+2026-12-26T01:09:32+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.4,0.74,0.26,0.6,0.48,0.2368
+2026-12-26T01:10:35+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",4-5,0.55,0.52,0.48,0.45,0.785,0.6379
+2026-12-26T01:10:35+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-1,0.94,0.16,0.84,0.06,0.66,0.8435
+2026-12-26T01:10:35+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.4,0.72,0.28,0.6,0.48,0.2368
+2026-12-26T01:11:37+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-1,0.9,0.2,0.8,0.1,0.66,0.8435
+2026-12-26T01:12:39+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",4-5,0.7,0.35,0.65,0.3,0.785,0.6379
+2026-12-26T01:12:39+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-2,0.88,0.23,0.77,0.12,0.66,0.779
+2026-12-26T01:12:39+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.46,0.74,0.27,0.56,0.48,0.2368
+2026-12-26T01:13:42+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-3,0.72,0.46,0.19,0.28,0.5,0.6109
+2026-12-26T01:13:42+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",5-5,0.86,0.33,0.67,0.16,0.785,0.7524
+2026-12-26T01:13:42+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-2,0.81,0.22,0.78,0.19,0.66,0.779
+2026-12-26T01:13:42+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.41,0.75,0.25,0.59,0.48,0.2368
+2026-12-26T01:14:44+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-3,0.59,0.81,0.19,0.41,0.5,0.6109
+2026-12-26T01:14:44+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",5-5,0.77,0.24,0.76,0.23,0.785,0.7524
+2026-12-26T01:14:44+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-2,0.81,0.24,0.76,0.19,0.66,0.779
+2026-12-26T01:14:44+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.37,0.82,0.18,0.63,0.48,0.2368
+2026-12-26T01:15:46+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-3,0.57,0.59,0.41,0.43,0.5,0.6109
+2026-12-26T01:15:46+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",5-5,0.73,0.32,0.68,0.27,0.785,0.7524
+2026-12-26T01:15:46+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-2,0.86,0.19,0.81,0.14,0.66,0.779
+2026-12-26T01:15:46+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-0,0.37,0.76,0.24,0.63,0.48,0.2368
+2026-12-26T01:16:49+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-3,0.48,0.89,0.11,0.52,0.5,0.6109
+2026-12-26T01:16:49+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",5-5,0.78,0.27,0.73,0.22,0.785,0.7524
+2026-12-26T01:16:49+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 1-2,0.91,0.19,0.81,0.09,0.66,0.779
+2026-12-26T01:16:49+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.38,0.75,0.25,0.62,0.48,0.1693
+2026-12-26T01:17:51+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-4,0.48,0.92,0.08,0.52,0.5,0.5528
+2026-12-26T01:17:51+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-5,0.81,0.23,0.77,0.19,0.785,0.8368
+2026-12-26T01:17:51+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 2-2,0.89,0.13,0.87,0.11,0.66,0.8401
+2026-12-26T01:17:51+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.34,0.78,0.22,0.66,0.48,0.1693
+2026-12-26T01:18:54+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-4,0.44,0.95,0.05,0.56,0.5,0.5528
+2026-12-26T01:18:54+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-5,0.81,0.22,0.78,0.19,0.785,0.8368
+2026-12-26T01:18:54+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 2-2,0.93,0.11,0.89,0.07,0.66,0.8401
+2026-12-26T01:18:54+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.36,0.8,0.2,0.64,0.48,0.1693
+2026-12-26T01:19:56+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-4,0.9,0.62,0.38,0.1,0.5,0.5528
+2026-12-26T01:19:56+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-5,0.76,0.5,0.5,0.24,0.785,0.8368
+2026-12-26T01:19:56+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 2-2,0.93,0.12,0.88,0.07,0.66,0.8401
+2026-12-26T01:19:56+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.33,0.81,0.19,0.67,0.48,0.1693
+2026-12-26T01:20:58+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-4,0.51,0.63,0.37,0.49,0.5,0.5528
+2026-12-26T01:20:58+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-5,0.7,0.35,0.65,0.3,0.785,0.8368
+2026-12-26T01:20:58+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 2-2,0.93,0.13,0.87,0.07,0.66,0.8401
+2026-12-26T01:20:58+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.32,0.81,0.19,0.68,0.48,0.1693
+2026-12-26T01:22:01+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-4,0.5,0.63,0.37,0.5,0.5,0.5528
+2026-12-26T01:22:01+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.72,0.39,0.61,0.28,0.785,0.7424
+2026-12-26T01:22:01+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 2-2,0.93,0.09,0.91,0.07,0.66,0.8401
+2026-12-26T01:23:03+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 1-4,0.52,0.94,0.06,0.48,0.5,0.5528
+2026-12-26T01:23:03+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.81,0.27,0.73,0.19,0.785,0.7424
+2026-12-26T01:23:03+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 2-2,0.94,0.09,0.9,0.06,0.66,0.8401
+2026-12-26T01:23:03+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.32,0.89,0.11,0.68,0.48,0.1693
+2026-12-26T01:24:05+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-4,0.5,0.65,0.35,0.5,0.5,0.5912
+2026-12-26T01:24:05+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.91,0.23,0.77,0.09,0.785,0.7424
+2026-12-26T01:24:05+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-2,0.96,0.09,0.91,0.04,0.66,0.9011
+2026-12-26T01:24:05+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.28,0.83,0.17,0.72,0.48,0.1693
+2026-12-26T01:25:08+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-4,0.92,0.64,0.36,0.08,0.5,0.5912
+2026-12-26T01:25:08+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.88,0.25,0.73,0.12,0.785,0.7424
+2026-12-26T01:25:08+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-2,0.98,0.07,0.86,0.02,0.66,0.9011
+2026-12-26T01:25:08+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.28,1.0,0.0,0.72,0.48,0.1693
+2026-12-26T01:26:10+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-4,0.92,0.63,0.37,0.08,0.5,0.5912
+2026-12-26T01:26:10+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.88,0.23,0.77,0.12,0.785,0.7424
+2026-12-26T01:26:10+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-2,0.98,0.07,0.93,0.02,0.66,0.9011
+2026-12-26T01:27:12+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-5,0.44,0.94,0.06,0.56,0.5,0.53
+2026-12-26T01:27:12+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.78,0.24,0.76,0.22,0.785,0.7424
+2026-12-26T01:27:12+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-2,0.94,0.1,0.9,0.06,0.66,0.9011
+2026-12-26T01:28:15+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-5,0.92,0.65,0.35,0.08,0.5,0.53
+2026-12-26T01:28:15+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.87,0.25,0.75,0.13,0.785,0.7424
+2026-12-26T01:28:15+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-2,0.95,0.11,0.89,0.04,0.66,0.9011
+2026-12-26T01:28:15+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 0-1,0.27,0.81,0.19,0.73,0.48,0.1693
+2026-12-26T01:29:17+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-5,0.46,0.94,0.06,0.54,0.5,0.53
+2026-12-26T01:29:17+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",6-6,0.82,0.26,0.74,0.18,0.785,0.7424
+2026-12-26T01:29:17+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-2,0.94,0.1,0.9,0.06,0.66,0.9011
+2026-12-26T01:29:17+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-1,0.26,0.82,0.18,0.74,0.48,0.2373
+2026-12-26T01:30:19+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,1.0,0.94,0.06,0.0,0.5,0.5
+2026-12-26T01:30:19+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-0,0.9,0.13,0.87,0.1,0.785,0.9105
+2026-12-26T01:30:19+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-3,0.94,0.1,0.9,0.06,0.66,0.8365
+2026-12-26T01:30:19+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-1,0.26,0.83,0.17,0.74,0.48,0.2373
+2026-12-26T01:31:22+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,1.0,0.95,0.05,0.0,0.5,0.5
+2026-12-26T01:31:22+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-0,0.9,0.85,0.15,0.1,0.785,0.9105
+2026-12-26T01:31:22+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-3,0.96,0.1,0.9,0.04,0.66,0.8365
+2026-12-26T01:31:22+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-1,0.27,0.86,0.14,0.73,0.48,0.2373
+2026-12-26T01:32:24+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,0.4,0.94,0.06,0.6,0.5,0.5
+2026-12-26T01:32:24+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-0,0.9,0.15,0.85,0.1,0.785,0.9105
+2026-12-26T01:32:24+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-3,0.93,0.17,0.83,0.07,0.66,0.8365
+2026-12-26T01:32:24+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-2,0.27,0.99,0.01,0.73,0.48,0.1628
+2026-12-26T01:33:27+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,0.39,0.83,0.17,0.61,0.5,0.5
+2026-12-26T01:33:27+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-0,0.89,0.15,0.85,0.11,0.785,0.9105
+2026-12-26T01:33:27+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-3,0.84,0.22,0.78,0.16,0.66,0.8365
+2026-12-26T01:33:27+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-2,0.25,1.0,0.0,0.75,0.48,0.1628
+2026-12-26T01:34:29+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,0.15,0.94,0.06,0.85,0.5,0.5
+2026-12-26T01:34:29+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-0,0.87,0.2,0.8,0.09,0.785,0.9105
+2026-12-26T01:34:29+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-3,0.78,0.26,0.74,0.22,0.66,0.8365
+2026-12-26T01:34:29+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-2,0.23,1.0,0.0,0.77,0.48,0.1628
+2026-12-26T01:35:31+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,0.87,1.0,0.0,0.13,0.5,0.5
+2026-12-26T01:35:31+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-1,0.85,0.22,0.78,0.15,0.785,0.8667
+2026-12-26T01:35:31+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-4,0.78,0.31,0.69,0.22,0.66,0.7504
+2026-12-26T01:35:31+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-2,0.25,1.0,0.0,0.75,0.48,0.1628
+2026-12-26T01:36:34+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,0.16,1.0,0.0,0.84,0.5,0.5
+2026-12-26T01:36:34+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-1,0.83,0.25,0.75,0.17,0.785,0.8667
+2026-12-26T01:36:34+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-4,0.85,0.19,0.81,0.15,0.66,0.7504
+2026-12-26T01:36:34+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-2,0.25,0.87,0.13,0.75,0.48,0.1628
+2026-12-26T01:37:36+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,0.1,1.0,0.0,0.11,0.5,0.5
+2026-12-26T01:37:36+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-1,0.75,0.33,0.67,0.25,0.785,0.8667
+2026-12-26T01:37:36+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-4,0.87,0.16,0.84,0.13,0.66,0.7504
+2026-12-26T01:37:36+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-2,0.25,0.82,0.18,0.75,0.48,0.1628
+2026-12-26T01:38:38+00:00,78149484,utr-horikaw-nakahar-2026-12-24,women,"Horikawa, Ichino","Nakahara, Moe",6-3 2-6 0-0,0.87,1.0,0.0,0.13,0.5,0.5
+2026-12-26T01:38:38+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-2,0.74,0.33,0.67,0.26,0.785,0.8159
+2026-12-26T01:38:38+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-4,0.87,0.18,0.82,0.13,0.66,0.7504
+2026-12-26T01:38:38+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 1-2,0.24,0.88,0.12,0.76,0.48,0.1628
+2026-12-26T01:39:41+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-2,0.67,0.4,0.6,0.33,0.785,0.8159
+2026-12-26T01:39:41+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-4,0.84,0.21,0.79,0.16,0.66,0.7504
+2026-12-26T01:39:41+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-2,0.25,0.88,0.12,0.75,0.48,0.2379
+2026-12-26T01:40:43+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-3,0.67,0.4,0.6,0.33,0.785,0.7679
+2026-12-26T01:40:43+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-4,0.79,0.27,0.73,0.19,0.66,0.7504
+2026-12-26T01:40:43+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-2,0.24,0.84,0.16,0.76,0.48,0.2379
+2026-12-26T01:41:44+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-3,0.67,0.44,0.57,0.33,0.785,0.7679
+2026-12-26T01:41:44+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-5,0.7,0.35,0.65,0.3,0.66,0.6566
+2026-12-26T01:41:44+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-2,0.25,1.0,0.0,0.75,0.48,0.2379
+2026-12-26T01:42:46+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-3,0.62,0.48,0.52,0.38,0.785,0.7679
+2026-12-26T01:42:46+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-5,0.71,0.33,0.67,0.29,0.66,0.6566
+2026-12-26T01:42:46+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-3,0.25,1.0,0.0,0.75,0.48,0.1538
+2026-12-26T01:43:48+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-3,0.65,0.41,0.59,0.35,0.785,0.7679
+2026-12-26T01:43:48+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-5,0.69,0.33,0.67,0.31,0.66,0.6566
+2026-12-26T01:43:48+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-3,0.38,1.0,0.0,0.62,0.48,0.1538
+2026-12-26T01:44:50+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-4,0.6,0.51,0.49,0.4,0.785,0.7275
+2026-12-26T01:44:50+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 3-5,0.73,0.31,0.69,0.27,0.66,0.6566
+2026-12-26T01:44:50+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-3,0.86,0.87,0.13,0.14,0.48,0.1538
+2026-12-26T01:45:51+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-4,0.62,0.45,0.51,0.38,0.785,0.7275
+2026-12-26T01:45:51+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 4-5,0.74,0.3,0.7,0.26,0.66,0.7261
+2026-12-26T01:45:51+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-3,0.41,0.73,0.27,0.59,0.48,0.1538
+2026-12-26T01:46:53+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-4,0.64,0.43,0.57,0.36,0.785,0.7275
+2026-12-26T01:46:53+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 4-5,0.79,0.29,0.71,0.21,0.66,0.7261
+2026-12-26T01:46:53+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-3,0.4,0.73,0.27,0.6,0.48,0.1538
+2026-12-26T01:47:55+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 0-4,0.65,0.41,0.59,0.35,0.785,0.7275
+2026-12-26T01:47:55+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 4-5,0.8,0.27,0.73,0.2,0.66,0.7261
+2026-12-26T01:48:57+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 1-4,0.67,0.39,0.61,0.33,0.785,0.7493
+2026-12-26T01:48:57+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 4-5,0.87,0.18,0.82,0.13,0.66,0.7261
+2026-12-26T01:48:57+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-3,0.27,1.0,0.0,0.73,0.48,0.1538
+2026-12-26T01:49:59+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 1-4,0.67,0.38,0.62,0.33,0.785,0.7493
+2026-12-26T01:49:59+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 5-5,0.88,0.15,0.85,0.12,0.66,0.8297
+2026-12-26T01:49:59+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-4,0.28,1.0,0.0,0.12,0.48,0.0704
+2026-12-26T01:51:00+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 1-4,0.71,0.35,0.65,0.29,0.785,0.7493
+2026-12-26T01:51:00+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 5-5,0.84,0.18,0.82,0.16,0.66,0.8297
+2026-12-26T01:51:00+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-4,0.19,0.92,0.08,0.81,0.48,0.0704
+2026-12-26T01:52:02+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 5-5,0.93,0.16,0.84,0.07,0.66,0.8297
+2026-12-26T01:52:02+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-4,0.14,0.97,0.03,0.86,0.48,0.0704
+2026-12-26T01:53:04+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 2-4,0.69,0.4,0.6,0.31,0.785,0.7779
+2026-12-26T01:53:04+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 5-5,0.94,0.09,0.91,0.06,0.66,0.8297
+2026-12-26T01:53:04+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-4,0.15,0.98,0.02,0.85,0.48,0.0704
+2026-12-26T01:54:06+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 2-4,0.66,0.53,0.47,0.35,0.785,0.7779
+2026-12-26T01:54:06+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-5,1.0,0.08,0.92,0.0,0.66,0.918
+2026-12-26T01:54:06+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-4,0.16,1.0,0.0,0.84,0.48,0.0704
+2026-12-26T01:55:08+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 2-5,0.59,0.42,0.58,0.41,0.785,0.7271
+2026-12-26T01:55:08+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-5,0.95,0.1,0.9,0.05,0.66,0.918
+2026-12-26T01:56:09+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 2-5,0.66,0.43,0.57,0.34,0.785,0.7271
+2026-12-26T01:56:09+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-5,0.97,0.13,0.87,0.03,0.66,0.918
+2026-12-26T01:56:09+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-4,0.13,1.0,0.0,0.87,0.48,0.0704
+2026-12-26T01:57:11+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 2-5,0.65,0.42,0.58,0.35,0.785,0.7271
+2026-12-26T01:57:11+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-5,0.97,0.07,0.93,0.03,0.66,0.918
+2026-12-26T01:57:11+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-5,0.15,1.0,0.0,0.85,0.48,0.0214
+2026-12-26T01:58:13+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 2-5,0.65,0.45,0.55,0.35,0.785,0.7271
+2026-12-26T01:58:13+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-5,0.89,0.18,0.82,0.11,0.66,0.918
+2026-12-26T01:58:13+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-5,0.13,0.98,0.02,0.87,0.48,0.0214
+2026-12-26T01:59:15+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 3-5,0.62,0.43,0.57,0.38,0.785,0.7477
+2026-12-26T01:59:15+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-6,0.93,0.17,0.83,0.07,0.66,0.8246
+2026-12-26T01:59:15+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-5,0.1,1.0,0.0,0.9,0.48,0.0214
+2026-12-26T02:00:17+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 3-5,0.62,0.45,0.55,0.38,0.785,0.7477
+2026-12-26T02:00:17+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-6,0.93,0.18,0.82,0.07,0.66,0.8246
+2026-12-26T02:01:18+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 3-5,0.62,0.39,0.61,0.38,0.785,0.7477
+2026-12-26T02:01:18+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-6,0.93,0.16,0.84,0.07,0.66,0.8246
+2026-12-26T02:02:20+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 3-5,0.66,0.45,0.54,0.29,0.785,0.7477
+2026-12-26T02:02:20+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-6,0.94,0.1,0.9,0.06,0.66,0.8246
+2026-12-26T02:02:20+00:00,78148260,utr-yanagi-miyazat-2026-12-24,men,"Yanagi, Koyu","Miyazato, Ryusei",1-6 2-5,0.88,1.0,0.0,0.12,0.48,0.0214
+2026-12-26T02:03:22+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 3-5,0.77,0.3,0.7,0.22,0.785,0.7477
+2026-12-26T02:03:22+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-6,0.97,0.05,0.95,0.04,0.66,0.8246
+2026-12-26T02:04:24+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-5,0.77,0.3,0.7,0.23,0.785,0.8055
+2026-12-26T02:04:24+00:00,78148262,utr-sakamot-maeda-2026-12-24,men,"Sakamoto, Hiiro","Maeda, Toa",6-1 6-6,1.0,0.01,0.99,0.0,0.66,0.8246
+2026-12-26T02:05:25+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-5,0.73,0.34,0.66,0.27,0.785,0.8055
+2026-12-26T02:06:26+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-5,0.68,0.41,0.59,0.32,0.785,0.8055
+2026-12-26T02:07:27+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-5,0.57,0.48,0.52,0.43,0.785,0.8055
+2026-12-26T02:08:27+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-5,0.68,0.48,0.52,0.33,0.785,0.8055
+2026-12-26T02:09:28+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.58,0.49,0.51,0.42,0.785,0.7008
+2026-12-26T02:10:28+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.59,0.46,0.54,0.41,0.785,0.7008
+2026-12-26T02:11:29+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.58,0.61,0.39,0.45,0.785,0.7008
+2026-12-26T02:12:30+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.66,0.49,0.5,0.34,0.785,0.7008
+2026-12-26T02:13:30+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.77,0.28,0.72,0.23,0.785,0.7008
+2026-12-26T02:13:30+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",3-0,0.44,0.6,0.4,0.56,0.4,0.5923
+2026-12-26T02:14:31+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.86,0.19,0.81,0.14,0.785,0.7008
+2026-12-26T02:14:31+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",3-0,0.44,0.62,0.38,0.56,0.4,0.5923
+2026-12-26T02:15:33+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.94,0.11,0.89,0.07,0.785,0.7008
+2026-12-26T02:15:33+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",3-0,0.74,0.64,0.33,0.49,0.4,0.5923
+2026-12-26T02:16:34+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.97,0.06,0.94,0.03,0.785,0.7008
+2026-12-26T02:16:34+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",3-0,0.46,0.58,0.42,0.54,0.4,0.5923
+2026-12-26T02:17:35+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,0.97,0.05,0.95,0.03,0.785,0.7008
+2026-12-26T02:17:35+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",3-0,0.84,0.53,0.47,0.16,0.4,0.5923
+2026-12-26T02:18:36+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,1.0,0.03,0.97,0.0,0.785,0.7008
+2026-12-26T02:18:36+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",4-0,0.53,0.52,0.48,0.47,0.4,0.6408
+2026-12-26T02:19:37+00:00,78150884,utr-mochizu-singh-2026-12-24,men,"Mochizuki, Kotaro","Singh, Aryan Jit",7-6 4-6 0-0,1.0,0.001,0.999,0.0,0.785,0.7008
+2026-12-26T02:19:37+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",4-0,0.57,0.51,0.49,0.43,0.4,0.6408
+2026-12-26T02:20:39+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",4-0,0.59,0.45,0.55,0.41,0.4,0.6408
+2026-12-26T02:21:39+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",5-0,0.61,0.4,0.6,0.39,0.4,0.6688
+2026-12-26T02:21:39+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",3-2,0.81,0.3,0.7,0.19,0.51,0.5884
+2026-12-26T02:22:40+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",5-0,0.61,0.42,0.58,0.39,0.4,0.6688
+2026-12-26T02:22:40+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",3-2,0.86,0.35,0.65,0.14,0.51,0.5884
+2026-12-26T02:23:42+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",5-0,0.64,0.41,0.59,0.36,0.4,0.6688
+2026-12-26T02:24:43+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.63,0.41,0.59,0.37,0.4,0.6784
+2026-12-26T02:24:43+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",3-2,0.82,0.39,0.61,0.18,0.51,0.5884
+2026-12-26T02:25:44+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.63,0.4,0.6,0.37,0.4,0.6784
+2026-12-26T02:25:44+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",3-3,0.81,0.46,0.54,0.19,0.51,0.5091
+2026-12-26T02:26:45+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.65,0.4,0.6,0.35,0.4,0.6784
+2026-12-26T02:26:45+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",3-3,1.0,0.4,0.6,0.0,0.51,0.5091
+2026-12-26T02:27:46+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.64,0.42,0.58,0.36,0.4,0.6784
+2026-12-26T02:27:46+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",3-3,0.78,0.36,0.64,0.22,0.51,0.5091
+2026-12-26T02:28:47+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.61,0.43,0.57,0.39,0.4,0.6784
+2026-12-26T02:28:47+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",4-3,0.78,0.36,0.65,0.22,0.51,0.6036
+2026-12-26T02:29:49+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.67,0.36,0.64,0.33,0.4,0.6784
+2026-12-26T02:29:49+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",4-3,1.0,0.35,0.65,0.0,0.51,0.6036
+2026-12-26T02:30:50+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.64,0.41,0.59,0.36,0.4,0.6784
+2026-12-26T02:30:50+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",4-3,0.85,0.29,0.71,0.15,0.51,0.6036
+2026-12-26T02:31:51+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-3,1.0,0.83,0.17,0.0,0.51,0.6976
+2026-12-26T02:32:52+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.63,0.44,0.56,0.37,0.4,0.6784
+2026-12-26T02:32:52+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-3,1.0,0.26,0.74,0.0,0.51,0.6976
+2026-12-26T02:33:53+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-3,0.86,0.26,0.74,0.14,0.51,0.6976
+2026-12-26T02:34:55+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.67,0.41,0.59,0.33,0.4,0.6784
+2026-12-26T02:34:55+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,2-3,0.28,0.73,0.27,0.72,0.335,0.2695
+2026-12-26T02:35:56+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-0,0.63,0.47,0.53,0.37,0.4,0.6784
+2026-12-26T02:35:56+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-3,1.0,0.27,0.73,0.0,0.51,0.6976
+2026-12-26T02:36:58+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-1,0.56,0.48,0.52,0.44,0.4,0.6117
+2026-12-26T02:36:58+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-3,1.0,0.31,0.69,0.0,0.51,0.7566
+2026-12-26T02:36:58+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,2-3,0.3,0.71,0.29,0.7,0.335,0.2695
+2026-12-26T02:38:00+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-1,0.6,0.46,0.54,0.4,0.4,0.6117
+2026-12-26T02:38:00+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-3 0-0,1.0,0.39,0.61,0.0,0.51,
+2026-12-26T02:38:00+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,2-3,0.32,0.69,0.31,0.68,0.335,0.2695
+2026-12-26T02:39:02+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-1,0.57,0.5,0.5,0.43,0.4,0.6117
+2026-12-26T02:39:02+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-3 0-0,0.86,0.38,0.62,0.14,0.51,
+2026-12-26T02:39:02+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-3,0.33,0.68,0.32,0.67,0.335,0.3477
+2026-12-26T02:40:03+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 0-1,0.6,0.44,0.56,0.4,0.4,0.6117
+2026-12-26T02:40:03+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-3 0-0,0.86,0.36,0.64,0.14,0.51,
+2026-12-26T02:40:03+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-3,0.31,0.71,0.29,0.69,0.335,0.3477
+2026-12-26T02:41:05+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 1-1,0.64,0.4,0.6,0.36,0.4,0.6814
+2026-12-26T02:41:05+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-4 0-0,0.79,0.35,0.65,0.21,0.51,
+2026-12-26T02:41:05+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-3,0.35,0.67,0.33,0.65,0.335,0.3477
+2026-12-26T02:42:07+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 1-1,0.66,0.43,0.57,0.34,0.4,0.6814
+2026-12-26T02:42:07+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.29,0.72,0.28,0.71,0.335,0.2615
+2026-12-26T02:43:09+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 1-1,0.73,0.32,0.68,0.27,0.4,0.6814
+2026-12-26T02:43:09+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-4 0-0,0.83,0.38,0.62,0.17,0.51,
+2026-12-26T02:44:11+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 2-1,0.74,0.31,0.69,0.26,0.4,0.7632
+2026-12-26T02:44:11+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-4 0-0,1.0,0.38,0.17,0.0,0.51,
+2026-12-26T02:44:11+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,2-3,0.29,0.72,0.28,0.71,0.275,0.2198
+2026-12-26T02:44:11+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.31,0.71,0.29,0.69,0.335,0.2615
+2026-12-26T02:45:13+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 2-1,0.74,0.3,0.7,0.26,0.4,0.7632
+2026-12-26T02:45:13+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-5 0-0,0.82,0.36,0.64,0.18,0.51,
+2026-12-26T02:45:13+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.32,0.7,0.3,0.68,0.335,0.2615
+2026-12-26T02:46:15+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 2-1,0.74,0.32,0.68,0.26,0.4,0.7632
+2026-12-26T02:46:15+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-5 0-0,1.0,0.36,0.64,0.0,0.51,
+2026-12-26T02:46:15+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,2-3,0.34,0.69,0.31,0.66,0.275,0.2198
+2026-12-26T02:46:15+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.31,0.7,0.3,0.69,0.335,0.2615
+2026-12-26T02:47:18+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 2-1,0.67,0.35,0.65,0.33,0.4,0.7632
+2026-12-26T02:47:18+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",5-5 0-0,1.0,0.87,0.13,0.0,0.51,
+2026-12-26T02:47:18+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,2-3,0.34,0.67,0.33,0.66,0.275,0.2198
+2026-12-26T02:48:20+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 2-2,0.64,0.42,0.58,0.36,0.4,0.6847
+2026-12-26T02:48:20+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.78,0.83,0.17,0.0,0.51,
+2026-12-26T02:48:20+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,3-3,0.33,0.68,0.32,0.67,0.275,0.2914
+2026-12-26T02:48:20+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.27,0.75,0.25,0.73,0.335,0.2615
+2026-12-26T02:49:23+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 2-2,0.7,0.4,0.6,0.3,0.4,0.6847
+2026-12-26T02:49:23+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,1.0,0.87,0.13,0.0,0.51,
+2026-12-26T02:49:23+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,3-3,0.39,0.62,0.38,0.61,0.275,0.2914
+2026-12-26T02:49:23+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.27,0.74,0.26,0.73,0.335,0.2615
+2026-12-26T02:50:25+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 2-2,0.67,0.37,0.63,0.33,0.4,0.6847
+2026-12-26T02:50:25+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.8,0.85,0.15,0.2,0.51,
+2026-12-26T02:50:25+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,3-3,0.37,0.64,0.36,0.63,0.275,0.2914
+2026-12-26T02:50:25+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.22,0.79,0.21,0.78,0.335,0.2615
+2026-12-26T02:51:27+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.74,0.28,0.72,0.26,0.4,0.7783
+2026-12-26T02:51:27+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.82,0.87,0.13,0.0,0.51,
+2026-12-26T02:51:27+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,3-3,0.33,0.68,0.32,0.67,0.275,0.2914
+2026-12-26T02:51:27+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,3-4,0.3,0.71,0.29,0.7,0.335,0.2615
+2026-12-26T02:52:30+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.76,0.29,0.71,0.24,0.4,0.7783
+2026-12-26T02:52:30+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.84,0.89,0.11,0.16,0.51,
+2026-12-26T02:52:30+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,3-3,0.37,0.64,0.36,0.63,0.275,0.2914
+2026-12-26T02:52:30+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-4,0.34,0.69,0.31,0.66,0.335,0.3523
+2026-12-26T02:53:32+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.74,0.32,0.68,0.26,0.4,0.7783
+2026-12-26T02:53:32+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.86,0.37,0.63,0.0,0.51,
+2026-12-26T02:53:32+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,3-3,0.4,0.6,0.4,0.59,0.275,0.2914
+2026-12-26T02:53:32+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-4,0.36,0.67,0.33,0.64,0.335,0.3523
+2026-12-26T02:54:34+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.76,0.28,0.72,0.24,0.4,0.7783
+2026-12-26T02:54:34+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,1.0,0.85,0.15,0.0,0.51,
+2026-12-26T02:54:34+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,3-3,0.52,0.49,0.51,0.48,0.275,0.2914
+2026-12-26T02:54:34+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-4,0.28,0.73,0.27,0.72,0.335,0.3523
+2026-12-26T02:55:37+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.79,0.28,0.72,0.21,0.4,0.7783
+2026-12-26T02:55:37+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.89,0.37,0.63,0.11,0.51,
+2026-12-26T02:55:37+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-3,0.53,0.48,0.52,0.47,0.275,0.3929
+2026-12-26T02:55:37+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-5,0.27,0.74,0.26,0.73,0.335,0.2466
+2026-12-26T02:56:39+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.76,0.31,0.69,0.24,0.4,0.7783
+2026-12-26T02:56:39+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.94,0.41,0.6,0.06,0.51,
+2026-12-26T02:56:39+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-3,0.53,0.5,0.5,0.47,0.275,0.3929
+2026-12-26T02:57:41+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.77,0.29,0.71,0.23,0.4,0.7783
+2026-12-26T02:57:41+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.82,0.41,0.12,0.16,0.51,
+2026-12-26T02:57:41+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-3,0.43,0.58,0.42,0.57,0.275,0.3929
+2026-12-26T02:57:41+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-5,0.3,0.71,0.29,0.7,0.335,0.2466
+2026-12-26T02:58:44+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.74,0.41,0.59,0.26,0.4,0.7783
+2026-12-26T02:58:44+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.82,0.43,0.57,0.18,0.51,
+2026-12-26T02:58:44+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-3,0.38,0.65,0.35,0.62,0.275,0.3929
+2026-12-26T02:58:44+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-5,0.26,0.72,0.28,0.71,0.335,0.2466
+2026-12-26T02:59:46+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.74,0.38,0.63,0.26,0.4,0.7783
+2026-12-26T02:59:46+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.83,0.41,0.59,0.17,0.51,
+2026-12-26T02:59:46+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-4,0.36,0.67,0.33,0.64,0.275,0.2974
+2026-12-26T02:59:46+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-5,0.33,0.68,0.32,0.67,0.335,0.2466
+2026-12-26T03:00:48+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.68,0.41,0.59,0.32,0.4,0.7783
+2026-12-26T03:00:48+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.84,0.89,0.11,0.16,0.51,
+2026-12-26T03:00:48+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-4,0.28,0.73,0.27,0.72,0.275,0.2974
+2026-12-26T03:00:48+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,4-5,0.32,0.69,0.31,0.68,0.335,0.2466
+2026-12-26T03:01:51+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.66,0.41,0.59,0.34,0.4,0.7783
+2026-12-26T03:01:51+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.83,0.4,0.6,0.17,0.51,
+2026-12-26T03:01:51+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-4,0.31,0.71,0.29,0.68,0.275,0.2974
+2026-12-26T03:01:51+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-5,0.31,0.72,0.28,0.69,0.335,0.3562
+2026-12-26T03:02:53+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.75,0.38,0.62,0.25,0.4,0.7783
+2026-12-26T03:02:53+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.43,0.57,0.19,0.51,
+2026-12-26T03:02:53+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-4,0.31,0.7,0.3,0.69,0.275,0.2974
+2026-12-26T03:02:53+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-5,0.26,0.75,0.25,0.74,0.335,0.3562
+2026-12-26T03:03:55+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.71,0.38,0.62,0.29,0.4,0.7783
+2026-12-26T03:03:55+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.79,0.43,0.57,0.16,0.51,
+2026-12-26T03:03:55+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-5,0.28,0.73,0.27,0.72,0.275,0.2023
+2026-12-26T03:03:55+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-5,0.3,0.71,0.29,0.7,0.335,0.3562
+2026-12-26T03:04:58+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.84,0.79,0.21,0.16,0.51,
+2026-12-26T03:04:58+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-5,0.31,0.7,0.3,0.69,0.335,0.3562
+2026-12-26T03:06:00+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.73,0.35,0.64,0.27,0.4,0.7783
+2026-12-26T03:06:00+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.39,0.61,0.19,0.51,
+2026-12-26T03:06:00+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-6,0.28,0.73,0.27,0.72,0.335,0.2495
+2026-12-26T03:07:03+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.72,0.39,0.61,0.28,0.4,0.7783
+2026-12-26T03:07:03+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.8,0.44,0.56,0.2,0.51,
+2026-12-26T03:08:05+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.72,0.38,0.62,0.28,0.4,0.7783
+2026-12-26T03:08:05+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.46,0.17,0.19,0.51,
+2026-12-26T03:08:05+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-6,0.27,0.74,0.26,0.73,0.335,0.2495
+2026-12-26T03:09:07+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.7,0.38,0.62,0.3,0.4,0.7783
+2026-12-26T03:09:07+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.89,0.56,0.19,0.51,
+2026-12-26T03:09:07+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-5,0.29,0.73,0.27,0.71,0.275,0.2023
+2026-12-26T03:09:07+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-6,0.24,0.78,0.22,0.76,0.335,0.2495
+2026-12-26T03:10:10+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.71,0.37,0.63,0.29,0.4,0.7783
+2026-12-26T03:10:10+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.46,0.54,0.19,0.51,
+2026-12-26T03:10:10+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-5,0.35,0.68,0.32,0.65,0.275,0.2023
+2026-12-26T03:10:10+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-6,0.28,0.75,0.25,0.72,0.335,0.2495
+2026-12-26T03:11:12+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.71,0.34,0.65,0.29,0.4,0.7783
+2026-12-26T03:11:12+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.8,0.44,0.56,0.2,0.51,
+2026-12-26T03:11:12+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-5,0.35,0.66,0.34,0.65,0.275,0.2023
+2026-12-26T03:11:12+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,5-6,0.31,0.7,0.3,0.69,0.335,0.2495
+2026-12-26T03:12:14+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.71,0.37,0.63,0.29,0.4,0.7783
+2026-12-26T03:12:14+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.87,0.13,0.19,0.51,
+2026-12-26T03:12:14+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,4-5,0.33,0.7,0.3,0.67,0.275,0.2023
+2026-12-26T03:12:14+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.35,0.68,0.32,0.65,0.335,0.3625
+2026-12-26T03:13:17+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.71,0.37,0.64,0.29,0.4,0.7783
+2026-12-26T03:13:17+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.8,0.89,0.11,0.2,0.51,
+2026-12-26T03:13:17+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.37,0.66,0.34,0.63,0.275,0.3026
+2026-12-26T03:13:17+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.37,0.66,0.34,0.63,0.335,0.3625
+2026-12-26T03:14:19+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.7,0.39,0.61,0.3,0.4,0.7783
+2026-12-26T03:14:19+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.8,0.41,0.6,0.2,0.51,
+2026-12-26T03:14:19+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.41,0.6,0.4,0.59,0.275,0.3026
+2026-12-26T03:14:19+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.24,0.77,0.23,0.76,0.335,0.3625
+2026-12-26T03:15:21+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.8,0.45,0.55,0.2,0.51,
+2026-12-26T03:15:21+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.38,0.66,0.34,0.62,0.275,0.3026
+2026-12-26T03:15:21+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.35,0.66,0.34,0.65,0.335,0.3625
+2026-12-26T03:16:24+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.7,0.37,0.63,0.3,0.4,0.7783
+2026-12-26T03:16:24+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.87,0.13,0.19,0.51,
+2026-12-26T03:16:24+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.45,0.6,0.4,0.55,0.275,0.3026
+2026-12-26T03:16:24+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.36,0.66,0.34,0.64,0.335,0.3625
+2026-12-26T03:17:26+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.7,0.36,0.64,0.3,0.4,0.7783
+2026-12-26T03:17:26+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.37,0.63,0.19,0.51,
+2026-12-26T03:17:26+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.33,0.68,0.32,0.67,0.275,0.3026
+2026-12-26T03:17:26+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.54,0.47,0.53,0.46,0.335,0.3625
+2026-12-26T03:18:28+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.39,0.61,0.19,0.51,
+2026-12-26T03:18:28+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.38,0.63,0.37,0.62,0.275,0.3026
+2026-12-26T03:18:28+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.51,0.5,0.5,0.49,0.335,0.3625
+2026-12-26T03:19:31+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.29,0.71,0.19,0.51,
+2026-12-26T03:19:31+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.47,0.56,0.44,0.54,0.275,0.3026
+2026-12-26T03:19:31+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.36,0.65,0.35,0.64,0.335,0.3625
+2026-12-26T03:20:33+00:00,78169534,utr-tanaka-namigat-2026-12-26,women,"Tanaka, Rena","Namigata, Junri",6-0 3-2,0.7,0.33,0.67,0.3,0.4,0.7783
+2026-12-26T03:20:33+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.33,0.67,0.19,0.51,
+2026-12-26T03:20:33+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.34,0.67,0.33,0.66,0.275,0.3026
+2026-12-26T03:20:33+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.38,0.63,0.37,0.62,0.335,0.3625
+2026-12-26T03:21:36+00:00,78168446,utr-tamura-sasaki-2026-12-26,women,"Tamura, Kurumi","Sasaki, Mai",6-5 0-0,0.81,0.25,0.75,0.19,0.51,
+2026-12-26T03:21:36+00:00,itf-matsud1-boogaa1-2026-12-26,itf-matsud1-boogaa1-2026-12-26,men,Ryuki Matsuda,Thijs Boogaard,5-5,0.4,0.67,0.33,0.66,0.275,0.3026
+2026-12-26T03:21:36+00:00,itf-weber1-stromb2-2026-12-26,itf-weber1-stromb2-2026-12-26,men,Arthur Weber,Robert Strombachs,6-6,0.38,0.65,0.35,0.62,0.335,0.3625
