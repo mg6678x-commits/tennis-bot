@@ -14,6 +14,8 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+from tt_paper import Paper   # table tennis paper bot (no bets)
+
 GATEWAY = "https://gateway.polymarket.us"
 TAGS = [t.strip() for t in os.environ.get("REC_TAGS", "table-tennis,valorant").split(",") if t.strip()]
 RUN_SECONDS = int(os.environ.get("REC_SECONDS", str(5 * 3600 + 40 * 60)))
@@ -21,6 +23,7 @@ LIVE_EVERY = 10
 PRE_EVERY = 60
 S = requests.Session()
 POOL = ThreadPoolExecutor(max_workers=4)
+PAPER = None
 COLS = ["ts", "slug", "market", "kind", "start_utc", "long", "short", "live", "period", "elapsed",
         "score", "bid", "offer", "last"]
 
@@ -86,12 +89,20 @@ def moneyline(ev):
     return None
 
 
-def book(slug):
+def book_full(slug):
+    """(best bid, best offer, last trade, shares at best bid, shares at best offer) for the long side."""
     d = get(f"/v1/markets/{slug}/book")
     md = (d or {}).get("marketData") or {}
-    px = lambda lst, f: f([float(x["px"]["value"]) for x in lst or [] if x.get("px")]) if lst else ""
+    lv = lambda lst: [(float(x["px"]["value"]), float(x.get("qty") or 0)) for x in lst or [] if x.get("px")]
+    bids, offers = lv(md.get("bids")), lv(md.get("offers"))
+    bb = max(bids) if bids else ("", "")
+    bo = min(offers) if offers else ("", "")
     last = ((md.get("stats") or {}).get("lastTradePx") or {}).get("value", "")
-    return px(md.get("bids"), max), px(md.get("offers"), min), last
+    return bb[0], bo[0], last, bb[1], bo[1]
+
+
+def book(slug):
+    return book_full(slug)[:3]
 
 
 def state(ev):
@@ -122,6 +133,8 @@ def snap(tag, evs, kind, now):
         live, ended, period, elapsed, score = state(ev)
         write(path, [now.isoformat(), ev.get("slug", ""), mslug, kind, ev.get("startTime") or ev.get("startDate", ""),
                      lg, sh, live, period, elapsed, score, bid, offer, last], COLS)
+        if tag == "table-tennis" and PAPER:
+            PAPER.see(ev, mslug, lg, sh, live, score, bid, offer, kind)
     return len(jobs)
 
 
@@ -136,6 +149,10 @@ def main():
         if os.path.exists(rp):
             with open(rp) as f:
                 done[t] = {r["slug"] for r in csv.DictReader(f)}
+    global PAPER
+    if "table-tennis" in TAGS:
+        PAPER = Paper(book_full, log=lambda *a: print(datetime.now(timezone.utc).strftime("%H:%M:%S"), *a, flush=True))
+        PAPER.settle()
     last_pre = 0.0
     while time.time() - t0 < RUN_SECONDS:
         loop = time.time()
@@ -163,6 +180,8 @@ def main():
                           ["slug", "start_utc", "long", "short", "ended", "final_score", "seen_utc"])
                     done[t].add(slug)
                     stats[t]["results"] += 1
+                    if t == "table-tennis" and PAPER:
+                        PAPER.settle()
                     seen_live[t].pop(slug, None)
                 seen_live[t].update(cur)
                 if loop - last_pre >= PRE_EVERY:
