@@ -31,6 +31,7 @@ import lagtest
 import live_orders
 import shadow
 import sharp
+import us_market
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 MODE = os.environ.get("MODE", "discover").strip().lower()
@@ -44,6 +45,11 @@ ALERT_COLS = ["time_utc", "game", "side", "score", "fair", "price", "edge", "sta
               "level", "pre_match", "sets_won", "games_diff", "tiebreak", "serving",
               "price_5m_before"]
 PAPER_PREMATCH_LOG = "data/paper_prematch_log.csv"  # silent test (Dec 19 2026): ITF pre-match favorites at 70-90%
+# Dec 27 2026 (user OK): same test with level, title and the Polymarket US price, for the
+# singles + parlay paper test (tools/prematch_report.py). Never bets.
+PAPER_PREMATCH_V2_LOG = "data/paper_prematch_v2_log.csv"
+PREMATCH_V2_COLS = ["time_utc", "game", "side", "prior", "score", "level", "tour", "title", "us_slug", "us_ask",
+                    "us_bid_long", "us_offer_long"]
 PAPER_SET2_TIGHT_LOG = "data/paper_set2_tight_log.csv"  # skipped (Dec 24 2026): won set 1, level/behind in set 2
 PAPER_DOG45_LOG = "data/paper_dogs45_log.csv"       # silent test (Dec 19 2026): live underdogs 45-50c with 12%+ edge
 PAPER_DOG_LOG = "data/paper_dogs_log.csv"  # silent test: old underdog rule + 30% stop, no phone alert
@@ -474,6 +480,25 @@ class Bot:
         except Exception:
             return set()
 
+    def _prematch_v2(self, g, info, slug, fav, fav_p):
+        """Background: log the pre-match favourite with its level and the US price right now."""
+        row = [datetime.now(timezone.utc).isoformat(), slug, fav, round(fav_p, 4), g.get("score"),
+               level_of(info.get("title", ""), slug), self.tour_for(g, info), info.get("title", "")]
+        home, away = g.get("homeTeam"), g.get("awayTeam")
+
+        def run():
+            us_slug = ask = bid = offer = ""
+            try:
+                us = us_market.find(slug, home, away)
+                if us:
+                    a, bid, offer, _ = us_market.ask_for(us, fav)
+                    us_slug, ask = us["slug"], a if a is not None else ""
+            except Exception as e:  # noqa
+                log("prematch v2 US lookup failed", slug, repr(e)[:80])
+            self._paper_write(PAPER_PREMATCH_V2_LOG, PREMATCH_V2_COLS,
+                              row + [us_slug, ask, "" if bid is None else bid, "" if offer is None else offer])
+        threading.Thread(target=run, daemon=True).start()
+
     @staticmethod
     def _paper_write(path, cols, row):
         """Silent paper-test log: never pushes, never bets."""
@@ -652,6 +677,7 @@ class Bot:
                 self._paper_write(PAPER_PREMATCH_LOG, ["time_utc", "game", "side", "prior", "score"],
                                   [datetime.now(timezone.utc).isoformat(), slug0, fav, round(fav_p, 4),
                                    g.get("score")])
+                self._prematch_v2(g, info, slug0, fav, fav_p)
         tour = self.tour_for(g, info)
         p_home = model.boost_score(prior, model.live_match_prob(prior, tour, sets))
         if p_home is None:
