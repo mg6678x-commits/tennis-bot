@@ -1097,3 +1097,670 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-28T05:22:26+00:00,itf-werner3-costa2-2026-12-28,itf-werner3-costa2-2026-12-28,men,Elias Julian Werner,Rafalentino Ali Da Costa,0-6 2-3,0.09,0.93,0.07,0.91,0.305,0.0868
 2026-12-28T05:22:26+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 5-5,0.165,0.846,0.154,0.835,0.615,0.3143
 2026-12-28T05:22:26+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-6,0.42,0.59,0.41,0.58,0.305,0.3388
+2026-12-28T05:24:18+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-0,0.94,0.07,0.93,0.06,0.915,0.9678
+2026-12-28T05:24:18+00:00,itf-werner3-costa2-2026-12-28,itf-werner3-costa2-2026-12-28,men,Elias Julian Werner,Rafalentino Ali Da Costa,0-6 3-3,0.08,0.93,0.07,0.92,0.305,0.1461
+2026-12-28T05:24:18+00:00,itf-sonkus1-arora2-2026-12-28,itf-sonkus1-arora2-2026-12-28,women,Aakruti Narayan Sonkusare,Anya Arora,0-6 0-2,0.012,0.997,0.003,0.988,0.11,0.0157
+2026-12-28T05:24:18+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 5-6,0.089,0.917,0.083,0.911,0.615,0.1625
+2026-12-28T05:24:18+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-6,0.52,0.49,0.51,0.48,0.305,0.3388
+2026-12-28T05:25:21+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-0,0.93,0.08,0.92,0.07,0.915,0.9678
+2026-12-28T05:25:21+00:00,itf-werner3-costa2-2026-12-28,itf-werner3-costa2-2026-12-28,men,Elias Julian Werner,Rafalentino Ali Da Costa,0-6 3-4,0.07,0.94,0.06,0.93,0.305,0.0814
+2026-12-28T05:25:21+00:00,itf-sonkus1-arora2-2026-12-28,itf-sonkus1-arora2-2026-12-28,women,Aakruti Narayan Sonkusare,Anya Arora,0-6 0-3,0.011,0.997,0.003,0.989,0.11,0.0075
+2026-12-28T05:25:21+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 5-6,0.138,0.87,0.13,0.862,0.615,0.1625
+2026-12-28T05:25:21+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-6,0.44,0.57,0.43,0.56,0.305,0.3388
+2026-12-28T05:26:23+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 5-6,0.064,0.95,0.05,0.936,0.615,0.1625
+2026-12-28T05:26:23+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-6,0.39,0.62,0.38,0.61,0.305,0.3388
+2026-12-28T05:27:26+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-0,0.94,0.07,0.93,0.06,0.915,0.9678
+2026-12-28T05:27:26+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,3-2,0.89,0.12,0.88,0.11,0.835,0.869
+2026-12-28T05:27:26+00:00,itf-werner3-costa2-2026-12-28,itf-werner3-costa2-2026-12-28,men,Elias Julian Werner,Rafalentino Ali Da Costa,0-6 3-4,0.1,0.91,0.09,0.9,0.305,0.0814
+2026-12-28T05:27:26+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-1,0.91,0.1,0.9,0.09,0.865,0.9231
+2026-12-28T05:27:26+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 5-6,0.191,0.849,0.151,0.809,0.615,0.1625
+2026-12-28T05:27:26+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-6,0.45,0.57,0.46,0.53,0.305,0.3388
+2026-12-28T05:28:29+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-0,0.94,0.08,0.92,0.06,0.915,0.9678
+2026-12-28T05:28:29+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,3-2,0.92,0.09,0.91,0.08,0.835,0.869
+2026-12-28T05:28:29+00:00,itf-werner3-costa2-2026-12-28,itf-werner3-costa2-2026-12-28,men,Elias Julian Werner,Rafalentino Ali Da Costa,0-6 3-4,0.09,0.93,0.07,0.91,0.305,0.0814
+2026-12-28T05:28:29+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 5-6,0.047,0.959,0.041,0.952,0.615,0.1625
+2026-12-28T05:28:29+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-6,0.39,0.62,0.38,0.61,0.305,0.3388
+2026-12-28T05:29:32+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-1,0.9,0.11,0.89,0.1,0.915,0.9482
+2026-12-28T05:29:32+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-2,0.93,0.08,0.92,0.07,0.835,0.9091
+2026-12-28T05:29:32+00:00,itf-werner3-costa2-2026-12-28,itf-werner3-costa2-2026-12-28,men,Elias Julian Werner,Rafalentino Ali Da Costa,0-6 3-4,0.04,0.97,0.03,0.96,0.305,0.0814
+2026-12-28T05:29:32+00:00,itf-sonkus1-arora2-2026-12-28,itf-sonkus1-arora2-2026-12-28,women,Aakruti Narayan Sonkusare,Anya Arora,0-6 0-4,0.01,0.997,0.003,0.99,0.11,0.0026
+2026-12-28T05:29:32+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-1,0.89,0.12,0.88,0.11,0.865,0.9231
+2026-12-28T05:29:32+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 5-6,0.168,0.839,0.161,0.832,0.615,0.1625
+2026-12-28T05:29:32+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-6,0.27,0.74,0.26,0.73,0.305,0.3388
+2026-12-28T05:30:35+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-1,0.92,0.09,0.91,0.08,0.915,0.9482
+2026-12-28T05:30:35+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-2,0.92,0.09,0.91,0.08,0.835,0.9091
+2026-12-28T05:30:35+00:00,itf-werner3-costa2-2026-12-28,itf-werner3-costa2-2026-12-28,men,Elias Julian Werner,Rafalentino Ali Da Costa,0-6 3-5,0.01,1.0,0.0,0.99,0.305,0.0226
+2026-12-28T05:30:35+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-2,0.88,0.13,0.87,0.12,0.865,0.8928
+2026-12-28T05:30:35+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 6-6,0.299,0.709,0.291,0.701,0.615,0.3086
+2026-12-28T05:30:35+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 0-0,0.16,0.85,0.15,0.84,0.305,0.1346
+2026-12-28T05:31:38+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-1,0.91,0.1,0.9,0.09,0.915,0.9482
+2026-12-28T05:31:38+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-2,0.94,0.07,0.93,0.06,0.835,0.9091
+2026-12-28T05:31:38+00:00,itf-sonkus1-arora2-2026-12-28,itf-sonkus1-arora2-2026-12-28,women,Aakruti Narayan Sonkusare,Anya Arora,0-6 0-5,0.01,0.997,0.003,0.99,0.11,0.0005
+2026-12-28T05:31:38+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-2,0.88,0.14,0.86,0.12,0.865,0.8928
+2026-12-28T05:31:38+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 6-6,0.212,0.809,0.191,0.788,0.615,0.3086
+2026-12-28T05:31:38+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 0-0,0.17,0.84,0.16,0.83,0.305,0.1346
+2026-12-28T05:32:41+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-1,0.93,0.08,0.92,0.07,0.915,0.9482
+2026-12-28T05:32:41+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-2,0.93,0.08,0.92,0.07,0.835,0.9091
+2026-12-28T05:32:41+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-2,0.83,0.19,0.81,0.16,0.865,0.8928
+2026-12-28T05:32:41+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 6-6,0.249,0.755,0.245,0.751,0.615,0.3086
+2026-12-28T05:33:44+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 0-1,0.93,0.09,0.91,0.07,0.915,0.9482
+2026-12-28T05:33:44+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-2,0.92,0.09,0.91,0.08,0.835,0.9091
+2026-12-28T05:33:44+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-2,0.81,0.21,0.79,0.19,0.865,0.8928
+2026-12-28T05:33:44+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 6-6,0.187,0.823,0.177,0.813,0.615,0.3086
+2026-12-28T05:33:44+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 0-0,0.18,0.83,0.17,0.82,0.305,0.1346
+2026-12-28T05:34:48+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 1-1,0.94,0.07,0.93,0.06,0.915,0.9643
+2026-12-28T05:34:48+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-3,0.91,0.1,0.9,0.09,0.835,0.8708
+2026-12-28T05:34:48+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-3,0.77,0.24,0.76,0.23,0.865,0.8445
+2026-12-28T05:34:48+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 6-6,0.106,0.908,0.092,0.894,0.615,0.3086
+2026-12-28T05:34:48+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 0-0,0.21,0.8,0.2,0.79,0.305,0.1346
+2026-12-28T05:35:51+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-3,0.88,0.14,0.86,0.12,0.835,0.8708
+2026-12-28T05:35:51+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-3,0.83,0.18,0.82,0.17,0.865,0.8445
+2026-12-28T05:35:51+00:00,itf-yuldas1-mohant3-2026-12-28,itf-yuldas1-mohant3-2026-12-28,women,Sevil Yuldasheva,Sohini Sanjay Mohanty,1-6 6-6,0.069,0.936,0.064,0.931,0.615,0.3086
+2026-12-28T05:35:51+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 0-0,0.24,0.77,0.23,0.77,0.305,0.1346
+2026-12-28T05:36:53+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 1-1,0.93,0.08,0.92,0.07,0.915,0.9643
+2026-12-28T05:36:53+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-3,0.92,0.09,0.91,0.08,0.835,0.8708
+2026-12-28T05:36:53+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-3,0.81,0.2,0.8,0.19,0.865,0.8445
+2026-12-28T05:36:53+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 0-0,0.27,0.74,0.26,0.73,0.305,0.1346
+2026-12-28T05:37:56+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 1-2,0.88,0.13,0.87,0.12,0.915,0.9411
+2026-12-28T05:37:56+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,4-3,0.91,0.11,0.89,0.09,0.835,0.8708
+2026-12-28T05:37:56+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-3,0.76,0.25,0.75,0.24,0.865,0.8445
+2026-12-28T05:37:56+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 1-0,0.28,0.73,0.28,0.71,0.305,0.1825
+2026-12-28T05:38:59+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,5-3,0.92,0.09,0.91,0.08,0.835,0.9179
+2026-12-28T05:38:59+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.71,0.3,0.7,0.29,0.865,0.763
+2026-12-28T05:38:59+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 1-0,0.32,0.69,0.31,0.68,0.305,0.1825
+2026-12-28T05:40:00+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 1-2,0.89,0.12,0.88,0.11,0.915,0.9411
+2026-12-28T05:40:00+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.7,0.31,0.69,0.3,0.865,0.763
+2026-12-28T05:41:02+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 1-2,0.91,0.1,0.9,0.09,0.915,0.9411
+2026-12-28T05:41:02+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-0,0.35,0.66,0.34,0.65,0.305,0.2357
+2026-12-28T05:42:04+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 1-2,0.93,0.08,0.92,0.07,0.915,0.9411
+2026-12-28T05:42:04+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.71,0.32,0.68,0.29,0.865,0.763
+2026-12-28T05:42:04+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-0,0.33,0.68,0.32,0.67,0.305,0.2357
+2026-12-28T05:43:06+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 2-2,0.93,0.08,0.92,0.07,0.915,0.9602
+2026-12-28T05:43:06+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.71,0.31,0.69,0.29,0.865,0.763
+2026-12-28T05:43:06+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-0,0.32,0.69,0.31,0.68,0.305,0.2357
+2026-12-28T05:44:08+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 2-2,0.94,0.07,0.93,0.06,0.915,0.9602
+2026-12-28T05:44:08+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-0,0.33,0.68,0.32,0.67,0.305,0.2357
+2026-12-28T05:45:09+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 2-2,0.93,0.08,0.92,0.07,0.915,0.9602
+2026-12-28T05:45:09+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-0,0.34,0.67,0.33,0.66,0.305,0.2357
+2026-12-28T05:46:11+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-1,0.31,0.7,0.3,0.69,0.305,0.192
+2026-12-28T05:47:13+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 2-2,0.95,0.06,0.94,0.04,0.915,0.9602
+2026-12-28T05:47:13+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,5-3,0.91,0.1,0.9,0.09,0.835,0.9179
+2026-12-28T05:47:13+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.7,0.33,0.67,0.3,0.865,0.763
+2026-12-28T05:48:15+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 3-2,0.96,0.05,0.95,0.04,0.915,0.9769
+2026-12-28T05:48:15+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.69,0.32,0.68,0.31,0.865,0.763
+2026-12-28T05:48:15+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-0,0.83,0.18,0.82,0.17,0.645,0.8007
+2026-12-28T05:49:17+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 3-2,0.97,0.05,0.95,0.03,0.915,0.9769
+2026-12-28T05:49:17+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,5-3,0.9,0.11,0.89,0.1,0.835,0.9179
+2026-12-28T05:49:17+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.7,0.31,0.69,0.3,0.865,0.763
+2026-12-28T05:49:17+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-1,0.24,0.77,0.23,0.76,0.305,0.192
+2026-12-28T05:49:17+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-0,0.81,0.2,0.8,0.19,0.645,0.8007
+2026-12-28T05:50:20+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 3-2,0.97,0.04,0.96,0.03,0.915,0.9769
+2026-12-28T05:50:20+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,5-3,0.91,0.1,0.9,0.09,0.835,0.9179
+2026-12-28T05:50:20+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-2,0.2,0.81,0.19,0.8,0.305,0.1424
+2026-12-28T05:50:20+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-0,0.82,0.19,0.81,0.18,0.645,0.8007
+2026-12-28T05:51:22+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 3-2,0.979,0.025,0.975,0.021,0.915,0.9769
+2026-12-28T05:51:22+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,5-4,0.9,0.11,0.89,0.1,0.835,0.8769
+2026-12-28T05:51:22+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,3-4,0.69,0.32,0.68,0.31,0.865,0.763
+2026-12-28T05:51:22+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-2,0.27,0.74,0.26,0.73,0.305,0.1424
+2026-12-28T05:52:24+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 3-2,0.99,0.019,0.981,0.01,0.915,0.9769
+2026-12-28T05:52:24+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,5-4,0.92,0.09,0.91,0.08,0.835,0.8769
+2026-12-28T05:52:24+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-4,0.72,0.29,0.71,0.28,0.865,0.8366
+2026-12-28T05:52:24+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-2,0.28,0.73,0.27,0.72,0.305,0.1424
+2026-12-28T05:52:24+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-0,0.83,0.19,0.81,0.17,0.645,0.8007
+2026-12-28T05:53:26+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 4-2,0.991,0.01,0.99,0.009,0.915,0.9899
+2026-12-28T05:53:26+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,5-4,0.93,0.08,0.92,0.07,0.835,0.8769
+2026-12-28T05:53:26+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-4,0.77,0.24,0.76,0.23,0.865,0.8366
+2026-12-28T05:53:26+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-2,0.22,0.79,0.21,0.78,0.305,0.1424
+2026-12-28T05:53:26+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-0,0.83,0.18,0.82,0.17,0.645,0.8007
+2026-12-28T05:54:29+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-0,0.93,0.08,0.92,0.07,0.835,0.9336
+2026-12-28T05:54:29+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-4,0.81,0.21,0.79,0.19,0.865,0.8366
+2026-12-28T05:55:31+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-4,0.82,0.19,0.81,0.18,0.865,0.8366
+2026-12-28T05:55:31+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-0,0.84,0.18,0.82,0.16,0.645,0.8007
+2026-12-28T05:56:33+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-4,0.81,0.21,0.79,0.19,0.865,0.8366
+2026-12-28T05:56:33+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-2,0.16,0.85,0.15,0.84,0.305,0.1424
+2026-12-28T05:57:35+00:00,itf-kuhare1-singh11-2026-12-28,itf-kuhare1-singh11-2026-12-28,women,Polina Kuharenko,Sahira Singh,6-3 5-2,1.0,0.009,0.991,0.0,0.915,0.9973
+2026-12-28T05:57:35+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-4,0.71,0.3,0.7,0.29,0.865,0.8366
+2026-12-28T05:57:35+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-3,0.15,0.86,0.14,0.85,0.305,0.0915
+2026-12-28T05:57:35+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-0,0.83,0.18,0.82,0.17,0.645,0.8007
+2026-12-28T05:58:38+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-0,0.92,0.09,0.91,0.08,0.835,0.9336
+2026-12-28T05:58:38+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-5,0.67,0.34,0.66,0.33,0.865,0.7312
+2026-12-28T05:58:38+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-3,0.19,0.83,0.17,0.82,0.305,0.0915
+2026-12-28T05:58:38+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-1,0.82,0.19,0.81,0.18,0.645,0.7715
+2026-12-28T05:59:40+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-0,0.91,0.1,0.9,0.09,0.835,0.9336
+2026-12-28T05:59:40+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-3,0.18,0.83,0.17,0.82,0.305,0.0915
+2026-12-28T05:59:40+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-1,0.83,0.19,0.81,0.17,0.645,0.7715
+2026-12-28T06:00:42+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-0,0.92,0.09,0.91,0.08,0.835,0.9336
+2026-12-28T06:00:42+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,4-5,0.69,0.32,0.68,0.31,0.865,0.7312
+2026-12-28T06:00:42+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 2-3,0.19,0.82,0.18,0.81,0.305,0.0915
+2026-12-28T06:00:42+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-1,0.84,0.17,0.83,0.16,0.645,0.7715
+2026-12-28T06:01:44+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-1,0.9,0.11,0.89,0.1,0.835,0.8969
+2026-12-28T06:01:44+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-5,0.74,0.27,0.73,0.26,0.865,0.8296
+2026-12-28T06:01:44+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 3-3,0.23,0.78,0.22,0.77,0.305,0.147
+2026-12-28T06:02:47+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-1,0.91,0.1,0.9,0.09,0.835,0.8969
+2026-12-28T06:02:47+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-5,0.7,0.31,0.69,0.3,0.865,0.8296
+2026-12-28T06:02:47+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 3-3,0.29,0.72,0.28,0.71,0.305,0.147
+2026-12-28T06:02:47+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,3-1,0.83,0.18,0.82,0.17,0.645,0.7715
+2026-12-28T06:03:49+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-1,0.93,0.08,0.92,0.07,0.835,0.8969
+2026-12-28T06:03:49+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-5,0.68,0.33,0.67,0.32,0.865,0.8296
+2026-12-28T06:03:49+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 3-3,0.37,0.64,0.36,0.63,0.305,0.147
+2026-12-28T06:03:49+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-1,0.84,0.17,0.83,0.16,0.645,0.8104
+2026-12-28T06:04:51+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-1,0.91,0.1,0.9,0.09,0.835,0.8969
+2026-12-28T06:04:51+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-6,0.67,0.34,0.66,0.33,0.865,0.7246
+2026-12-28T06:04:51+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 4-3,0.37,0.64,0.36,0.63,0.305,0.2217
+2026-12-28T06:05:53+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 0-1,0.9,0.11,0.89,0.1,0.835,0.8969
+2026-12-28T06:05:53+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 4-3,0.33,0.68,0.32,0.67,0.305,0.2217
+2026-12-28T06:05:53+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-1,0.85,0.17,0.83,0.15,0.645,0.8104
+2026-12-28T06:06:55+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-6,0.68,0.33,0.67,0.32,0.865,0.7246
+2026-12-28T06:06:55+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-1,0.85,0.16,0.84,0.15,0.645,0.8104
+2026-12-28T06:07:57+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 1-1,0.91,0.1,0.9,0.09,0.835,0.9294
+2026-12-28T06:07:57+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-6,0.71,0.31,0.69,0.29,0.865,0.7246
+2026-12-28T06:07:57+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 4-3,0.25,0.77,0.23,0.75,0.305,0.2217
+2026-12-28T06:07:57+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,3-1,0.84,0.17,0.83,0.16,0.685,0.7895
+2026-12-28T06:08:59+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 1-1,0.94,0.08,0.92,0.06,0.835,0.9294
+2026-12-28T06:08:59+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-6,0.69,0.32,0.68,0.31,0.865,0.7246
+2026-12-28T06:08:59+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 4-3,0.33,0.69,0.31,0.66,0.305,0.2217
+2026-12-28T06:08:59+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-1,0.84,0.17,0.83,0.16,0.645,0.8104
+2026-12-28T06:10:01+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 1-1,0.95,0.07,0.93,0.05,0.835,0.9294
+2026-12-28T06:10:01+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,5-6,0.66,0.35,0.65,0.34,0.865,0.7246
+2026-12-28T06:10:01+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 4-3,0.35,0.66,0.34,0.65,0.305,0.2217
+2026-12-28T06:10:01+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-1,0.84,0.18,0.82,0.16,0.645,0.8104
+2026-12-28T06:10:01+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,3-1,0.85,0.16,0.84,0.15,0.685,0.7895
+2026-12-28T06:11:04+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 1-1,0.96,0.05,0.95,0.04,0.835,0.9294
+2026-12-28T06:11:04+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,6-6,0.72,0.29,0.71,0.28,0.865,0.8182
+2026-12-28T06:11:04+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 5-3,0.41,0.6,0.4,0.59,0.305,0.3057
+2026-12-28T06:11:04+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-1,0.82,0.19,0.81,0.18,0.645,0.8104
+2026-12-28T06:11:04+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,3-1,0.86,0.15,0.85,0.14,0.685,0.7895
+2026-12-28T06:12:06+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 1-1,0.96,0.06,0.94,0.04,0.835,0.9294
+2026-12-28T06:12:06+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,6-6,0.8,0.23,0.77,0.2,0.865,0.8182
+2026-12-28T06:12:06+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 5-3,0.4,0.62,0.38,0.6,0.305,0.3057
+2026-12-28T06:12:06+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-2,0.82,0.19,0.81,0.18,0.645,0.7848
+2026-12-28T06:12:06+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,4-1,0.88,0.13,0.87,0.12,0.685,0.8288
+2026-12-28T06:13:08+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 2-1,0.97,0.04,0.96,0.03,0.835,0.9567
+2026-12-28T06:13:08+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,6-6,0.76,0.25,0.75,0.24,0.865,0.8182
+2026-12-28T06:13:08+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 5-3,0.39,0.62,0.38,0.61,0.305,0.3057
+2026-12-28T06:13:08+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-2,0.85,0.16,0.84,0.15,0.645,0.7848
+2026-12-28T06:13:08+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,4-1,0.89,0.12,0.88,0.11,0.685,0.8288
+2026-12-28T06:14:11+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,6-6,0.83,0.19,0.81,0.17,0.865,0.8182
+2026-12-28T06:14:11+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 5-3,0.38,0.64,0.36,0.62,0.305,0.3057
+2026-12-28T06:14:11+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-2,0.84,0.17,0.83,0.16,0.645,0.7848
+2026-12-28T06:14:11+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,4-1,0.91,0.1,0.9,0.09,0.685,0.8288
+2026-12-28T06:15:13+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 2-1,0.98,0.028,0.972,0.02,0.835,0.9567
+2026-12-28T06:15:13+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,6-6,0.88,0.13,0.87,0.12,0.865,0.8182
+2026-12-28T06:15:13+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 5-4,0.37,0.64,0.36,0.63,0.305,0.2512
+2026-12-28T06:15:13+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,4-2,0.83,0.18,0.82,0.17,0.645,0.7848
+2026-12-28T06:15:13+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,5-1,0.92,0.09,0.91,0.08,0.685,0.8522
+2026-12-28T06:16:15+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,6-6,0.89,0.12,0.88,0.1,0.865,0.8182
+2026-12-28T06:16:15+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 5-4,0.4,0.61,0.39,0.6,0.305,0.2512
+2026-12-28T06:16:15+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-2,0.84,0.17,0.83,0.16,0.645,0.8227
+2026-12-28T06:16:15+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,5-1,0.93,0.08,0.92,0.07,0.685,0.8522
+2026-12-28T06:17:17+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 3-1,0.98,0.028,0.972,0.02,0.835,0.9802
+2026-12-28T06:17:17+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,6-6,0.9,0.11,0.89,0.1,0.865,0.8182
+2026-12-28T06:17:17+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 5-4,0.48,0.53,0.47,0.52,0.305,0.2512
+2026-12-28T06:18:20+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 0-0,0.91,0.1,0.9,0.09,0.865,0.9468
+2026-12-28T06:18:20+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 0-0,0.48,0.53,0.47,0.52,0.305,0.3669
+2026-12-28T06:18:20+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-2,0.85,0.16,0.84,0.15,0.645,0.8227
+2026-12-28T06:18:20+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 0-0,0.93,0.08,0.92,0.07,0.685,0.8601
+2026-12-28T06:19:22+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 3-1,0.992,0.021,0.979,0.008,0.835,0.9802
+2026-12-28T06:19:22+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 0-0,0.39,0.62,0.38,0.61,0.305,0.3669
+2026-12-28T06:19:22+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-1,0.57,0.45,0.55,0.43,0.295,0.4428
+2026-12-28T06:20:25+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 1-1,0.45,0.57,0.43,0.55,0.305,0.3771
+2026-12-28T06:20:25+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-2,0.84,0.17,0.83,0.16,0.645,0.8227
+2026-12-28T06:20:25+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-1,0.58,0.43,0.57,0.42,0.295,0.4428
+2026-12-28T06:20:25+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 0-0,0.94,0.07,0.93,0.06,0.685,0.8601
+2026-12-28T06:21:27+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 2-2,0.47,0.54,0.46,0.53,0.305,0.3883
+2026-12-28T06:21:27+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-2,0.85,0.16,0.84,0.15,0.645,0.8227
+2026-12-28T06:21:27+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-1,0.56,0.45,0.55,0.44,0.295,0.4428
+2026-12-28T06:21:27+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 0-0,0.95,0.06,0.94,0.05,0.685,0.8601
+2026-12-28T06:22:30+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 3-3,0.46,0.55,0.45,0.54,0.305,0.4006
+2026-12-28T06:22:30+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-3,0.83,0.18,0.82,0.17,0.645,0.8051
+2026-12-28T06:22:30+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-1,0.54,0.47,0.53,0.46,0.295,0.4428
+2026-12-28T06:22:30+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-0,0.96,0.05,0.95,0.04,0.685,0.9008
+2026-12-28T06:23:33+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 4-1,0.999,0.009,0.991,0.001,0.835,0.9923
+2026-12-28T06:23:33+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 3-3,0.47,0.54,0.46,0.53,0.305,0.4006
+2026-12-28T06:23:33+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-3,0.84,0.17,0.83,0.16,0.645,0.8051
+2026-12-28T06:23:33+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-1,0.56,0.45,0.55,0.44,0.295,0.4428
+2026-12-28T06:23:33+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-0,0.97,0.04,0.96,0.03,0.685,0.9008
+2026-12-28T06:24:36+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 4-3,0.57,0.45,0.55,0.43,0.305,0.6042
+2026-12-28T06:24:36+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-3,0.83,0.19,0.81,0.17,0.645,0.8051
+2026-12-28T06:24:36+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-1,0.57,0.44,0.56,0.43,0.295,0.4428
+2026-12-28T06:24:36+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-0,0.95,0.06,0.94,0.05,0.685,0.9008
+2026-12-28T06:25:38+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 0-0,0.93,0.08,0.92,0.07,0.865,0.9468
+2026-12-28T06:25:38+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 5-4,0.61,0.4,0.6,0.39,0.305,0.6846
+2026-12-28T06:25:38+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,5-3,0.85,0.16,0.84,0.15,0.645,0.8051
+2026-12-28T06:25:38+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-1,0.56,0.46,0.54,0.44,0.295,0.4428
+2026-12-28T06:25:38+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-0,0.96,0.05,0.95,0.04,0.685,0.9008
+2026-12-28T06:26:41+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 5-1,0.994,0.009,0.991,0.006,0.835,0.9988
+2026-12-28T06:26:41+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 1-0,0.94,0.07,0.93,0.06,0.865,0.9665
+2026-12-28T06:26:41+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 7-4,0.86,0.15,0.85,0.14,0.305,1.0
+2026-12-28T06:26:41+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.86,0.15,0.85,0.14,0.645,0.8383
+2026-12-28T06:26:41+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-2,0.53,0.48,0.52,0.47,0.295,0.3831
+2026-12-28T06:27:44+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 1-0,0.93,0.08,0.92,0.07,0.865,0.9665
+2026-12-28T06:27:44+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 7-5,0.8,0.21,0.79,0.2,0.305,1.0
+2026-12-28T06:27:44+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-2,0.5,0.51,0.49,0.5,0.295,0.3831
+2026-12-28T06:28:47+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 1-0,0.91,0.1,0.9,0.09,0.865,0.9665
+2026-12-28T06:28:47+00:00,itf-thakka2-luikha1-2026-12-28,itf-thakka2-luikha1-2026-12-28,women,Saily Prashantkumar Thakkar,Jennifer Luikham,6-7 6-4 7-6,0.68,0.34,0.66,0.32,0.305,1.0
+2026-12-28T06:28:47+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-2,0.47,0.55,0.45,0.54,0.295,0.3831
+2026-12-28T06:29:49+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 1-1,0.91,0.1,0.9,0.09,0.865,0.9428
+2026-12-28T06:29:49+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-2,0.4,0.62,0.38,0.6,0.295,0.3831
+2026-12-28T06:29:49+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-0,0.94,0.08,0.92,0.06,0.685,0.9008
+2026-12-28T06:30:52+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.87,0.14,0.86,0.13,0.645,0.8383
+2026-12-28T06:30:52+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-2,0.36,0.65,0.35,0.64,0.295,0.3831
+2026-12-28T06:30:52+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-1,0.91,0.1,0.9,0.09,0.685,0.8565
+2026-12-28T06:31:54+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.86,0.15,0.85,0.14,0.645,0.8383
+2026-12-28T06:31:54+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-2,0.37,0.64,0.36,0.63,0.295,0.3831
+2026-12-28T06:32:56+00:00,itf-ionel1-zapp1-2026-12-28,itf-ionel1-zapp1-2026-12-28,men,Nicholas David Ionel,Ethan David Zapp,6-4 6-1,1.0,0.001,0.999,0.0,0.835,1.0
+2026-12-28T06:32:56+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 2-1,0.92,0.09,0.91,0.08,0.865,0.9655
+2026-12-28T06:32:56+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.86,0.16,0.84,0.14,0.645,0.8383
+2026-12-28T06:32:56+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.38,0.63,0.37,0.62,0.295,0.3113
+2026-12-28T06:32:56+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-1,0.9,0.11,0.89,0.1,0.685,0.8565
+2026-12-28T06:33:58+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 2-1,0.92,0.1,0.9,0.08,0.865,0.9655
+2026-12-28T06:33:58+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.29,0.72,0.28,0.71,0.295,0.3113
+2026-12-28T06:33:58+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-1,0.91,0.1,0.9,0.09,0.685,0.8565
+2026-12-28T06:35:01+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 2-1,0.92,0.09,0.91,0.08,0.865,0.9655
+2026-12-28T06:35:01+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.85,0.16,0.84,0.15,0.645,0.8383
+2026-12-28T06:35:01+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.33,0.69,0.31,0.67,0.295,0.3113
+2026-12-28T06:35:01+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-2,0.86,0.15,0.85,0.14,0.685,0.8018
+2026-12-28T06:35:01+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-3,0.6,0.42,0.58,0.4,0.845,0.7204
+2026-12-28T06:36:03+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 2-1,0.91,0.11,0.89,0.09,0.865,0.9655
+2026-12-28T06:36:03+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.86,0.15,0.85,0.14,0.645,0.8383
+2026-12-28T06:36:03+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.38,0.63,0.37,0.62,0.295,0.3113
+2026-12-28T06:36:03+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-3,0.59,0.42,0.58,0.41,0.845,0.7204
+2026-12-28T06:37:05+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 2-1,0.96,0.06,0.94,0.04,0.865,0.9655
+2026-12-28T06:37:05+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.89,0.13,0.87,0.11,0.645,0.8383
+2026-12-28T06:37:05+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.43,0.58,0.42,0.57,0.295,0.3113
+2026-12-28T06:37:05+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-2,0.83,0.18,0.82,0.17,0.685,0.8018
+2026-12-28T06:37:05+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-3,0.66,0.35,0.65,0.34,0.845,0.7204
+2026-12-28T06:38:07+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-1,0.98,0.03,0.97,0.02,0.865,0.9846
+2026-12-28T06:38:07+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 0-0,0.93,0.08,0.92,0.07,0.645,0.8383
+2026-12-28T06:38:07+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.42,0.6,0.4,0.58,0.295,0.3113
+2026-12-28T06:38:07+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-2,0.82,0.19,0.81,0.18,0.685,0.8018
+2026-12-28T06:38:07+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-3,0.62,0.39,0.61,0.38,0.845,0.7204
+2026-12-28T06:39:10+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-1,0.96,0.05,0.95,0.04,0.865,0.9846
+2026-12-28T06:39:10+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-0,0.93,0.08,0.92,0.07,0.645,0.8889
+2026-12-28T06:39:10+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.35,0.66,0.34,0.65,0.295,0.3113
+2026-12-28T06:39:10+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 1-2,0.86,0.15,0.85,0.14,0.685,0.8018
+2026-12-28T06:39:10+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-3,0.54,0.47,0.53,0.46,0.845,0.7204
+2026-12-28T06:40:12+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-1,0.93,0.08,0.92,0.07,0.865,0.9846
+2026-12-28T06:40:12+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-0,0.92,0.09,0.91,0.08,0.645,0.8889
+2026-12-28T06:40:12+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.42,0.59,0.41,0.58,0.295,0.3113
+2026-12-28T06:40:12+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-2,0.88,0.13,0.87,0.12,0.685,0.8525
+2026-12-28T06:40:12+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-4,0.54,0.47,0.53,0.46,0.845,0.6507
+2026-12-28T06:41:14+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-2,0.93,0.08,0.92,0.07,0.865,0.9649
+2026-12-28T06:41:14+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-0,0.9,0.12,0.88,0.1,0.645,0.8889
+2026-12-28T06:41:14+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.37,0.64,0.36,0.63,0.295,0.3113
+2026-12-28T06:41:14+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-2,0.88,0.14,0.86,0.12,0.685,0.8525
+2026-12-28T06:41:14+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-4,0.53,0.48,0.52,0.47,0.845,0.6507
+2026-12-28T06:42:16+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-0,0.87,0.14,0.86,0.13,0.645,0.8889
+2026-12-28T06:42:16+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,3-3,0.43,0.58,0.42,0.57,0.295,0.3113
+2026-12-28T06:42:16+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-2,0.83,0.18,0.82,0.17,0.685,0.8525
+2026-12-28T06:42:16+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-4,0.52,0.49,0.51,0.48,0.845,0.6507
+2026-12-28T06:43:19+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-2,0.92,0.09,0.91,0.08,0.865,0.9649
+2026-12-28T06:43:19+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-0,0.88,0.13,0.87,0.12,0.645,0.8889
+2026-12-28T06:43:19+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.49,0.52,0.48,0.51,0.295,0.4053
+2026-12-28T06:43:19+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-2,0.87,0.15,0.85,0.13,0.685,0.8525
+2026-12-28T06:44:21+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-2,0.95,0.06,0.94,0.05,0.865,0.9649
+2026-12-28T06:44:21+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-1,0.86,0.15,0.85,0.14,0.645,0.8354
+2026-12-28T06:44:21+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.48,0.53,0.47,0.52,0.295,0.4053
+2026-12-28T06:44:21+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-3,0.84,0.17,0.83,0.16,0.685,0.7896
+2026-12-28T06:44:21+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,1-4,0.58,0.43,0.57,0.42,0.845,0.6507
+2026-12-28T06:45:23+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-2,0.94,0.07,0.93,0.06,0.865,0.9649
+2026-12-28T06:45:23+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.5,0.51,0.49,0.5,0.295,0.4053
+2026-12-28T06:45:23+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-3,0.8,0.21,0.79,0.2,0.685,0.7896
+2026-12-28T06:45:23+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-4,0.52,0.49,0.51,0.48,0.845,0.6909
+2026-12-28T06:46:25+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-3,0.91,0.1,0.9,0.09,0.865,0.9335
+2026-12-28T06:46:25+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-1,0.84,0.17,0.83,0.16,0.645,0.8354
+2026-12-28T06:46:25+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.47,0.55,0.45,0.53,0.295,0.4053
+2026-12-28T06:46:25+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-3,0.85,0.16,0.84,0.15,0.685,0.7896
+2026-12-28T06:46:25+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-4,0.54,0.47,0.53,0.46,0.845,0.6909
+2026-12-28T06:47:28+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 3-3,0.92,0.09,0.91,0.08,0.865,0.9335
+2026-12-28T06:47:28+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-1,0.87,0.15,0.85,0.13,0.645,0.8354
+2026-12-28T06:47:28+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.41,0.6,0.4,0.59,0.295,0.4053
+2026-12-28T06:47:28+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-4,0.59,0.42,0.58,0.41,0.845,0.6909
+2026-12-28T06:48:30+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-3,0.93,0.08,0.92,0.07,0.865,0.9654
+2026-12-28T06:48:30+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-1,0.9,0.11,0.89,0.1,0.645,0.8354
+2026-12-28T06:48:30+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.39,0.62,0.38,0.61,0.295,0.4053
+2026-12-28T06:48:30+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-3,0.78,0.23,0.77,0.22,0.685,0.7896
+2026-12-28T06:48:30+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-4,0.55,0.47,0.53,0.45,0.845,0.6909
+2026-12-28T06:49:32+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-1,0.89,0.12,0.88,0.11,0.645,0.8354
+2026-12-28T06:49:32+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.4,0.61,0.39,0.6,0.295,0.4053
+2026-12-28T06:49:32+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-3,0.82,0.19,0.81,0.18,0.685,0.7896
+2026-12-28T06:49:32+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-5,0.5,0.51,0.49,0.5,0.845,0.6133
+2026-12-28T06:50:34+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 1-1,0.9,0.12,0.88,0.1,0.645,0.8354
+2026-12-28T06:50:34+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.45,0.56,0.44,0.55,0.295,0.4053
+2026-12-28T06:50:34+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-5,0.49,0.52,0.48,0.51,0.845,0.6133
+2026-12-28T06:51:37+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 2-1,0.93,0.08,0.92,0.07,0.645,0.8914
+2026-12-28T06:51:37+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.41,0.61,0.39,0.59,0.295,0.4053
+2026-12-28T06:51:37+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-3,0.72,0.29,0.71,0.28,0.685,0.7896
+2026-12-28T06:51:37+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-5,0.47,0.55,0.45,0.53,0.845,0.6133
+2026-12-28T06:52:39+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-3,0.9,0.11,0.89,0.1,0.865,0.9654
+2026-12-28T06:52:39+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.47,0.54,0.46,0.53,0.295,0.4053
+2026-12-28T06:52:39+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-4,0.7,0.32,0.68,0.3,0.685,0.7198
+2026-12-28T06:52:39+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-5,0.46,0.56,0.44,0.54,0.845,0.6133
+2026-12-28T06:53:41+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-3,0.91,0.1,0.9,0.09,0.865,0.9654
+2026-12-28T06:53:41+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 2-1,0.94,0.07,0.93,0.06,0.645,0.8914
+2026-12-28T06:53:41+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-3,0.42,0.59,0.41,0.58,0.295,0.4053
+2026-12-28T06:53:41+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-4,0.74,0.27,0.73,0.26,0.685,0.7198
+2026-12-28T06:53:41+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-0,0.42,0.59,0.41,0.58,0.845,0.5642
+2026-12-28T06:54:44+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-3,0.9,0.11,0.88,0.11,0.865,0.9654
+2026-12-28T06:54:44+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 2-1,0.96,0.05,0.95,0.04,0.645,0.8914
+2026-12-28T06:54:44+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.36,0.65,0.35,0.64,0.295,0.3178
+2026-12-28T06:54:44+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-4,0.77,0.24,0.76,0.23,0.685,0.7198
+2026-12-28T06:55:46+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-4,0.86,0.15,0.85,0.14,0.865,0.9284
+2026-12-28T06:55:46+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-1,0.97,0.05,0.95,0.03,0.645,0.9441
+2026-12-28T06:55:46+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.42,0.59,0.41,0.58,0.295,0.3178
+2026-12-28T06:55:46+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-4,0.72,0.29,0.71,0.28,0.685,0.7198
+2026-12-28T06:55:46+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-0,0.4,0.62,0.38,0.6,0.845,0.5642
+2026-12-28T06:56:48+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-4,0.84,0.17,0.83,0.16,0.865,0.9284
+2026-12-28T06:56:48+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-1,0.95,0.06,0.94,0.05,0.645,0.9441
+2026-12-28T06:56:48+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-4,0.68,0.34,0.66,0.32,0.685,0.7198
+2026-12-28T06:56:48+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-0,0.34,0.67,0.33,0.66,0.845,0.5642
+2026-12-28T06:57:50+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-4,0.81,0.2,0.8,0.19,0.865,0.9284
+2026-12-28T06:57:50+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-1,0.94,0.07,0.93,0.06,0.645,0.9441
+2026-12-28T06:57:50+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.49,0.53,0.47,0.51,0.295,0.3178
+2026-12-28T06:57:50+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-5,0.64,0.37,0.63,0.36,0.685,0.6593
+2026-12-28T06:58:53+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-4,0.82,0.19,0.81,0.18,0.865,0.9284
+2026-12-28T06:58:53+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.46,0.55,0.45,0.54,0.295,0.3178
+2026-12-28T06:58:53+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-1,0.33,0.68,0.32,0.67,0.845,0.4724
+2026-12-28T06:59:55+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-4,0.86,0.15,0.85,0.14,0.865,0.9284
+2026-12-28T06:59:55+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.94,0.07,0.93,0.06,0.645,0.8957
+2026-12-28T06:59:55+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.38,0.63,0.37,0.62,0.295,0.3178
+2026-12-28T06:59:55+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-5,0.61,0.4,0.6,0.39,0.685,0.6593
+2026-12-28T06:59:55+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-1,0.22,0.79,0.21,0.78,0.845,0.4724
+2026-12-28T07:00:57+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-4,0.8,0.21,0.79,0.2,0.865,0.9284
+2026-12-28T07:00:57+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.44,0.57,0.43,0.56,0.295,0.3178
+2026-12-28T07:00:57+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-5,0.57,0.44,0.56,0.43,0.685,0.6593
+2026-12-28T07:00:57+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-2,0.19,0.82,0.18,0.81,0.845,0.3584
+2026-12-28T07:01:59+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.94,0.08,0.92,0.06,0.645,0.8957
+2026-12-28T07:01:59+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.45,0.56,0.44,0.55,0.295,0.3178
+2026-12-28T07:01:59+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 0-0,0.57,0.44,0.56,0.43,0.685,0.626
+2026-12-28T07:01:59+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-2,0.14,0.87,0.13,0.86,0.845,0.3584
+2026-12-28T07:01:59+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,1-3,0.44,0.57,0.43,0.56,0.73,0.5841
+2026-12-28T07:03:02+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.71,0.3,0.7,0.29,0.865,0.8599
+2026-12-28T07:03:02+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.92,0.1,0.9,0.08,0.645,0.8957
+2026-12-28T07:03:02+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-4,0.37,0.64,0.33,0.66,0.295,0.3178
+2026-12-28T07:03:02+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-3,0.11,0.9,0.1,0.89,0.845,0.2327
+2026-12-28T07:03:02+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,1-3,0.38,0.65,0.35,0.62,0.73,0.5841
+2026-12-28T07:04:05+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.7,0.31,0.69,0.3,0.865,0.8599
+2026-12-28T07:04:05+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.91,0.1,0.9,0.09,0.645,0.8957
+2026-12-28T07:04:05+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.28,0.73,0.27,0.72,0.295,0.2163
+2026-12-28T07:04:05+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 0-0,0.59,0.42,0.58,0.41,0.685,0.626
+2026-12-28T07:04:05+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,1-3,0.35,0.66,0.34,0.65,0.73,0.5841
+2026-12-28T07:05:08+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.66,0.36,0.64,0.34,0.865,0.8599
+2026-12-28T07:05:08+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.88,0.13,0.87,0.12,0.645,0.8957
+2026-12-28T07:05:08+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.29,0.72,0.28,0.71,0.295,0.2163
+2026-12-28T07:05:08+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 0-0,0.6,0.42,0.58,0.4,0.685,0.626
+2026-12-28T07:05:08+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,1-4,0.35,0.66,0.34,0.65,0.73,0.5122
+2026-12-28T07:06:11+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.75,0.26,0.74,0.25,0.865,0.8599
+2026-12-28T07:06:11+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.9,0.11,0.89,0.1,0.645,0.8957
+2026-12-28T07:06:11+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.25,0.76,0.24,0.75,0.295,0.2163
+2026-12-28T07:06:11+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 1-1,0.59,0.42,0.58,0.41,0.685,0.6163
+2026-12-28T07:06:11+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-3,0.06,0.95,0.05,0.94,0.845,0.2327
+2026-12-28T07:06:11+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,1-4,0.33,0.69,0.31,0.67,0.73,0.5122
+2026-12-28T07:07:13+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.78,0.23,0.77,0.22,0.865,0.8599
+2026-12-28T07:07:13+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.93,0.08,0.92,0.07,0.645,0.8957
+2026-12-28T07:07:13+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.24,0.78,0.22,0.76,0.295,0.2163
+2026-12-28T07:07:13+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 1-2,0.49,0.52,0.48,0.51,0.685,0.47
+2026-12-28T07:07:13+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-3,0.07,0.94,0.06,0.93,0.845,0.2327
+2026-12-28T07:07:13+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,1-4,0.37,0.64,0.36,0.63,0.73,0.5122
+2026-12-28T07:08:16+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.72,0.3,0.7,0.28,0.865,0.8599
+2026-12-28T07:08:16+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.32,0.69,0.31,0.68,0.295,0.2163
+2026-12-28T07:08:16+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 1-3,0.37,0.65,0.35,0.63,0.685,0.3084
+2026-12-28T07:08:16+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-4,0.04,0.98,0.02,0.96,0.845,0.1152
+2026-12-28T07:08:16+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,1-4,0.43,0.59,0.41,0.57,0.73,0.5122
+2026-12-28T07:09:19+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.73,0.28,0.72,0.27,0.865,0.8599
+2026-12-28T07:09:19+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.94,0.08,0.92,0.06,0.645,0.8957
+2026-12-28T07:09:19+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.28,0.74,0.26,0.72,0.295,0.2163
+2026-12-28T07:09:19+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 2-3,0.48,0.54,0.46,0.52,0.685,0.4373
+2026-12-28T07:09:19+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 0-3,0.09,0.92,0.08,0.91,0.845,0.2327
+2026-12-28T07:09:19+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,2-4,0.46,0.56,0.44,0.54,0.73,0.5558
+2026-12-28T07:10:21+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 4-5,0.79,0.22,0.78,0.21,0.865,0.8599
+2026-12-28T07:10:21+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.93,0.08,0.92,0.07,0.645,0.8957
+2026-12-28T07:10:21+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.29,0.73,0.27,0.71,0.295,0.2163
+2026-12-28T07:10:21+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 2-4,0.35,0.66,0.34,0.65,0.685,0.2507
+2026-12-28T07:10:21+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,2-4,0.51,0.5,0.5,0.49,0.73,0.5558
+2026-12-28T07:11:24+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 5-5,0.89,0.12,0.88,0.11,0.865,0.9238
+2026-12-28T07:11:24+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.92,0.1,0.9,0.08,0.645,0.8957
+2026-12-28T07:11:24+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,4-5,0.38,0.63,0.37,0.62,0.295,0.2163
+2026-12-28T07:11:24+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 2-4,0.36,0.65,0.35,0.63,0.685,0.2507
+2026-12-28T07:11:24+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,2-4,0.54,0.47,0.53,0.46,0.73,0.5558
+2026-12-28T07:12:27+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 5-5,0.84,0.18,0.82,0.16,0.865,0.9238
+2026-12-28T07:12:27+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.92,0.11,0.89,0.08,0.645,0.8957
+2026-12-28T07:12:27+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.4,0.61,0.39,0.6,0.295,0.322
+2026-12-28T07:12:27+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 2-5,0.24,0.8,0.19,0.78,0.685,0.0891
+2026-12-28T07:12:27+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-3,0.15,0.86,0.14,0.85,0.845,0.3138
+2026-12-28T07:13:30+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 5-5,0.82,0.21,0.79,0.18,0.865,0.9238
+2026-12-28T07:13:30+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 3-2,0.94,0.07,0.93,0.06,0.645,0.8957
+2026-12-28T07:13:30+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.44,0.57,0.43,0.56,0.295,0.322
+2026-12-28T07:13:30+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 3-5,0.22,0.79,0.21,0.78,0.685,0.1639
+2026-12-28T07:13:30+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-3,0.1,0.91,0.09,0.9,0.845,0.3138
+2026-12-28T07:13:30+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,2-4,0.54,0.49,0.51,0.46,0.73,0.5558
+2026-12-28T07:14:32+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 5-5,0.89,0.13,0.87,0.11,0.865,0.9238
+2026-12-28T07:14:32+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 4-2,0.97,0.04,0.96,0.03,0.645,0.9552
+2026-12-28T07:14:32+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.41,0.6,0.4,0.59,0.295,0.322
+2026-12-28T07:14:32+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 3-6,0.22,0.79,0.22,0.75,0.685,0.0
+2026-12-28T07:14:32+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-3,0.08,0.93,0.07,0.92,0.845,0.3138
+2026-12-28T07:14:32+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-4,0.55,0.46,0.54,0.45,0.73,0.6199
+2026-12-28T07:15:35+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-5,0.91,0.1,0.9,0.09,0.865,0.9654
+2026-12-28T07:15:35+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 4-2,0.96,0.05,0.95,0.04,0.645,0.9552
+2026-12-28T07:15:35+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.45,0.56,0.44,0.55,0.295,0.322
+2026-12-28T07:15:35+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 5-6,0.41,0.61,0.39,0.57,0.685,0.3028
+2026-12-28T07:15:35+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-4,0.07,0.94,0.06,0.93,0.845,0.1738
+2026-12-28T07:15:35+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-4,0.52,0.49,0.51,0.48,0.73,0.6199
+2026-12-28T07:16:38+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 4-2,0.97,0.04,0.96,0.03,0.645,0.9552
+2026-12-28T07:16:38+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.42,0.6,0.4,0.59,0.295,0.322
+2026-12-28T07:16:38+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 6-6,0.58,0.43,0.57,0.42,0.685,0.557
+2026-12-28T07:16:38+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-4,0.08,0.93,0.07,0.92,0.845,0.1738
+2026-12-28T07:16:38+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-4,0.56,0.45,0.55,0.44,0.73,0.6199
+2026-12-28T07:17:41+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-5,0.89,0.13,0.87,0.11,0.865,0.9654
+2026-12-28T07:17:41+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 4-2,0.99,0.03,0.97,0.01,0.645,0.9552
+2026-12-28T07:17:41+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.47,0.54,0.46,0.53,0.295,0.322
+2026-12-28T07:17:41+00:00,itf-sawant1-jadhav2-2026-12-28,itf-sawant1-jadhav2-2026-12-28,women,Madhurima Sawant,Aishwarya Jadhav,6-1 2-6 6-7,0.43,0.6,0.4,0.57,0.685,0.0
+2026-12-28T07:17:41+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-4,0.08,0.93,0.06,0.92,0.845,0.1738
+2026-12-28T07:17:41+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-4,0.53,0.5,0.5,0.47,0.73,0.6199
+2026-12-28T07:18:43+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-5,0.86,0.15,0.85,0.14,0.865,0.9654
+2026-12-28T07:18:43+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 4-2,0.96,0.049,0.951,0.04,0.645,0.9552
+2026-12-28T07:18:43+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.42,0.59,0.41,0.58,0.295,0.322
+2026-12-28T07:18:43+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-5,0.02,0.99,0.01,0.98,0.845,0.0568
+2026-12-28T07:18:43+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-4,0.5,0.51,0.49,0.5,0.73,0.6199
+2026-12-28T07:19:46+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-6,0.85,0.16,0.84,0.15,0.865,0.9164
+2026-12-28T07:19:46+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.41,0.62,0.38,0.59,0.295,0.322
+2026-12-28T07:19:46+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-4,0.6,0.41,0.59,0.4,0.73,0.6199
+2026-12-28T07:20:48+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.4,0.61,0.39,0.6,0.295,0.322
+2026-12-28T07:20:48+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-5,0.01,1.0,0.0,0.986,0.845,0.0568
+2026-12-28T07:20:48+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-4,0.56,0.46,0.54,0.44,0.73,0.6199
+2026-12-28T07:21:50+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-6,0.81,0.2,0.8,0.19,0.865,0.9164
+2026-12-28T07:21:50+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 4-2,0.99,0.016,0.984,0.01,0.645,0.9552
+2026-12-28T07:21:50+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-5,0.34,0.68,0.32,0.66,0.295,0.322
+2026-12-28T07:21:50+00:00,itf-reusch1-rachap1-2026-12-28,itf-reusch1-rachap1-2026-12-28,women,Gloria Reusch,Prathyusha Rachapudi,2-6 1-5,0.001,1.0,0.0,0.999,0.845,0.0568
+2026-12-28T07:21:50+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.45,0.56,0.44,0.55,0.73,0.5135
+2026-12-28T07:22:52+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-6,0.77,0.26,0.74,0.23,0.865,0.9164
+2026-12-28T07:22:52+00:00,itf-visaya1-dembo1-2026-12-28,itf-visaya1-dembo1-2026-12-28,men,Azuma Visaya,Jake Dembo,6-3 5-2,1.0,0.012,0.988,0.0,0.645,0.9869
+2026-12-28T07:22:52+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-6,0.3,0.71,0.29,0.7,0.295,0.22
+2026-12-28T07:22:52+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.49,0.52,0.48,0.51,0.73,0.5135
+2026-12-28T07:23:55+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-6,0.82,0.19,0.81,0.18,0.865,0.9164
+2026-12-28T07:23:55+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.44,0.57,0.43,0.56,0.73,0.5135
+2026-12-28T07:24:56+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-6,0.84,0.2,0.8,0.16,0.865,0.9164
+2026-12-28T07:24:56+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-6,0.26,0.76,0.24,0.74,0.295,0.22
+2026-12-28T07:24:56+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.43,0.58,0.42,0.57,0.73,0.5135
+2026-12-28T07:25:58+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-6,0.82,0.2,0.8,0.18,0.865,0.9164
+2026-12-28T07:25:58+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-6,0.23,0.79,0.21,0.77,0.295,0.22
+2026-12-28T07:25:58+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.39,0.62,0.38,0.61,0.73,0.5135
+2026-12-28T07:27:00+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-6,0.66,0.35,0.65,0.34,0.865,0.9164
+2026-12-28T07:27:00+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-6,0.27,0.76,0.26,0.71,0.295,0.22
+2026-12-28T07:27:00+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.43,0.58,0.42,0.57,0.73,0.5135
+2026-12-28T07:28:02+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 0-0,0.6,0.41,0.59,0.4,0.865,0.7694
+2026-12-28T07:28:02+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-6,0.31,0.7,0.3,0.69,0.295,0.22
+2026-12-28T07:28:02+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.46,0.55,0.45,0.54,0.73,0.5135
+2026-12-28T07:29:03+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 0-0,0.61,0.4,0.6,0.39,0.865,0.7694
+2026-12-28T07:29:03+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,5-6,0.37,0.64,0.36,0.63,0.295,0.22
+2026-12-28T07:29:03+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,3-5,0.46,0.56,0.44,0.54,0.73,0.5135
+2026-12-28T07:30:05+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 0-0,0.62,0.39,0.61,0.38,0.865,0.7694
+2026-12-28T07:30:05+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.41,0.6,0.4,0.59,0.295,0.3303
+2026-12-28T07:30:05+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,4-5,0.49,0.52,0.48,0.51,0.73,0.5819
+2026-12-28T07:31:06+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 1-1,0.62,0.41,0.59,0.38,0.865,0.7521
+2026-12-28T07:31:06+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.36,0.65,0.35,0.64,0.295,0.3303
+2026-12-28T07:32:07+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 2-1,0.62,0.39,0.61,0.38,0.865,0.8502
+2026-12-28T07:32:07+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.41,0.6,0.4,0.59,0.295,0.3303
+2026-12-28T07:32:07+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,4-5,0.54,0.47,0.53,0.46,0.73,0.5819
+2026-12-28T07:33:09+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 2-3,0.5,0.52,0.49,0.49,0.865,0.5448
+2026-12-28T07:33:09+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.44,0.57,0.43,0.56,0.295,0.3303
+2026-12-28T07:33:09+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,4-5,0.57,0.44,0.56,0.43,0.73,0.5819
+2026-12-28T07:34:10+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 2-4,0.38,0.63,0.37,0.62,0.865,0.3087
+2026-12-28T07:34:10+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.48,0.53,0.47,0.52,0.295,0.3303
+2026-12-28T07:34:10+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,4-5,0.63,0.38,0.62,0.37,0.73,0.5819
+2026-12-28T07:35:11+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 2-5,0.24,0.77,0.23,0.76,0.865,0.1104
+2026-12-28T07:35:11+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.4,0.61,0.39,0.6,0.295,0.3303
+2026-12-28T07:35:11+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-5,0.68,0.35,0.65,0.32,0.73,0.7003
+2026-12-28T07:36:13+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 4-5,0.5,0.51,0.49,0.5,0.865,0.3924
+2026-12-28T07:36:13+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.39,0.63,0.37,0.61,0.295,0.3303
+2026-12-28T07:36:13+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-5,0.66,0.35,0.65,0.34,0.73,0.7003
+2026-12-28T07:37:14+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 6-5,0.75,0.26,0.74,0.25,0.865,0.85
+2026-12-28T07:37:14+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.47,0.54,0.46,0.53,0.295,0.3303
+2026-12-28T07:37:14+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-5,0.6,0.41,0.59,0.4,0.73,0.7003
+2026-12-28T07:38:16+00:00,itf-oki1-alam1-2026-12-28,itf-oki1-alam1-2026-12-28,men,Yuto Oki,Shaheed Alam,7-6 6-7 6-6,0.61,0.4,0.6,0.39,0.865,0.6377
+2026-12-28T07:38:16+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.55,0.46,0.54,0.45,0.295,0.3303
+2026-12-28T07:38:16+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-5,0.51,0.5,0.5,0.49,0.73,0.7003
+2026-12-28T07:40:17+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.64,0.37,0.63,0.36,0.295,0.3303
+2026-12-28T07:40:17+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-6,0.51,0.5,0.5,0.49,0.73,0.5768
+2026-12-28T07:41:18+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.6,0.41,0.59,0.4,0.295,0.3303
+2026-12-28T07:41:18+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-6,0.47,0.56,0.44,0.53,0.73,0.5768
+2026-12-28T07:42:19+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,6-6,0.51,0.5,0.5,0.49,0.295,0.3303
+2026-12-28T07:42:19+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-6,0.45,0.56,0.44,0.55,0.73,0.5768
+2026-12-28T07:43:20+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.67,0.34,0.66,0.33,0.295,0.5899
+2026-12-28T07:43:20+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-6,0.36,0.65,0.35,0.64,0.73,0.5768
+2026-12-28T07:44:21+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.64,0.37,0.63,0.36,0.295,0.5899
+2026-12-28T07:44:21+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.36,0.65,0.35,0.64,0.73,0.4338
+2026-12-28T07:45:22+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.63,0.39,0.61,0.37,0.295,0.5899
+2026-12-28T07:45:22+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.37,0.64,0.36,0.63,0.73,0.4338
+2026-12-28T07:46:23+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.61,0.4,0.6,0.39,0.295,0.5899
+2026-12-28T07:47:24+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.6,0.41,0.59,0.4,0.295,0.5899
+2026-12-28T07:47:24+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.39,0.62,0.38,0.61,0.73,0.4338
+2026-12-28T07:49:25+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.38,0.64,0.36,0.62,0.73,0.4338
+2026-12-28T07:50:26+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.61,0.4,0.6,0.39,0.295,0.5899
+2026-12-28T07:50:26+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.38,0.63,0.37,0.62,0.73,0.4338
+2026-12-28T07:51:27+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.4,0.61,0.39,0.6,0.73,0.4338
+2026-12-28T07:51:27+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,3-1,0.9,0.12,0.88,0.1,0.765,0.8484
+2026-12-28T07:52:29+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.35,0.66,0.34,0.65,0.73,0.4338
+2026-12-28T07:52:29+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,3-1,0.89,0.12,0.88,0.11,0.765,0.8484
+2026-12-28T07:53:30+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.64,0.37,0.63,0.36,0.295,0.5899
+2026-12-28T07:53:30+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.38,0.63,0.37,0.62,0.73,0.4338
+2026-12-28T07:53:30+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,3-1,0.88,0.13,0.87,0.12,0.765,0.8484
+2026-12-28T07:54:31+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-3,0.31,0.7,0.3,0.69,0.38,0.3145
+2026-12-28T07:54:31+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,3-1,0.9,0.11,0.89,0.1,0.765,0.8484
+2026-12-28T07:55:33+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.67,0.34,0.66,0.33,0.295,0.5899
+2026-12-28T07:55:33+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 0-0,0.37,0.64,0.36,0.63,0.73,0.4338
+2026-12-28T07:55:33+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-3,0.32,0.7,0.3,0.68,0.38,0.3145
+2026-12-28T07:55:33+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,4-1,0.91,0.1,0.9,0.09,0.765,0.8783
+2026-12-28T07:56:35+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.63,0.38,0.62,0.37,0.295,0.5899
+2026-12-28T07:56:35+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-3,0.31,0.7,0.3,0.69,0.38,0.3145
+2026-12-28T07:56:35+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,4-1,0.92,0.1,0.9,0.08,0.765,0.8783
+2026-12-28T07:57:37+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.61,0.4,0.6,0.39,0.295,0.5899
+2026-12-28T07:57:37+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.43,0.58,0.42,0.57,0.73,0.5017
+2026-12-28T07:57:37+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-3,0.36,0.67,0.33,0.64,0.38,0.3145
+2026-12-28T07:57:37+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,4-1,0.91,0.11,0.89,0.08,0.765,0.8783
+2026-12-28T07:58:39+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 0-0,0.65,0.37,0.63,0.35,0.295,0.5899
+2026-12-28T07:58:39+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-3,0.33,0.68,0.32,0.67,0.38,0.3145
+2026-12-28T07:58:39+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,4-1,0.93,0.08,0.92,0.07,0.765,0.8783
+2026-12-28T07:59:40+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 1-0,0.68,0.33,0.67,0.32,0.295,0.6735
+2026-12-28T07:59:40+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.44,0.57,0.43,0.56,0.73,0.5017
+2026-12-28T07:59:40+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,5-1,0.94,0.07,0.93,0.06,0.765,0.8954
+2026-12-28T08:00:42+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 1-0,0.68,0.34,0.66,0.32,0.295,0.6735
+2026-12-28T08:00:42+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.47,0.55,0.45,0.53,0.73,0.5017
+2026-12-28T08:00:42+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-3,0.38,0.64,0.36,0.62,0.38,0.3145
+2026-12-28T08:00:42+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-0,0.95,0.06,0.94,0.05,0.765,0.9009
+2026-12-28T08:01:44+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 1-0,0.68,0.33,0.67,0.32,0.295,0.6735
+2026-12-28T08:01:44+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.49,0.52,0.48,0.51,0.73,0.5017
+2026-12-28T08:01:44+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-3,0.27,0.74,0.26,0.73,0.38,0.3145
+2026-12-28T08:02:46+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 1-0,0.69,0.33,0.67,0.31,0.295,0.6735
+2026-12-28T08:02:46+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.46,0.55,0.45,0.54,0.73,0.5017
+2026-12-28T08:02:46+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-4,0.25,0.76,0.24,0.75,0.38,0.2468
+2026-12-28T08:03:47+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 1-0,0.71,0.3,0.7,0.29,0.295,0.6735
+2026-12-28T08:03:47+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.49,0.52,0.48,0.51,0.73,0.5017
+2026-12-28T08:03:47+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-4,0.22,0.79,0.21,0.78,0.38,0.2468
+2026-12-28T08:04:49+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 1-0,0.77,0.24,0.76,0.23,0.295,0.6735
+2026-12-28T08:04:49+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.46,0.55,0.45,0.54,0.73,0.5017
+2026-12-28T08:04:49+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-5,0.2,0.81,0.19,0.8,0.38,0.1981
+2026-12-28T08:04:49+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-0,0.96,0.05,0.95,0.04,0.765,0.9009
+2026-12-28T08:05:51+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 2-0,0.81,0.2,0.8,0.19,0.295,0.7668
+2026-12-28T08:05:51+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.49,0.52,0.48,0.51,0.73,0.5017
+2026-12-28T08:05:51+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-0,0.93,0.08,0.92,0.07,0.765,0.9009
+2026-12-28T08:06:53+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 2-0,0.83,0.18,0.82,0.17,0.295,0.7668
+2026-12-28T08:06:53+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.44,0.57,0.43,0.56,0.73,0.5017
+2026-12-28T08:06:53+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-5,0.19,0.82,0.18,0.81,0.38,0.1981
+2026-12-28T08:06:53+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-1,0.91,0.1,0.9,0.09,0.765,0.8603
+2026-12-28T08:07:55+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 2-0,0.84,0.17,0.83,0.16,0.295,0.7668
+2026-12-28T08:07:55+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.47,0.54,0.46,0.53,0.73,0.5017
+2026-12-28T08:07:55+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-5,0.23,0.78,0.22,0.77,0.38,0.1981
+2026-12-28T08:07:55+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-1,0.92,0.09,0.91,0.08,0.765,0.8603
+2026-12-28T08:08:57+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 2-0,0.87,0.14,0.86,0.13,0.295,0.7668
+2026-12-28T08:08:57+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.46,0.55,0.45,0.54,0.73,0.5017
+2026-12-28T08:08:57+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-5,0.22,0.79,0.21,0.78,0.38,0.1981
+2026-12-28T08:09:58+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 2-0,0.86,0.15,0.85,0.14,0.295,0.7668
+2026-12-28T08:09:58+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 1-0,0.5,0.51,0.49,0.5,0.73,0.5017
+2026-12-28T08:09:58+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-5,0.19,0.82,0.18,0.81,0.38,0.1981
+2026-12-28T08:11:00+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 3-0,0.9,0.11,0.89,0.1,0.295,0.8585
+2026-12-28T08:11:00+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 2-0,0.54,0.47,0.53,0.46,0.73,0.5622
+2026-12-28T08:11:00+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 0-0,0.17,0.84,0.16,0.83,0.38,0.1758
+2026-12-28T08:11:00+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-1,0.89,0.12,0.88,0.11,0.765,0.8603
+2026-12-28T08:12:02+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 3-0,0.91,0.1,0.9,0.09,0.295,0.8585
+2026-12-28T08:12:02+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 2-0,0.59,0.42,0.58,0.41,0.73,0.5622
+2026-12-28T08:12:02+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 0-0,0.18,0.84,0.16,0.82,0.38,0.1758
+2026-12-28T08:12:02+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-1,0.88,0.13,0.87,0.12,0.765,0.8603
+2026-12-28T08:13:04+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 2-0,0.58,0.43,0.57,0.42,0.73,0.5622
+2026-12-28T08:13:04+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 0-0,0.14,0.88,0.12,0.86,0.38,0.1758
+2026-12-28T08:13:04+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 0-1,0.9,0.12,0.89,0.09,0.765,0.8603
+2026-12-28T08:14:06+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 3-0,0.6,0.41,0.59,0.4,0.73,0.6088
+2026-12-28T08:14:06+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 0-0,0.2,0.81,0.19,0.8,0.38,0.1758
+2026-12-28T08:14:06+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 1-1,0.93,0.08,0.92,0.07,0.765,0.8965
+2026-12-28T08:15:08+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 1-0,0.23,0.78,0.22,0.77,0.38,0.2304
+2026-12-28T08:15:08+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 1-1,0.9,0.11,0.89,0.1,0.765,0.8965
+2026-12-28T08:16:09+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 3-0,0.92,0.09,0.91,0.08,0.295,0.8585
+2026-12-28T08:16:09+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 3-0,0.62,0.39,0.61,0.38,0.73,0.6088
+2026-12-28T08:16:09+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 1-0,0.23,0.79,0.21,0.77,0.38,0.2304
+2026-12-28T08:17:11+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 3-0,0.95,0.06,0.94,0.05,0.295,0.8585
+2026-12-28T08:17:11+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-0,0.64,0.37,0.63,0.36,0.73,0.6397
+2026-12-28T08:17:11+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 1-0,0.29,0.73,0.27,0.71,0.38,0.2304
+2026-12-28T08:17:11+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 1-1,0.92,0.09,0.91,0.08,0.765,0.8965
+2026-12-28T08:18:13+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 3-0,0.98,0.03,0.97,0.02,0.295,0.8585
+2026-12-28T08:18:13+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-0,0.66,0.35,0.65,0.34,0.73,0.6397
+2026-12-28T08:18:13+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 1-0,0.3,0.71,0.29,0.7,0.38,0.2304
+2026-12-28T08:18:13+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 2-1,0.96,0.05,0.95,0.04,0.765,0.9313
+2026-12-28T08:18:13+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",0-3,0.37,0.72,0.32,0.64,0.26,0.1372
+2026-12-28T08:19:15+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-0,0.64,0.37,0.63,0.36,0.73,0.6397
+2026-12-28T08:19:15+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 2-0,0.34,0.67,0.33,0.66,0.38,0.2884
+2026-12-28T08:19:15+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",0-3,0.29,0.75,0.25,0.71,0.26,0.1372
+2026-12-28T08:20:18+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 4-0,0.962,0.047,0.953,0.038,0.295,0.9352
+2026-12-28T08:20:18+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-0,0.63,0.38,0.62,0.37,0.73,0.6397
+2026-12-28T08:20:18+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 2-0,0.3,0.72,0.28,0.7,0.38,0.2884
+2026-12-28T08:20:18+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",0-3,0.42,0.64,0.36,0.59,0.26,0.1372
+2026-12-28T08:21:20+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 4-0,0.949,0.06,0.94,0.051,0.295,0.9352
+2026-12-28T08:21:20+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-0,0.64,0.37,0.63,0.36,0.73,0.6397
+2026-12-28T08:21:20+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 2-0,0.37,0.65,0.35,0.63,0.38,0.2884
+2026-12-28T08:21:20+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 2-1,0.926,0.078,0.922,0.074,0.765,0.9313
+2026-12-28T08:21:20+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",1-3,0.42,0.63,0.37,0.58,0.26,0.1595
+2026-12-28T08:22:22+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 3-0,0.39,0.62,0.38,0.61,0.38,0.3424
+2026-12-28T08:22:22+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 2-1,0.936,0.075,0.925,0.064,0.765,0.9313
+2026-12-28T08:22:22+00:00,78168666,utr-eichens-clarijs-2026-12-28,men,"Eichenseher, David","Clarijs, Raul",3-2,0.85,0.21,0.79,0.15,0.82,0.8571
+2026-12-28T08:22:22+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",1-3,0.37,0.7,0.31,0.62,0.26,0.1595
+2026-12-28T08:23:25+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 4-0,0.963,0.049,0.951,0.037,0.295,0.9352
+2026-12-28T08:23:25+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-0,0.63,0.38,0.62,0.37,0.73,0.6397
+2026-12-28T08:23:25+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 3-0,0.41,0.6,0.4,0.59,0.38,0.3424
+2026-12-28T08:23:25+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 2-1,0.966,0.042,0.958,0.034,0.765,0.9313
+2026-12-28T08:23:25+00:00,78168666,utr-eichens-clarijs-2026-12-28,men,"Eichenseher, David","Clarijs, Raul",3-2,0.98,0.2,0.8,0.02,0.82,0.8571
+2026-12-28T08:23:25+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",1-4,0.36,0.68,0.32,0.64,0.26,0.1309
+2026-12-28T08:24:27+00:00,itf-shinde3-mikhai1-2026-12-28,itf-shinde3-mikhai1-2026-12-28,women,Prisha Nikhil Shinde,Maria Mikhailova,7-6 5-0,0.989,0.019,0.981,0.011,0.295,0.9826
+2026-12-28T08:24:27+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-1,0.63,0.38,0.62,0.37,0.73,0.6201
+2026-12-28T08:24:27+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 3-0,0.39,0.62,0.38,0.61,0.38,0.3424
+2026-12-28T08:24:27+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 3-1,0.983,0.029,0.971,0.017,0.765,0.9617
+2026-12-28T08:24:27+00:00,78168666,utr-eichens-clarijs-2026-12-28,men,"Eichenseher, David","Clarijs, Raul",3-2,0.87,0.19,0.81,0.13,0.82,0.8571
+2026-12-28T08:24:27+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",1-4,0.35,0.71,0.29,0.65,0.26,0.1309
+2026-12-28T08:25:30+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 3-0,0.44,0.58,0.42,0.56,0.38,0.3424
+2026-12-28T08:25:30+00:00,itf-rao1-fernan12-2026-12-28,itf-rao1-fernan12-2026-12-28,women,Sandeepti Singh Rao,Danica Fernando,6-1 4-1,0.988,0.015,0.985,0.012,0.765,0.9836
+2026-12-28T08:25:30+00:00,78168666,utr-eichens-clarijs-2026-12-28,men,"Eichenseher, David","Clarijs, Raul",3-2,0.89,0.48,0.53,0.16,0.82,0.8571
+2026-12-28T08:25:30+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",1-4,0.36,0.68,0.32,0.64,0.26,0.1309
+2026-12-28T08:25:30+00:00,78168700,utr-sprenge-barends-2026-12-28,women,"Sprengers, Fleur","Barendse, Laurie",1-3,0.18,0.87,0.13,0.82,0.36,0.2452
+2026-12-28T08:26:33+00:00,itf-patil1-rathi3-2026-12-28,itf-patil1-rathi3-2026-12-28,women,Sonal Patil,Anjali Rathi,5-7 4-1,0.62,0.39,0.61,0.38,0.73,0.6201
+2026-12-28T08:26:33+00:00,itf-ghosh1-ingale2-2026-12-28,itf-ghosh1-ingale2-2026-12-28,women,AKANSHA GHOSH,POOJA INGALE,2-6 3-1,0.37,0.64,0.36,0.63,0.38,0.3039
+2026-12-28T08:26:33+00:00,78168666,utr-eichens-clarijs-2026-12-28,men,"Eichenseher, David","Clarijs, Raul",3-2,0.95,0.21,0.79,0.05,0.82,0.8571
+2026-12-28T08:26:33+00:00,78168684,utr-wagenaa-vanasse-2026-12-28,men,"Wagenaar, Lars","van Assendelft, Jip",2-4,0.44,0.65,0.36,0.58,0.26,0.1505
+2026-12-28T08:26:33+00:00,78168700,utr-sprenge-barends-2026-12-28,women,"Sprengers, Fleur","Barendse, Laurie",1-3,0.17,1.0,0.0,0.83,0.36,0.2452
