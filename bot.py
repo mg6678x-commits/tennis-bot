@@ -32,6 +32,7 @@ import live_orders
 import shadow
 import sharp
 import us_market
+import prematch_watch
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 MODE = os.environ.get("MODE", "discover").strip().lower()
@@ -1153,6 +1154,7 @@ def _held_loop():
 
 async def run():
     threading.Thread(target=_held_loop, daemon=True).start()
+    prematch_watch.start(log)   # pre-match US prices for the paper parlay test (Dec 28 2026)
     shadow.notify = lambda title, body, url=None: push(title, body, "high", url, order=True)
     bot = Bot()
     refresh_game_slugs(force=True)

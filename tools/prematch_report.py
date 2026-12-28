@@ -58,22 +58,60 @@ def started(score):
     return bool(re.search(r"[1-9]", score or ""))
 
 
+def _last(name):
+    n = (name or "").replace(",", " ").lower().split()
+    return n
+
+
+def us_prematch():
+    """us_slug -> {checkpoint: (long name, short name, bid, offer)} from data/prematch_us_prices.csv."""
+    out = defaultdict(dict)
+    for r in read(D + "prematch_us_prices.csv"):
+        try:
+            out[r["us_slug"]][r["checkpoint"]] = (r["long"], r["short"], float(r["bid_long"]), float(r["offer_long"]))
+        except (TypeError, ValueError):
+            pass
+    return out
+
+
+def fav_price(snap, fav):
+    """Price to buy the favourite from one snapshot (long: offer; short: 1 - bid)."""
+    long_name, short_name, bid, offer = snap
+    f = set(_last(fav))
+    if f & set(_last(long_name)) and not f & set(_last(short_name)):
+        return offer
+    if f & set(_last(short_name)) and not f & set(_last(long_name)):
+        return round(1 - bid, 4)
+    return None
+
+
 def legs():
     win = winners()
+    usp = us_prematch()
     rows, seen = [], set()
     for r in read(D + "paper_prematch_v2_log.csv"):
         if r["game"] in seen:
             continue
         seen.add(r["game"])
         px = float(r["prior"])
-        try:
-            us = float(r["us_ask"])
-            if 0.5 < us < 0.97 and not started(r["score"]):
-                px = us
-                r["src"] = "US"
-        except (TypeError, ValueError):
-            pass
-        rows.append(dict(game=r["game"], side=r["side"], px=px, level=r["level"] or "?", src=r.get("src", "pre"),
+        src, move = "pre", None
+        snaps = usp.get(r.get("us_slug") or "", {})
+        at = snaps.get("start") or snaps.get("15m")
+        if at:
+            p = fav_price(at, r["side"])
+            if p and 0.5 < p < 0.97:
+                px, src = p, "US"
+                early = snaps.get("60m") or snaps.get("first")
+                e = fav_price(early, r["side"]) if early else None
+                move = round(p - e, 3) if e else None
+        if src == "pre":
+            try:
+                us = float(r["us_ask"])
+                if 0.5 < us < 0.97 and not started(r["score"]):
+                    px, src = us, "US"
+            except (TypeError, ValueError):
+                pass
+        rows.append(dict(game=r["game"], side=r["side"], px=px, level=r["level"] or "?", src=src, move=move,
                          t=r["time_utc"]))
     old = [r for r in read(D + "paper_prematch_log.csv") if r["game"] not in seen]
     tt = titles({r["game"] for r in old})
@@ -83,7 +121,7 @@ def legs():
         seen.add(r["game"])
         m = re.match(r"\s*([WM]\d{2,3})\b", tt.get(r["game"], ""))
         rows.append(dict(game=r["game"], side=r["side"], px=float(r["prior"]), level=m.group(1) if m else "?",
-                         src="pre", t=r["time_utc"]))
+                         src="pre", move=None, t=r["time_utc"]))
     out = []
     for x in rows:
         w = win.get(x["game"])
@@ -147,6 +185,10 @@ def main():
             lines.append(f"| {name} | {w}-{len(xs) - w} | {roi(xs):+.1f}% |")
     single("All 70-90%", L)
     single("**Rule: 75-90%, no M15/W15**", keep)
+    mv = [x for x in L if x.get("move") is not None]
+    single("US price moved toward the favourite (+2c or more, last hour)", [x for x in mv if x["move"] >= .02])
+    single("US price flat (within 2c)", [x for x in mv if abs(x["move"]) < .02])
+    single("US price moved against the favourite (-2c or more)", [x for x in mv if x["move"] <= -.02])
     by = defaultdict(list)
     for x in L:
         by[x["level"]].append(x)
