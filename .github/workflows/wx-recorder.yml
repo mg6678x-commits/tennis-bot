@@ -1,0 +1,32 @@
+name: wx-recorder
+# Weather markets: Polymarket US prices every 5 min, NBM forecasts hourly, official results.
+# Paper research only - no orders, no keys.
+on:
+  schedule:
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+concurrency:
+  group: wx-recorder
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Record weather prices + forecasts (paper only)
+        run: timeout 345m python tools/wx_recorder.py || true
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "tennis-bot"
+          git config user.email "tennis-bot@users.noreply.github.com"
+          git add -A data/weather || true
+          git commit -m "wx recorder $(date -u +%Y-%m-%d_%H%M)" || exit 0
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done
