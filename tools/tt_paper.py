@@ -19,15 +19,29 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from functools import lru_cache
 
+import tt_live   # real orders (only when TT_LIVE_ON exists and keys are set)
+
 MIN_PRICE = float(os.environ.get("TT_MIN_PRICE", "0.50"))
 MIN_EDGE = float(os.environ.get("TT_MIN_EDGE", "0.08"))
 MAX_SPREAD = 0.06
+# Bet types that were negative in the paper test stay paper only (user rule, Dec 28 2026)
+PAPER_ONLY_LEAGUES = set(filter(None, os.environ.get("TT_PAPER_ONLY_LEAGUES", "setkamecz,setkawoua").split(",")))
+# live only in leagues that were positive in the paper test; anything new (e.g. czechligapro) stays paper
+LIVE_LEAGUES = set(filter(None, os.environ.get("TT_LIVE_LEAGUES", "setkameua,setkamemd,ttelite").split(",")))
+PAPER_ONLY_SETS = {int(x) for x in os.environ.get("TT_PAPER_ONLY_SETS", "5").split(",") if x.strip()}
+LIVE_MIN_EDGE = 0.06       # live: fair minus our limit (real price + 1c) must still be 6c+
+
 FEE_THETA = 0.0695          # US API taker fee coefficient (same as tennis)
 DIR = "data/tt"
 BETS = f"{DIR}/paper_bets.csv"
 SETTLED = f"{DIR}/paper_settled.csv"
 PRIORS = f"{DIR}/paper_priors.csv"
 SUMMARY = f"{DIR}/paper_summary.txt"
+SET_BETS = f"{DIR}/paper_set_bets.csv"
+SET_SETTLED = f"{DIR}/paper_set_settled.csv"
+SET_SNAPS = f"{DIR}/set_snaps.csv"
+SET_COLS = ["time_utc", "slug", "set_market", "set_no", "player", "side", "score", "prior", "fair", "price", "edge",
+            "spread", "depth_shares"]
 BET_COLS = ["time_utc", "slug", "league", "player", "side", "score", "set_no", "prior", "fair",
             "snap_price", "price", "edge", "spread", "depth_shares", "book_ms"]
 
@@ -118,6 +132,7 @@ class Paper:
         self.log = log
         self.prior = {r["slug"]: float(r["prior"]) for r in _read(PRIORS)}
         self.taken = {(r["slug"], r["side"]) for r in _read(BETS)}
+        self.taken_sets = {(r["slug"], int(r["set_no"]), r["side"]) for r in _read(SET_BETS)}
 
     def see(self, ev, mslug, long_name, short_name, live, score, bid, offer, kind):
         """Called for every snapshot of a table tennis moneyline."""
@@ -156,12 +171,158 @@ class Paper:
                     continue
                 self.taken.add((slug, side))
                 edge = fair - real
+                self._maybe_live(slug, mslug, name, side, sa + sb + 1, fair, real, score)
                 _write(BETS, BET_COLS, [t0.isoformat(), slug, slug.split("-")[0].replace("aec", ""), name, side, score,
                                         sa + sb + 1, self.prior[slug], round(fair, 4), round(price, 4), round(real, 4),
                                         round(edge, 4), round(spread, 4), round(depth, 2), ms])
                 self.log("TT-PAPER", name, f"{score} fair {fair:.2f} price {real:.2f} (snap {price:.2f}) edge {edge*100:.1f}c")
         except Exception as e:  # noqa  (never break the recorder)
             self.log("tt paper error", repr(e))
+
+    # ------------------------------------------------------------------ live (real orders)
+    def _live_state(self):
+        """(open live bets, today's settled live P/L) from data/tt/live_orders.csv + results."""
+        res = {r["slug"]: r for r in _read(f"{DIR}/rec_results.csv")}
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        open_n, day_pl = 0, 0.0
+        for o in tt_live.rows():
+            try:
+                sh, px = float(o["filled_shares"] or 0), float(o["fill_px"] or 0)
+            except ValueError:
+                continue
+            if sh <= 0:
+                continue
+            wl = winner_long((res.get(o["slug"]) or {}).get("final_score"))
+            if wl is None:
+                open_n += 1
+                continue
+            won = wl if o["side"] == "long" else not wl
+            if o["time_utc"][:10] == today:
+                day_pl += sh * ((1 if won else 0) - px) - FEE_THETA * sh * px * (1 - px)
+        return open_n, day_pl
+
+    def _maybe_live(self, slug, mslug, name, side, set_no, fair, real, score):
+        league = slug.split("-")[0].replace("aec", "")
+        why = None
+        if not tt_live.enabled():
+            return
+        if league in PAPER_ONLY_LEAGUES or league not in LIVE_LEAGUES:
+            why = f"paper only: league {league}"
+        elif set_no in PAPER_ONLY_SETS:
+            why = f"paper only: set {set_no}"
+        limit = round(real + 0.01, 2)
+        if not why and (fair - limit < LIVE_MIN_EDGE or limit >= 0.97):
+            why = f"edge too small at the real price ({(fair - limit) * 100:.1f}c)"
+        if not why:
+            open_n, day_pl = self._live_state()
+            if day_pl <= -tt_live.DAILY_STOP:
+                why = f"daily stop (today {day_pl:+.2f})"
+            elif open_n >= tt_live.MAX_OPEN:
+                why = f"{open_n} bets already open"
+        if why:
+            self.log("TT-LIVE skip", name, why)
+            return
+        filled, px, note, qty = tt_live.buy(mslug, side, limit)
+        tt_live.record(slug=slug, market=mslug, player=name, side=side, set_no=set_no, fair=round(fair, 4),
+                       limit=limit, qty=qty, status="filled" if filled else "no fill", filled_shares=filled,
+                       fill_px=px if px is not None else "", note=note[:240])
+        self.log("TT-LIVE BET" if filled else "TT-LIVE no fill", name, score,
+                 f"limit {limit:.2f} filled {filled} @ {px}", note[:80])
+
+    def live_summary(self):
+        res = {r["slug"]: r for r in _read(f"{DIR}/rec_results.csv")}
+        w = l = 0
+        pl = staked = 0.0
+        for o in tt_live.rows():
+            try:
+                sh, px = float(o["filled_shares"] or 0), float(o["fill_px"] or 0)
+            except ValueError:
+                continue
+            wl = winner_long((res.get(o["slug"]) or {}).get("final_score"))
+            if sh <= 0 or wl is None:
+                continue
+            won = wl if o["side"] == "long" else not wl
+            w += won
+            l += not won
+            staked += sh * px
+            pl += sh * ((1 if won else 0) - px) - FEE_THETA * sh * px * (1 - px)
+        if w + l:
+            return f"LIVE (real money): {w}-{l}  P/L ${pl:+.2f} on ${staked:.2f} bet ({pl / staked * 100:+.1f}%)"
+        return "LIVE (real money): no settled bets yet"
+
+    # ------------------------------------------------------------------ set winner markets (paper only)
+    def see_set(self, ev, set_market, set_no, yes_name, long_name, short_name, score, bid, offer, depth_bid,
+                depth_offer):
+        try:
+            slug = ev.get("slug", "")
+            if slug not in self.prior or bid == "" or offer == "":
+                return
+            bid, offer = float(bid), float(offer)
+            if not 0 < bid < offer < 1:
+                return
+            sa, sb, x, y = parse(score)
+            if sa + sb + 1 != set_no:
+                return
+            _write(SET_SNAPS, ["time_utc", "slug", "set_market", "set_no", "yes_player", "score", "bid", "offer"],
+                   [datetime.now(timezone.utc).isoformat(), slug, set_market, set_no, yes_name, score, bid, offer])
+            if offer - bid > MAX_SPREAD:
+                return
+            p = solve(self.prior[slug])
+            yes_is_long = bool(set(yes_name.lower().replace(",", " ").split()) &
+                               set(long_name.lower().replace(",", " ").split()))
+            fair_long = p_set(x, y, p)
+            fair_yes = fair_long if yes_is_long else 1 - fair_long
+            for side, name, price, fair, depth in (("yes", yes_name, offer, fair_yes, depth_offer),
+                                                   ("no", short_name if yes_is_long else long_name, 1 - bid,
+                                                    1 - fair_yes, depth_bid)):
+                key = (slug, set_no, side)
+                if key in self.taken_sets or price < MIN_PRICE or fair - price < MIN_EDGE:
+                    continue
+                self.taken_sets.add(key)
+                _write(SET_BETS, SET_COLS, [datetime.now(timezone.utc).isoformat(), slug, set_market, set_no, name, side,
+                                            score, self.prior[slug], round(fair, 4), round(price, 4),
+                                            round(fair - price, 4), round(offer - bid, 4), depth or 0])
+                self.log("TT-SET-PAPER", name, f"set {set_no}", score, f"fair {fair:.2f} price {price:.2f}")
+        except Exception as e:  # noqa
+            self.log("tt set paper error", repr(e))
+
+    def settle_sets(self, results_path=f"{DIR}/rec_results.csv"):
+        try:
+            done = {(r["slug"], r["set_no"], r["side"]) for r in _read(SET_SETTLED)}
+            res = {r["slug"]: r for r in _read(results_path)}
+            g = defaultdict(lambda: [0, 0, 0.0])
+            for b in _read(SET_BETS):
+                k = (b["slug"], b["set_no"], b["side"])
+                r = res.get(b["slug"])
+                if k in done or not r:
+                    continue
+                sets = re.findall(r"(\d+)\s*-\s*(\d+)", r.get("final_score") or "")
+                n = int(b["set_no"])
+                if len(sets) < n or winner_long(r.get("final_score")) is None:
+                    continue
+                a, c = map(int, sets[n - 1])
+                long_won_set = a > c
+                yes_is_long = bool(set(b["player"].lower().replace(",", " ").split()) &
+                                   set((r.get("long") or "").lower().replace(",", " ").split()))
+                player_is_long = yes_is_long  # player column is the side we backed
+                won = long_won_set if player_is_long else not long_won_set
+                px = float(b["price"])
+                pl = ((1 / px - 1) if won else -1) - fee(px) / px
+                _write(SET_SETTLED, SET_COLS + ["won", "pl_per_1"], [b[c2] for c2 in SET_COLS] + [int(won), round(pl, 4)])
+                done.add(k)
+            for r in _read(SET_SETTLED):
+                for key in ("ALL", f"set {r['set_no']}"):
+                    v = g[key]
+                    v[0] += int(r["won"])
+                    v[1] += 1
+                    v[2] += float(r["pl_per_1"])
+            lines = ["", "SET WINNER (paper only):"]
+            for k, (w, n, pl) in sorted(g.items(), key=lambda kv: (kv[0] != "ALL", kv[0])):
+                lines.append(f"{k:24s} {w}-{n - w}  ROI {pl / n * 100:+.1f}%")
+            return lines
+        except Exception as e:  # noqa
+            self.log("tt set settle error", repr(e))
+            return []
 
     def settle(self, results_path=f"{DIR}/rec_results.csv"):
         """Grade every open paper bet that has a final score; rewrite the summary."""
@@ -202,5 +363,8 @@ class Paper:
             lines.append(f"{k:24s} {w}-{n - w}  ROI {pl / n * 100:+.1f}%  ({pl:+.2f} per $1 bets)")
         open_n = len(_read(BETS)) - len(rows)
         lines.append(f"open: {open_n}")
+        lines.append("")
+        lines.append(self.live_summary())
+        lines += self.settle_sets()
         with open(SUMMARY, "w") as f:
             f.write("\n".join(lines) + "\n")

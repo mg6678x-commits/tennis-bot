@@ -8,6 +8,7 @@ When a match ends it writes its final score to results. Files (one per UTC day):
 """
 import csv
 import os
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -135,7 +136,38 @@ def snap(tag, evs, kind, now):
                      lg, sh, live, period, elapsed, score, bid, offer, last], COLS)
         if tag == "table-tennis" and PAPER:
             PAPER.see(ev, mslug, lg, sh, live, score, bid, offer, kind)
+            if kind == "live" and str(live) == "True":
+                set_check(ev, lg, sh, score)
     return len(jobs)
+
+
+SET_EVERY = 30          # seconds between set-market checks per match
+_last_set = {}
+
+
+def set_check(ev, long_name, short_name, score):
+    """Paper only: price the current set's winner market ('Will X win set N against Y?')."""
+    slug = ev.get("slug", "")
+    if time.time() - _last_set.get(slug, 0) < SET_EVERY or not ev.get("id"):
+        return
+    _last_set[slug] = time.time()
+    try:
+        from tt_paper import parse
+        sa, sb, x, y = parse(score)
+        n = sa + sb + 1
+        if (sa, sb, x, y) == (0, 0, 0, 0) or n > 5:
+            return
+        full = (get(f"/v1/events/{ev['id']}") or {}).get("event") or {}
+        m = next((m for m in full.get("markets") or [] if str(m.get("slug", "")).endswith(f"-sw{n}")), None)
+        if not m:
+            return
+        q = re.match(r"\s*Will (.+?) win set (\d+) against (.+?)\?", m.get("question") or "")
+        if not q or int(q.group(2)) != n:
+            return
+        bid, offer, _, bq, oq = book_full(m["slug"])
+        PAPER.see_set(ev, m["slug"], n, q.group(1).strip(), long_name, short_name, score, bid, offer, bq, oq)
+    except Exception as e:  # noqa
+        print("set check error", slug, repr(e)[:100], flush=True)
 
 
 def main():

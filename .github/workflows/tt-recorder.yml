@@ -17,9 +17,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests
-      - name: Record table tennis + Valorant (paper only, no bets)
+      - run: pip install requests cryptography
+      - name: Record table tennis + Valorant; TT bot (real bets only when TT_LIVE_ON exists)
         run: timeout 345m python tools/tt_recorder.py || true
+        env:
+          PM_US_KEY_ID: ${{ secrets.PM_US_KEY_ID }}
+          PM_US_SECRET: ${{ secrets.PM_US_SECRET }}
+          TT_LIVE_MODE: ${{ vars.TT_LIVE_MODE }}
+          TT_STAKE: ${{ vars.TT_STAKE }}
+          TT_DAILY_STOP: ${{ vars.TT_DAILY_STOP }}
+          TT_MAX_OPEN: ${{ vars.TT_MAX_OPEN }}
       - name: Save
         if: always()
         run: |
