@@ -16,6 +16,7 @@ import csv
 import math
 import os
 import re
+import time
 from collections import defaultdict
 from datetime import datetime, timezone
 from functools import lru_cache
@@ -44,6 +45,11 @@ SET_ORDERS = "data/tt/live_set_orders.csv"
 SET_ORDER_COLS = ["time_utc", "slug", "set_market", "set_no", "player", "side", "score", "fair", "price", "limit",
                   "qty", "status", "filled_shares", "fill_px", "note"]
 GATEWAY = "https://gateway.polymarket.us"
+# Dec 29 2026 (user OK): look at the price again ~1 s before a real order and skip if our side got 4c+
+# cheaper. A sudden drop means the other player just won points the score feed hasn't shown yet: all 3
+# live fills 4c+ under the price seen lost (Danyliuk, Ponomarenko, Chumak), all 9 winners filled within 3c.
+RECHECK_WAIT = float(os.environ.get("TT_RECHECK_WAIT", "") or 1.0)
+RECHECK_DROP = float(os.environ.get("TT_RECHECK_DROP", "") or 0.04)
 
 FEE_THETA = 0.0695          # US API taker fee coefficient (same as tennis)
 DIR = "data/tt"
@@ -194,6 +200,20 @@ class Paper:
             self.log("tt paper error", repr(e))
 
     # ------------------------------------------------------------------ live (real orders)
+    def _recheck(self, mslug, side, seen):
+        """None if the price still stands, else why to skip. side: long/short (or yes/no)."""
+        if RECHECK_WAIT <= 0:
+            return None
+        time.sleep(RECHECK_WAIT)
+        try:
+            bid, offer = self.book_fn(mslug)[:2]
+            now = float(offer) if side in ("long", "yes") else 1 - float(bid)
+        except (TypeError, ValueError, IndexError):
+            return "price recheck: no book"
+        if now <= seen - RECHECK_DROP + 1e-9:
+            return f"price dropped {seen:.2f} -> {now:.2f} in {RECHECK_WAIT:.0f}s (news against us)"
+        return None
+
     def _live_state(self):
         """(open live bets, today's settled live P/L) from data/tt/live_orders.csv + results."""
         res = {r["slug"]: r for r in _read(f"{DIR}/rec_results.csv")}
@@ -233,6 +253,8 @@ class Paper:
                 why = f"daily stop (today {day_pl:+.2f})"
             elif open_n >= tt_live.MAX_OPEN:
                 why = f"{open_n} bets already open"
+        if not why:
+            why = self._recheck(mslug, side, real)
         if why:
             self.log("TT-LIVE skip", name, why)
             return
@@ -356,6 +378,8 @@ class Paper:
                     why = f"daily stop (today {day_pl:+.2f})"
                 elif open_n >= SET_MAX_OPEN:
                     why = f"{open_n} set bets already open"
+            if not why:
+                why = self._recheck(mslug, side, real)
             if why:
                 self.log("TT-SET-LIVE skip", name, f"set {set_no}", why)
                 return
