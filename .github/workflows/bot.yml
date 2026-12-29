@@ -47,7 +47,9 @@ jobs:
           PM_MAX_OPEN: ${{ vars.PM_MAX_OPEN }}
           MODE: ${{ github.event.inputs.mode || vars.BOT_MODE || 'discover' }}
           RUN_SECONDS: "20400"  # 5h40m, leaves time to save data before the 355-min limit
-        run: python bot.py
+        # tools/autosave.py: saves data/ every 30 min and restarts the bot by itself within ~5 min when
+        # code or a switch file (PAUSE_LIVE, PREMATCH_LIVE_ON) changes on main (Dec 29 2026)
+        run: python tools/autosave.py --name tennis-bot --seconds "$RUN_SECONDS" --save data --watch ':(glob)*.py' --watch requirements.txt --watch PAUSE_LIVE --watch PREMATCH_LIVE_ON -- python bot.py
       - name: Fill in missing winners from Polymarket
         if: always()
         continue-on-error: true
@@ -59,10 +61,10 @@ jobs:
           git config user.email "tennis-bot@users.noreply.github.com"
           if [ -d data ]; then git add data/; fi
           if git diff --cached --quiet; then
-            echo "nothing new to save"
-            exit 0
+            echo "nothing new to commit (autosave may have saved it already); pushing anything left"
+          else
+            git commit -m "data $(date -u +%Y-%m-%d_%H%M)"
           fi
-          git commit -m "data $(date -u +%Y-%m-%d_%H%M)"
           # If another run pushed first, keep both; on a clash keep this run's copy
           # so a run's data is never thrown away again.
           for i in 1 2 3 4 5; do

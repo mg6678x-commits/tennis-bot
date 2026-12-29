@@ -186,7 +186,7 @@ def main():
         PAPER = Paper(book_full, log=lambda *a: print(datetime.now(timezone.utc).strftime("%H:%M:%S"), *a, flush=True))
         PAPER.settle()
     last_pre = 0.0
-    while time.time() - t0 < RUN_SECONDS:
+    while time.time() - t0 < RUN_SECONDS and not os.path.exists(".stop_requested"):   # autosave.py restart
         loop = time.time()
         now = datetime.now(timezone.utc)
         for t in TAGS:

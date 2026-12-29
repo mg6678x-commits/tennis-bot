@@ -37,6 +37,7 @@ import prematch_watch
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 MODE = os.environ.get("MODE", "discover").strip().lower()
 RUN_SECONDS = int(os.environ.get("RUN_SECONDS", str(5 * 3600 + 50 * 60)))
+STOP_FILE = ".stop_requested"   # Dec 29 2026: tools/autosave.py creates it to restart the bot on new code
 DISCOVER_SECONDS = int(os.environ.get("DISCOVER_SECONDS", "1200"))
 TENNIS_WORDS = [w.strip() for w in os.environ.get(
     "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger,utr").lower().split(",")]
@@ -1196,11 +1197,11 @@ async def run():
     lag_task = asyncio.create_task(bot.lag.loop(end))  # score-lag test (no bets)
     sharp_task = asyncio.create_task(  # pre-match check against Pinnacle
         sharp.loop(end, bot.markets, match_side, push, log)) if MODE == "alert" else None
-    while time.time() < end:
+    while time.time() < end and not os.path.exists(STOP_FILE):
         try:
             async with websockets.connect(SPORTS_WS, ping_interval=None) as ws:
                 log("connected")
-                while time.time() < end:
+                while time.time() < end and not os.path.exists(STOP_FILE):
                     try:
                         raw = await asyncio.wait_for(ws.recv(), timeout=30)
                     except asyncio.TimeoutError:

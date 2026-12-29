@@ -189,7 +189,7 @@ def main():
     n = record_prices(datetime.now(timezone.utc), seen, True)
     print("prices", n, "stations", sorted(STATIONS), flush=True)
     print("cli new rows", record_cli(), flush=True)
-    while time.time() - t0 < RUN_SECONDS:
+    while time.time() - t0 < RUN_SECONDS and not os.path.exists(".stop_requested"):   # autosave.py restart
         loop = time.time()
         now = datetime.now(timezone.utc)
         try:
@@ -202,7 +202,8 @@ def main():
                 print(now.strftime("%H:%M"), "prices", n, "nbm rows", record_nbm(now), flush=True)
         except Exception as e:  # noqa
             print("error", repr(e)[:200], flush=True)
-        time.sleep(max(5, 300 - (time.time() - loop)))
+        while time.time() - loop < 300 and not os.path.exists(".stop_requested"):
+            time.sleep(5)
     print("cli new rows", record_cli(), flush=True)
 
 
