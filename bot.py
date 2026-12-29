@@ -51,6 +51,9 @@ PAPER_PREMATCH_LOG = "data/paper_prematch_log.csv"  # silent test (Dec 19 2026):
 PAPER_PREMATCH_V2_LOG = "data/paper_prematch_v2_log.csv"
 PREMATCH_V2_COLS = ["time_utc", "game", "side", "prior", "score", "level", "tour", "title", "us_slug", "us_ask",
                     "us_bid_long", "us_offer_long"]
+PAPER_FILTERED_LOG = "data/paper_filtered_log.csv"   # Dec 29 2026: W35 / first-round edge alerts (paper only)
+EDGE_SKIP_LEVELS = set(filter(None, os.environ.get("EDGE_SKIP_LEVELS", "W35").split(",")))
+EDGE_SKIP_R32 = os.environ.get("EDGE_SKIP_R32", "1") == "1"
 PAPER_SET2_TIGHT_LOG = "data/paper_set2_tight_log.csv"  # skipped (Dec 24 2026): won set 1, level/behind in set 2
 PAPER_DOG45_LOG = "data/paper_dogs45_log.csv"       # silent test (Dec 19 2026): live underdogs 45-50c with 12%+ edge
 PAPER_DOG_LOG = "data/paper_dogs_log.csv"  # silent test: old underdog rule + 30% stop, no phone alert
@@ -413,6 +416,7 @@ class Bot:
         self.sample_slugs = []
         self.unparsed = {}
         self.alerted = set()  # matches already alerted (also from earlier runs)
+        self.filtered = set()     # (slug, side) edge alerts skipped by the W35 / R32 filters
         self.set2_tight = set()   # (slug, side) set-2 edge spots skipped this run
         self.set2_bet = set()   # matches with a set 2 winner bet this run
         self.retry = {}       # (kind, slug) -> {"first", "last", "tries"}: live retries after a miss
@@ -752,6 +756,28 @@ class Bot:
             lvl = level_of((info or {}).get("title", ""), slug)
             if edge < MIN_EDGE_BY_LEVEL.get(lvl, 0):
                 continue   # weak women's ITF levels need a bigger edge (user OK Dec 18 2026)
+            # Dec 29 2026 (user OK): no live edge bets on W35 or in first rounds (R32). On US prices,
+            # Dec 17-29: those went 49-28 -6.8%; everything else 90-38 +7.0%. Paper-logged only.
+            skip = ""
+            if lvl in EDGE_SKIP_LEVELS:
+                skip = f"level {lvl}"
+            elif EDGE_SKIP_R32:
+                try:
+                    us = us_market.find(slug, g.get("homeTeam"), g.get("awayTeam"))
+                    if us and us_market.round_of(us) == "32":
+                        skip = "first round (R32)"
+                except Exception:
+                    pass
+            if skip:
+                if (slug, side) not in self.filtered:
+                    self.filtered.add((slug, side))
+                    self._paper_write(PAPER_FILTERED_LOG, ["time_utc", "game", "side", "score", "price", "edge",
+                                                           "level", "reason"],
+                                      [datetime.now(timezone.utc).isoformat(), slug,
+                                       g.get("homeTeam") if side == 0 else g.get("awayTeam"),
+                                       " ".join(f"{a}-{b}" for a, b in sets), price, round(edge, 4), lvl, skip])
+                    log("SKIP-FILTER", slug, side, skip)
+                continue
             # Dec 24 2026 (user OK): no match-winner edge bets in set 2 when our player won set 1
             # but is level or behind in set 2 (39-16, about -7% ROI). Paper-logged only.
             if os.environ.get("SET2_TIGHT_SKIP", "1") == "1" and len(sets) == 2 and set_done(*sets[0]):

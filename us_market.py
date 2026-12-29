@@ -157,3 +157,20 @@ def ask_for(us, player):
     if _same(player, us["long"]):
         return offer, bid, offer, "long"
     return (round(1 - bid, 4) if bid is not None else None), bid, offer, "short"
+
+
+_ROUNDS = {}
+
+
+def round_of(us):
+    """Tournament round of a US match ("32", "16", "Quarterfinals", ...) from its event page, cached."""
+    eid = (us or {}).get("event")
+    if not eid:
+        return ""
+    if eid not in _ROUNDS:
+        try:
+            d = requests.get(f"{GATEWAY}/v1/events/{eid}", timeout=8).json().get("event") or {}
+            _ROUNDS[eid] = str(((d.get("eventState") or {}).get("tennisState") or {}).get("round") or "")
+        except Exception:
+            return ""          # try again next time
+    return _ROUNDS[eid]
