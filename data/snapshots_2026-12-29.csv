@@ -1270,3 +1270,619 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-29T07:08:10+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 2-0,0.44,0.57,0.43,0.56,0.56,0.4207
 2026-12-29T07:09:11+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 3-1,0.98,0.026,0.974,0.02,0.81,0.9708
 2026-12-29T07:09:11+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 2-0,0.43,0.58,0.42,0.57,0.56,0.4207
+2026-12-29T07:12:27+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 3-1,0.979,0.024,0.976,0.021,0.81,0.9708
+2026-12-29T07:12:27+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 2-0,0.42,0.59,0.41,0.58,0.56,0.4207
+2026-12-29T07:13:29+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 3-1,0.992,0.023,0.976,0.02,0.81,0.9708
+2026-12-29T07:13:29+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 2-0,0.37,0.64,0.35,0.63,0.56,0.4207
+2026-12-29T07:14:30+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 3-1,0.978,0.025,0.975,0.023,0.81,0.9708
+2026-12-29T07:14:30+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 2-0,0.39,0.62,0.38,0.61,0.56,0.4207
+2026-12-29T07:15:31+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 3-1,0.973,0.038,0.962,0.027,0.81,0.9708
+2026-12-29T07:15:31+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 3-0,0.45,0.56,0.44,0.55,0.56,0.4743
+2026-12-29T07:16:32+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 3-2,0.959,0.045,0.954,0.041,0.81,0.9464
+2026-12-29T07:16:32+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 3-0,0.46,0.55,0.45,0.54,0.56,0.4743
+2026-12-29T07:17:33+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 3-0,0.45,0.56,0.44,0.55,0.56,0.4743
+2026-12-29T07:18:34+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 3-2,0.97,0.039,0.961,0.03,0.81,0.9464
+2026-12-29T07:18:34+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 3-0,0.44,0.57,0.43,0.56,0.56,0.4743
+2026-12-29T07:19:35+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 3-0,0.49,0.52,0.48,0.51,0.56,0.4743
+2026-12-29T07:20:36+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 3-0,0.45,0.56,0.44,0.55,0.56,0.4743
+2026-12-29T07:21:37+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-2,0.969,0.034,0.966,0.031,0.81,0.9748
+2026-12-29T07:21:37+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 3-1,0.45,0.56,0.44,0.55,0.56,0.4333
+2026-12-29T07:23:39+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-1,0.49,0.52,0.48,0.51,0.56,0.4903
+2026-12-29T07:24:40+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-1,0.5,0.51,0.49,0.5,0.56,0.4903
+2026-12-29T07:25:41+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-2,0.98,0.024,0.976,0.02,0.81,0.9748
+2026-12-29T07:25:41+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-1,0.51,0.5,0.5,0.49,0.56,0.4903
+2026-12-29T07:26:42+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-1,0.53,0.48,0.52,0.47,0.56,0.4903
+2026-12-29T07:27:43+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-2,0.968,0.035,0.965,0.032,0.81,0.9748
+2026-12-29T07:27:43+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-1,0.49,0.52,0.48,0.51,0.56,0.4903
+2026-12-29T07:28:44+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-3,0.958,0.045,0.955,0.042,0.81,0.9485
+2026-12-29T07:28:44+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-2,0.49,0.53,0.47,0.51,0.56,0.4517
+2026-12-29T07:29:44+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-2,0.49,0.52,0.48,0.51,0.56,0.4517
+2026-12-29T07:30:45+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-3,0.969,0.036,0.964,0.031,0.81,0.9485
+2026-12-29T07:30:45+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-2,0.47,0.54,0.46,0.53,0.56,0.4517
+2026-12-29T07:31:46+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-3,0.962,0.054,0.946,0.038,0.81,0.9485
+2026-12-29T07:31:46+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 4-2,0.52,0.49,0.51,0.48,0.56,0.4517
+2026-12-29T07:32:47+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 5-2,0.52,0.49,0.51,0.48,0.56,0.5117
+2026-12-29T07:32:47+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-3,0.05,0.96,0.04,0.95,0.17,0.0884
+2026-12-29T07:33:49+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-3,0.899,0.105,0.895,0.101,0.81,0.9485
+2026-12-29T07:34:50+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-4,0.918,0.085,0.915,0.082,0.81,0.9013
+2026-12-29T07:34:50+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-3,0.04,0.97,0.03,0.96,0.17,0.0884
+2026-12-29T07:35:52+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-4,0.94,0.065,0.935,0.058,0.81,0.9013
+2026-12-29T07:35:52+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 5-3,0.5,0.51,0.49,0.5,0.56,0.4817
+2026-12-29T07:35:52+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-4,0.038,0.969,0.031,0.962,0.17,0.0758
+2026-12-29T07:36:53+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-4,0.95,0.055,0.945,0.05,0.81,0.9013
+2026-12-29T07:36:53+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 5-3,0.52,0.49,0.51,0.48,0.56,0.4817
+2026-12-29T07:36:53+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.89,0.12,0.88,0.11,0.665,0.8054
+2026-12-29T07:37:55+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-4,0.9,0.105,0.895,0.1,0.81,0.9013
+2026-12-29T07:37:55+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 5-3,0.53,0.49,0.51,0.47,0.56,0.4817
+2026-12-29T07:37:55+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-4,0.024,0.978,0.022,0.976,0.17,0.0758
+2026-12-29T07:37:55+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.9,0.11,0.89,0.1,0.665,0.8054
+2026-12-29T07:38:57+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 4-4,0.93,0.074,0.921,0.069,0.81,0.9013
+2026-12-29T07:38:57+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 5-3,0.55,0.46,0.56,0.43,0.56,0.4817
+2026-12-29T07:38:57+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-5,0.022,0.979,0.021,0.978,0.17,0.0702
+2026-12-29T07:39:59+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-4,0.967,0.037,0.963,0.033,0.81,0.9568
+2026-12-29T07:39:59+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 0-0,0.56,0.45,0.55,0.44,0.56,0.5401
+2026-12-29T07:41:01+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 1-0,0.66,0.35,0.65,0.34,0.56,0.6612
+2026-12-29T07:41:01+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.89,0.12,0.88,0.11,0.665,0.8054
+2026-12-29T07:42:03+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-4,0.995,0.01,0.99,0.005,0.81,0.9568
+2026-12-29T07:42:03+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 2-1,0.65,0.36,0.64,0.35,0.56,0.6715
+2026-12-29T07:42:03+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.88,0.13,0.87,0.12,0.665,0.8054
+2026-12-29T07:43:04+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 3-2,0.67,0.34,0.66,0.33,0.56,0.6872
+2026-12-29T07:43:04+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.9,0.11,0.89,0.1,0.665,0.8054
+2026-12-29T07:44:06+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 3-3,0.55,0.46,0.54,0.45,0.56,0.5297
+2026-12-29T07:44:06+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 0-0,0.026,0.978,0.022,0.974,0.17,0.0687
+2026-12-29T07:44:06+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.89,0.12,0.88,0.11,0.665,0.8054
+2026-12-29T07:45:08+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-4,0.98,0.038,0.962,0.02,0.81,0.9568
+2026-12-29T07:45:08+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 3-4,0.41,0.6,0.4,0.59,0.56,0.3347
+2026-12-29T07:45:08+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.9,0.11,0.89,0.1,0.665,0.8054
+2026-12-29T07:46:10+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.908,0.095,0.905,0.092,0.81,0.8972
+2026-12-29T07:46:10+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 4-5,0.42,0.6,0.4,0.58,0.56,0.2687
+2026-12-29T07:46:10+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.87,0.14,0.86,0.13,0.665,0.8054
+2026-12-29T07:47:12+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.93,0.075,0.914,0.067,0.81,0.8972
+2026-12-29T07:47:12+00:00,itf-uchiji1-kuwata1-2026-12-29,itf-uchiji1-kuwata1-2026-12-29,women,Maiko Uchijima,Hiroko Kuwata,4-6 6-3 4-6,0.15,0.86,0.14,0.85,0.56,0.0
+2026-12-29T07:47:12+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 0-0,0.035,0.966,0.034,0.965,0.17,0.0687
+2026-12-29T07:47:12+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.88,0.13,0.87,0.12,0.665,0.8054
+2026-12-29T07:48:14+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.878,0.126,0.874,0.122,0.81,0.8972
+2026-12-29T07:48:14+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-0,0.048,0.959,0.041,0.952,0.17,0.1011
+2026-12-29T07:48:14+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,3-0,0.89,0.12,0.88,0.11,0.665,0.8054
+2026-12-29T07:49:15+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.859,0.147,0.853,0.141,0.81,0.8972
+2026-12-29T07:49:15+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-0,0.9,0.11,0.89,0.1,0.665,0.8322
+2026-12-29T07:50:17+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.889,0.119,0.881,0.111,0.81,0.8972
+2026-12-29T07:50:17+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-0,0.92,0.09,0.91,0.08,0.665,0.8322
+2026-12-29T07:51:18+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.928,0.078,0.922,0.072,0.81,0.8972
+2026-12-29T07:51:18+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-0,0.057,0.949,0.051,0.943,0.17,0.1011
+2026-12-29T07:51:18+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-0,0.91,0.1,0.9,0.09,0.665,0.8322
+2026-12-29T07:52:20+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.859,0.149,0.851,0.141,0.81,0.8972
+2026-12-29T07:52:20+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-0,0.08,0.93,0.07,0.92,0.17,0.1011
+2026-12-29T07:52:20+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-0,0.9,0.11,0.89,0.1,0.665,0.8322
+2026-12-29T07:53:21+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 5-5,0.882,0.128,0.872,0.118,0.81,0.8972
+2026-12-29T07:53:21+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-0,0.064,0.939,0.061,0.936,0.17,0.1011
+2026-12-29T07:53:21+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-1,0.89,0.12,0.88,0.11,0.665,0.8157
+2026-12-29T07:54:22+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-5,0.966,0.039,0.961,0.034,0.81,0.9534
+2026-12-29T07:54:22+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-0,0.079,0.935,0.07,0.92,0.17,0.1011
+2026-12-29T07:55:24+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-0,0.059,0.949,0.051,0.941,0.17,0.1011
+2026-12-29T07:55:24+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-1,0.9,0.11,0.89,0.1,0.665,0.8157
+2026-12-29T07:56:25+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-5,0.939,0.073,0.927,0.061,0.81,0.9534
+2026-12-29T07:56:25+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-1,0.052,0.949,0.051,0.948,0.17,0.0731
+2026-12-29T07:56:25+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-1,0.91,0.1,0.9,0.09,0.665,0.8157
+2026-12-29T07:57:27+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-5,0.9,0.115,0.885,0.1,0.81,0.9534
+2026-12-29T07:57:27+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-1,0.039,0.969,0.031,0.961,0.17,0.0731
+2026-12-29T07:57:27+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,4-1,0.9,0.12,0.88,0.1,0.665,0.8157
+2026-12-29T07:58:28+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-5,0.945,0.061,0.939,0.055,0.81,0.9534
+2026-12-29T07:58:28+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,5-1,0.91,0.1,0.9,0.09,0.665,0.8408
+2026-12-29T07:59:30+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.845,0.16,0.84,0.156,0.81,0.8893
+2026-12-29T07:59:30+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-2,0.028,0.975,0.025,0.972,0.17,0.0472
+2026-12-29T07:59:30+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,5-1,0.92,0.09,0.91,0.08,0.665,0.8408
+2026-12-29T08:00:31+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.854,0.173,0.827,0.146,0.81,0.8893
+2026-12-29T08:00:31+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,5-1,0.93,0.08,0.92,0.07,0.665,0.8408
+2026-12-29T08:01:33+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.748,0.26,0.74,0.252,0.81,0.8893
+2026-12-29T08:01:33+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 0-0,0.92,0.09,0.91,0.08,0.665,0.8494
+2026-12-29T08:02:34+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.837,0.169,0.831,0.163,0.81,0.8893
+2026-12-29T08:03:35+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.888,0.12,0.88,0.112,0.81,0.8893
+2026-12-29T08:03:35+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 0-0,0.93,0.09,0.91,0.07,0.665,0.8494
+2026-12-29T08:04:37+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.838,0.169,0.831,0.162,0.81,0.8893
+2026-12-29T08:04:37+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-2,0.019,0.992,0.008,0.981,0.17,0.0472
+2026-12-29T08:04:37+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 0-0,0.9,0.11,0.89,0.1,0.665,0.8494
+2026-12-29T08:05:38+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.77,0.237,0.763,0.23,0.81,0.8893
+2026-12-29T08:05:38+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-3,0.021,0.989,0.011,0.979,0.17,0.0255
+2026-12-29T08:05:38+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 0-1,0.86,0.15,0.85,0.14,0.665,0.7986
+2026-12-29T08:06:40+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.863,0.166,0.834,0.138,0.81,0.8893
+2026-12-29T08:06:40+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 1-3,0.028,0.979,0.021,0.972,0.17,0.0255
+2026-12-29T08:06:40+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 0-1,0.87,0.14,0.86,0.13,0.665,0.7986
+2026-12-29T08:07:41+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-6,0.759,0.262,0.738,0.241,0.81,0.8893
+2026-12-29T08:07:41+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 2-3,0.027,0.975,0.025,0.973,0.17,0.0475
+2026-12-29T08:07:41+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 0-1,0.89,0.12,0.88,0.11,0.665,0.7986
+2026-12-29T08:08:43+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 0-0,0.598,0.408,0.592,0.402,0.81,0.7211
+2026-12-29T08:08:43+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 0-1,0.9,0.11,0.89,0.1,0.665,0.7986
+2026-12-29T08:09:44+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 0-0,0.628,0.384,0.616,0.372,0.81,0.7211
+2026-12-29T08:09:44+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-1,0.92,0.09,0.91,0.08,0.665,0.846
+2026-12-29T08:10:45+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 0-0,0.643,0.358,0.642,0.357,0.81,0.7211
+2026-12-29T08:10:45+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-1,0.94,0.07,0.93,0.06,0.665,0.846
+2026-12-29T08:11:47+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 1-1,0.643,0.358,0.642,0.357,0.81,0.7052
+2026-12-29T08:11:47+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-1,0.92,0.09,0.91,0.08,0.665,0.846
+2026-12-29T08:12:48+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 3-1,0.793,0.208,0.792,0.207,0.81,0.8952
+2026-12-29T08:12:48+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-1,0.9,0.12,0.88,0.1,0.665,0.846
+2026-12-29T08:13:50+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 4-1,0.882,0.127,0.873,0.118,0.81,0.9559
+2026-12-29T08:13:50+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 2-4,0.015,0.992,0.008,0.985,0.17,0.0221
+2026-12-29T08:13:50+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-2,0.86,0.15,0.85,0.14,0.665,0.7893
+2026-12-29T08:14:51+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 5-1,0.937,0.066,0.934,0.063,0.81,0.9897
+2026-12-29T08:14:51+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 2-4,0.027,0.978,0.022,0.973,0.17,0.0221
+2026-12-29T08:14:51+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-2,0.84,0.17,0.83,0.16,0.665,0.7893
+2026-12-29T08:15:53+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 5-1,0.967,0.037,0.963,0.033,0.81,0.9897
+2026-12-29T08:15:53+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 2-4,0.023,0.99,0.01,0.977,0.17,0.0221
+2026-12-29T08:15:53+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-2,0.81,0.2,0.8,0.19,0.665,0.7893
+2026-12-29T08:16:54+00:00,itf-leong1-sadiq1-2026-12-29,itf-leong1-sadiq1-2026-12-29,women,Shihomi Li Xuan Leong,Soha Sadiq,6-3 6-7 7-1,0.993,0.017,0.983,0.007,0.81,1.0
+2026-12-29T08:16:54+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 2-4,0.028,0.978,0.022,0.972,0.17,0.0221
+2026-12-29T08:16:54+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-2,0.79,0.23,0.77,0.21,0.665,0.7893
+2026-12-29T08:17:55+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 3-4,0.028,0.975,0.025,0.972,0.17,0.046
+2026-12-29T08:17:55+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-3,0.78,0.23,0.77,0.22,0.665,0.7274
+2026-12-29T08:19:57+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 1-3,0.79,0.22,0.78,0.21,0.665,0.7274
+2026-12-29T08:20:58+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 2-3,0.8,0.21,0.79,0.2,0.665,0.7772
+2026-12-29T08:23:00+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 3-5,0.016,0.99,0.01,0.984,0.17,0.0152
+2026-12-29T08:24:01+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 2-3,0.84,0.17,0.83,0.16,0.665,0.7772
+2026-12-29T08:24:01+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",0-3,0.16,0.85,0.15,0.84,0.43,0.2643
+2026-12-29T08:25:03+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 3-5,0.003,0.998,0.002,0.997,0.17,0.0152
+2026-12-29T08:25:03+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 3-3,0.88,0.13,0.87,0.12,0.665,0.8383
+2026-12-29T08:25:03+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",0-3,0.17,0.85,0.15,0.42,0.43,0.2643
+2026-12-29T08:26:04+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 3-3,0.86,0.15,0.85,0.14,0.665,0.8383
+2026-12-29T08:26:04+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",2-3,0.34,0.75,0.25,0.66,0.4,0.3247
+2026-12-29T08:26:04+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",0-3,0.66,0.96,0.04,0.38,0.43,0.2643
+2026-12-29T08:27:06+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 4-5,0.023,0.986,0.014,0.977,0.17,0.0387
+2026-12-29T08:27:06+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 3-3,0.82,0.19,0.8,0.18,0.665,0.8383
+2026-12-29T08:27:06+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",2-3,0.34,0.68,0.32,0.66,0.4,0.3247
+2026-12-29T08:27:06+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",0-3,0.19,0.95,0.05,0.81,0.43,0.2643
+2026-12-29T08:28:08+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 3-3,0.88,0.13,0.87,0.12,0.665,0.8383
+2026-12-29T08:28:08+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",3-2,0.28,0.77,0.23,0.72,0.245,0.3311
+2026-12-29T08:28:08+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",1-3,0.21,0.96,0.04,0.79,0.43,0.3015
+2026-12-29T08:29:10+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 4-3,0.91,0.1,0.9,0.09,0.665,0.9049
+2026-12-29T08:29:10+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",2-3,0.34,0.69,0.31,0.66,0.4,0.3247
+2026-12-29T08:29:10+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",3-2,0.31,0.74,0.26,0.65,0.245,0.3311
+2026-12-29T08:29:10+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",1-3,0.22,0.96,0.04,0.79,0.43,0.3015
+2026-12-29T08:30:13+00:00,itf-ozeki1-pawlik1-2026-12-29,itf-ozeki1-pawlik1-2026-12-29,women,Michika Ozeki,Zuzanna Pawlikowska,0-6 4-5,0.009,0.998,0.002,0.992,0.17,0.0387
+2026-12-29T08:30:13+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",2-3,0.34,0.68,0.32,0.66,0.4,0.3247
+2026-12-29T08:30:13+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",3-2,0.35,0.73,0.27,0.65,0.245,0.3311
+2026-12-29T08:30:13+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",1-3,0.25,0.96,0.04,0.75,0.43,0.3015
+2026-12-29T08:31:15+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 4-3,0.9,0.11,0.89,0.1,0.665,0.9049
+2026-12-29T08:31:15+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-3,0.37,0.69,0.31,0.63,0.4,0.4079
+2026-12-29T08:31:15+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",3-2,0.39,0.71,0.29,0.61,0.245,0.3311
+2026-12-29T08:31:15+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",2-3,0.69,0.87,0.13,0.31,0.43,0.3581
+2026-12-29T08:32:17+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 4-3,0.93,0.08,0.92,0.07,0.665,0.9049
+2026-12-29T08:32:17+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-3,0.33,0.73,0.27,0.67,0.4,0.4079
+2026-12-29T08:32:17+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",4-2,0.43,0.63,0.37,0.57,0.245,0.417
+2026-12-29T08:32:17+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",2-3,0.31,0.84,0.16,0.72,0.43,0.3581
+2026-12-29T08:33:20+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 4-3,0.98,0.04,0.96,0.02,0.665,0.9049
+2026-12-29T08:33:20+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-3,0.33,0.69,0.31,0.67,0.4,0.4079
+2026-12-29T08:33:20+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",4-2,0.51,0.6,0.4,0.5,0.245,0.417
+2026-12-29T08:33:20+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",2-3,0.44,0.62,0.38,0.56,0.6,0.5049
+2026-12-29T08:33:20+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",2-3,0.28,0.91,0.09,0.72,0.43,0.3581
+2026-12-29T08:34:23+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-3,0.978,0.029,0.971,0.022,0.665,0.9657
+2026-12-29T08:34:23+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,3-2,0.57,0.44,0.56,0.43,0.495,0.5748
+2026-12-29T08:34:23+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-3,0.4,0.66,0.34,0.6,0.4,0.4079
+2026-12-29T08:34:23+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",4-2,0.44,0.58,0.42,0.56,0.245,0.417
+2026-12-29T08:34:23+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",2-3,0.4,0.71,0.29,0.6,0.6,0.5049
+2026-12-29T08:34:23+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",2-3,0.53,0.74,0.26,0.48,0.43,0.3581
+2026-12-29T08:35:25+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-3,0.99,0.019,0.981,0.01,0.665,0.9657
+2026-12-29T08:35:25+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,3-2,0.6,0.41,0.59,0.4,0.495,0.5748
+2026-12-29T08:35:25+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-3,0.34,0.71,0.29,0.66,0.4,0.4079
+2026-12-29T08:35:25+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",4-2,0.44,0.64,0.36,0.56,0.245,0.417
+2026-12-29T08:35:25+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",2-3,0.41,0.67,0.33,0.59,0.6,0.5049
+2026-12-29T08:35:25+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.4,0.73,0.27,0.6,0.43,0.436
+2026-12-29T08:36:28+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-3,0.998,0.008,0.992,0.002,0.665,0.9657
+2026-12-29T08:36:28+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,3-2,0.64,0.37,0.63,0.36,0.495,0.5748
+2026-12-29T08:36:28+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-4,0.34,0.73,0.27,0.66,0.4,0.3141
+2026-12-29T08:36:28+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",5-2,0.55,0.59,0.41,0.45,0.245,0.4955
+2026-12-29T08:36:28+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",2-3,0.5,0.59,0.41,0.5,0.6,0.5049
+2026-12-29T08:36:28+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.4,0.72,0.28,0.6,0.43,0.436
+2026-12-29T08:37:31+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-3,0.959,0.049,0.951,0.041,0.665,0.9657
+2026-12-29T08:37:31+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,3-2,0.69,0.32,0.68,0.31,0.495,0.5748
+2026-12-29T08:37:31+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-4,0.69,0.73,0.27,0.31,0.4,0.3141
+2026-12-29T08:37:31+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",5-2,0.52,0.59,0.41,0.48,0.245,0.4955
+2026-12-29T08:37:31+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-3,0.58,0.52,0.48,0.42,0.6,0.5921
+2026-12-29T08:37:31+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.4,0.71,0.29,0.6,0.43,0.436
+2026-12-29T08:38:34+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-4,0.949,0.059,0.941,0.051,0.665,0.9221
+2026-12-29T08:38:34+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,3-2,0.62,0.39,0.61,0.38,0.495,0.5748
+2026-12-29T08:38:34+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-4,0.32,0.82,0.19,0.68,0.4,0.3141
+2026-12-29T08:38:34+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",5-2,0.46,0.6,0.4,0.54,0.245,0.4955
+2026-12-29T08:38:34+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-3,0.5,0.6,0.4,0.5,0.6,0.5921
+2026-12-29T08:38:34+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.51,0.66,0.34,0.49,0.43,0.436
+2026-12-29T08:39:37+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,3-2,0.6,0.41,0.59,0.4,0.495,0.5748
+2026-12-29T08:39:37+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-4,0.34,0.77,0.23,0.66,0.4,0.3141
+2026-12-29T08:39:37+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",5-3,0.44,0.62,0.38,0.56,0.245,0.46
+2026-12-29T08:39:37+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-3,0.46,0.61,0.39,0.54,0.6,0.5921
+2026-12-29T08:39:37+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.51,0.67,0.33,0.49,0.43,0.436
+2026-12-29T08:40:40+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-4,0.979,0.028,0.972,0.021,0.665,0.9221
+2026-12-29T08:40:40+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,3-2,0.64,0.37,0.63,0.36,0.495,0.5748
+2026-12-29T08:40:40+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-4,0.49,0.77,0.23,0.51,0.4,0.3141
+2026-12-29T08:40:40+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",5-3,0.46,0.6,0.4,0.54,0.245,0.46
+2026-12-29T08:40:40+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.5,0.67,0.33,0.5,0.43,0.436
+2026-12-29T08:41:42+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-4,0.969,0.039,0.961,0.031,0.665,0.9221
+2026-12-29T08:41:42+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,4-2,0.7,0.31,0.69,0.3,0.495,0.6546
+2026-12-29T08:41:42+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-5,0.27,0.83,0.17,0.73,0.4,0.2247
+2026-12-29T08:41:42+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",5-3,0.46,0.59,0.41,0.54,0.245,0.46
+2026-12-29T08:41:42+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-3,0.48,0.53,0.47,0.52,0.6,0.5921
+2026-12-29T08:41:42+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.51,0.65,0.35,0.49,0.43,0.436
+2026-12-29T08:42:45+00:00,itf-rao1-roy3-2026-12-29,itf-rao1-roy3-2026-12-29,women,Sandeepti Singh Rao,Swanika Roy,6-1 5-4,0.983,0.023,0.977,0.017,0.665,0.9221
+2026-12-29T08:42:45+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,4-2,0.69,0.32,0.68,0.31,0.495,0.6546
+2026-12-29T08:42:45+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-5,0.24,0.84,0.16,0.76,0.4,0.2247
+2026-12-29T08:42:45+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",5-3,0.5,0.57,0.43,0.5,0.245,0.46
+2026-12-29T08:42:45+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-4,0.42,0.65,0.35,0.58,0.6,0.4868
+2026-12-29T08:42:45+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-3,0.5,0.69,0.31,0.5,0.43,0.436
+2026-12-29T08:43:48+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,4-2,0.66,0.35,0.65,0.34,0.495,0.6546
+2026-12-29T08:43:48+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-5,0.23,0.85,0.15,0.77,0.4,0.2247
+2026-12-29T08:43:48+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-0,0.52,0.55,0.45,0.48,0.245,0.5411
+2026-12-29T08:43:48+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-4,0.41,0.75,0.25,0.59,0.43,0.3453
+2026-12-29T08:44:51+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,4-2,0.68,0.34,0.66,0.32,0.495,0.6546
+2026-12-29T08:44:51+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 0-0,0.15,0.87,0.13,0.85,0.4,0.1874
+2026-12-29T08:44:51+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-0,0.48,0.59,0.41,0.52,0.245,0.5411
+2026-12-29T08:44:51+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-4,0.44,0.65,0.35,0.56,0.6,0.4868
+2026-12-29T08:44:51+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-4,0.36,0.76,0.24,0.64,0.43,0.3453
+2026-12-29T08:45:54+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,4-2,0.75,0.26,0.74,0.25,0.495,0.6546
+2026-12-29T08:45:54+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 0-0,0.23,0.85,0.15,0.77,0.4,0.1874
+2026-12-29T08:45:54+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-0,0.5,0.58,0.42,0.5,0.245,0.5411
+2026-12-29T08:45:54+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-4,0.39,0.73,0.27,0.61,0.6,0.4868
+2026-12-29T08:45:54+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-4,0.45,0.71,0.29,0.55,0.43,0.3453
+2026-12-29T08:46:56+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,5-2,0.75,0.26,0.74,0.25,0.495,0.7163
+2026-12-29T08:46:56+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 0-0,0.22,0.85,0.15,0.78,0.4,0.1874
+2026-12-29T08:46:56+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-0,0.54,0.52,0.48,0.46,0.245,0.5411
+2026-12-29T08:46:56+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-5,0.35,0.75,0.25,0.66,0.6,0.3759
+2026-12-29T08:46:56+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-4,0.42,0.75,0.25,0.58,0.43,0.3453
+2026-12-29T08:47:58+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,5-2,0.78,0.23,0.77,0.22,0.495,0.7163
+2026-12-29T08:47:58+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 0-0,0.24,0.83,0.17,0.76,0.4,0.1874
+2026-12-29T08:47:58+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-0,0.48,0.61,0.39,0.52,0.245,0.5411
+2026-12-29T08:47:58+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-5,0.37,0.7,0.3,0.63,0.6,0.3759
+2026-12-29T08:47:58+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-4,0.38,0.74,0.26,0.62,0.43,0.3453
+2026-12-29T08:49:01+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,5-2,0.76,0.25,0.75,0.24,0.495,0.7163
+2026-12-29T08:49:01+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 0-0,0.26,0.82,0.18,0.74,0.4,0.1874
+2026-12-29T08:49:01+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-0,0.44,0.63,0.37,0.56,0.245,0.5411
+2026-12-29T08:49:01+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-5,0.36,0.73,0.27,0.64,0.6,0.3759
+2026-12-29T08:49:01+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-5,0.31,0.91,0.09,0.69,0.43,0.258
+2026-12-29T08:50:03+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,5-2,0.8,0.21,0.79,0.2,0.495,0.7163
+2026-12-29T08:50:03+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 0-0,0.29,0.81,0.19,0.71,0.4,0.1874
+2026-12-29T08:50:03+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-1,0.48,0.64,0.36,0.52,0.245,0.4738
+2026-12-29T08:50:03+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",3-5,0.35,0.72,0.28,0.65,0.6,0.3759
+2026-12-29T08:50:03+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-5,0.28,0.81,0.19,0.72,0.43,0.258
+2026-12-29T08:51:05+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-0,0.81,0.2,0.8,0.19,0.495,0.7467
+2026-12-29T08:51:05+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-0,0.28,0.8,0.2,0.72,0.4,0.2508
+2026-12-29T08:51:05+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-1,0.4,0.7,0.3,0.6,0.245,0.4738
+2026-12-29T08:51:05+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-5,0.36,0.72,0.28,0.64,0.6,0.4594
+2026-12-29T08:51:05+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-5,0.53,0.8,0.2,0.48,0.43,0.258
+2026-12-29T08:52:08+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-0,0.25,0.82,0.18,0.75,0.4,0.2508
+2026-12-29T08:52:08+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-1,0.38,0.72,0.28,0.64,0.245,0.4738
+2026-12-29T08:52:08+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-5,0.35,0.72,0.28,0.65,0.6,0.4594
+2026-12-29T08:52:08+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",3-5,0.27,0.83,0.17,0.73,0.43,0.258
+2026-12-29T08:53:10+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-1,0.33,0.76,0.24,0.67,0.245,0.4738
+2026-12-29T08:53:10+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-5,0.34,0.94,0.04,0.66,0.6,0.4594
+2026-12-29T08:53:10+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-5,0.33,0.95,0.06,0.68,0.43,0.3189
+2026-12-29T08:54:13+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-0,0.78,0.23,0.77,0.22,0.495,0.7467
+2026-12-29T08:54:13+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-1,0.22,0.86,0.14,0.78,0.4,0.1896
+2026-12-29T08:54:13+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-2,0.3,0.78,0.22,0.71,0.245,0.4145
+2026-12-29T08:54:13+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.28,0.77,0.23,0.72,0.6,0.3216
+2026-12-29T08:54:13+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-5,0.38,0.82,0.18,0.65,0.43,0.3189
+2026-12-29T08:55:15+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-0,0.81,0.21,0.79,0.19,0.495,0.7467
+2026-12-29T08:55:15+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-1,0.2,0.89,0.11,0.8,0.4,0.1896
+2026-12-29T08:55:15+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-2,0.22,0.86,0.14,0.78,0.245,0.4145
+2026-12-29T08:55:15+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-5,0.33,0.8,0.2,0.67,0.43,0.3189
+2026-12-29T08:56:17+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-0,0.81,0.2,0.8,0.19,0.495,0.7467
+2026-12-29T08:56:17+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-1,0.16,0.95,0.05,0.84,0.4,0.1896
+2026-12-29T08:56:17+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-3,0.24,0.86,0.14,0.78,0.245,0.3696
+2026-12-29T08:56:17+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.26,0.8,0.2,0.74,0.6,0.3216
+2026-12-29T08:56:17+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-5,0.32,0.8,0.2,0.68,0.43,0.3189
+2026-12-29T08:57:20+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-0,0.78,0.24,0.76,0.22,0.495,0.7467
+2026-12-29T08:57:20+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-2,0.15,0.94,0.03,0.85,0.4,0.1269
+2026-12-29T08:57:20+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-3,0.21,0.86,0.14,0.79,0.245,0.3696
+2026-12-29T08:57:20+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.24,0.79,0.21,0.76,0.6,0.3216
+2026-12-29T08:57:20+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 0-0,0.26,0.95,0.05,0.74,0.43,0.2054
+2026-12-29T08:58:22+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-1,0.73,0.28,0.72,0.27,0.495,0.6838
+2026-12-29T08:58:22+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-2,0.13,0.93,0.07,0.87,0.4,0.1269
+2026-12-29T08:58:22+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-3,0.19,0.85,0.15,0.81,0.245,0.3696
+2026-12-29T08:58:22+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.29,0.78,0.22,0.67,0.6,0.3216
+2026-12-29T08:58:22+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 0-0,0.2,0.87,0.13,0.8,0.43,0.2054
+2026-12-29T08:59:24+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-1,0.71,0.3,0.7,0.29,0.495,0.6838
+2026-12-29T08:59:24+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-2,0.1,0.94,0.04,0.9,0.4,0.1269
+2026-12-29T08:59:24+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 0-3,0.23,0.83,0.17,0.77,0.245,0.3696
+2026-12-29T08:59:24+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.34,0.73,0.27,0.66,0.6,0.3216
+2026-12-29T08:59:24+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 0-0,0.09,0.92,0.08,0.91,0.43,0.2054
+2026-12-29T09:00:27+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-1,0.69,0.32,0.68,0.31,0.495,0.6838
+2026-12-29T09:00:27+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-2,0.04,0.97,0.03,0.96,0.4,0.1269
+2026-12-29T09:00:27+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 1-3,0.3,0.77,0.23,0.7,0.245,0.4074
+2026-12-29T09:00:27+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.31,0.76,0.24,0.69,0.6,0.3216
+2026-12-29T09:00:27+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 0-0,0.17,0.97,0.03,0.83,0.43,0.2054
+2026-12-29T09:01:29+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 0-1,0.71,0.3,0.7,0.29,0.495,0.6838
+2026-12-29T09:01:29+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-3,0.02,0.99,0.01,0.95,0.4,0.0668
+2026-12-29T09:01:29+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 1-3,0.31,0.77,0.23,0.69,0.245,0.4074
+2026-12-29T09:01:29+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.28,0.79,0.21,0.72,0.6,0.3216
+2026-12-29T09:01:29+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 0-0,0.19,0.97,0.03,0.81,0.43,0.2054
+2026-12-29T09:02:31+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-1,0.78,0.23,0.77,0.22,0.495,0.7468
+2026-12-29T09:02:31+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-3,0.025,0.99,0.01,0.975,0.4,0.0668
+2026-12-29T09:02:31+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 1-3,0.37,0.71,0.29,0.63,0.245,0.4074
+2026-12-29T09:02:31+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 0-0,0.32,0.75,0.25,0.68,0.6,0.3216
+2026-12-29T09:02:31+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.2,0.93,0.07,0.8,0.43,0.2637
+2026-12-29T09:03:34+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-1,0.81,0.2,0.8,0.19,0.495,0.7468
+2026-12-29T09:03:34+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-3,0.086,0.987,0.013,0.915,0.4,0.0668
+2026-12-29T09:03:34+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-3,0.41,0.68,0.32,0.59,0.245,0.4718
+2026-12-29T09:03:34+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.2,0.86,0.14,0.8,0.43,0.2637
+2026-12-29T09:04:36+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-1,0.78,0.23,0.77,0.22,0.495,0.7468
+2026-12-29T09:04:36+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-3,0.065,0.986,0.014,0.935,0.4,0.0668
+2026-12-29T09:04:36+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-3,0.44,0.62,0.38,0.56,0.245,0.4718
+2026-12-29T09:04:36+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-0,0.29,0.77,0.23,0.71,0.6,0.3959
+2026-12-29T09:04:36+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.22,0.94,0.08,0.78,0.43,0.2637
+2026-12-29T09:05:38+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-1,0.76,0.25,0.75,0.24,0.495,0.7468
+2026-12-29T09:05:38+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 1-3,0.094,0.977,0.023,0.906,0.4,0.0668
+2026-12-29T09:05:38+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-3,0.39,0.68,0.32,0.61,0.245,0.4718
+2026-12-29T09:05:38+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-0,0.33,0.76,0.24,0.68,0.6,0.3959
+2026-12-29T09:05:38+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.21,0.86,0.14,0.79,0.43,0.2637
+2026-12-29T09:06:41+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-1,0.76,0.26,0.74,0.24,0.495,0.7468
+2026-12-29T09:06:41+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-3,0.067,0.967,0.033,0.933,0.4,0.121
+2026-12-29T09:06:41+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-3,0.41,0.64,0.36,0.59,0.245,0.4718
+2026-12-29T09:06:41+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-0,0.28,0.8,0.21,0.72,0.6,0.3959
+2026-12-29T09:06:41+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.23,0.93,0.07,0.77,0.43,0.2637
+2026-12-29T09:06:41+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,2-3,0.15,0.86,0.14,0.85,0.13,0.1064
+2026-12-29T09:07:44+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-1,0.75,0.26,0.74,0.25,0.495,0.7468
+2026-12-29T09:07:44+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-3,0.096,0.964,0.038,0.904,0.4,0.121
+2026-12-29T09:07:44+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-4,0.36,0.74,0.28,0.64,0.245,0.3948
+2026-12-29T09:07:44+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-1,0.27,0.8,0.2,0.73,0.6,0.3187
+2026-12-29T09:07:44+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.26,0.84,0.16,0.72,0.43,0.2637
+2026-12-29T09:07:44+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,2-3,0.17,0.84,0.16,0.83,0.13,0.1064
+2026-12-29T09:08:46+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-2,0.7,0.31,0.69,0.3,0.495,0.677
+2026-12-29T09:08:46+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-3,0.119,0.985,0.015,0.89,0.4,0.121
+2026-12-29T09:08:46+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-4,0.32,0.74,0.26,0.68,0.245,0.3948
+2026-12-29T09:08:46+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-1,0.31,0.76,0.24,0.69,0.6,0.3187
+2026-12-29T09:08:46+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.25,0.84,0.16,0.75,0.43,0.2637
+2026-12-29T09:08:46+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,2-3,0.18,0.83,0.17,0.82,0.13,0.1064
+2026-12-29T09:09:49+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-2,0.69,0.32,0.68,0.31,0.495,0.677
+2026-12-29T09:09:49+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-3,0.125,0.95,0.049,0.878,0.4,0.121
+2026-12-29T09:09:49+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-4,0.31,0.8,0.2,0.7,0.245,0.3948
+2026-12-29T09:09:49+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-1,0.29,0.79,0.21,0.71,0.6,0.3187
+2026-12-29T09:09:49+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.24,0.84,0.16,0.76,0.43,0.2637
+2026-12-29T09:09:49+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,2-3,0.15,0.86,0.14,0.85,0.13,0.1064
+2026-12-29T09:10:52+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-2,0.67,0.34,0.66,0.33,0.495,0.677
+2026-12-29T09:10:52+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-3,0.109,0.989,0.011,0.896,0.4,0.121
+2026-12-29T09:10:52+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-5,0.26,0.8,0.2,0.74,0.245,0.3439
+2026-12-29T09:10:52+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-1,0.32,0.79,0.21,0.68,0.6,0.3187
+2026-12-29T09:11:55+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-2,0.69,0.32,0.68,0.31,0.495,0.677
+2026-12-29T09:11:55+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-3,0.177,0.965,0.044,0.828,0.4,0.121
+2026-12-29T09:11:55+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-5,0.23,0.83,0.17,0.77,0.245,0.3439
+2026-12-29T09:11:55+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 1-1,0.27,0.81,0.19,0.73,0.6,0.3187
+2026-12-29T09:11:55+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 1-0,0.24,0.83,0.17,0.76,0.43,0.2637
+2026-12-29T09:11:55+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,2-3,0.13,0.89,0.11,0.87,0.13,0.1064
+2026-12-29T09:12:58+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 1-2,0.77,0.24,0.76,0.23,0.495,0.677
+2026-12-29T09:12:58+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-3,0.137,0.945,0.056,0.863,0.4,0.121
+2026-12-29T09:12:58+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-5,0.22,0.83,0.17,0.79,0.245,0.3439
+2026-12-29T09:12:58+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-1,0.32,0.75,0.25,0.68,0.6,0.4009
+2026-12-29T09:12:58+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,2-3,0.19,0.81,0.19,0.8,0.13,0.1064
+2026-12-29T09:14:01+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 2-2,0.75,0.26,0.74,0.25,0.495,0.7469
+2026-12-29T09:14:01+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-4,0.1,0.958,0.042,0.9,0.4,0.0532
+2026-12-29T09:14:01+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 0-0,0.2,0.88,0.12,0.8,0.245,0.3225
+2026-12-29T09:14:01+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 2-0,0.27,0.83,0.17,0.73,0.43,0.3241
+2026-12-29T09:14:01+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-3,0.19,0.83,0.17,0.81,0.13,0.152
+2026-12-29T09:15:04+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 2-2,0.74,0.27,0.73,0.26,0.495,0.7469
+2026-12-29T09:15:04+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 0-0,0.15,0.89,0.11,0.85,0.245,0.3225
+2026-12-29T09:15:04+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 2-0,0.29,0.79,0.21,0.71,0.43,0.3241
+2026-12-29T09:15:04+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-3,0.18,0.84,0.16,0.82,0.13,0.152
+2026-12-29T09:16:07+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 2-2,0.77,0.25,0.75,0.23,0.495,0.7469
+2026-12-29T09:16:07+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 2-4,0.1,0.995,0.005,0.9,0.4,0.0532
+2026-12-29T09:16:07+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 0-0,0.2,0.88,0.12,0.8,0.245,0.3225
+2026-12-29T09:16:07+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-1,0.36,0.72,0.28,0.64,0.6,0.4009
+2026-12-29T09:16:07+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-3,0.21,0.8,0.2,0.79,0.13,0.152
+2026-12-29T09:17:09+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 2-2,0.83,0.18,0.82,0.17,0.495,0.7469
+2026-12-29T09:17:09+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.109,0.958,0.042,0.888,0.4,0.1117
+2026-12-29T09:17:09+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 0-0,0.23,0.86,0.14,0.78,0.245,0.3225
+2026-12-29T09:17:09+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-1,0.38,0.67,0.33,0.62,0.6,0.4009
+2026-12-29T09:17:09+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 2-0,0.3,0.79,0.21,0.7,0.43,0.3241
+2026-12-29T09:17:09+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-3,0.18,0.83,0.17,0.82,0.13,0.152
+2026-12-29T09:18:12+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-2,0.83,0.18,0.82,0.17,0.495,0.827
+2026-12-29T09:18:12+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 0-0,0.28,0.8,0.17,0.72,0.245,0.3225
+2026-12-29T09:18:12+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-1,0.32,0.75,0.25,0.68,0.6,0.4009
+2026-12-29T09:18:12+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 3-0,0.36,0.73,0.27,0.64,0.43,0.3788
+2026-12-29T09:18:12+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-4,0.16,0.85,0.15,0.84,0.13,0.1054
+2026-12-29T09:19:15+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-2,0.82,0.19,0.81,0.18,0.495,0.827
+2026-12-29T09:19:15+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.17,0.965,0.035,0.832,0.4,0.1117
+2026-12-29T09:19:15+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 0-0,0.25,0.81,0.19,0.75,0.245,0.3225
+2026-12-29T09:19:15+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-2,0.29,0.77,0.23,0.71,0.6,0.3157
+2026-12-29T09:19:15+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 3-0,0.44,0.57,0.43,0.56,0.43,0.3788
+2026-12-29T09:20:18+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-2,0.79,0.22,0.78,0.21,0.495,0.827
+2026-12-29T09:20:18+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.175,0.947,0.054,0.825,0.4,0.1117
+2026-12-29T09:20:18+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-0,0.37,0.71,0.29,0.63,0.245,0.4517
+2026-12-29T09:20:18+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-2,0.29,0.8,0.2,0.71,0.6,0.3157
+2026-12-29T09:20:18+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 3-0,0.62,0.45,0.55,0.38,0.43,0.3788
+2026-12-29T09:20:18+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-4,0.12,0.89,0.11,0.88,0.13,0.1054
+2026-12-29T09:21:21+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.232,0.955,0.042,0.78,0.4,0.1117
+2026-12-29T09:21:21+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-0,0.32,0.71,0.29,0.68,0.245,0.4517
+2026-12-29T09:21:21+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-2,0.24,0.83,0.17,0.76,0.6,0.3157
+2026-12-29T09:21:21+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 3-0,0.83,0.54,0.47,0.17,0.43,0.3788
+2026-12-29T09:21:21+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-4,0.1,0.91,0.09,0.9,0.13,0.1054
+2026-12-29T09:22:24+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-3,0.78,0.24,0.75,0.22,0.495,0.7471
+2026-12-29T09:22:24+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.14,0.937,0.063,0.862,0.4,0.1117
+2026-12-29T09:22:24+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-0,0.27,0.78,0.21,0.73,0.245,0.4517
+2026-12-29T09:22:24+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-2,0.2,0.86,0.14,0.8,0.6,0.3157
+2026-12-29T09:22:24+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 3-1,0.89,0.53,0.47,0.15,0.43,0.339
+2026-12-29T09:22:24+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-5,0.08,0.93,0.07,0.92,0.13,0.0684
+2026-12-29T09:23:26+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-3,0.69,0.32,0.68,0.31,0.495,0.7471
+2026-12-29T09:23:26+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.13,0.948,0.052,0.87,0.4,0.1117
+2026-12-29T09:23:26+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-1,0.25,0.83,0.17,0.75,0.245,0.3358
+2026-12-29T09:23:26+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-2,0.14,0.94,0.06,0.86,0.6,0.3157
+2026-12-29T09:23:26+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 3-1,0.58,0.52,0.48,0.42,0.43,0.339
+2026-12-29T09:23:26+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-5,0.07,0.94,0.06,0.93,0.13,0.0684
+2026-12-29T09:24:29+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-3,0.67,0.34,0.66,0.33,0.495,0.7471
+2026-12-29T09:24:29+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.171,0.939,0.061,0.829,0.4,0.1117
+2026-12-29T09:24:29+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-1,0.22,0.87,0.14,0.78,0.245,0.3358
+2026-12-29T09:24:29+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-3,0.12,0.92,0.08,0.88,0.6,0.2118
+2026-12-29T09:24:29+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 3-1,0.53,0.61,0.39,0.47,0.43,0.339
+2026-12-29T09:24:29+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-5,0.06,0.95,0.05,0.94,0.13,0.0684
+2026-12-29T09:25:32+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-3,0.65,0.36,0.64,0.35,0.495,0.7471
+2026-12-29T09:25:32+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.209,0.959,0.041,0.391,0.4,0.1117
+2026-12-29T09:25:32+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-1,0.19,0.85,0.15,0.81,0.245,0.3358
+2026-12-29T09:25:32+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-3,0.11,0.95,0.05,0.89,0.6,0.2118
+2026-12-29T09:25:32+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 4-1,0.49,0.61,0.39,0.51,0.43,0.3974
+2026-12-29T09:25:32+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-0,0.06,0.95,0.05,0.94,0.13,0.051
+2026-12-29T09:25:32+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-0,0.74,0.27,0.73,0.26,0.51,0.6881
+2026-12-29T09:25:32+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-0,0.88,0.13,0.87,0.12,0.7,0.8295
+2026-12-29T09:26:36+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-4,0.65,0.36,0.64,0.35,0.495,0.6517
+2026-12-29T09:26:36+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.159,0.942,0.058,0.843,0.4,0.1117
+2026-12-29T09:26:36+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-2,0.17,0.88,0.12,0.83,0.245,0.2237
+2026-12-29T09:26:36+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-3,0.1,0.93,0.07,0.9,0.6,0.2118
+2026-12-29T09:26:36+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 4-1,0.42,0.69,0.31,0.58,0.43,0.3974
+2026-12-29T09:26:36+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-0,0.05,0.96,0.04,0.95,0.13,0.051
+2026-12-29T09:26:36+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-0,0.9,0.13,0.87,0.1,0.7,0.8295
+2026-12-29T09:26:36+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,2-3,0.61,0.4,0.6,0.39,0.62,0.524
+2026-12-29T09:27:40+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-4,0.6,0.41,0.59,0.4,0.495,0.6517
+2026-12-29T09:27:40+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.103,0.964,0.032,0.899,0.4,0.1117
+2026-12-29T09:27:40+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-2,0.16,0.9,0.1,0.84,0.245,0.2237
+2026-12-29T09:27:40+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-3,0.1,0.96,0.04,0.9,0.6,0.2118
+2026-12-29T09:27:40+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 4-1,0.42,0.73,0.27,0.58,0.43,0.3974
+2026-12-29T09:27:40+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-0,0.04,0.97,0.03,0.96,0.13,0.051
+2026-12-29T09:27:40+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-0,0.73,0.29,0.71,0.27,0.51,0.6881
+2026-12-29T09:27:40+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-0,0.9,0.11,0.89,0.1,0.7,0.8295
+2026-12-29T09:28:44+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-4,0.61,0.4,0.6,0.39,0.495,0.6517
+2026-12-29T09:28:44+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.15,0.937,0.063,0.85,0.4,0.1117
+2026-12-29T09:28:44+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-2,0.18,0.89,0.11,0.82,0.245,0.2237
+2026-12-29T09:28:44+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-4,0.07,0.94,0.06,0.93,0.6,0.1028
+2026-12-29T09:28:44+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 4-2,0.39,0.86,0.14,0.61,0.43,0.3598
+2026-12-29T09:28:44+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-0,0.06,0.96,0.04,0.94,0.13,0.051
+2026-12-29T09:28:44+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-3,0.25,0.76,0.24,0.75,0.4,0.231
+2026-12-29T09:28:44+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-0,0.72,0.29,0.71,0.28,0.51,0.6881
+2026-12-29T09:28:44+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-0,0.87,0.14,0.86,0.13,0.7,0.8295
+2026-12-29T09:28:44+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,2-3,0.64,0.37,0.63,0.36,0.62,0.524
+2026-12-29T09:29:49+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-5,0.56,0.45,0.55,0.44,0.495,0.5566
+2026-12-29T09:29:49+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 3-4,0.196,0.935,0.073,0.807,0.4,0.1117
+2026-12-29T09:29:49+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-2,0.2,0.88,0.12,0.8,0.245,0.2237
+2026-12-29T09:29:49+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-4,0.08,0.95,0.05,0.92,0.6,0.1028
+2026-12-29T09:29:49+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 4-2,0.4,0.93,0.07,0.61,0.43,0.3598
+2026-12-29T09:29:49+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-1,0.031,0.97,0.03,0.969,0.13,0.0336
+2026-12-29T09:29:49+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-3,0.26,0.75,0.25,0.74,0.4,0.231
+2026-12-29T09:29:49+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-1,0.68,0.33,0.67,0.32,0.51,0.6478
+2026-12-29T09:29:49+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-0,0.9,0.13,0.87,0.1,0.7,0.8295
+2026-12-29T09:29:49+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,2-3,0.66,0.35,0.65,0.34,0.62,0.524
+2026-12-29T09:30:54+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-5,0.55,0.46,0.54,0.45,0.495,0.5566
+2026-12-29T09:30:54+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 4-4,0.304,0.782,0.218,0.696,0.4,0.197
+2026-12-29T09:30:54+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 1-2,0.19,0.89,0.11,0.81,0.245,0.2237
+2026-12-29T09:30:54+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 4-2,0.39,0.72,0.28,0.61,0.43,0.3598
+2026-12-29T09:30:54+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-3,0.24,0.77,0.23,0.76,0.4,0.231
+2026-12-29T09:30:54+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-0,0.88,0.13,0.87,0.12,0.7,0.8295
+2026-12-29T09:30:54+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,3-3,0.68,0.35,0.65,0.32,0.62,0.6106
+2026-12-29T09:31:59+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-5,0.58,0.43,0.57,0.42,0.495,0.5566
+2026-12-29T09:31:59+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 4-4,0.283,0.892,0.108,0.717,0.4,0.197
+2026-12-29T09:31:59+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 2-2,0.24,0.87,0.13,0.76,0.245,0.3504
+2026-12-29T09:31:59+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 2-4,0.1,0.95,0.05,0.9,0.6,0.1028
+2026-12-29T09:31:59+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 5-2,0.41,0.68,0.32,0.59,0.43,0.4216
+2026-12-29T09:31:59+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-3,0.22,0.8,0.2,0.78,0.4,0.231
+2026-12-29T09:31:59+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-1,0.7,0.31,0.69,0.3,0.51,0.6478
+2026-12-29T09:31:59+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-0,0.87,0.15,0.85,0.13,0.7,0.8295
+2026-12-29T09:31:59+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-3,0.67,0.35,0.65,0.33,0.825,0.6786
+2026-12-29T09:31:59+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,3-3,0.68,0.33,0.67,0.32,0.62,0.6106
+2026-12-29T09:33:04+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-5,0.54,0.47,0.53,0.46,0.495,0.5566
+2026-12-29T09:33:04+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 4-4,0.279,0.824,0.176,0.721,0.4,0.197
+2026-12-29T09:33:04+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 2-2,0.27,0.82,0.18,0.73,0.245,0.3504
+2026-12-29T09:33:04+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 3-4,0.1,0.96,0.04,0.9,0.6,0.1908
+2026-12-29T09:33:04+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 5-2,0.43,0.7,0.3,0.57,0.43,0.4216
+2026-12-29T09:33:04+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-1,0.027,0.98,0.02,0.974,0.13,0.0336
+2026-12-29T09:33:04+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-4,0.18,0.83,0.17,0.82,0.4,0.2013
+2026-12-29T09:33:04+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-1,0.68,0.35,0.65,0.32,0.51,0.6478
+2026-12-29T09:33:04+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-1,0.86,0.15,0.85,0.14,0.7,0.8008
+2026-12-29T09:33:04+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-3,0.67,0.34,0.66,0.33,0.825,0.6786
+2026-12-29T09:33:04+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,3-3,0.63,0.39,0.61,0.37,0.62,0.6106
+2026-12-29T09:34:09+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 3-5,0.56,0.46,0.54,0.44,0.495,0.5566
+2026-12-29T09:34:09+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 4-4,0.832,0.901,0.099,0.179,0.4,0.197
+2026-12-29T09:34:09+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 2-2,0.25,0.81,0.19,0.71,0.245,0.3504
+2026-12-29T09:34:09+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 3-4,0.1,0.94,0.06,0.9,0.6,0.1908
+2026-12-29T09:34:09+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 5-2,0.42,0.68,0.32,0.58,0.43,0.4216
+2026-12-29T09:34:09+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-2,0.019,0.99,0.01,0.981,0.13,0.0193
+2026-12-29T09:34:09+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.59,0.42,0.58,0.41,0.51,0.5884
+2026-12-29T09:34:09+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,3-1,0.89,0.12,0.88,0.11,0.7,0.8008
+2026-12-29T09:34:09+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-3,0.66,0.35,0.65,0.34,0.825,0.6786
+2026-12-29T09:34:09+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,3-4,0.6,0.41,0.59,0.4,0.62,0.5052
+2026-12-29T09:35:14+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 4-5,0.59,0.42,0.58,0.41,0.495,0.6217
+2026-12-29T09:35:14+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 5-4,0.335,0.709,0.291,0.665,0.4,0.3114
+2026-12-29T09:35:14+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 2-2,0.25,0.83,0.17,0.75,0.245,0.3504
+2026-12-29T09:35:14+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 3-4,0.1,0.95,0.05,0.9,0.6,0.1908
+2026-12-29T09:35:14+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 5-2,0.41,0.68,0.32,0.59,0.43,0.4216
+2026-12-29T09:35:14+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-2,0.008,0.993,0.007,0.992,0.13,0.0193
+2026-12-29T09:35:14+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-4,0.19,0.83,0.17,0.81,0.4,0.2013
+2026-12-29T09:35:14+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,4-1,0.9,0.12,0.88,0.1,0.7,0.8384
+2026-12-29T09:35:14+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-3,0.63,0.4,0.6,0.37,0.825,0.6786
+2026-12-29T09:35:14+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,3-4,0.57,0.44,0.56,0.43,0.62,0.5052
+2026-12-29T09:36:20+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 4-5,0.6,0.41,0.59,0.4,0.495,0.6217
+2026-12-29T09:36:20+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 5-4,0.335,0.79,0.21,0.665,0.4,0.3114
+2026-12-29T09:36:20+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 2-2,0.35,0.74,0.26,0.65,0.245,0.3504
+2026-12-29T09:36:20+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 3-4,0.14,0.93,0.07,0.86,0.6,0.1908
+2026-12-29T09:36:20+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 5-2,0.46,0.69,0.12,0.55,0.43,0.4216
+2026-12-29T09:36:20+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-4,0.2,0.81,0.19,0.8,0.4,0.2013
+2026-12-29T09:36:20+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.66,0.35,0.65,0.34,0.51,0.5884
+2026-12-29T09:36:20+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-3,0.65,0.36,0.64,0.35,0.825,0.6786
+2026-12-29T09:36:20+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,3-4,0.63,0.39,0.61,0.37,0.62,0.5052
+2026-12-29T09:36:20+00:00,itf-carre2-zabolo1-2026-12-29,itf-carre2-zabolo1-2026-12-29,women,Mathilde Ngijol Carre,Eva Zabolotnaia,0-3,0.41,0.6,0.4,0.59,0.62,0.4265
+2026-12-29T09:37:25+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 4-5,0.57,0.46,0.54,0.43,0.495,0.6217
+2026-12-29T09:37:25+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 5-4,0.32,0.77,0.23,0.676,0.4,0.3114
+2026-12-29T09:37:25+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 3-2,0.5,0.55,0.45,0.5,0.245,0.5196
+2026-12-29T09:37:25+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 3-4,0.16,0.94,0.03,0.84,0.6,0.1908
+2026-12-29T09:37:25+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 6-2 0-0,0.58,0.61,0.39,0.42,0.43,0.4532
+2026-12-29T09:37:25+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-2,0.019,0.986,0.014,0.981,0.13,0.0193
+2026-12-29T09:37:25+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.6,0.41,0.59,0.4,0.51,0.5884
+2026-12-29T09:37:25+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,4-1,0.9,0.11,0.89,0.1,0.7,0.8384
+2026-12-29T09:37:25+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-4,0.56,0.45,0.55,0.44,0.825,0.6087
+2026-12-29T09:37:25+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,3-4,0.58,0.43,0.57,0.42,0.62,0.5052
+2026-12-29T09:37:25+00:00,itf-carre2-zabolo1-2026-12-29,itf-carre2-zabolo1-2026-12-29,women,Mathilde Ngijol Carre,Eva Zabolotnaia,0-3,0.4,0.61,0.39,0.6,0.62,0.4265
+2026-12-29T09:38:31+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 4-5,0.55,0.46,0.54,0.45,0.495,0.6217
+2026-12-29T09:38:31+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 5-4,0.324,0.859,0.141,0.676,0.4,0.3114
+2026-12-29T09:38:31+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 3-2,0.55,0.55,0.45,0.45,0.245,0.5196
+2026-12-29T09:38:31+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 3-4,0.19,0.85,0.15,0.81,0.6,0.1908
+2026-12-29T09:38:31+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 6-2 0-0,0.55,0.63,0.37,0.45,0.43,0.4532
+2026-12-29T09:38:31+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.56,0.47,0.53,0.44,0.51,0.5884
+2026-12-29T09:38:31+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,4-1,0.91,0.11,0.89,0.09,0.7,0.8384
+2026-12-29T09:38:31+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-4,0.56,0.46,0.54,0.44,0.825,0.6087
+2026-12-29T09:38:31+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,4-4,0.65,0.36,0.64,0.35,0.62,0.6071
+2026-12-29T09:39:37+00:00,itf-desai1-yashin1-2026-12-29,itf-desai1-yashin1-2026-12-29,women,Zeel Desai,Ekaterina Yashina,6-2 4-6 0-0,0.49,0.52,0.48,0.51,0.495,0.4967
+2026-12-29T09:39:37+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 5-5,0.317,0.773,0.227,0.683,0.4,0.1991
+2026-12-29T09:39:37+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 3-2,0.57,0.49,0.51,0.43,0.245,0.5196
+2026-12-29T09:39:37+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 4-4,0.24,0.83,0.17,0.76,0.6,0.3091
+2026-12-29T09:39:37+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 6-2 0-0,0.43,0.73,0.27,0.22,0.43,0.4532
+2026-12-29T09:39:37+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 0-3,0.01,0.992,0.008,0.99,0.13,0.0093
+2026-12-29T09:39:37+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,0-4,0.21,0.8,0.2,0.79,0.4,0.2013
+2026-12-29T09:39:37+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.6,0.42,0.58,0.4,0.51,0.5884
+2026-12-29T09:39:37+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,5-1,0.92,0.09,0.91,0.08,0.7,0.8606
+2026-12-29T09:39:37+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-4,0.62,0.4,0.6,0.38,0.825,0.6087
+2026-12-29T09:39:37+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,4-4,0.66,0.35,0.65,0.34,0.62,0.6071
+2026-12-29T09:39:37+00:00,itf-carre2-zabolo1-2026-12-29,itf-carre2-zabolo1-2026-12-29,women,Mathilde Ngijol Carre,Eva Zabolotnaia,0-3,0.36,0.65,0.35,0.64,0.62,0.4265
+2026-12-29T09:39:37+00:00,itf-mauric1-reilly1-2026-12-29,itf-mauric1-reilly1-2026-12-29,men,Hugo Maurice,Finn Reilly,3-1,0.88,0.14,0.86,0.12,0.755,0.8509
+2026-12-29T09:40:43+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 5-5,0.64,0.767,0.233,0.36,0.4,0.1991
+2026-12-29T09:40:43+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 3-2,0.57,0.5,0.51,0.43,0.245,0.5196
+2026-12-29T09:40:43+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 4-4,0.24,0.77,0.23,0.76,0.6,0.3091
+2026-12-29T09:40:43+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 6-2 0-0,0.88,0.71,0.29,0.12,0.43,0.4532
+2026-12-29T09:40:43+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,1-4,0.24,0.77,0.23,0.76,0.4,0.2196
+2026-12-29T09:40:43+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.64,0.37,0.63,0.36,0.51,0.5884
+2026-12-29T09:40:43+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,5-1,0.93,0.09,0.91,0.07,0.7,0.8606
+2026-12-29T09:40:43+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,1-4,0.65,0.36,0.64,0.35,0.825,0.6087
+2026-12-29T09:40:43+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,4-4,0.71,0.3,0.7,0.29,0.62,0.6071
+2026-12-29T09:40:43+00:00,itf-carre2-zabolo1-2026-12-29,itf-carre2-zabolo1-2026-12-29,women,Mathilde Ngijol Carre,Eva Zabolotnaia,0-4,0.33,0.68,0.32,0.67,0.62,0.3765
+2026-12-29T09:40:43+00:00,itf-mauric1-reilly1-2026-12-29,itf-mauric1-reilly1-2026-12-29,men,Hugo Maurice,Finn Reilly,3-1,0.9,0.11,0.89,0.1,0.755,0.8509
+2026-12-29T09:41:49+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 5-5,0.349,0.723,0.277,0.651,0.4,0.1991
+2026-12-29T09:41:49+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 4-2,0.7,0.55,0.45,0.3,0.245,0.7162
+2026-12-29T09:41:49+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 4-4,0.26,0.81,0.19,0.74,0.6,0.3091
+2026-12-29T09:41:49+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 6-2 0-0,0.42,0.74,0.26,0.58,0.43,0.4532
+2026-12-29T09:41:49+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.6,0.41,0.59,0.4,0.51,0.5884
+2026-12-29T09:41:49+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,5-1,0.93,0.1,0.9,0.07,0.7,0.8606
+2026-12-29T09:41:49+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,2-4,0.65,0.38,0.62,0.35,0.825,0.6481
+2026-12-29T09:41:49+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,4-4,0.78,0.24,0.76,0.22,0.62,0.6071
+2026-12-29T09:41:49+00:00,itf-mauric1-reilly1-2026-12-29,itf-mauric1-reilly1-2026-12-29,men,Hugo Maurice,Finn Reilly,3-1,0.92,0.09,0.91,0.08,0.755,0.8509
+2026-12-29T09:42:55+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 6-5,0.345,0.728,0.272,0.655,0.4,0.3132
+2026-12-29T09:42:55+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 4-2,0.86,0.2,0.8,0.14,0.245,0.7162
+2026-12-29T09:42:55+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 4-4,0.28,0.76,0.24,0.73,0.6,0.3091
+2026-12-29T09:42:55+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 6-2 0-0,0.42,0.67,0.33,0.58,0.43,0.4532
+2026-12-29T09:42:55+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,1-4,0.22,0.79,0.21,0.78,0.4,0.2196
+2026-12-29T09:42:55+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-2,0.51,0.5,0.5,0.49,0.51,0.5884
+2026-12-29T09:42:55+00:00,itf-zoppas1-semeni1-2026-12-29,itf-zoppas1-semeni1-2026-12-29,women,Louna Zoppas,Marija Semenistaja,6-1 0-0,0.94,0.08,0.92,0.06,0.7,0.868
+2026-12-29T09:42:55+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,2-4,0.62,0.41,0.59,0.38,0.825,0.6481
+2026-12-29T09:42:55+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,4-4,0.74,0.27,0.73,0.25,0.62,0.6071
+2026-12-29T09:42:55+00:00,itf-carre2-zabolo1-2026-12-29,itf-carre2-zabolo1-2026-12-29,women,Mathilde Ngijol Carre,Eva Zabolotnaia,0-4,0.32,0.69,0.31,0.68,0.62,0.3765
+2026-12-29T09:42:55+00:00,itf-mauric1-reilly1-2026-12-29,itf-mauric1-reilly1-2026-12-29,men,Hugo Maurice,Finn Reilly,4-1,0.92,0.09,0.91,0.08,0.755,0.8779
+2026-12-29T09:44:02+00:00,78168676,utr-etty-koender-2026-12-28,men,"Etty, Edward","Koenders, Rein",3-6 6-5,0.345,0.709,0.291,0.655,0.4,0.3132
+2026-12-29T09:44:02+00:00,78168718,utr-boulono-vanzonn-2026-12-28,women,"Boulonois, Safien","van Zonneveld, Charlotte",6-3 2-6 5-2,0.93,0.14,0.86,0.07,0.245,0.8957
+2026-12-29T09:44:02+00:00,78168652,utr-bol-stanke-2026-12-28,men,"Bol, Jurriaan","Stanke, Cedric",4-6 4-4,0.27,0.84,0.16,0.74,0.6,0.3091
+2026-12-29T09:44:02+00:00,78168728,utr-ray-marcink-2026-12-28,women,"Ray, Sophie","Marcinkevica, Diana",4-6 6-2 0-0,0.61,0.6,0.4,0.39,0.43,0.4532
+2026-12-29T09:44:02+00:00,itf-nittur1-yamaza1-2026-12-29,itf-nittur1-yamaza1-2026-12-29,women,Akanksha Dileep Nitture,Ikumi Yamazaki,3-6 1-3,0.009,0.999,0.001,0.991,0.13,0.0184
+2026-12-29T09:44:02+00:00,itf-dubini1-elqurn1-2026-12-29,itf-dubini1-elqurn1-2026-12-29,men,Alexey Dubinin,Malek El-Qurneh,1-4,0.18,0.83,0.17,0.82,0.4,0.2196
+2026-12-29T09:44:02+00:00,itf-choi5-bhopal1-2026-12-29,itf-choi5-bhopal1-2026-12-29,women,Soo Young Choi,Abigeyle Bhopal,3-3,0.5,0.51,0.49,0.5,0.51,0.5091
+2026-12-29T09:44:02+00:00,itf-heinri1-alshat1-2026-12-29,itf-heinri1-alshat1-2026-12-29,men,Sebastian Heinrich,Ali Alshati,2-4,0.53,0.48,0.52,0.47,0.825,0.6481
+2026-12-29T09:44:02+00:00,itf-serazh1-brun1-2026-12-29,itf-serazh1-brun1-2026-12-29,men,Ruslan Serazhetdinov,Thomas George Brun,4-4,0.7,0.33,0.65,0.28,0.62,0.6071
+2026-12-29T09:44:02+00:00,itf-carre2-zabolo1-2026-12-29,itf-carre2-zabolo1-2026-12-29,women,Mathilde Ngijol Carre,Eva Zabolotnaia,0-4,0.31,0.7,0.3,0.69,0.62,0.3765
+2026-12-29T09:44:02+00:00,itf-mauric1-reilly1-2026-12-29,itf-mauric1-reilly1-2026-12-29,men,Hugo Maurice,Finn Reilly,4-1,0.92,0.1,0.9,0.08,0.755,0.8779
+2026-12-29T09:44:02+00:00,itf-garaka1-phanth1-2026-12-29,itf-garaka1-phanth1-2026-12-29,women,Sana Garakani,Margot Phanthala,3-1,0.32,0.69,0.31,0.68,0.13,0.2463
