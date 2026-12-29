@@ -837,4 +837,5 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 836,TT sets,paper,2026-12-29T19:57:23Z,2026-12-29,astatc-setkamecz-rulluk-chajos-2026-12-29-sw3,Chalupa Josef,0.7,-233,1,lost,-1.0209,-1.0209
 837,BTC 5-min,live,2026-12-29T21:02:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2100z,Up (rule B),0.96,-2400,0.99,won,0.0385,0.0389
 838,BTC 5-min,live,2026-12-29T22:22:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2220z,Up (rule B),0.91,-1011,0.98,won,0.0911,0.0927
-839,BTC 5-min,live,2026-12-29T22:31:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2230z,Down (rule A),0.93,-1329,1.0,open,,
+839,BTC 5-min,live,2026-12-29T22:31:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2230z,Down (rule A),0.93,-1329,1.0,won,0.0701,0.0704
+840,BTC 5-min,live,2026-12-29T22:36:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2235z,Down (rule A),0.92,-1150,0.98,won,0.0801,0.0814
