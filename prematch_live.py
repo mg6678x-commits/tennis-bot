@@ -60,10 +60,30 @@ def _rows(path):
         return list(csv.DictReader(f))
 
 
+_LEVELS = {}
+
+
+def _parse_level(name):
+    m = re.search(r"\b([MW])(15|25|35|40|50|60|75|80|100)\b", name or "")
+    return (m.group(1) + m.group(2)) if m else ""
+
+
 def level_of(ev):
+    """The events list sometimes shows a sponsor name ("Magic Hotel Tours by FTT"); the event's own
+    page has the real one ("M15 Monastir"), so look it up when the level isn't in the list name."""
     name = (((ev.get("eventState") or {}).get("tennisState") or {}).get("tournamentName") or "")
-    m = re.search(r"\b([MW])(15|25|35|40|50|60|75|80|100)\b", name)
-    return name, (m.group(1) + m.group(2)) if m else ""
+    lvl = _parse_level(name)
+    slug = ev.get("slug", "")
+    if not lvl and slug:
+        if slug not in _LEVELS:
+            try:
+                d = requests.get(f"{GATEWAY}/v1/events/slug/{slug}", timeout=10).json().get("event") or {}
+                _LEVELS[slug] = ((d.get("eventState") or {}).get("tennisState") or {}).get("tournamentName") or ""
+            except Exception:
+                _LEVELS[slug] = ""
+        name = _LEVELS[slug] or name
+        lvl = _parse_level(name)
+    return name, lvl
 
 
 def _settlement(slug):
