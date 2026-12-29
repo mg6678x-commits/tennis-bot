@@ -34,6 +34,9 @@ COLS = ["time_utc", "kind", "slug", "outcome", "token", "alert_price", "limit", 
         "live", "speed_ms"]
 MAX_STAKE = float(os.environ.get("SHADOW_MAX_STAKE", "1.05"))   # test phase
 MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "25"))            # bets open at once
+# live edge bets skip this US price band (paper still logs them); EDGE_SKIP_BAND="" turns it off
+SKIP_BAND = tuple(float(x) for x in os.environ.get("EDGE_SKIP_BAND", "0.60,0.70").split(",")) \
+    if os.environ.get("EDGE_SKIP_BAND", "0.60,0.70").strip() else ()
 DAILY_LOSS_STOP = float(os.environ.get("SHADOW_LOSS_STOP", "15"))   # $ floor for the daily stop
 LOSS_STOP_PCT = 0.15     # Dec 21 2026 (user): stop for the day at 15% of the bankroll down (never under $15)
 
@@ -285,7 +288,13 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 # The order goes in whenever the match is on US and no risk rule blocks it: the
                 # exchange fills it only at or under the limit (fill now or cancel). The public
                 # US ask can lag the real book, so it no longer decides whether to try.
-                if not blocked and kind != "side" and side == "short" and not LIVE_SHORTS:
+                band_px = us_ask if us_ask is not None else alert_price
+                if (not blocked and kind.startswith("edge") and SKIP_BAND
+                        and SKIP_BAND[0] <= band_px < SKIP_BAND[1]):
+                    # Dec 29 2026 (user OK): -150 to -233 lost in paper (37-26, -12%), in live (-$22)
+                    # and in both the good and the rough stretch. Paper keeps tracking them here.
+                    row["live"] = f"skipped: price {_american(SKIP_BAND[0])} to {_american(SKIP_BAND[1])} (paper only)"
+                elif not blocked and kind != "side" and side == "short" and not LIVE_SHORTS:
                     row["live"] = "skipped: short side off"
                 elif (not blocked and kind != "side" and side in ("long", "short")
                         and live_orders.enabled() and live_orders.holds(us["slug"], side)):
