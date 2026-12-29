@@ -815,9 +815,22 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 814,BTC 5-min,paper,2026-12-29T15:46:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1545z,Down (rule A),0.86,-614,0.98,sold,-0.6646,-0.6779
 815,BTC 5-min,paper,2026-12-29T16:17:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1615z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
 816,BTC 5-min,paper,2026-12-29T16:57:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1655z,Down (rule B),0.95,-1900,0.99,open,,
-817,TT sets,paper,2026-12-29T19:02:15Z,2026-12-29,astatc-setkamecz-kolleo-merrom-2026-12-29-sw1,Merkl Roman,0.6,-150,1,won,0.6389,0.6389
-818,TT sets,paper,2026-12-29T19:05:55Z,2026-12-29,astatc-setkamemd-turrom-petdam-2026-12-29-sw1,Turcanu Roman,0.53,-113,1,lost,-1.0327,-1.0327
-819,TT sets,paper,2026-12-29T19:10:18Z,2026-12-29,astatc-setkameua-serrus-buihen-2026-12-29-sw2,Serhiienko Ruslan,0.6,-150,1,won,0.6389,0.6389
-820,TT match,paper,2026-12-29T19:17:30Z,2026-12-29,setkamecz-kolleo-merrom-2026-12-29,Merkl Roman,0.63,-170,1,won,0.5616,0.5616
-821,TT match,paper,2026-12-29T19:18:28Z,2026-12-29,setkameua-nebdmy-kotiand-2026-12-29,Neborak Dmytro,0.52,-108,1,open,,
-822,TT match,live,2026-12-29T19:18:28Z,2026-12-29,setkameua-nebdmy-kotiand-2026-12-29,Neborak Dmytro,0.57,-133,1.03,lost,-1.0625,-1.0299
+817,BTC 5-min,live,2026-12-29T17:17:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1715z,Up (rule B),0.95,-1900,1.0,won,0.049,0.0491
+818,BTC 5-min,live,2026-12-29T17:32:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1730z,Down (rule B),0.89,-809,0.97,sold,-0.3748,-0.3864
+819,BTC 5-min,live,2026-12-29T17:52:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1750z,Up (rule B),0.93,-1329,0.96,sold,-0.5168,-0.5395
+820,BTC 5-min,live,2026-12-29T18:12:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1810z,Up (rule B),0.93,-1329,1.0,sold,-0.6003,-0.6033
+821,BTC 5-min,live,2026-12-29T18:41:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1840z,Down (rule A),0.92,-1150,0.98,won,0.0801,0.0814
+822,BTC 5-min,live,2026-12-29T18:52:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1850z,Up (rule B),0.96,-2400,0.99,won,0.0385,0.0389
+823,TT sets,paper,2026-12-29T19:02:15Z,2026-12-29,astatc-setkamecz-kolleo-merrom-2026-12-29-sw1,Merkl Roman,0.6,-150,1,won,0.6389,0.6389
+824,TT sets,paper,2026-12-29T19:05:55Z,2026-12-29,astatc-setkamemd-turrom-petdam-2026-12-29-sw1,Turcanu Roman,0.53,-113,1,lost,-1.0327,-1.0327
+825,TT sets,paper,2026-12-29T19:10:18Z,2026-12-29,astatc-setkameua-serrus-buihen-2026-12-29-sw2,Serhiienko Ruslan,0.6,-150,1,won,0.6389,0.6389
+826,TT match,paper,2026-12-29T19:17:30Z,2026-12-29,setkamecz-kolleo-merrom-2026-12-29,Merkl Roman,0.63,-170,1,won,0.5616,0.5616
+827,TT match,paper,2026-12-29T19:18:28Z,2026-12-29,setkameua-nebdmy-kotiand-2026-12-29,Neborak Dmytro,0.52,-108,1,lost,-1.0334,-1.0334
+828,TT match,live,2026-12-29T19:18:28Z,2026-12-29,setkameua-nebdmy-kotiand-2026-12-29,Neborak Dmytro,0.57,-133,1.03,lost,-1.0625,-1.0299
+829,BTC 5-min,live,2026-12-29T19:21:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1920z,Down (rule A),0.93,-1329,0.99,won,0.0694,0.0704
+830,TT sets,paper,2026-12-29T19:21:48Z,2026-12-29,astatc-setkamecz-kovmat-doblad-2026-12-29-sw2,Dobias Ladislav,0.7,-233,1,won,0.4077,0.4077
+831,BTC 5-min,live,2026-12-29T19:27:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1925z,Down (rule B),0.93,-1329,1.0,won,0.0701,0.0704
+832,BTC 5-min,live,2026-12-29T19:36:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-1935z,Up (rule A),0.86,-614,0.98,sold,-0.6424,-0.6552
+833,TT sets,paper,2026-12-29T19:42:13Z,2026-12-29,astatc-setkamemd-ursser-urevad-2026-12-29-sw3,Urechean Vadim,0.74,-285,1,won,0.3333,0.3333
+834,TT match,paper,2026-12-29T19:45:52Z,2026-12-29,ttelite-sr78248150,Kamil Rudomina,0.7,-233,1,lost,-1.0209,-1.0209
+835,TT match,paper,2026-12-29T19:47:04Z,2026-12-29,ttelite-sr78248150,Filip Kujawa,0.67,-203,1,won,0.4696,0.4696
