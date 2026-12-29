@@ -15,6 +15,8 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+import prematch_live
+
 GATEWAY = "https://gateway.polymarket.us"
 OUT = "data/prematch_us_prices.csv"
 COLS = ["time_utc", "us_slug", "event_slug", "title", "start_utc", "mins_to_start", "checkpoint", "long", "short",
@@ -94,6 +96,10 @@ def poll_once(log=print):
                     cp, long_side.get("description", ""), short_side.get("description", ""), bid, offer,
                     ev.get("live", "")])
             n += 1
+            try:
+                prematch_live.consider(ev, m, mins, bid, offer, log)
+            except Exception as e:  # noqa  (never break the watcher)
+                log("prematch live error", repr(e)[:120])
     if n:
         log(f"prematch US prices: {n} snapshots")
 

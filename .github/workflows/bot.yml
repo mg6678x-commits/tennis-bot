@@ -42,6 +42,9 @@ jobs:
           PM_US_SECRET: ${{ secrets.PM_US_SECRET }}
           LIVE_MODE: ${{ vars.LIVE_MODE || 'off' }}
           LIVE_MAX_STAKE: ${{ vars.LIVE_MAX_STAKE || '40' }}
+          PM_STAKE: ${{ vars.PM_STAKE }}
+          PM_DAILY_STOP: ${{ vars.PM_DAILY_STOP }}
+          PM_MAX_OPEN: ${{ vars.PM_MAX_OPEN }}
           MODE: ${{ github.event.inputs.mode || vars.BOT_MODE || 'discover' }}
           RUN_SECONDS: "20400"  # 5h40m, leaves time to save data before the 355-min limit
         run: python bot.py
