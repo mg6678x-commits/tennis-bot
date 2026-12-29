@@ -34,6 +34,17 @@ PAPER_ONLY_SETS = {int(x) for x in os.environ.get("TT_PAPER_ONLY_SETS", "5").spl
 # edge; 63% of orders didn't fill). The paper signal still needs 8c+ at the snapshot price.
 LIVE_MIN_EDGE = float(os.environ.get("TT_LIVE_MIN_EDGE", "0.04"))
 
+# Set winner bets live (Dec 29 2026, user OK after 94-52 +4.4% in paper): only while the file TT_SET_LIVE_ON
+# exists (checked at every bet, delete it to stop). Same paper signal; skip prices of -300 or shorter (75c+,
+# 7-5 -28% in paper); pay up to fair - 4c. Own daily stop and open-bet cap, log data/tt/live_set_orders.csv.
+SET_MAX_PRICE = float(os.environ.get("TT_SET_MAX_PRICE", "") or 0.75)
+SET_DAILY_STOP = float(os.environ.get("TT_SET_DAILY_STOP", "") or 5)
+SET_MAX_OPEN = int(os.environ.get("TT_SET_MAX_OPEN", "") or 3)
+SET_ORDERS = "data/tt/live_set_orders.csv"
+SET_ORDER_COLS = ["time_utc", "slug", "set_market", "set_no", "player", "side", "score", "fair", "price", "limit",
+                  "qty", "status", "filled_shares", "fill_px", "note"]
+GATEWAY = "https://gateway.polymarket.us"
+
 FEE_THETA = 0.0695          # US API taker fee coefficient (same as tennis)
 DIR = "data/tt"
 BETS = f"{DIR}/paper_bets.csv"
@@ -253,7 +264,7 @@ class Paper:
             return f"LIVE (real money): {w}-{l}  P/L ${pl:+.2f} on ${staked:.2f} bet ({pl / staked * 100:+.1f}%)"
         return "LIVE (real money): no settled bets yet"
 
-    # ------------------------------------------------------------------ set winner markets (paper only)
+    # ------------------------------------------------------------------ set winner markets (paper + live)
     def see_set(self, ev, set_market, set_no, yes_name, long_name, short_name, score, bid, offer, depth_bid,
                 depth_offer):
         try:
@@ -286,8 +297,77 @@ class Paper:
                                             score, self.prior[slug], round(fair, 4), round(price, 4),
                                             round(fair - price, 4), round(offer - bid, 4), depth or 0])
                 self.log("TT-SET-PAPER", name, f"set {set_no}", score, f"fair {fair:.2f} price {price:.2f}")
+                self._maybe_live_set(slug, set_market, set_no, name, side, fair, price, score)
         except Exception as e:  # noqa
             self.log("tt set paper error", repr(e))
+
+    # ------------------------------------------------------------------ set winner live (real orders)
+    _set_result = {}
+
+    def _set_settled(self, market):
+        """1 / 0 once Polymarket has settled the set market, else None."""
+        if market in self._set_result:
+            return self._set_result[market]
+        try:
+            r = tt_live.requests.get(f"{GATEWAY}/v1/markets/{market}/settlement", timeout=8)
+            v = float(r.json()["settlement"]) if r.status_code == 200 else None
+        except Exception:  # noqa
+            v = None
+        if v is not None:
+            self._set_result[market] = v
+        return v
+
+    def _live_set_state(self, rows):
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        open_n, day_pl = 0, 0.0
+        for o in rows:
+            try:
+                sh, px = float(o["filled_shares"] or 0), float(o["fill_px"] or 0)
+            except ValueError:
+                continue
+            if sh <= 0:
+                continue
+            v = self._set_settled(o["set_market"])
+            if v is None:
+                open_n += 1
+                continue
+            won = (v >= 0.5) if o["side"] == "yes" else (v < 0.5)
+            if o["time_utc"][:10] == today:
+                day_pl += sh * ((1 if won else 0) - px) - FEE_THETA * sh * px * (1 - px)
+        return open_n, day_pl
+
+    def _maybe_live_set(self, slug, mslug, set_no, name, side, fair, real, score):
+        try:
+            if not (tt_live.enabled() and os.path.exists(os.path.join(tt_live.ROOT, "TT_SET_LIVE_ON"))):
+                return
+            why = None
+            limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, round(SET_MAX_PRICE - 0.01, 2))
+            rows = _read(SET_ORDERS)
+            if real >= SET_MAX_PRICE:
+                why = f"price {real:.2f} is -300 or shorter (filter)"
+            elif limit < real:
+                why = f"edge too small at the real price ({(fair - real) * 100:.1f}c)"
+            elif any(r["set_market"] == mslug and r["side"] == side and float(r.get("filled_shares") or 0) > 0
+                     for r in rows):
+                why = "already bet this set"
+            else:
+                open_n, day_pl = self._live_set_state(rows)
+                if day_pl <= -SET_DAILY_STOP:
+                    why = f"daily stop (today {day_pl:+.2f})"
+                elif open_n >= SET_MAX_OPEN:
+                    why = f"{open_n} set bets already open"
+            if why:
+                self.log("TT-SET-LIVE skip", name, f"set {set_no}", why)
+                return
+            filled, px, note, qty = tt_live.buy(mslug, "long" if side == "yes" else "short", limit)
+            _write(SET_ORDERS, SET_ORDER_COLS,
+                   [datetime.now(timezone.utc).isoformat(), slug, mslug, set_no, name, side, score, round(fair, 4),
+                    round(real, 4), limit, qty, "filled" if filled else "no fill", filled, px if px is not None else "",
+                    note[:240]])
+            self.log("TT-SET-LIVE BET" if filled else "TT-SET-LIVE no fill", name, f"set {set_no}", score,
+                     f"limit {limit:.2f} filled {filled} @ {px}", note[:80])
+        except Exception as e:  # noqa  (never break the recorder)
+            self.log("tt set live error", repr(e))
 
     def settle_sets(self, results_path=f"{DIR}/rec_results.csv"):
         try:

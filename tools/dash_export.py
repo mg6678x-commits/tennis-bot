@@ -195,6 +195,17 @@ def tt(T):
             continue
         out.append(row("TT sets", "paper", r["time_utc"], r.get("set_market") or r["slug"], r["player"], px, 1,
                        "won" if r.get("won") == "1" else "lost", pl))
+    for o in read(f"{T}/data/tt/live_set_orders.csv"):
+        sh, px = fnum(o.get("filled_shares")) or 0, fnum(o.get("fill_px"))
+        if sh <= 0 or not px:
+            continue
+        v = settlement(o["set_market"])
+        if v is None:
+            out.append(row("TT sets", "live", o["time_utc"], o["set_market"], o["player"], px, sh * px, "open", None))
+            continue
+        won = (v >= 0.5) if o["side"] == "yes" else (v < 0.5)
+        out.append(row("TT sets", "live", o["time_utc"], o["set_market"], o["player"], px, sh * px,
+                       "won" if won else "lost", sh * ((1 if won else 0) - px) - fee(sh, px)))
     sys.path.insert(0, f"{T}/tools")
     try:
         from tt_paper import winner_long
