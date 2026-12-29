@@ -13,6 +13,7 @@ Files: data/tt/paper_bets.csv (signals), data/tt/paper_settled.csv (graded),
        data/tt/paper_summary.txt, data/tt/paper_priors.csv (pre-match prices, kept across restarts)
 """
 import csv
+import math
 import os
 import re
 from collections import defaultdict
@@ -29,7 +30,9 @@ PAPER_ONLY_LEAGUES = set(filter(None, os.environ.get("TT_PAPER_ONLY_LEAGUES", "s
 # live only in leagues that were positive in the paper test; anything new (e.g. czechligapro) stays paper
 LIVE_LEAGUES = set(filter(None, os.environ.get("TT_LIVE_LEAGUES", "setkameua,setkamemd,ttelite").split(",")))
 PAPER_ONLY_SETS = {int(x) for x in os.environ.get("TT_PAPER_ONLY_SETS", "5").split(",") if x.strip()}
-LIVE_MIN_EDGE = 0.06       # live: fair minus our limit (real price + 1c) must still be 6c+
+# live (Dec 29 2026, user OK): pay up to the price that still leaves a 4c edge (was: real price + 1c with 6c
+# edge; 63% of orders didn't fill). The paper signal still needs 8c+ at the snapshot price.
+LIVE_MIN_EDGE = float(os.environ.get("TT_LIVE_MIN_EDGE", "0.04"))
 
 FEE_THETA = 0.0695          # US API taker fee coefficient (same as tennis)
 DIR = "data/tt"
@@ -210,9 +213,9 @@ class Paper:
             why = f"paper only: league {league}"
         elif set_no in PAPER_ONLY_SETS:
             why = f"paper only: set {set_no}"
-        limit = round(real + 0.01, 2)
-        if not why and (fair - limit < LIVE_MIN_EDGE or limit >= 0.97):
-            why = f"edge too small at the real price ({(fair - limit) * 100:.1f}c)"
+        limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, 0.96)
+        if not why and limit < real:
+            why = f"edge too small at the real price ({(fair - real) * 100:.1f}c)"
         if not why:
             open_n, day_pl = self._live_state()
             if day_pl <= -tt_live.DAILY_STOP:
