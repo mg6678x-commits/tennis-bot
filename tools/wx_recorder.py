@@ -161,22 +161,40 @@ def record_nbm(now):
 
 
 def record_cli():
+    """NWS daily climate reports (the markets' official result). A day's report is only final the next
+    morning, so a day is kept once it is 36 h past its start (Dec 29 2026 fix: same-day preliminary
+    reports were saved as final, e.g. Austin Dec 28 high 32F). Recent days are refreshed each run."""
     path = f"{OUT}/cli.csv"
-    have = set()
+    cols = ["station", "date", "high", "low", "precip", "snow", "wind", "gust"]
+    rows = {}
     if os.path.exists(path):
         with open(path) as f:
-            have = {(r["station"], r["date"]) for r in csv.DictReader(f)}
-    rows = []
+            rows = {(r["station"], r["date"]): [r[c] for c in cols] for r in csv.DictReader(f)}
+    now = datetime.now(timezone.utc)
+    final = (now - timedelta(hours=36)).date().isoformat()     # this day and earlier are final
+    recent = (now - timedelta(days=4)).date().isoformat()      # re-read these in case they changed
+    rows = {k: v for k, v in rows.items() if k[1] <= final}    # drop preliminary days saved before
+    n = 0
     for st in sorted(STATIONS):
-        d = get(f"{IEM}/json/cli.py", {"station": st, "year": datetime.now(timezone.utc).year}, timeout=60)
+        d = get(f"{IEM}/json/cli.py", {"station": st, "year": now.year}, timeout=60)
         for r in (d or {}).get("results") or []:
-            if (st, r.get("valid")) in have:
+            day = r.get("valid") or ""
+            if day > final or ((st, day) in rows and day < recent):
                 continue
-            rows.append([st, r.get("valid"), r.get("high"), r.get("low"), r.get("precip"), r.get("snow"),
-                         r.get("highest_wind_speed"), r.get("highest_gust_speed")])
+            new = [st, day, r.get("high"), r.get("low"), r.get("precip"), r.get("snow"),
+                   r.get("highest_wind_speed"), r.get("highest_gust_speed")]
+            new = ["" if x is None else str(x) for x in new]
+            if rows.get((st, day)) != new:
+                rows[(st, day)] = new
+                n += 1
         time.sleep(0.5)
-    write(path, ["station", "date", "high", "low", "precip", "snow", "wind", "gust"], rows)
-    return len(rows)
+    tmp = path + ".tmp"
+    with open(tmp, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(cols)
+        w.writerows(v for _, v in sorted(rows.items()))
+    os.replace(tmp, path)
+    return n
 
 
 def main():
