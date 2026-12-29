@@ -759,23 +759,25 @@ class Bot:
             # Dec 29 2026 (user OK): no live edge bets on W35 or in first rounds (R32). On US prices,
             # Dec 17-29: those went 49-28 -6.8%; everything else 90-38 +7.0%. Paper-logged only.
             skip = ""
-            if lvl in EDGE_SKIP_LEVELS:
-                skip = f"level {lvl}"
-            elif EDGE_SKIP_R32:
+            rnd = ""
+            if lvl in EDGE_SKIP_LEVELS or EDGE_SKIP_R32:
                 try:
                     us = us_market.find(slug, g.get("homeTeam"), g.get("awayTeam"))
-                    if us and us_market.round_of(us) == "32":
-                        skip = "first round (R32)"
+                    rnd = (us_market.round_of(us) or "") if us else ""
                 except Exception:
-                    pass
+                    rnd = ""
+            if lvl in EDGE_SKIP_LEVELS:
+                skip = f"level {lvl}"
+            elif EDGE_SKIP_R32 and rnd == "32":
+                skip = "first round (R32)"
             if skip:
                 if (slug, side) not in self.filtered:
                     self.filtered.add((slug, side))
                     self._paper_write(PAPER_FILTERED_LOG, ["time_utc", "game", "side", "score", "price", "edge",
-                                                           "level", "reason"],
+                                                           "level", "reason", "round"],
                                       [datetime.now(timezone.utc).isoformat(), slug,
                                        g.get("homeTeam") if side == 0 else g.get("awayTeam"),
-                                       " ".join(f"{a}-{b}" for a, b in sets), price, round(edge, 4), lvl, skip])
+                                       " ".join(f"{a}-{b}" for a, b in sets), price, round(edge, 4), lvl, skip, rnd])
                     log("SKIP-FILTER", slug, side, skip)
                 continue
             # Dec 24 2026 (user OK): no match-winner edge bets in set 2 when our player won set 1
