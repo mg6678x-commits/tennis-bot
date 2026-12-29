@@ -38,8 +38,8 @@ def run(cmd, cwd=None):
 
 
 class Saver:
-    def __init__(self, name, paths, watch):
-        self.name, self.paths, self.watch = name, paths, watch
+    def __init__(self, name, paths, watch, hook=""):
+        self.name, self.paths, self.watch, self.hook = name, paths, watch, hook
         self.ident = ["-c", f"user.name={name}", "-c", "user.email=actions@users.noreply.github.com"]
         self.wt = os.path.join(tempfile.mkdtemp(prefix="autosave-"), "wt")
         self.base = self.git("rev-parse", "HEAD").stdout.strip()   # commit the running code came from
@@ -73,6 +73,13 @@ class Saver:
 
     def save(self, why):
         """Save to GitHub. Returns True when main holds everything this job has written."""
+        if self.hook:
+            try:
+                h = subprocess.run(self.hook, shell=True, capture_output=True, text=True, timeout=300)
+                if h.returncode:
+                    say("hook failed:", (h.stderr or h.stdout).strip()[-200:])
+            except Exception as e:  # noqa
+                say("hook failed:", repr(e)[:200])
         self.commit_local(why)
         head = self.git("rev-parse", "HEAD").stdout.strip()
         for attempt in range(5):
@@ -131,6 +138,7 @@ def main():
     ap.add_argument("--save-every", type=float, default=float(os.environ.get("SAVE_EVERY", 1800)))
     ap.add_argument("--check-every", type=float, default=float(os.environ.get("CHECK_EVERY", 300)))
     ap.add_argument("--grace", type=float, default=600, help="seconds the bot gets to stop by itself")
+    ap.add_argument("--hook", default="", help="shell command run before each save (e.g. build the app's data)")
     ap.add_argument("cmd", nargs=argparse.REMAINDER)
     a = ap.parse_args()
     cmd = a.cmd[1:] if a.cmd[:1] == ["--"] else a.cmd
@@ -144,7 +152,7 @@ def main():
     if os.path.exists(STOP_FILE):
         os.remove(STOP_FILE)
     try:
-        saver = Saver(a.name, a.save, a.watch)
+        saver = Saver(a.name, a.save, a.watch, a.hook)
     except Exception as e:  # no git setup: run the bot plainly
         say("autosave off:", e)
         os.environ["RUN_SECONDS"] = os.environ["REC_SECONDS"] = str(int(a.seconds))

@@ -49,7 +49,7 @@ jobs:
           RUN_SECONDS: "20400"  # 5h40m, leaves time to save data before the 355-min limit
         # tools/autosave.py: saves data/ every 30 min and restarts the bot by itself within ~5 min when
         # code or a switch file (PAUSE_LIVE, PREMATCH_LIVE_ON) changes on main (Dec 29 2026)
-        run: python tools/autosave.py --name tennis-bot --seconds "$RUN_SECONDS" --save data --watch ':(glob)*.py' --watch requirements.txt --watch PAUSE_LIVE --watch PREMATCH_LIVE_ON -- python bot.py
+        run: python tools/autosave.py --name tennis-bot --seconds "$RUN_SECONDS" --save data --watch ':(glob)*.py' --watch requirements.txt --watch PAUSE_LIVE --watch PREMATCH_LIVE_ON --hook "python tools/dash_export.py --tennis . --btc https://raw.githubusercontent.com/mg6678x-commits/btc-recorder/main/data/live/trades.csv --out data/dashboard/bets.csv" -- python bot.py
       - name: Fill in missing winners from Polymarket
         if: always()
         continue-on-error: true
