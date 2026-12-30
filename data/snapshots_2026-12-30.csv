@@ -1311,3 +1311,271 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-30T04:11:12+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 0-1,0.1,0.91,0.09,0.9,0.575,0.2229
 2026-12-30T04:11:12+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-5,0.13,0.9,0.1,0.87,0.295,0.2169
 2026-12-30T04:11:12+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.66,0.97,0.03,0.34,0.39,0.1875
+2026-12-30T04:12:17+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.59,0.57,0.43,0.41,0.28,0.4085
+2026-12-30T04:12:17+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 4-1,0.52,0.56,0.44,0.48,0.535,0.4722
+2026-12-30T04:12:17+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",6-6,0.87,0.19,0.81,0.13,0.835,0.786
+2026-12-30T04:12:17+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 1-1,0.8,0.21,0.79,0.2,0.48,0.737
+2026-12-30T04:12:17+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 0-0,0.91,0.12,0.88,0.09,0.76,0.8984
+2026-12-30T04:12:17+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 0-2,0.07,0.94,0.06,0.93,0.575,0.1404
+2026-12-30T04:12:17+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-0,0.11,0.91,0.09,0.89,0.295,0.1293
+2026-12-30T04:12:17+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.27,0.97,0.03,0.73,0.39,0.1875
+2026-12-30T04:12:17+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,3-1,0.977,0.026,0.974,0.023,0.938,0.9667
+2026-12-30T04:13:23+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.58,0.54,0.46,0.42,0.28,0.4085
+2026-12-30T04:13:23+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 5-1,0.56,0.52,0.48,0.43,0.535,0.5096
+2026-12-30T04:13:23+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.96,0.14,0.86,0.05,0.835,0.9336
+2026-12-30T04:13:23+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",5-4,0.66,0.37,0.63,0.34,0.585,0.6925
+2026-12-30T04:13:23+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 1-1,0.82,0.19,0.81,0.18,0.48,0.737
+2026-12-30T04:13:23+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 0-0,0.92,0.09,0.91,0.08,0.76,0.8984
+2026-12-30T04:13:23+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-0,0.11,0.92,0.08,0.89,0.295,0.1293
+2026-12-30T04:13:23+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.86,0.97,0.03,0.73,0.39,0.1875
+2026-12-30T04:14:28+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.6,0.5,0.5,0.4,0.28,0.4085
+2026-12-30T04:14:28+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 5-1,0.6,0.42,0.58,0.4,0.535,0.5096
+2026-12-30T04:14:28+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.91,0.12,0.88,0.09,0.835,0.9336
+2026-12-30T04:14:28+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",5-4,0.78,0.33,0.67,0.22,0.585,0.6925
+2026-12-30T04:14:28+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 1-1,0.75,0.26,0.74,0.25,0.48,0.737
+2026-12-30T04:14:28+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 0-0,0.88,0.13,0.87,0.12,0.76,0.8984
+2026-12-30T04:14:28+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 0-2,0.08,0.94,0.06,0.92,0.575,0.1404
+2026-12-30T04:14:28+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-0,0.1,0.94,0.06,0.9,0.295,0.1293
+2026-12-30T04:14:28+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.66,0.97,0.03,0.34,0.39,0.1875
+2026-12-30T04:15:33+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.59,0.52,0.48,0.41,0.28,0.4085
+2026-12-30T04:15:33+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 5-1,0.61,0.45,0.55,0.39,0.535,0.5096
+2026-12-30T04:15:33+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.89,0.14,0.86,0.11,0.835,0.9336
+2026-12-30T04:15:33+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",5-4,0.8,0.31,0.69,0.2,0.585,0.6925
+2026-12-30T04:15:33+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 1-2,0.73,0.28,0.72,0.27,0.48,0.6584
+2026-12-30T04:15:33+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 0-1,0.88,0.13,0.87,0.12,0.76,0.8514
+2026-12-30T04:15:33+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 0-2,0.08,0.93,0.07,0.92,0.575,0.1404
+2026-12-30T04:15:33+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-0,0.08,0.94,0.06,0.92,0.295,0.1293
+2026-12-30T04:15:33+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.26,0.97,0.03,0.74,0.39,0.1875
+2026-12-30T04:15:33+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,4-1,0.978,0.026,0.974,0.022,0.938,0.9733
+2026-12-30T04:16:38+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.57,0.54,0.46,0.43,0.28,0.4085
+2026-12-30T04:16:38+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.59,0.47,0.53,0.41,0.535,0.5234
+2026-12-30T04:16:38+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",5-4,0.73,0.37,0.63,0.27,0.585,0.6925
+2026-12-30T04:16:38+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 0-2,0.09,0.92,0.08,0.91,0.575,0.1404
+2026-12-30T04:16:38+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-1,0.08,0.95,0.05,0.92,0.295,0.0871
+2026-12-30T04:16:38+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.27,0.97,0.03,0.73,0.39,0.1875
+2026-12-30T04:17:43+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.59,0.5,0.5,0.41,0.28,0.4085
+2026-12-30T04:17:43+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.52,1.0,0.0,0.78,0.38,0.1758
+2026-12-30T04:17:43+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.64,0.48,0.52,0.36,0.535,0.5234
+2026-12-30T04:17:43+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",5-4,0.81,0.32,0.68,0.19,0.585,0.6925
+2026-12-30T04:17:43+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 1-2,0.69,0.32,0.68,0.31,0.48,0.6584
+2026-12-30T04:17:43+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 1-1,0.87,0.14,0.86,0.13,0.76,0.8943
+2026-12-30T04:17:43+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-2,0.09,0.92,0.08,0.91,0.575,0.2124
+2026-12-30T04:17:43+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.26,0.97,0.03,0.74,0.39,0.1875
+2026-12-30T04:17:43+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,4-1,0.991,0.018,0.982,0.009,0.938,0.9733
+2026-12-30T04:18:49+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.58,0.5,0.5,0.42,0.28,0.4085
+2026-12-30T04:18:49+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.52,1.0,0.0,0.48,0.38,0.1758
+2026-12-30T04:18:49+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.61,0.42,0.58,0.39,0.535,0.5234
+2026-12-30T04:18:49+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.92,0.12,0.88,0.08,0.835,0.9336
+2026-12-30T04:18:49+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 0-0,0.8,0.24,0.76,0.2,0.585,0.8037
+2026-12-30T04:18:49+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 1-2,0.74,0.28,0.72,0.26,0.48,0.6584
+2026-12-30T04:18:49+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-2,0.08,0.93,0.07,0.92,0.575,0.2124
+2026-12-30T04:18:49+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.27,0.97,0.03,0.73,0.39,0.1875
+2026-12-30T04:18:49+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,4-1,0.979,0.026,0.974,0.021,0.938,0.9733
+2026-12-30T04:19:54+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.58,0.54,0.46,0.42,0.28,0.4085
+2026-12-30T04:19:54+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.22,1.0,0.0,0.78,0.38,0.1758
+2026-12-30T04:19:54+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.58,0.45,0.55,0.42,0.535,0.5234
+2026-12-30T04:19:54+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.91,0.14,0.86,0.09,0.835,0.9336
+2026-12-30T04:19:54+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 0-0,0.81,0.24,0.76,0.19,0.585,0.8037
+2026-12-30T04:19:54+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-2,0.77,0.24,0.76,0.23,0.48,0.7376
+2026-12-30T04:19:54+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 1-2,0.87,0.14,0.86,0.13,0.76,0.8415
+2026-12-30T04:19:54+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-2,0.07,0.94,0.06,0.93,0.575,0.2124
+2026-12-30T04:19:54+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-1,0.08,0.96,0.04,0.92,0.295,0.0871
+2026-12-30T04:20:59+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.57,0.44,0.56,0.43,0.535,0.5234
+2026-12-30T04:20:59+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.9,0.14,0.86,0.1,0.835,0.9336
+2026-12-30T04:20:59+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-2,0.78,0.23,0.77,0.22,0.48,0.7376
+2026-12-30T04:20:59+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 1-2,0.89,0.12,0.88,0.11,0.76,0.8415
+2026-12-30T04:20:59+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-2,0.09,0.93,0.07,0.91,0.575,0.2124
+2026-12-30T04:20:59+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-1,0.1,0.93,0.07,0.9,0.295,0.0871
+2026-12-30T04:20:59+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.27,0.97,0.03,0.33,0.39,0.1875
+2026-12-30T04:20:59+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,5-1,0.988,0.015,0.985,0.012,0.938,0.9765
+2026-12-30T04:22:05+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.56,0.55,0.45,0.44,0.28,0.4085
+2026-12-30T04:22:05+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.86,0.4,0.6,0.09,0.535,0.5234
+2026-12-30T04:22:05+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.87,0.18,0.82,0.13,0.835,0.9336
+2026-12-30T04:22:05+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 0-0,0.82,0.26,0.74,0.18,0.585,0.8037
+2026-12-30T04:22:05+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-2,0.73,0.28,0.72,0.27,0.48,0.7376
+2026-12-30T04:22:05+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 2-2,0.9,0.11,0.89,0.1,0.76,0.8899
+2026-12-30T04:22:05+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-2,0.07,0.94,0.06,0.93,0.575,0.2124
+2026-12-30T04:22:05+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-1,0.09,0.94,0.06,0.91,0.295,0.0871
+2026-12-30T04:22:05+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.26,0.97,0.03,0.74,0.39,0.1875
+2026-12-30T04:23:10+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.52,1.0,0.0,0.48,0.38,0.1758
+2026-12-30T04:23:10+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.63,0.43,0.57,0.37,0.535,0.5234
+2026-12-30T04:23:10+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-0,0.86,0.18,0.82,0.14,0.835,0.9336
+2026-12-30T04:23:10+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 0-0,0.84,0.23,0.77,0.16,0.585,0.8037
+2026-12-30T04:23:10+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-3,0.73,0.28,0.72,0.27,0.48,0.6488
+2026-12-30T04:23:10+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 2-2,0.89,0.12,0.88,0.11,0.76,0.8899
+2026-12-30T04:23:10+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-2,0.09,0.92,0.08,0.91,0.575,0.2124
+2026-12-30T04:23:10+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-2,0.05,0.96,0.04,0.95,0.295,0.0483
+2026-12-30T04:23:10+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,6-1 0-0,0.988,0.016,0.984,0.012,0.938,0.977
+2026-12-30T04:24:15+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.55,0.55,0.45,0.45,0.28,0.4085
+2026-12-30T04:24:15+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.22,1.0,0.0,0.78,0.38,0.1758
+2026-12-30T04:24:15+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.82,0.32,0.68,0.18,0.535,0.5234
+2026-12-30T04:24:15+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-1,0.84,0.21,0.79,0.16,0.835,0.9018
+2026-12-30T04:24:15+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 0-0,0.85,0.21,0.79,0.15,0.585,0.8037
+2026-12-30T04:24:15+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-3,0.72,0.29,0.71,0.28,0.48,0.6488
+2026-12-30T04:24:15+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 2-3,0.87,0.14,0.86,0.13,0.76,0.8292
+2026-12-30T04:24:15+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,3-0,0.85,0.16,0.84,0.15,0.62,0.7732
+2026-12-30T04:25:21+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.56,0.55,0.45,0.44,0.28,0.4085
+2026-12-30T04:25:21+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.74,0.3,0.7,0.26,0.535,0.5234
+2026-12-30T04:25:21+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-1,0.93,0.22,0.77,0.07,0.835,0.9018
+2026-12-30T04:25:21+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 0-0,0.87,0.2,0.8,0.13,0.585,0.8037
+2026-12-30T04:25:21+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-3,0.64,0.37,0.63,0.36,0.48,0.6488
+2026-12-30T04:25:21+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 2-3,0.87,0.15,0.85,0.13,0.76,0.8292
+2026-12-30T04:25:21+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-2,0.07,0.94,0.06,0.93,0.575,0.2124
+2026-12-30T04:25:21+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-3,0.04,0.97,0.03,0.96,0.295,0.0234
+2026-12-30T04:25:21+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.67,0.97,0.03,0.33,0.39,0.1875
+2026-12-30T04:26:27+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.68,0.36,0.64,0.32,0.535,0.5234
+2026-12-30T04:26:27+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-1,0.87,0.19,0.81,0.13,0.835,0.9018
+2026-12-30T04:26:27+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 1-0,0.92,0.19,0.81,0.09,0.585,0.8625
+2026-12-30T04:26:27+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-3,0.66,0.35,0.65,0.34,0.48,0.6488
+2026-12-30T04:26:27+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-3,0.06,0.95,0.05,0.94,0.575,0.1211
+2026-12-30T04:26:27+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 0-3,0.05,0.97,0.03,0.95,0.295,0.0234
+2026-12-30T04:26:27+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.26,0.97,0.03,0.74,0.39,0.1875
+2026-12-30T04:26:27+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,3-0,0.87,0.15,0.85,0.13,0.62,0.7732
+2026-12-30T04:27:33+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.93,0.36,0.64,0.07,0.535,0.5234
+2026-12-30T04:27:33+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-1,0.86,0.2,0.8,0.14,0.835,0.9018
+2026-12-30T04:27:33+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 1-0,0.9,0.17,0.83,0.1,0.585,0.8625
+2026-12-30T04:27:33+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-3,0.6,0.41,0.59,0.4,0.48,0.6488
+2026-12-30T04:27:33+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 2-3,0.85,0.16,0.84,0.15,0.76,0.8292
+2026-12-30T04:27:33+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.86,0.97,0.03,0.14,0.39,0.1875
+2026-12-30T04:27:33+00:00,itf-goto1-bhatia2-2026-12-30,itf-goto1-bhatia2-2026-12-30,women,Reina Goto,Kashish Bhatia,3-1,0.979,0.026,0.974,0.021,0.955,0.974
+2026-12-30T04:27:33+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,3-0,0.89,0.12,0.88,0.11,0.62,0.7732
+2026-12-30T04:28:39+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.69,0.4,0.6,0.35,0.535,0.5234
+2026-12-30T04:28:39+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 0-1,0.94,0.18,0.82,0.06,0.835,0.9018
+2026-12-30T04:28:39+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 1-0,0.92,0.14,0.86,0.08,0.585,0.8625
+2026-12-30T04:28:39+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-3,0.62,0.4,0.6,0.38,0.48,0.6488
+2026-12-30T04:28:39+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-3,0.05,0.96,0.04,0.95,0.575,0.1211
+2026-12-30T04:28:39+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.27,0.97,0.03,0.73,0.39,0.1875
+2026-12-30T04:28:39+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,0-3,0.68,0.33,0.67,0.32,0.695,0.5013
+2026-12-30T04:28:39+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,4-0,0.89,0.12,0.88,0.11,0.62,0.8039
+2026-12-30T04:29:46+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.57,0.5,0.5,0.43,0.28,0.4085
+2026-12-30T04:29:46+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-0,0.6,0.45,0.55,0.4,0.535,0.5234
+2026-12-30T04:29:46+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-1,0.89,0.19,0.82,0.11,0.835,0.9292
+2026-12-30T04:29:46+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 1-0,0.97,0.13,0.87,0.03,0.585,0.8625
+2026-12-30T04:29:46+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-4,0.54,0.47,0.53,0.46,0.48,0.5609
+2026-12-30T04:29:46+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 2-3,0.88,0.13,0.87,0.12,0.76,0.8292
+2026-12-30T04:29:46+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.25,0.97,0.03,0.75,0.39,0.1875
+2026-12-30T04:29:46+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,4-0,0.91,0.11,0.89,0.09,0.62,0.8039
+2026-12-30T04:30:52+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.52,1.0,0.0,0.48,0.38,0.1758
+2026-12-30T04:30:52+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-1,0.52,0.5,0.5,0.48,0.535,0.3962
+2026-12-30T04:30:52+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-1,0.94,0.56,0.44,0.06,0.835,0.9292
+2026-12-30T04:30:52+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 1-0,0.97,0.13,0.87,0.05,0.585,0.8625
+2026-12-30T04:30:52+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-4,0.49,0.52,0.48,0.51,0.48,0.5609
+2026-12-30T04:30:52+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-3,0.91,0.11,0.9,0.09,0.76,0.8851
+2026-12-30T04:30:52+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-3,0.01,1.0,0.0,0.99,0.575,0.1211
+2026-12-30T04:30:52+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.25,0.97,0.03,0.34,0.39,0.1875
+2026-12-30T04:30:52+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,6-1 0-1,0.979,0.024,0.976,0.021,0.938,0.9588
+2026-12-30T04:30:52+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,0-3,0.64,0.37,0.63,0.36,0.695,0.5013
+2026-12-30T04:30:52+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,4-0,0.91,0.1,0.9,0.09,0.62,0.8039
+2026-12-30T04:31:59+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.14,1.0,0.0,0.86,0.38,0.1758
+2026-12-30T04:31:59+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-1,0.52,0.49,0.51,0.48,0.535,0.3962
+2026-12-30T04:31:59+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-1,0.87,0.19,0.8,0.12,0.835,0.9292
+2026-12-30T04:31:59+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 2-0,0.96,0.12,0.88,0.04,0.585,0.9192
+2026-12-30T04:31:59+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-5,0.47,0.54,0.46,0.53,0.48,0.5093
+2026-12-30T04:31:59+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-3,0.89,0.12,0.88,0.11,0.76,0.8851
+2026-12-30T04:31:59+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-4,0.02,0.99,0.01,0.98,0.575,0.0547
+2026-12-30T04:31:59+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.25,0.97,0.03,0.75,0.39,0.1875
+2026-12-30T04:31:59+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,0-3,0.66,0.35,0.65,0.34,0.695,0.5013
+2026-12-30T04:31:59+00:00,itf-goto1-bhatia2-2026-12-30,itf-goto1-bhatia2-2026-12-30,women,Reina Goto,Kashish Bhatia,3-2,0.96,0.045,0.955,0.04,0.955,0.9621
+2026-12-30T04:31:59+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-0,0.92,0.09,0.91,0.08,0.62,0.8194
+2026-12-30T04:33:06+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.51,0.61,0.39,0.49,0.28,0.4085
+2026-12-30T04:33:06+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.15,1.0,0.0,0.85,0.38,0.1758
+2026-12-30T04:33:06+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-1,0.48,0.6,0.4,0.52,0.535,0.3962
+2026-12-30T04:33:06+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-1,0.84,0.36,0.65,0.14,0.835,0.9292
+2026-12-30T04:33:06+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 2-0,0.95,0.13,0.87,0.07,0.585,0.9192
+2026-12-30T04:33:06+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-3,0.87,0.14,0.86,0.13,0.76,0.8851
+2026-12-30T04:33:06+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.67,0.97,0.03,0.33,0.39,0.1875
+2026-12-30T04:33:06+00:00,78211846,utr-aihara-hisanoy-2026-12-30,men,"Aihara, Kazuki","Hisano,Yuto",1-3,0.96,0.93,0.07,0.7,0.51,0.3537
+2026-12-30T04:33:06+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,0-3,0.65,0.36,0.64,0.35,0.695,0.5013
+2026-12-30T04:33:06+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-0,0.91,0.1,0.9,0.09,0.62,0.8194
+2026-12-30T04:34:14+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.43,0.76,0.24,0.57,0.28,0.4085
+2026-12-30T04:34:14+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-1,0.64,0.44,0.56,0.35,0.535,0.3962
+2026-12-30T04:34:14+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-2,0.8,0.24,0.76,0.2,0.835,0.8927
+2026-12-30T04:34:14+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 2-0,0.92,0.12,0.88,0.08,0.585,0.9192
+2026-12-30T04:34:14+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-4,0.85,0.16,0.84,0.15,0.76,0.8128
+2026-12-30T04:34:14+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-4,0.009,0.996,0.004,0.991,0.575,0.0547
+2026-12-30T04:34:14+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 1-3,0.068,0.977,0.023,0.934,0.295,0.0429
+2026-12-30T04:34:14+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.22,0.97,0.03,0.78,0.39,0.1875
+2026-12-30T04:34:14+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,6-1 1-1,0.978,0.026,0.974,0.022,0.938,0.9741
+2026-12-30T04:34:14+00:00,78211846,utr-aihara-hisanoy-2026-12-30,men,"Aihara, Kazuki","Hisano,Yuto",1-3,0.57,0.91,0.09,0.45,0.51,0.3537
+2026-12-30T04:34:14+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,0-3,0.68,0.33,0.67,0.32,0.695,0.5013
+2026-12-30T04:34:14+00:00,itf-mundhe1-szieda1-2026-12-30,itf-mundhe1-szieda1-2026-12-30,women,Parthsarthi Arun Mundhe,Franziska Sziedat,3-2,0.56,0.45,0.55,0.44,0.185,0.2655
+2026-12-30T04:34:14+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-0,0.9,0.11,0.89,0.1,0.62,0.8194
+2026-12-30T04:35:22+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-5,0.14,1.0,0.0,0.86,0.28,0.4085
+2026-12-30T04:35:22+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.12,1.0,0.0,0.88,0.38,0.1758
+2026-12-30T04:35:22+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 0-1,0.61,0.5,0.5,0.39,0.535,0.3962
+2026-12-30T04:35:22+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-2,0.82,0.25,0.75,0.18,0.835,0.8927
+2026-12-30T04:35:22+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 2-0,0.9,0.15,0.85,0.1,0.585,0.9192
+2026-12-30T04:35:22+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-5,0.44,0.58,0.42,0.56,0.48,0.5093
+2026-12-30T04:35:22+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-4,0.82,0.19,0.81,0.18,0.76,0.8128
+2026-12-30T04:35:22+00:00,itf-dzhava1-takaha1-2026-12-30,itf-dzhava1-takaha1-2026-12-30,men,Yurii Dzhavakian,Riku Takahata,3-6 1-5,0.01,0.998,0.002,0.99,0.575,0.0116
+2026-12-30T04:35:22+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 1-3,0.049,0.979,0.021,0.951,0.295,0.0429
+2026-12-30T04:35:22+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.27,0.97,0.03,0.73,0.39,0.1875
+2026-12-30T04:35:22+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,6-1 1-2,0.976,0.027,0.973,0.024,0.938,0.9523
+2026-12-30T04:35:22+00:00,78211846,utr-aihara-hisanoy-2026-12-30,men,"Aihara, Kazuki","Hisano,Yuto",1-3,0.36,0.92,0.09,0.64,0.51,0.3537
+2026-12-30T04:35:22+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,0-3,0.73,0.28,0.72,0.27,0.695,0.5013
+2026-12-30T04:35:22+00:00,itf-mundhe1-szieda1-2026-12-30,itf-mundhe1-szieda1-2026-12-30,women,Parthsarthi Arun Mundhe,Franziska Sziedat,3-2,0.52,0.49,0.51,0.48,0.185,0.2655
+2026-12-30T04:35:22+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-1,0.88,0.13,0.87,0.12,0.62,0.8141
+2026-12-30T04:36:29+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-6,0.18,1.0,0.0,0.82,0.28,0.1938
+2026-12-30T04:36:29+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 0-0,0.51,1.0,0.0,0.79,0.38,0.1758
+2026-12-30T04:36:29+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 1-1,0.62,0.45,0.55,0.38,0.535,0.5215
+2026-12-30T04:36:29+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-2,0.92,0.24,0.76,0.08,0.835,0.8927
+2026-12-30T04:36:29+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 2-0,0.92,0.14,0.86,0.08,0.585,0.9192
+2026-12-30T04:36:29+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-5,0.43,0.59,0.41,0.57,0.48,0.5093
+2026-12-30T04:36:29+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-4,0.84,0.18,0.82,0.16,0.76,0.8128
+2026-12-30T04:36:29+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 1-3,0.048,0.998,0.002,0.952,0.295,0.0429
+2026-12-30T04:36:29+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.9,0.97,0.03,0.1,0.39,0.1875
+2026-12-30T04:36:29+00:00,78211846,utr-aihara-hisanoy-2026-12-30,men,"Aihara, Kazuki","Hisano,Yuto",1-3,0.39,0.92,0.08,0.63,0.51,0.3537
+2026-12-30T04:36:29+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,1-3,0.79,0.22,0.78,0.21,0.695,0.5467
+2026-12-30T04:36:29+00:00,itf-mundhe1-szieda1-2026-12-30,itf-mundhe1-szieda1-2026-12-30,women,Parthsarthi Arun Mundhe,Franziska Sziedat,3-2,0.45,0.56,0.44,0.55,0.185,0.2655
+2026-12-30T04:36:29+00:00,itf-goto1-bhatia2-2026-12-30,itf-goto1-bhatia2-2026-12-30,women,Reina Goto,Kashish Bhatia,4-2,0.969,0.035,0.965,0.031,0.955,0.9746
+2026-12-30T04:36:29+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-1,0.86,0.15,0.85,0.14,0.62,0.8141
+2026-12-30T04:37:37+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-6,0.17,1.0,0.0,0.83,0.28,0.1938
+2026-12-30T04:37:37+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 1-0,0.15,0.88,0.12,0.85,0.38,0.2375
+2026-12-30T04:37:37+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 1-1,0.65,0.48,0.52,0.36,0.535,0.5215
+2026-12-30T04:37:37+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-2,0.86,0.21,0.62,0.09,0.835,0.8927
+2026-12-30T04:37:37+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 2-0,0.97,0.1,0.9,0.05,0.585,0.9192
+2026-12-30T04:37:37+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-5,0.41,0.6,0.4,0.59,0.48,0.5093
+2026-12-30T04:37:37+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-4,0.8,0.2,0.8,0.19,0.76,0.8128
+2026-12-30T04:37:37+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 1-4,0.284,0.96,0.04,0.673,0.295,0.0176
+2026-12-30T04:37:37+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.16,0.95,0.05,0.84,0.39,0.1875
+2026-12-30T04:37:37+00:00,78211846,utr-aihara-hisanoy-2026-12-30,men,"Aihara, Kazuki","Hisano,Yuto",1-3,0.23,0.86,0.14,0.77,0.51,0.3537
+2026-12-30T04:37:37+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,1-3,0.8,0.21,0.79,0.2,0.695,0.5467
+2026-12-30T04:37:37+00:00,itf-mundhe1-szieda1-2026-12-30,itf-mundhe1-szieda1-2026-12-30,women,Parthsarthi Arun Mundhe,Franziska Sziedat,3-2,0.4,0.61,0.39,0.6,0.185,0.2655
+2026-12-30T04:37:37+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-1,0.85,0.16,0.84,0.15,0.62,0.8141
+2026-12-30T04:38:45+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-6,0.16,1.0,0.0,0.84,0.28,0.1938
+2026-12-30T04:38:45+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 1-0,0.15,1.0,0.0,0.81,0.38,0.2375
+2026-12-30T04:38:45+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 1-1,0.68,0.52,0.48,0.32,0.535,0.5215
+2026-12-30T04:38:45+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-2,0.87,0.24,0.76,0.1,0.835,0.8927
+2026-12-30T04:38:45+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 2-0,0.95,0.12,0.89,0.03,0.585,0.9192
+2026-12-30T04:38:45+00:00,itf-delage1-chang2-2026-12-30,itf-delage1-chang2-2026-12-30,men,Pierre Delage,Alexander Chang,7-6 2-6 0-0,0.41,0.6,0.4,0.59,0.48,0.4867
+2026-12-30T04:38:45+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-4,0.86,0.16,0.84,0.14,0.76,0.8128
+2026-12-30T04:38:45+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 1-4,0.056,1.0,0.0,0.944,0.295,0.0176
+2026-12-30T04:38:45+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.16,0.97,0.03,0.84,0.39,0.1875
+2026-12-30T04:38:45+00:00,78211846,utr-aihara-hisanoy-2026-12-30,men,"Aihara, Kazuki","Hisano,Yuto",2-3,0.23,0.83,0.17,0.77,0.51,0.4216
+2026-12-30T04:38:45+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,1-3,0.8,0.22,0.78,0.2,0.695,0.5467
+2026-12-30T04:38:45+00:00,itf-mundhe1-szieda1-2026-12-30,itf-mundhe1-szieda1-2026-12-30,women,Parthsarthi Arun Mundhe,Franziska Sziedat,3-3,0.41,0.6,0.4,0.59,0.185,0.2066
+2026-12-30T04:38:45+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-2,0.85,0.16,0.84,0.15,0.62,0.8019
+2026-12-30T04:39:52+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 5-6,0.39,0.75,0.25,0.61,0.28,0.1938
+2026-12-30T04:39:52+00:00,78166710,utr-arcon-brucesm-2026-12-27,men,"Arcon, Adrian","Bruce-Smith, Jack",6-7 1-0,0.17,1.0,0.0,0.85,0.38,0.2375
+2026-12-30T04:39:52+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 1-1,0.63,0.44,0.56,0.37,0.535,0.5215
+2026-12-30T04:39:52+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 1-2,0.87,0.18,0.82,0.13,0.835,0.8927
+2026-12-30T04:39:52+00:00,78211848,utr-chikami-yamada-2026-12-30,men,"Chikami, Shohei","Yamada, Shion",6-4 3-0,0.97,0.06,0.94,0.03,0.585,0.9591
+2026-12-30T04:39:52+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 3-4,0.85,0.16,0.84,0.15,0.76,0.8128
+2026-12-30T04:39:52+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 1-4,0.098,1.0,0.0,0.902,0.295,0.0176
+2026-12-30T04:39:52+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.15,0.97,0.03,0.85,0.39,0.1875
+2026-12-30T04:39:52+00:00,itf-stromb2-mehrot1-2026-12-30,itf-stromb2-mehrot1-2026-12-30,men,Robert Strombachs,Arjun Mehrotra,6-1 2-2,0.977,0.025,0.975,0.023,0.938,0.9708
+2026-12-30T04:39:52+00:00,78211846,utr-aihara-hisanoy-2026-12-30,men,"Aihara, Kazuki","Hisano,Yuto",2-3,0.23,0.82,0.18,0.77,0.51,0.4216
+2026-12-30T04:39:52+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,1-3,0.76,0.25,0.75,0.24,0.695,0.5467
+2026-12-30T04:39:52+00:00,itf-mundhe1-szieda1-2026-12-30,itf-mundhe1-szieda1-2026-12-30,women,Parthsarthi Arun Mundhe,Franziska Sziedat,3-3,0.45,0.57,0.43,0.55,0.185,0.2066
+2026-12-30T04:39:52+00:00,itf-goto1-bhatia2-2026-12-30,itf-goto1-bhatia2-2026-12-30,women,Reina Goto,Kashish Bhatia,4-2,0.979,0.025,0.975,0.021,0.955,0.9746
+2026-12-30T04:39:52+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-2,0.87,0.14,0.86,0.13,0.62,0.8019
+2026-12-30T04:40:59+00:00,78166742,utr-enwrigh-macej-2026-12-27,men,"Enwright, Kynan","Macej, Dominik",3-6 6-2 6-6,0.58,0.61,0.39,0.42,0.28,0.4264
+2026-12-30T04:40:59+00:00,78212234,utr-pesci-ito-2026-12-30,women,"Pesci, Alice","Ito, Moka",5-7 6-1 1-1,0.73,0.33,0.67,0.27,0.535,0.5215
+2026-12-30T04:40:59+00:00,78212240,utr-furuya-asakura-2026-12-30,women,"Furuya, Michiru","Asakura, Uta",7-6 2-2,0.89,0.2,0.8,0.11,0.835,0.9243
+2026-12-30T04:40:59+00:00,itf-fitria1-ionel1-2026-12-30,itf-fitria1-ionel1-2026-12-30,men,M Rifqi Fitriadi,Nicholas David Ionel,7-6 4-4,0.88,0.14,0.86,0.12,0.76,0.8801
+2026-12-30T04:40:59+00:00,78211868,utr-singh-mochizu-2026-12-30,men,"Singh, Aryan Jit","Mochizuki, Kotaro",4-6 2-4,0.085,0.983,0.017,0.919,0.295,0.0347
+2026-12-30T04:40:59+00:00,78166706,utr-adamged-winter-2026-12-27,men,"Adam-Gedge, Zachary","Winter, Hugh",1-5,0.16,0.97,0.03,0.84,0.39,0.1875
+2026-12-30T04:40:59+00:00,itf-yamala1-barton1-2026-12-30,itf-yamala1-barton1-2026-12-30,women,Sahaja Yamalapalli,Kamilla Bartone,1-3,0.81,0.2,0.8,0.19,0.695,0.5467
+2026-12-30T04:40:59+00:00,itf-mundhe1-szieda1-2026-12-30,itf-mundhe1-szieda1-2026-12-30,women,Parthsarthi Arun Mundhe,Franziska Sziedat,3-3,0.37,0.64,0.36,0.63,0.185,0.2066
+2026-12-30T04:40:59+00:00,itf-goto1-bhatia2-2026-12-30,itf-goto1-bhatia2-2026-12-30,women,Reina Goto,Kashish Bhatia,5-2,0.979,0.025,0.975,0.021,0.955,0.9813
+2026-12-30T04:40:59+00:00,itf-rao1-patil1-2026-12-30,itf-rao1-patil1-2026-12-30,women,Sandeepti Singh Rao,Sonal Patil,5-2,0.86,0.16,0.84,0.14,0.62,0.8019
