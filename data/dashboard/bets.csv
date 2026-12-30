@@ -843,3 +843,5 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 842,BTC 5-min,live,2026-12-29T23:41:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2340z,Down (rule A),0.93,-1329,0.99,won,0.0694,0.0704
 843,BTC 5-min,live,2026-12-30T00:02:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0000z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
 844,Pre-match favs,live,2026-12-30T00:17:28Z,2026-12-29,itfme-rafcos-artweb-2026-12-30,Arthur Weber,0.89,-809,1.03,open,,
+845,BTC 5-min,live,2026-12-30T00:41:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0040z,Up (rule A),0.92,-1150,0.98,won,0.0794,0.0814
+846,BTC 5-min,live,2026-12-30T00:56:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0055z,Up (rule A),0.85,-567,0.96,won,0.1595,0.1661
