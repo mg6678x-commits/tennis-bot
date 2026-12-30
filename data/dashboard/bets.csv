@@ -1056,9 +1056,24 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1055,TT match,paper,2026-12-30T10:29:15Z,2026-12-30,setkamecz-seejan-kotpet-2026-12-30,Kotrbacek Petr,0.78,-355,1,won,0.2668,0.2668
 1056,BTC 5-min,paper,2026-12-30T10:31:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1030z,Down (rule A),0.86,-614,0.98,won,0.1501,0.1531
 1057,TT sets,paper,2026-12-30T10:32:01Z,2026-12-30,astatc-setkameua-selole-kolole-2026-12-30-sw1,Seliuchenko Oleksandr,0.55,-122,1,lost,-1.0313,-1.0313
-1058,TT sets,paper,2026-12-30T10:36:40Z,2026-12-30,astatc-setkameua-sykole-malser-2026-12-30-sw2,Syksa Oleksandr,0.51,-104,1,won,0.9267,0.9267
-1059,TT match,paper,2026-12-30T10:51:33Z,2026-12-30,ttelite-sr78279234,Jakub Zochniak,0.5,+100,1,open,,
-1060,BTC 5-min,paper,2026-12-30T10:52:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1050z,Up (rule B),0.96,-2400,0.99,won,0.0385,0.0389
-1061,TT match,paper,2026-12-30T10:52:50Z,2026-12-30,setkamecz-doblad-svoluk-2026-12-30,Dobias Ladislav,0.57,-133,1,open,,
-1062,BTC 5-min,paper,2026-12-30T11:01:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1100z,Up (rule A),0.94,-1567,0.99,sold,-0.7016,-0.7108
-1063,BTC 5-min,paper,2026-12-30T11:16:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1115z,Up (rule A),0.91,-1011,0.98,won,0.0911,0.0927
+1058,TT sets,paper,2026-12-30T10:36:08Z,2026-12-30,astatc-setkameua-onival-pohmyk-2026-12-30-sw1,Pohorilyi Mykola,0.61,-156,1,lost,-1.0271,-1.0271
+1059,TT sets,paper,2026-12-30T10:36:40Z,2026-12-30,astatc-setkameua-sykole-malser-2026-12-30-sw2,Syksa Oleksandr,0.51,-104,1,won,0.9267,0.9267
+1060,TT sets,paper,2026-12-30T10:38:00Z,2026-12-30,astatc-setkameua-pondmy-semser-2026-12-30-sw1,Semenets Serhii,0.51,-104,1,won,0.9267,0.9267
+1061,TT sets,paper,2026-12-30T10:43:40Z,2026-12-30,astatc-setkamecz-slurad-melmar-2026-12-30-sw2,Melisek Marian,0.84,-525,1,lost,-1.0111,-1.0111
+1062,TT sets,paper,2026-12-30T10:48:19Z,2026-12-30,astatc-setkameua-pondmy-semser-2026-12-30-sw3,Semenets Serhii,0.76,-317,1,lost,-1.0167,-1.0167
+1063,TT sets,paper,2026-12-30T10:48:34Z,2026-12-30,astatc-setkamecz-doblad-svoluk-2026-12-30-sw1,Dobias Ladislav,0.63,-170,1,won,0.5616,0.5616
+1064,TT sets,paper,2026-12-30T10:48:58Z,2026-12-30,astatc-setkameua-onival-pohmyk-2026-12-30-sw3,Pohorilyi Mykola,0.65,-186,1,lost,-1.0243,-1.0243
+1065,TT match,paper,2026-12-30T10:51:33Z,2026-12-30,ttelite-sr78279234,Jakub Zochniak,0.5,+100,1,won,0.9652,0.9652
+1066,BTC 5-min,paper,2026-12-30T10:52:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1050z,Up (rule B),0.96,-2400,0.99,won,0.0385,0.0389
+1067,TT match,paper,2026-12-30T10:52:50Z,2026-12-30,setkamecz-doblad-svoluk-2026-12-30,Dobias Ladislav,0.57,-133,1,won,0.7245,0.7245
+1068,TT sets,paper,2026-12-30T10:56:10Z,2026-12-30,astatc-setkamecz-doblad-svoluk-2026-12-30-sw2,Dobias Ladislav,0.51,-104,1,won,0.9267,0.9267
+1069,TT match,paper,2026-12-30T10:57:47Z,2026-12-30,ttelite-sr78279296,Karol Dzida,0.61,-156,1,won,0.6122,0.6122
+1070,TT match,paper,2026-12-30T10:59:38Z,2026-12-30,setkameua-pondmy-semser-2026-12-30,Semenets Serhii,0.79,-376,1,lost,-1.0146,-1.0146
+1071,TT sets,paper,2026-12-30T11:00:43Z,2026-12-30,astatc-setkamecz-doblad-svoluk-2026-12-30-sw3,Svoboda Lukas,0.61,-156,1,won,0.6122,0.6122
+1072,BTC 5-min,paper,2026-12-30T11:01:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1100z,Up (rule A),0.94,-1567,0.99,sold,-0.7016,-0.7108
+1073,TT match,paper,2026-12-30T11:10:46Z,2026-12-30,ttelite-sr78279484,Jakub Pruszkowski,0.67,-203,1,won,0.4696,0.4696
+1074,TT match,paper,2026-12-30T11:10:55Z,2026-12-30,setkameua-vasand-hubmak-2026-12-30,Hubenko Maksym,0.65,-186,1,open,,
+1075,TT match,paper,2026-12-30T11:12:39Z,2026-12-30,ttelite-sr78278908,Kacper Slawinski,0.7,-233,1,won,0.4077,0.4077
+1076,BTC 5-min,paper,2026-12-30T11:16:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1115z,Up (rule A),0.91,-1011,0.98,won,0.0911,0.0927
+1077,BTC 5-min,paper,2026-12-30T11:47:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1145z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+1078,BTC 5-min,paper,2026-12-30T11:51:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1150z,Down (rule A),0.87,-669,0.98,open,,
