@@ -1307,4 +1307,7 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1306,TT sets,paper,2026-12-30T20:58:00Z,2026-12-30,astatc-setkameua-chuval-bolden-2026-12-30-sw1,Chumak Valentyn,0.76,-317,1,won,0.2991,0.2991
 1307,TT sets,paper,2026-12-30T20:59:22Z,2026-12-30,astatc-setkamemd-plevit-midmih-2026-12-30-sw2,Midori Mihai,0.65,-186,1,lost,-1.0243,-1.0243
 1308,TT sets,paper,2026-12-30T21:03:22Z,2026-12-30,astatc-setkamemd-plevit-midmih-2026-12-30-sw3,Midori Mihai,0.52,-108,1,won,0.8897,0.8897
-1309,BTC 5-min,live,2026-12-30T21:21:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2120z,Up (rule A),0.9,-900,1.0,open,,
+1309,TT sets,paper,2026-12-30T21:10:48Z,2026-12-30,astatc-setkamemd-turrom-iskchr-2026-12-30-sw2,Turcanu Roman,0.85,-567,1,won,0.166,0.166
+1310,BTC 5-min,live,2026-12-30T21:21:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2120z,Up (rule A),0.9,-900,1.0,won,0.1041,0.1042
+1311,BTC 5-min,live,2026-12-30T21:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2145z,Up (rule A),0.87,-669,0.99,won,0.1392,0.1404
+1312,BTC 5-min,paper,2026-12-30T21:52:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2150z,Down (rule B),0.93,-1329,0.99,open,,
