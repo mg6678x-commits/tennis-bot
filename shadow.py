@@ -34,6 +34,27 @@ COLS = ["time_utc", "kind", "slug", "outcome", "token", "alert_price", "limit", 
         "live", "speed_ms"]
 MAX_STAKE = float(os.environ.get("SHADOW_MAX_STAKE", "1.05"))   # test phase
 MAX_OPEN = int(os.environ.get("SHADOW_MAX_OPEN", "25"))            # bets open at once
+# Dec 30 2026 (user OK): look at the US price again 1 s before a real edge order and skip if it got 1c+
+# cheaper. A drop right before the order is news against us: live fills 1c+ under the price seen went
+# 58-34 for -$27, fills at the price seen made +2.2% per $1. EDGE_RECHECK_WAIT=0 turns it off.
+RECHECK_WAIT = float(os.environ.get("EDGE_RECHECK_WAIT", "") or 1.0)
+RECHECK_DROP = float(os.environ.get("EDGE_RECHECK_DROP", "") or 0.01)
+
+
+def _recheck(us, outcome, seen):
+    """Why to skip, or None if the price still stands."""
+    if RECHECK_WAIT <= 0 or seen is None:
+        return None
+    time.sleep(RECHECK_WAIT)
+    try:
+        now = us_market.ask_for(us, outcome)[0]
+    except Exception:  # noqa
+        return None
+    if now is not None and now <= seen - RECHECK_DROP + 1e-9:
+        return f"price dropped {_american(seen)} -> {_american(now)} in {RECHECK_WAIT:.0f}s (news against us)"
+    return None
+
+
 # live edge bets skip this US price band (paper still logs them); EDGE_SKIP_BAND="" turns it off
 SKIP_BAND = tuple(float(x) for x in os.environ.get("EDGE_SKIP_BAND", "0.60,0.70").split(",")) \
     if os.environ.get("EDGE_SKIP_BAND", "0.60,0.70").strip() else ()
@@ -299,6 +320,9 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 elif (not blocked and kind != "side" and side in ("long", "short")
                         and live_orders.enabled() and live_orders.holds(us["slug"], side)):
                     row["live"] = "skipped: already holding this match"
+                elif (not blocked and kind.startswith("edge") and side in ("long", "short")
+                        and live_orders.enabled() and (why := _recheck(us, outcome, us_ask))):
+                    row["live"] = "skipped: " + why
                 elif not blocked and kind != "side" and side in ("long", "short"):
                     t_send = time.monotonic()
                     first_px = limit

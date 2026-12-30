@@ -399,7 +399,7 @@ def match_side(name, outcomes):
 # at 5%+ W15 went 8-2). Other levels keep the normal rules.
 MIN_EDGE_BY_LEVEL = {"W15": 0.05, "W35": 0.08}
 RETRY_GAP = 60          # s between tries on one match
-RETRY_MAX = 5           # tries per match (first one included)
+RETRY_MAX = int(os.environ.get("RETRY_MAX", "") or 1)   # tries per match (first one included); Dec 30 2026 (user OK): 1 = no retries
 RETRY_WINDOW = 30 * 60  # s after the first try
 EVAL_WORKERS = 6        # matches checked side by side, so price lookups don't hold up the score feed
 _PX_POOL = ThreadPoolExecutor(max_workers=8)   # both players' prices fetched at once

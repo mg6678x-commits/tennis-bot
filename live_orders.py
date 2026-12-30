@@ -31,7 +31,7 @@ if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "PAUS
 STAKE_MULT = float(os.environ.get("LIVE_STAKE_MULT", "4"))
 SCALE_BANKROLL = float(os.environ.get("LIVE_SCALE_BANKROLL", "100"))   # bankroll where STAKE_MULT applies
 MIN_MULT = 2.0
-FLAT_STAKE = float(os.environ.get("LIVE_FLAT_STAKE", "0"))   # 0 = rule stake x multiplier (back on Dec 23 2026 per user); >0 = flat $ per bet
+FLAT_STAKE = float(os.environ.get("LIVE_FLAT_STAKE", "") or 1.05)   # Dec 30 2026 (user OK): flat $1.05 a bet until live is profitable (big stakes kept landing on losers)   # 0 = rule stake x multiplier (back on Dec 23 2026 per user); >0 = flat $ per bet
 MAX_BET_PCT = 0.10       # never more than 10% of the bankroll on one bet
 LIVE_MAX_STAKE = float(os.environ.get("LIVE_MAX_STAKE", "50"))  # hard ceiling per order, $ (Kelly caps at 8% of bankroll)
 _KEY_ID = os.environ.get("PM_US_KEY_ID", "")
@@ -198,8 +198,10 @@ LEVEL_MULT = {"M25": 1.5, "W50": 1.5, "M15": 0.75, "W35": 0.75}   # Challenger b
 def dollars(rule_stake, level=None):
     """Dollar stake for a rule stake. Dec 23 2026 (user): every real bet is a flat $FLAT_STAKE
     (set LIVE_FLAT_STAKE=0 to go back to rule stake x multiplier). Capped at 10% of the bankroll."""
-    st = FLAT_STAKE if FLAT_STAKE > 0 else rule_stake * stake_mult()
-    st *= LEVEL_MULT.get(level, 1.0)
+    if FLAT_STAKE > 0:
+        st = FLAT_STAKE                     # flat means flat: no level multiplier
+    else:
+        st = rule_stake * stake_mult() * LEVEL_MULT.get(level, 1.0)
     br = BANKROLL.get("value")
     if br and br > 0:
         st = min(st, br * MAX_BET_PCT)
