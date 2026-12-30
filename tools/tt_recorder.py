@@ -33,16 +33,19 @@ def folder(tag):
     return "data/tt" if tag == "table-tennis" else f"data/{tag}"
 
 
-CALLS = {"ok": 0, "fail": 0, "429": 0}
+CALLS = {"ok": 0, "fail": 0, "429": 0, "stale": 0}   # stale = a cached answer came back (then asked again)
 
 
 # Dec 30 2026: every gateway answer is cached by Cloudflare for up to 30 s (Cache-Control: max-age=30), so
 # prices and scores could be 30 s old. A unique "_" parameter makes each call fresh (cf-cache-status MISS).
 def get(path, params=None):
-    params = dict(params or {}, _=time.time_ns())
     for i in range(3):
         try:
+            params = dict(params or {}, _=time.time_ns())
             r = S.get(GATEWAY + path, params=params, timeout=10)
+            if r.status_code == 200 and r.headers.get("cf-cache-status") == "HIT" and i < 2:
+                CALLS["stale"] += 1                 # guard: never use a cached price or score
+                continue
             if r.status_code == 200:
                 CALLS["ok"] += 1
                 return r.json()

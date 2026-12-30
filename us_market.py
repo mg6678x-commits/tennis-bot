@@ -41,6 +41,8 @@ def _same(a, b):
 # prices and scores could be 30 s old. A unique "_" parameter makes each call fresh (cf-cache-status MISS).
 def _get(path, params=None):
     r = requests.get(GATEWAY + path, params=dict(params or {}, _=time.time_ns()), timeout=10)
+    if r.headers.get("cf-cache-status") == "HIT":   # guard: a cached answer slipped through, ask once more
+        r = requests.get(GATEWAY + path, params=dict(params or {}, _=time.time_ns() + 1), timeout=10)
     r.raise_for_status()
     return r.json()
 
