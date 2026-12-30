@@ -41,6 +41,10 @@ LIVE_MIN_EDGE = float(os.environ.get("TT_LIVE_MIN_EDGE", "0.04"))
 # exists (checked at every bet, delete it to stop). Same paper signal; skip prices of -300 or shorter (75c+,
 # 7-5 -28% in paper); pay up to fair - 4c. Own daily stop and open-bet cap, log data/tt/live_set_orders.csv.
 SET_MAX_PRICE = float(os.environ.get("TT_SET_MAX_PRICE", "") or 0.75)
+# Dec 30 2026 (user OK): live set bets need a 12c+ edge (73-41 +7.2% at every price and in both halves;
+# 8-12c was about break-even) and Moldova sets are paper only (17-13 -8.5%). Paper keeps the 8c rule.
+SET_LIVE_MIN_EDGE = float(os.environ.get("TT_SET_LIVE_MIN_EDGE", "") or 0.12)
+SET_PAPER_ONLY_LEAGUES = set(filter(None, os.environ.get("TT_SET_PAPER_ONLY_LEAGUES", "setkamemd").split(",")))
 SET_DAILY_STOP = float(os.environ.get("TT_SET_DAILY_STOP", "") or 5)
 SET_MAX_OPEN = int(os.environ.get("TT_SET_MAX_OPEN", "") or 3)
 SET_ORDERS = "data/tt/live_set_orders.csv"
@@ -370,7 +374,12 @@ class Paper:
             why = None
             limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, round(SET_MAX_PRICE - 0.01, 2))
             rows = _read(SET_ORDERS)
-            if real >= SET_MAX_PRICE:
+            league = slug.split("-")[0].replace("aec", "")
+            if league in SET_PAPER_ONLY_LEAGUES:
+                why = f"{league} sets are paper only"
+            elif fair - real < SET_LIVE_MIN_EDGE - 1e-9:
+                why = f"edge {(fair - real) * 100:.0f}c is under 12c (paper only)"
+            elif real >= SET_MAX_PRICE:
                 why = f"price {real:.2f} is -300 or shorter (filter)"
             elif limit < real:
                 why = f"edge too small at the real price ({(fair - real) * 100:.1f}c)"

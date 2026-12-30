@@ -55,6 +55,10 @@ def _recheck(us, outcome, seen):
     return None
 
 
+# Dec 30 2026 (user OK): model edges of 10%+ are paper only: 14-12, -21.5% in paper, losing at every price
+# and in both stretches (when the model is that far from the market, the market usually knows more).
+EDGE_MAX_LIVE = float(os.environ.get("EDGE_MAX_LIVE", "") or 0.10)
+
 # live edge bets skip this US price band (paper still logs them); EDGE_SKIP_BAND="" turns it off
 SKIP_BAND = tuple(float(x) for x in os.environ.get("EDGE_SKIP_BAND", "0.60,0.70").split(",")) \
     if os.environ.get("EDGE_SKIP_BAND", "0.60,0.70").strip() else ()
@@ -310,7 +314,11 @@ def order(kind, slug, outcome, token, alert_price, limit, rule_stake, ask_fn, lo
                 # exchange fills it only at or under the limit (fill now or cancel). The public
                 # US ask can lag the real book, so it no longer decides whether to try.
                 band_px = us_ask if us_ask is not None else alert_price
-                if (not blocked and kind.startswith("edge") and SKIP_BAND
+                big_edge = (fair is not None and alert_price is not None and EDGE_MAX_LIVE > 0
+                            and fair - alert_price >= EDGE_MAX_LIVE - 1e-9)
+                if not blocked and kind.startswith("edge") and big_edge:
+                    row["live"] = f"skipped: edge {(fair - alert_price) * 100:.0f}% is 10%+ (paper only)"
+                elif (not blocked and kind.startswith("edge") and SKIP_BAND
                         and SKIP_BAND[0] <= band_px < SKIP_BAND[1]):
                     # Dec 29 2026 (user OK): -150 to -233 lost in paper (37-26, -12%), in live (-$22)
                     # and in both the good and the rough stretch. Paper keeps tracking them here.
