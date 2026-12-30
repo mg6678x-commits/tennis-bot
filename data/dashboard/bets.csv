@@ -862,7 +862,7 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 851,TT sets,paper,2026-12-29T21:50:55Z,2026-12-29,astatc-setkameua-korvol-rodole-2026-12-29-sw1,Korobko Volodymyr,0.61,-156,1,won,0.6122,0.6122
 852,TT sets,paper,2026-12-29T21:50:56Z,2026-12-29,astatc-setkamemd-gridmi-cotole-2026-12-29-sw1,Cotorcea Oleg,0.5,+100,1,lost,-1.0348,-1.0348
 853,TT sets,paper,2026-12-29T21:58:38Z,2026-12-29,astatc-setkamemd-gridmi-cotole-2026-12-29-sw3,Cotorcea Oleg,0.59,-144,1,won,0.6664,0.6664
-854,TT sets,live,2026-12-29T21:58:39Z,2026-12-29,astatc-setkamemd-gridmi-cotole-2026-12-29-sw3,Cotorcea Oleg,0.6,-150,0.94,won,0.598,0.6389
+854,TT sets,live,2026-12-29T21:58:39Z,2026-12-29,astatc-setkamemd-gridmi-cotole-2026-12-29-sw3,Cotorcea Oleg,0.6,-150,0.94,open,,
 855,TT sets,paper,2026-12-29T21:59:00Z,2026-12-29,astatc-setkameua-korvol-rodole-2026-12-29-sw3,Korobko Volodymyr,0.53,-113,1,lost,-1.0327,-1.0327
 856,TT sets,live,2026-12-29T21:59:01Z,2026-12-29,astatc-setkameua-korvol-rodole-2026-12-29-sw3,Korobko Volodymyr,0.53,-113,0.85,open,,
 857,TT sets,paper,2026-12-29T22:04:49Z,2026-12-29,astatc-setkamemd-turmax-panhen-2026-12-29-sw1,Turcanu Maxim,0.5,+100,1,lost,-1.0348,-1.0348
@@ -914,3 +914,5 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 903,BTC 5-min,live,2026-12-30T02:46:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0245z,Down (rule A),0.88,-733,0.99,won,0.1273,0.128
 904,Pre-match favs,live,2026-12-30T02:47:51Z,2026-12-29,itfme-mfit-nichion-2026-12-30,M Rifqi Fitriadi,0.7699,-335,1.05,open,,
 905,BTC 5-min,live,2026-12-30T03:12:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0310z,Up (rule B),0.91,-1011,0.99,won,0.0919,0.0927
+906,BTC 5-min,live,2026-12-30T03:37:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0335z,Up (rule B),0.83,-488,0.9,sold,-0.3858,-0.4304
+907,Pre-match favs,live,2026-12-30T04:08:55Z,2026-12-29,itfwo-parmun-fraszi-2026-12-30,Franziska Sziedat,0.83,-488,1.04,open,,
