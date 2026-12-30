@@ -1,2 +1,4 @@
 data/**/*.csv merge=union
 data/*.csv merge=union
+# the app's files are rebuilt whole each save: never merge them line by line (that made duplicate bets)
+data/dashboard/** -merge

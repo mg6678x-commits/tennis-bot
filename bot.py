@@ -38,6 +38,7 @@ NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 MODE = os.environ.get("MODE", "discover").strip().lower()
 RUN_SECONDS = int(os.environ.get("RUN_SECONDS", str(5 * 3600 + 50 * 60)))
 STOP_FILE = ".stop_requested"   # Dec 29 2026: tools/autosave.py creates it to restart the bot on new code
+# (the phone app's data, data/dashboard/bets.csv, is built by tools/dash_export.py before each autosave)
 DISCOVER_SECONDS = int(os.environ.get("DISCOVER_SECONDS", "1200"))
 TENNIS_WORDS = [w.strip() for w in os.environ.get(
     "TENNIS_LEAGUES", "atp,wta,itf,tennis,challenger,utr").lower().split(",")]

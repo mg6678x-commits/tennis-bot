@@ -15,7 +15,10 @@ import csv
 import json
 import os
 import re
+import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -25,6 +28,17 @@ COLS = ["id", "bot", "mode", "time_utc", "day_et", "market", "pick", "price", "o
 
 
 def read(path):
+    """Rows of a csv. In GitHub Actions, files under data/tt/ are written by another job (tt-recorder), so they
+    are read from the latest main (the copy in this job's folder is hours old)."""
+    if os.environ.get("GITHUB_ACTIONS") and "/data/tt/" in path.replace("\\", "/"):
+        root, rel = path.split("/data/tt/", 1)
+        try:
+            out = subprocess.run(["git", "-C", root or ".", "show", f"refs/remotes/origin/main:data/tt/{rel}"],
+                                 capture_output=True, text=True, timeout=60)
+            if out.returncode == 0:
+                return list(csv.DictReader(out.stdout.splitlines()))
+        except Exception:  # noqa
+            pass
     try:
         with open(path, newline="") as f:
             return list(csv.DictReader(f))
@@ -75,17 +89,33 @@ def per1(px, won):
 
 
 _settle = {}
+SETTLE_CACHE = ""          # json file of markets already settled (they never change), set in main()
 
 
 def settlement(slug):
-    if slug not in _settle:
+    """1 / 0 once Polymarket settled the market, else None. Settled ones are kept in SETTLE_CACHE."""
+    if slug in _settle:
+        return _settle[slug]
+    v = None
+    for i in range(3):
         try:
-            with urllib.request.urlopen(f"{GATEWAY}/v1/markets/{slug}/settlement", timeout=10) as r:
-                v = json.load(r).get("settlement")
-            _settle[slug] = float(v) if v is not None else None
-        except Exception:
-            _settle[slug] = None
-    return _settle[slug]
+            req = urllib.request.Request(f"{GATEWAY}/v1/markets/{slug}/settlement",
+                                         headers={"User-Agent": "Mozilla/5.0 (bot dashboard)"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                x = json.load(r).get("settlement")
+            v = float(x) if x is not None else None
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(2 * (i + 1))
+                continue
+            break                                   # 404 etc: not settled yet
+        except Exception:  # noqa
+            time.sleep(1)
+    time.sleep(0.15)
+    if v is not None:
+        _settle[slug] = v
+    return v
 
 
 # ------------------------------------------------------------------ tennis edge bot
@@ -275,6 +305,12 @@ def main():
     ap.add_argument("--btc", required=True)
     ap.add_argument("--out", default="bets.csv")
     a = ap.parse_args()
+    global SETTLE_CACHE
+    SETTLE_CACHE = os.path.join(os.path.dirname(os.path.abspath(a.out)), "settled.json")
+    try:
+        _settle.update(json.load(open(SETTLE_CACHE)))
+    except Exception:  # noqa
+        pass
     rows = []
     for part in (lambda: tennis(a.tennis), lambda: prematch(a.tennis), lambda: tt(a.tennis), lambda: btc(a.btc)):
         try:
@@ -282,7 +318,18 @@ def main():
         except Exception as e:  # noqa  (one bot's bad row must not stop the others)
             print("part failed:", repr(e)[:200], file=sys.stderr)
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
-    rows.sort(key=lambda r: r["time_utc"])
+    seen, uniq = set(), []
+    for r in sorted(rows, key=lambda r: r["time_utc"]):      # one row per bet, whatever the inputs hold
+        k = (r["bot"], r["mode"], r["time_utc"], r["market"], r["pick"])
+        if k not in seen:
+            seen.add(k)
+            uniq.append(r)
+    rows = uniq
+    try:
+        with open(SETTLE_CACHE, "w") as f:
+            json.dump(_settle, f, sort_keys=True)
+    except Exception:  # noqa
+        pass
     for i, r in enumerate(rows, 1):
         r["id"] = str(i)
     with open(a.out, "w", newline="") as f:
