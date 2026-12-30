@@ -1045,4 +1045,7 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1044,TT sets,paper,2026-12-30T09:59:11Z,2026-12-30,astatc-setkameua-bohpav-buriho-2026-12-30-sw3,Burak Ihor,0.55,-122,1,won,0.7869,0.7869
 1045,TT sets,paper,2026-12-30T09:59:46Z,2026-12-30,astatc-setkameua-kolole-hraand-2026-12-30-sw3,Hrabskyi Andrii,0.57,-133,1,lost,-1.0299,-1.0299
 1046,TT sets,paper,2026-12-30T10:06:30Z,2026-12-30,astatc-setkameua-kolole-hraand-2026-12-30-sw4,Kolbasenko Oleksandr,0.57,-133,1,won,0.7245,0.7245
-1047,TT match,paper,2026-12-30T10:08:35Z,2026-12-30,setkameua-pondmy-yakste-2026-12-30,Ponomarenko Dmytro,0.83,-488,1,open,,
+1047,TT match,paper,2026-12-30T10:08:35Z,2026-12-30,setkameua-pondmy-yakste-2026-12-30,Ponomarenko Dmytro,0.83,-488,1,won,0.193,0.193
+1048,TT sets,paper,2026-12-30T10:08:36Z,2026-12-30,astatc-setkameua-pondmy-yakste-2026-12-30-sw2,Ponomarenko Dmytro,0.5,+100,1,won,0.9652,0.9652
+1049,BTC 5-min,live,2026-12-30T10:11:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1010z,Down (rule A),0.91,-1011,0.99,won,0.0919,0.0927
+1050,TT match,paper,2026-12-30T10:17:00Z,2026-12-30,ttelite-sr78279292,Radoslaw Malinowski,0.67,-203,1,open,,
