@@ -1291,5 +1291,13 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1290,TT sets,paper,2026-12-30T19:51:30Z,2026-12-30,astatc-setkamemd-caland-cassta-2026-12-30-sw4,Casapciuc Stanislav,0.54,-117,1,won,0.8199,0.8199
 1291,TT sets,paper,2026-12-30T19:56:49Z,2026-12-30,astatc-setkameua-bokrom-priser-2026-12-30-sw3,Priadko Serhii,0.63,-170,1,lost,-1.0257,-1.0257
 1292,TT match,paper,2026-12-30T19:57:00Z,2026-12-30,setkamecz-marjan-kucvik-2026-12-30,Kucala Viktor,0.57,-133,1,lost,-1.0299,-1.0299
-1293,TT match,paper,2026-12-30T20:10:20Z,2026-12-30,setkamemd-ivaana-stadin-2026-12-30,Stanciu Dinu,0.56,-127,1,open,,
+1293,TT match,paper,2026-12-30T20:10:20Z,2026-12-30,setkamemd-ivaana-stadin-2026-12-30,Stanciu Dinu,0.56,-127,1,lost,-1.0306,-1.0306
 1294,TT match,live,2026-12-30T20:10:23Z,2026-12-30,setkamemd-ivaana-stadin-2026-12-30,Stanciu Dinu,0.6041,-153,1.02,lost,-1.049,-1.0275
+1295,TT sets,paper,2026-12-30T20:14:36Z,2026-12-30,astatc-setkawoua-ivcole-gorann-2026-12-30-sw2,Gorchakova Anna,0.64,-178,1,lost,-1.025,-1.025
+1296,TT sets,paper,2026-12-30T20:16:29Z,2026-12-30,astatc-setkamemd-ivaana-stadin-2026-12-30-sw2,Stanciu Dinu,0.51,-104,1,lost,-1.0341,-1.0341
+1297,TT sets,paper,2026-12-30T20:18:32Z,2026-12-30,astatc-setkawoua-ivcole-gorann-2026-12-30-sw3,Gorchakova Anna,0.59,-144,1,lost,-1.0285,-1.0285
+1298,TT match,paper,2026-12-30T20:33:49Z,2026-12-30,setkamecz-kolleo-jupjac-2026-12-30,Kolman Leon,0.72,-257,1,won,0.3694,0.3694
+1299,TT sets,paper,2026-12-30T20:34:36Z,2026-12-30,astatc-setkamemd-ivaana-stadin-2026-12-30-sw4,Ivanov Anatolie,0.77,-335,1,won,0.2827,0.2827
+1300,TT sets,paper,2026-12-30T20:35:32Z,2026-12-30,astatc-setkamecz-marjan-couvac-2026-12-30-sw2,Mares Jan,0.6,-150,1,lost,-1.0278,-1.0278
+1301,BTC 5-min,paper,2026-12-30T20:37:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2035z,Down (rule B),0.93,-1329,0.99,won,0.0694,0.0704
+1302,BTC 5-min,paper,2026-12-30T20:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2045z,Down (rule A),0.9,-900,0.98,won,0.1022,0.1042
