@@ -1196,7 +1196,26 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1195,TT sets,live,2026-12-30T16:12:16Z,2026-12-30,astatc-setkameua-chaboh-sukiho-2026-12-30-dh2-sw2,Chaikovskyi Bohdan,0.67,-203,0.05,won,0.022,0.4696
 1196,TT sets,paper,2026-12-30T16:12:50Z,2026-12-30,astatc-setkameua-pruser-slomyk-2026-12-30-sw3,Slozka Mykola,0.72,-257,1,won,0.3694,0.3694
 1197,TT sets,live,2026-12-30T16:12:51Z,2026-12-30,astatc-setkameua-pruser-slomyk-2026-12-30-sw3,Slozka Mykola,0.72,-257,1.02,won,0.375,0.3694
-1198,TT sets,paper,2026-12-30T16:35:53Z,2026-12-30,astatc-setkameua-haivol-bolden-2026-12-30-sw2,Hainiuk Volodymyr,0.52,-108,1,won,0.8897,0.8897
-1199,TT sets,live,2026-12-30T16:37:40Z,2026-12-30,astatc-setkameua-ivnvol-ziavik-2026-12-30-sw2,Ziakun Viktor,0.71,-245,0.04,won,0.0138,0.3883
-1200,BTC 5-min,live,2026-12-30T16:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1645z,Down (rule A),0.87,-669,0.98,won,0.138,0.1404
-1201,BTC 5-min,paper,2026-12-30T17:02:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1700z,Down (rule B),0.94,-1567,0.99,open,,
+1198,Pre-match favs,paper,2026-12-30T16:22:49Z,2026-12-30,itf-fahim2-khotch1-2026-12-30,Egor Khotchenkov,0.86,-614,1,won,0.1531,0.1531
+1199,TT sets,paper,2026-12-30T16:35:53Z,2026-12-30,astatc-setkameua-haivol-bolden-2026-12-30-sw2,Hainiuk Volodymyr,0.52,-108,1,won,0.8897,0.8897
+1200,TT sets,paper,2026-12-30T16:36:41Z,2026-12-30,astatc-setkameua-kuzgre-hreiur-2026-12-30-dh2-sw1,Hrekh Iurii,0.64,-178,1,won,0.5375,0.5375
+1201,TT sets,paper,2026-12-30T16:37:39Z,2026-12-30,astatc-setkameua-ivnvol-ziavik-2026-12-30-sw2,Ziakun Viktor,0.71,-245,1,won,0.3883,0.3883
+1202,TT sets,live,2026-12-30T16:37:40Z,2026-12-30,astatc-setkameua-ivnvol-ziavik-2026-12-30-sw2,Ziakun Viktor,0.71,-245,0.04,won,0.0138,0.3883
+1203,TT sets,paper,2026-12-30T16:39:04Z,2026-12-30,astatc-setkamemd-cotole-sariur-2026-12-30-sw3,Cotorcea Oleg,0.54,-117,1,won,0.8199,0.8199
+1204,TT sets,paper,2026-12-30T16:44:09Z,2026-12-30,astatc-setkameua-kuzole-habdan-2026-12-30-sw1,Kuzyshyn Oleh,0.74,-285,1,won,0.3333,0.3333
+1205,TT sets,paper,2026-12-30T16:44:20Z,2026-12-30,astatc-setkameua-potmyk-kozden-2026-12-30-sw4,Potapov Mykhailo,0.55,-122,1,lost,-1.0313,-1.0313
+1206,TT sets,paper,2026-12-30T16:45:22Z,2026-12-30,astatc-setkameua-kuzgre-hreiur-2026-12-30-dh2-sw2,Hrekh Iurii,0.59,-144,1,won,0.6664,0.6664
+1207,TT sets,paper,2026-12-30T16:45:34Z,2026-12-30,astatc-setkawoua-tymkse-gormar-2026-12-30-sw3,Gordeets Margarita,0.51,-104,1,lost,-1.0341,-1.0341
+1208,TT sets,live,2026-12-30T16:45:35Z,2026-12-30,astatc-setkawoua-tymkse-gormar-2026-12-30-sw3,Gordeets Margarita,0.6257,-167,0.88,lost,-0.9052,-1.026
+1209,BTC 5-min,live,2026-12-30T16:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1645z,Down (rule A),0.87,-669,0.98,won,0.138,0.1404
+1210,TT sets,paper,2026-12-30T16:47:12Z,2026-12-30,astatc-setkamemd-cotole-sariur-2026-12-30-sw4,Sarapanovschi Iurie,0.84,-525,1,won,0.1794,0.1794
+1211,TT sets,paper,2026-12-30T16:47:12Z,2026-12-30,astatc-setkamecz-vysmar-senjak-2026-12-30-sw1,Senk Jakub,0.66,-194,1,lost,-1.0236,-1.0236
+1212,TT sets,paper,2026-12-30T16:52:31Z,2026-12-30,astatc-setkawoua-tymkse-gormar-2026-12-30-sw4,Gordeets Margarita,0.5,+100,1,lost,-1.0348,-1.0348
+1213,TT match,paper,2026-12-30T16:53:56Z,2026-12-30,setkawoua-tymkse-gormar-2026-12-30,Tymchenko Ksenia,0.74,-285,1,won,0.3333,0.3333
+1214,TT match,paper,2026-12-30T16:57:56Z,2026-12-30,ttelite-sr78278824,Przemyslaw Perzynski,0.72,-257,1,won,0.3694,0.3694
+1215,BTC 5-min,paper,2026-12-30T17:02:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1700z,Down (rule B),0.94,-1567,0.99,won,0.0589,0.0597
+1216,TT sets,paper,2026-12-30T17:05:10Z,2026-12-30,astatc-setkameua-priser-bokrom-2026-12-30-sw2,Boklah Roman,0.5,+100,1,lost,-1.0348,-1.0348
+1217,TT match,paper,2026-12-30T17:07:26Z,2026-12-30,setkamemd-stadin-ivaana-2026-12-30,Stanciu Dinu,0.36,+178,1,open,,
+1218,TT match,live,2026-12-30T17:07:32Z,2026-12-30,setkamemd-stadin-ivaana-2026-12-30,Stanciu Dinu,0.36,+178,0.7,won,1.2105,1.7333
+1219,TT sets,paper,2026-12-30T17:12:36Z,2026-12-30,astatc-setkameua-priser-bokrom-2026-12-30-sw3,Priadko Serhii,0.52,-108,1,won,0.8897,0.8897
+1220,BTC 5-min,paper,2026-12-30T17:27:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1725z,Up (rule B),0.91,-1011,0.98,won,0.0911,0.0927
