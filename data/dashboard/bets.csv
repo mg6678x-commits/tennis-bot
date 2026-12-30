@@ -1277,5 +1277,11 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1276,BTC 5-min,paper,2026-12-30T18:57:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1855z,Down (rule B),0.91,-1011,0.98,won,0.0911,0.0927
 1277,TT sets,paper,2026-12-30T18:58:08Z,2026-12-30,astatc-setkameua-azaart-chuval-2026-12-30-sw1,Chumak Valentyn,0.57,-133,1,won,0.7245,0.7245
 1278,BTC 5-min,paper,2026-12-30T19:02:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1900z,Up (rule B),0.91,-1011,0.98,sold,-0.5429,-0.5524
-1279,TT sets,paper,2026-12-30T19:04:39Z,2026-12-30,astatc-setkamecz-couvac-kucvik-2026-12-30-sw1,Coubal Vaclav,0.5,+100,1,won,0.9652,0.9652
-1280,TT match,paper,2026-12-30T19:16:21Z,2026-12-30,setkawoua-shevik-gorann-2026-12-30,Shevchuk Viktoria,0.57,-133,1,open,,
+1279,TT sets,paper,2026-12-30T19:02:29Z,2026-12-30,astatc-setkamemd-bamcri-mitana-2026-12-30-sw1,Bambuleac Cristian,0.54,-117,1,won,0.8199,0.8199
+1280,TT sets,paper,2026-12-30T19:04:39Z,2026-12-30,astatc-setkamecz-couvac-kucvik-2026-12-30-sw1,Coubal Vaclav,0.5,+100,1,won,0.9652,0.9652
+1281,TT sets,paper,2026-12-30T19:05:10Z,2026-12-30,astatc-setkamemd-ivaana-sariur-2026-12-30-sw1,Sarapanovschi Iurie,0.56,-127,1,lost,-1.0306,-1.0306
+1282,TT sets,paper,2026-12-30T19:06:29Z,2026-12-30,astatc-setkamemd-bamcri-mitana-2026-12-30-sw2,Mitul Anatoli,0.56,-127,1,lost,-1.0306,-1.0306
+1283,TT sets,paper,2026-12-30T19:11:34Z,2026-12-30,astatc-setkameua-kolval-zaiboh-2026-12-30-sw2,Zaika Bohdan,0.58,-138,1,won,0.6949,0.6949
+1284,TT sets,paper,2026-12-30T19:12:11Z,2026-12-30,astatc-setkamemd-ivaana-sariur-2026-12-30-sw2,Ivanov Anatolie,0.58,-138,1,won,0.6949,0.6949
+1285,TT match,paper,2026-12-30T19:16:21Z,2026-12-30,setkawoua-shevik-gorann-2026-12-30,Shevchuk Viktoria,0.57,-133,1,won,0.7245,0.7245
+1286,TT sets,paper,2026-12-30T19:20:16Z,2026-12-30,astatc-setkamemd-bamcri-mitana-2026-12-30-sw4,Bambuleac Cristian,0.64,-178,1,won,0.5375,0.5375
