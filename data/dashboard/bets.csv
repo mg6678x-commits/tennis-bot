@@ -1137,6 +1137,21 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1136,TT sets,paper,2026-12-30T14:13:52Z,2026-12-30,astatc-setkameua-kuzgre-zhavit-2026-12-30-dh2-sw2,Kuzmenko Gregory,0.58,-138,1,won,0.6949,0.6949
 1137,BTC 5-min,paper,2026-12-30T14:16:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1415z,Up (rule A),0.92,-1150,0.98,won,0.0801,0.0814
 1138,TT sets,paper,2026-12-30T14:16:47Z,2026-12-30,astatc-setkamemd-uzuale-spiole-2026-12-30-sw4,Spivacov Oleg,0.59,-144,1,won,0.6664,0.6664
-1139,TT sets,live,2026-12-30T14:23:10Z,2026-12-30,astatc-setkamecz-proluk-senjak-2026-12-30-sw2,Senk Jakub,0.5263,-111,0.79,lost,-0.8154,-1.0329
-1140,BTC 5-min,live,2026-12-30T14:26:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1425z,Down (rule A),0.8473,-555,0.97,won,0.1638,0.1696
-1141,TT sets,live,2026-12-30T14:28:07Z,2026-12-30,astatc-setkameua-azaart-bolden-2026-12-30-sw1,Boltenkov Denys,0.61,-156,0.86,lost,-0.8834,-1.0271
+1139,TT sets,paper,2026-12-30T14:19:47Z,2026-12-30,astatc-setkamecz-proluk-senjak-2026-12-30-sw1,Senk Jakub,0.72,-257,1,won,0.3694,0.3694
+1140,TT sets,paper,2026-12-30T14:23:09Z,2026-12-30,astatc-setkamecz-proluk-senjak-2026-12-30-sw2,Senk Jakub,0.54,-117,1,lost,-1.032,-1.032
+1141,TT sets,live,2026-12-30T14:23:10Z,2026-12-30,astatc-setkamecz-proluk-senjak-2026-12-30-sw2,Senk Jakub,0.5263,-111,0.79,lost,-0.8154,-1.0329
+1142,BTC 5-min,live,2026-12-30T14:26:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1425z,Down (rule A),0.8473,-555,0.97,won,0.1638,0.1696
+1143,TT sets,paper,2026-12-30T14:26:55Z,2026-12-30,astatc-setkameua-pruser-kozden-2026-12-30-sw1,Kozoriz Denys,0.53,-113,1,lost,-1.0327,-1.0327
+1144,TT sets,paper,2026-12-30T14:28:06Z,2026-12-30,astatc-setkameua-azaart-bolden-2026-12-30-sw1,Boltenkov Denys,0.61,-156,1,lost,-1.0271,-1.0271
+1145,TT sets,live,2026-12-30T14:28:07Z,2026-12-30,astatc-setkameua-azaart-bolden-2026-12-30-sw1,Boltenkov Denys,0.61,-156,0.86,lost,-0.8834,-1.0271
+1146,TT sets,paper,2026-12-30T14:40:23Z,2026-12-30,astatc-setkamecz-dufjak-plyole-2026-12-30-sw1,Dufek Jakub Jr,0.53,-113,1,lost,-1.0327,-1.0327
+1147,TT sets,paper,2026-12-30T14:47:18Z,2026-12-30,astatc-setkameua-kolval-lipole-2026-12-30-sw3,Kolesnykov Valerii,0.63,-170,1,won,0.5616,0.5616
+1148,TT sets,paper,2026-12-30T14:49:43Z,2026-12-30,astatc-setkamecz-dufjak-plyole-2026-12-30-sw3,Plyska Oleh,0.51,-104,1,won,0.9267,0.9267
+1149,TT sets,live,2026-12-30T14:49:45Z,2026-12-30,astatc-setkamecz-dufjak-plyole-2026-12-30-sw3,Plyska Oleh,0.61,-156,1.01,won,0.62,0.6122
+1150,TT sets,live,2026-12-30T14:52:05Z,2026-12-30,astatc-setkameua-chaboh-hreiur-2026-12-30-sw4,Hrekh Iurii,0.68,-213,0.96,lost,-0.9801,-1.0222
+1151,TT sets,paper,2026-12-30T14:52:16Z,2026-12-30,astatc-setkamecz-hajmir-vysmar-2026-12-30-sw2,Vyskocil Marek,0.55,-122,1,lost,-1.0313,-1.0313
+1152,TT match,paper,2026-12-30T14:52:49Z,2026-12-30,ttelite-sr78279314,Waclaw Suchecki,0.78,-355,1,won,0.2668,0.2668
+1153,TT sets,paper,2026-12-30T14:54:20Z,2026-12-30,astatc-setkamecz-hajmir-vysmar-2026-12-30-sw2,Hajek Miroslav,0.63,-170,1,won,0.5616,0.5616
+1154,TT sets,paper,2026-12-30T14:58:04Z,2026-12-30,astatc-setkamemd-lozion-demfio-2026-12-30-sw3,Lozan Ion,0.53,-113,1,lost,-1.0327,-1.0327
+1155,TT sets,live,2026-12-30T15:00:49Z,2026-12-30,astatc-setkameua-korole-kagvit-2026-12-30-sw1,Korobov Oleksii,0.685,-217,0.97,lost,-0.987,-1.0219
+1156,TT match,paper,2026-12-30T15:01:41Z,2026-12-30,setkamecz-dufjak-plyole-2026-12-30,Dufek Jakub Jr,0.54,-117,1,lost,-1.032,-1.032
