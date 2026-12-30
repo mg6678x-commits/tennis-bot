@@ -37,8 +37,10 @@ def _same(a, b):
     return x[-1] in y or y[-1] in x
 
 
+# Dec 30 2026: every gateway answer is cached by Cloudflare for up to 30 s (Cache-Control: max-age=30), so
+# prices and scores could be 30 s old. A unique "_" parameter makes each call fresh (cf-cache-status MISS).
 def _get(path, params=None):
-    r = requests.get(GATEWAY + path, params=params, timeout=10)
+    r = requests.get(GATEWAY + path, params=dict(params or {}, _=time.time_ns()), timeout=10)
     r.raise_for_status()
     return r.json()
 

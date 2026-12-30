@@ -36,7 +36,10 @@ def folder(tag):
 CALLS = {"ok": 0, "fail": 0, "429": 0}
 
 
+# Dec 30 2026: every gateway answer is cached by Cloudflare for up to 30 s (Cache-Control: max-age=30), so
+# prices and scores could be 30 s old. A unique "_" parameter makes each call fresh (cf-cache-status MISS).
 def get(path, params=None):
+    params = dict(params or {}, _=time.time_ns())
     for i in range(3):
         try:
             r = S.get(GATEWAY + path, params=params, timeout=10)

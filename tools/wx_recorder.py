@@ -36,6 +36,8 @@ STATIONS = set()      # filled from the market rules
 
 
 def get(url, params=None, timeout=15):
+    if url.startswith(GATEWAY):   # Dec 30 2026: gateway answers are cached up to 30 s; "_" makes them fresh
+        params = dict(params or {}, _=time.time_ns())
     for i in range(3):
         try:
             r = S.get(url, params=params, timeout=timeout)
