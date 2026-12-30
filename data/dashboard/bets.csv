@@ -835,16 +835,6 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 834,TT match,paper,2026-12-29T19:45:52Z,2026-12-29,ttelite-sr78248150,Kamil Rudomina,0.7,-233,1,lost,-1.0209,-1.0209
 835,TT match,paper,2026-12-29T19:47:04Z,2026-12-29,ttelite-sr78248150,Filip Kujawa,0.67,-203,1,won,0.4696,0.4696
 836,TT sets,paper,2026-12-29T19:57:23Z,2026-12-29,astatc-setkamecz-rulluk-chajos-2026-12-29-sw3,Chalupa Josef,0.7,-233,1,lost,-1.0209,-1.0209
-837,BTC 5-min,live,2026-12-29T21:02:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2100z,Up (rule B),0.96,-2400,0.99,won,0.0385,0.0389
-838,BTC 5-min,live,2026-12-29T22:22:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2220z,Up (rule B),0.91,-1011,0.98,won,0.0911,0.0927
-839,BTC 5-min,live,2026-12-29T22:31:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2230z,Down (rule A),0.93,-1329,1.0,won,0.0701,0.0704
-840,BTC 5-min,live,2026-12-29T22:36:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2235z,Down (rule A),0.92,-1150,0.98,won,0.0801,0.0814
-841,BTC 5-min,live,2026-12-29T23:21:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2320z,Down (rule A),0.91,-1011,0.99,won,0.0919,0.0927
-842,BTC 5-min,live,2026-12-29T23:41:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-29-2340z,Down (rule A),0.93,-1329,0.99,won,0.0694,0.0704
-843,BTC 5-min,live,2026-12-30T00:02:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0000z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
-844,Pre-match favs,live,2026-12-30T00:17:28Z,2026-12-29,itfme-rafcos-artweb-2026-12-30,Arthur Weber,0.89,-809,1.03,open,,
-845,BTC 5-min,live,2026-12-30T00:41:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0040z,Up (rule A),0.92,-1150,0.98,won,0.0794,0.0814
-846,BTC 5-min,live,2026-12-30T00:56:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0055z,Up (rule A),0.85,-567,0.96,won,0.1595,0.1661
 837,TT sets,paper,2026-12-29T20:02:44Z,2026-12-29,astatc-setkamecz-kolleo-bertad-2026-12-29-sw1,Bertho Tadeas,0.63,-170,1,won,0.5616,0.5616
 838,TT sets,paper,2026-12-29T20:11:54Z,2026-12-29,astatc-setkameua-revvad-buihen-2026-12-29-sw2,Reva Vadym,0.72,-257,1,lost,-1.0195,-1.0195
 839,TT sets,paper,2026-12-29T20:15:12Z,2026-12-29,astatc-setkamecz-kolleo-bertad-2026-12-29-sw4,Bertho Tadeas,0.51,-104,1,won,0.9267,0.9267
@@ -904,21 +894,86 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 893,BTC 5-min,live,2026-12-30T00:02:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0000z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
 894,TT sets,paper,2026-12-30T00:15:41Z,2026-12-29,astatc-setkameua-kroyan-usdan-2026-12-30-sw3,Us Danylo,0.87,-669,1,won,0.1404,0.1404
 895,Pre-match favs,live,2026-12-30T00:17:28Z,2026-12-29,itfme-rafcos-artweb-2026-12-30,Arthur Weber,0.89,-809,1.03,won,0.1197,0.116
-896,BTC 5-min,live,2026-12-30T00:41:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0040z,Up (rule A),0.92,-1150,0.98,won,0.0794,0.0814
-897,BTC 5-min,live,2026-12-30T00:56:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0055z,Up (rule A),0.85,-567,0.96,won,0.1595,0.1661
-898,BTC 5-min,live,2026-12-30T01:47:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0145z,Down (rule B),0.93,-1329,0.99,won,0.0694,0.0704
-899,Pre-match favs,paper,2026-12-30T01:51:44Z,2026-12-29,itf-costa2-weber1-2026-12-30,Arthur Weber,0.89,-809,1,won,0.116,0.116
-900,BTC 5-min,live,2026-12-30T02:17:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0215z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
-901,BTC 5-min,live,2026-12-30T02:27:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0225z,Up (rule B),0.93,-1329,1.0,won,0.0701,0.0704
-902,BTC 5-min,live,2026-12-30T02:36:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0235z,Down (rule A),0.87,-669,0.99,won,0.1392,0.1404
-903,BTC 5-min,live,2026-12-30T02:46:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0245z,Down (rule A),0.88,-733,0.99,won,0.1273,0.128
-904,Pre-match favs,live,2026-12-30T02:47:51Z,2026-12-29,itfme-mfit-nichion-2026-12-30,M Rifqi Fitriadi,0.7699,-335,1.05,won,0.2962,0.2829
-905,BTC 5-min,live,2026-12-30T03:12:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0310z,Up (rule B),0.91,-1011,0.99,won,0.0919,0.0927
-906,Pre-match favs,paper,2026-12-30T03:32:59Z,2026-12-29,itf-fitria1-ionel1-2026-12-30,M Rifqi Fitriadi,0.76,-317,1,won,0.2991,0.2991
-907,BTC 5-min,live,2026-12-30T03:37:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0335z,Up (rule B),0.83,-488,0.9,sold,-0.3858,-0.4304
-908,Pre-match favs,live,2026-12-30T04:08:55Z,2026-12-29,itfwo-parmun-fraszi-2026-12-30,Franziska Sziedat,0.83,-488,1.04,lost,-1.0498,-1.0118
-909,BTC 5-min,live,2026-12-30T04:17:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0415z,Up (rule B),0.96,-2400,0.99,won,0.0385,0.0389
-910,BTC 5-min,live,2026-12-30T04:22:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0420z,Up (rule B),0.97,-3233,1.0,won,0.0288,0.0288
-911,BTC 5-min,live,2026-12-30T04:47:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0445z,Down (rule B),0.92,-1150,0.98,sold,-0.409,-0.4155
-912,BTC 5-min,live,2026-12-30T05:07:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0505z,Up (rule B),0.92,-1150,0.98,won,0.0794,0.0814
-913,BTC 5-min,live,2026-12-30T06:06:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0605z,Up (rule A),0.87,-669,0.98,sold,-0.6364,-0.6473
+896,TT match,paper,2026-12-30T00:29:48Z,2026-12-29,setkameua-abaspa-pontym-2026-12-30,Abalmaz Spartak,0.52,-108,1,won,0.8897,0.8897
+897,TT sets,paper,2026-12-30T00:36:17Z,2026-12-29,astatc-setkameua-abaspa-pontym-2026-12-30-sw3,Abalmaz Spartak,0.51,-104,1,won,0.9267,0.9267
+898,TT sets,live,2026-12-30T00:36:18Z,2026-12-29,astatc-setkameua-abaspa-pontym-2026-12-30-sw3,Abalmaz Spartak,0.58,-138,1.0,open,,
+899,BTC 5-min,live,2026-12-30T00:41:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0040z,Up (rule A),0.92,-1150,0.98,won,0.0794,0.0814
+900,TT sets,paper,2026-12-30T00:55:58Z,2026-12-29,astatc-setkameua-fasiva-korvol-2026-12-30-sw1,Korobko Volodymyr,0.69,-223,1,won,0.4277,0.4277
+901,BTC 5-min,live,2026-12-30T00:56:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0055z,Up (rule A),0.85,-567,0.96,won,0.1595,0.1661
+902,TT match,paper,2026-12-30T00:58:59Z,2026-12-29,setkameua-fasiva-korvol-2026-12-30,Korobko Volodymyr,0.72,-257,1,won,0.3694,0.3694
+903,TT sets,paper,2026-12-30T01:13:49Z,2026-12-29,astatc-setkameua-derdmy-pitser-2026-12-30-sw4,Derevinskyi Dmytro,0.61,-156,1,won,0.6122,0.6122
+904,TT sets,paper,2026-12-30T01:14:41Z,2026-12-29,astatc-setkameua-khavit-naiole-2026-12-30-sw2,Khamurda Vitalii,0.53,-113,1,won,0.8541,0.8541
+905,TT sets,live,2026-12-30T01:14:42Z,2026-12-29,astatc-setkameua-khavit-naiole-2026-12-30-sw2,Khamurda Vitalii,0.65,-186,0.03,open,,
+906,TT match,paper,2026-12-30T01:18:48Z,2026-12-29,ttelite-sr78248426,Pawel Adamus,0.72,-257,1,lost,-1.0195,-1.0195
+907,TT match,paper,2026-12-30T01:22:40Z,2026-12-29,setkameua-khaser-kroyan-2026-12-30,Krol Yan,0.62,-163,1,won,0.5865,0.5865
+908,TT sets,paper,2026-12-30T01:31:07Z,2026-12-29,astatc-setkameua-khaser-kroyan-2026-12-30-sw3,Krol Yan,0.7,-233,1,won,0.4077,0.4077
+909,TT sets,paper,2026-12-30T01:34:00Z,2026-12-29,astatc-setkameua-khaser-kroyan-2026-12-30-sw4,Krol Yan,0.55,-122,1,won,0.7869,0.7869
+910,BTC 5-min,live,2026-12-30T01:47:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0145z,Down (rule B),0.93,-1329,0.99,won,0.0694,0.0704
+911,TT match,paper,2026-12-30T01:48:54Z,2026-12-29,setkameua-fasiva-tebyar-2026-12-30,Fashchevskyi Ivan,0.59,-144,1,lost,-1.0285,-1.0285
+912,Pre-match favs,paper,2026-12-30T01:51:44Z,2026-12-29,itf-costa2-weber1-2026-12-30,Arthur Weber,0.89,-809,1,won,0.116,0.116
+913,TT match,paper,2026-12-30T02:04:02Z,2026-12-29,ttelite-sr78248060,Grzegorz Marud,0.48,+108,1,won,1.0472,1.0472
+914,TT match,live,2026-12-30T02:04:03Z,2026-12-29,ttelite-sr78248060,Grzegorz Marud,0.54,-117,0.91,won,0.7482,0.8199
+915,BTC 5-min,live,2026-12-30T02:17:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0215z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+916,BTC 5-min,live,2026-12-30T02:27:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0225z,Up (rule B),0.93,-1329,1.0,won,0.0701,0.0704
+917,TT match,paper,2026-12-30T02:28:19Z,2026-12-29,ttelite-sr78248062,Lukasz Wydmuch,0.5,+100,1,lost,-1.0348,-1.0348
+918,TT match,live,2026-12-30T02:28:21Z,2026-12-29,ttelite-sr78248062,Lukasz Wydmuch,0.48,+108,0.93,lost,-0.9649,-1.0361
+919,BTC 5-min,live,2026-12-30T02:36:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0235z,Down (rule A),0.87,-669,0.99,won,0.1392,0.1404
+920,TT match,paper,2026-12-30T02:45:25Z,2026-12-29,ttelite-sr78248434,Oliver Vincenec,0.74,-285,1,won,0.3333,0.3333
+921,BTC 5-min,live,2026-12-30T02:46:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0245z,Down (rule A),0.88,-733,0.99,won,0.1273,0.128
+922,Pre-match favs,live,2026-12-30T02:47:51Z,2026-12-29,itfme-mfit-nichion-2026-12-30,M Rifqi Fitriadi,0.7699,-335,1.05,won,0.2962,0.2829
+923,TT match,paper,2026-12-30T02:50:55Z,2026-12-29,setkameua-khaser-pitser-2026-12-30,Pitsyk Serhii,0.75,-300,1,won,0.316,0.316
+924,TT sets,paper,2026-12-30T02:51:40Z,2026-12-29,astatc-setkameua-khaser-pitser-2026-12-30-sw4,Pitsyk Serhii,0.63,-170,1,lost,-1.0257,-1.0257
+925,TT match,paper,2026-12-30T03:08:53Z,2026-12-29,ttelite-sr78248692,Adrian Panczyk,0.53,-113,1,won,0.8541,0.8541
+926,BTC 5-min,live,2026-12-30T03:12:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0310z,Up (rule B),0.91,-1011,0.99,won,0.0919,0.0927
+927,TT match,paper,2026-12-30T03:19:59Z,2026-12-29,ttelite-sr78248066,Lukasz Wydmuch,0.88,-733,1,won,0.128,0.128
+928,TT match,paper,2026-12-30T03:25:39Z,2026-12-29,setkameua-derdmy-kroyan-2026-12-30,Krol Yan,0.7,-233,1,won,0.4077,0.4077
+929,TT sets,paper,2026-12-30T03:25:52Z,2026-12-29,astatc-setkameua-khavit-abaspa-2026-12-30-sw1,Khamurda Vitalii,0.56,-127,1,won,0.7551,0.7551
+930,TT match,paper,2026-12-30T03:29:58Z,2026-12-29,ttelite-sr78248438,Marian Lebek,0.58,-138,1,lost,-1.0292,-1.0292
+931,TT match,live,2026-12-30T03:29:59Z,2026-12-29,ttelite-sr78248438,Marian Lebek,0.58,-138,0.96,lost,-0.9909,-1.0292
+932,Pre-match favs,paper,2026-12-30T03:32:59Z,2026-12-29,itf-fitria1-ionel1-2026-12-30,M Rifqi Fitriadi,0.76,-317,1,won,0.2991,0.2991
+933,TT match,paper,2026-12-30T03:35:57Z,2026-12-29,czechligapro-id2503634978247352,Jiri Dedek,0.64,-178,1,lost,-1.025,-1.025
+934,BTC 5-min,live,2026-12-30T03:37:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0335z,Up (rule B),0.83,-488,0.9,sold,-0.3858,-0.4304
+935,TT sets,paper,2026-12-30T03:41:52Z,2026-12-29,astatc-setkameua-steyar-usdan-2026-12-30-dh2-sw2,Stepanchuk Yaroslav,0.75,-300,1,won,0.316,0.316
+936,TT match,paper,2026-12-30T03:53:56Z,2026-12-29,setkameua-steyar-usdan-2026-12-30-dh2,Stepanchuk Yaroslav,0.67,-203,1,won,0.4696,0.4696
+937,Pre-match favs,live,2026-12-30T04:08:55Z,2026-12-29,itfwo-parmun-fraszi-2026-12-30,Franziska Sziedat,0.83,-488,1.04,lost,-1.0498,-1.0118
+938,TT sets,paper,2026-12-30T04:12:10Z,2026-12-29,astatc-setkameua-skaser-pontym-2026-12-30-sw4,Ponomarenko Tymur,0.5,+100,1,lost,-1.0348,-1.0348
+939,TT match,paper,2026-12-30T04:13:37Z,2026-12-29,setkameua-skaser-pontym-2026-12-30,Skachenko Serhii,0.63,-170,1,won,0.5616,0.5616
+940,TT match,paper,2026-12-30T04:13:47Z,2026-12-29,ttelite-sr78278760,Michal Olbrycht,0.61,-156,1,won,0.6122,0.6122
+941,BTC 5-min,live,2026-12-30T04:17:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0415z,Up (rule B),0.96,-2400,0.99,won,0.0385,0.0389
+942,BTC 5-min,live,2026-12-30T04:22:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0420z,Up (rule B),0.97,-3233,1.0,won,0.0288,0.0288
+943,TT match,paper,2026-12-30T04:23:17Z,2026-12-29,ttelite-sr78278760,Konrad Staszczyk,0.61,-156,1,lost,-1.0271,-1.0271
+944,TT sets,paper,2026-12-30T04:33:05Z,2026-12-29,astatc-setkameua-hnorom-khavit-2026-12-30-sw2,Hnoiovyi Roman,0.51,-104,1,lost,-1.0341,-1.0341
+945,TT match,paper,2026-12-30T04:38:45Z,2026-12-29,setkameua-pitser-usdan-2026-12-30,Us Danylo,0.62,-163,1,won,0.5865,0.5865
+946,TT match,live,2026-12-30T04:38:48Z,2026-12-29,setkameua-pitser-usdan-2026-12-30,Us Danylo,0.63,-170,0.97,won,0.5449,0.5616
+947,TT sets,paper,2026-12-30T04:42:02Z,2026-12-29,astatc-setkameua-hnorom-khavit-2026-12-30-sw4,Hnoiovyi Roman,0.61,-156,1,won,0.6122,0.6122
+948,BTC 5-min,live,2026-12-30T04:47:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0445z,Down (rule B),0.92,-1150,0.98,sold,-0.409,-0.4155
+949,TT match,paper,2026-12-30T04:59:03Z,2026-12-29,ttelite-sr78279266,Radoslaw Malinowski,0.67,-203,1,won,0.4696,0.4696
+950,BTC 5-min,live,2026-12-30T05:07:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0505z,Up (rule B),0.92,-1150,0.98,won,0.0794,0.0814
+951,TT match,paper,2026-12-30T05:16:44Z,2026-12-30,ttelite-sr78278876,Kacper Slawinski,0.94,-1567,1,won,0.0597,0.0597
+952,TT sets,paper,2026-12-30T05:25:51Z,2026-12-30,astatc-setkameua-kroyan-steyar-2026-12-30-sw3,Krol Yan,0.74,-285,1,lost,-1.0181,-1.0181
+953,TT sets,paper,2026-12-30T05:36:06Z,2026-12-30,astatc-setkameua-stemak-yakste-2026-12-30-sw2,Yakimenko Stefan,0.53,-113,1,lost,-1.0327,-1.0327
+954,TT sets,paper,2026-12-30T05:44:38Z,2026-12-30,astatc-setkameua-stemak-yakste-2026-12-30-sw3,Stetsenko Maksym,0.55,-122,1,won,0.7869,0.7869
+955,TT match,paper,2026-12-30T05:45:10Z,2026-12-30,ttelite-sr78279270,Radoslaw Malinowski,0.53,-113,1,lost,-1.0327,-1.0327
+956,TT sets,paper,2026-12-30T05:51:59Z,2026-12-30,astatc-setkameua-stemak-yakste-2026-12-30-sw4,Stetsenko Maksym,0.56,-127,1,won,0.7551,0.7551
+957,TT sets,live,2026-12-30T05:52:00Z,2026-12-30,astatc-setkameua-stemak-yakste-2026-12-30-sw4,Stetsenko Maksym,0.56,-127,0.95,open,,
+958,TT match,paper,2026-12-30T05:58:20Z,2026-12-30,setkameua-stemak-yakste-2026-12-30,Stetsenko Maksym,0.71,-245,1,won,0.3883,0.3883
+959,TT match,paper,2026-12-30T06:03:13Z,2026-12-30,setkameua-torole-pohmyk-2026-12-30,Torianyk Oleh,0.7,-233,1,lost,-1.0209,-1.0209
+960,TT match,live,2026-12-30T06:03:18Z,2026-12-30,setkameua-torole-pohmyk-2026-12-30,Torianyk Oleh,0.71,-245,1.0,lost,-1.0213,-1.0202
+961,BTC 5-min,live,2026-12-30T06:06:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0605z,Up (rule A),0.87,-669,0.98,sold,-0.6364,-0.6473
+962,TT sets,paper,2026-12-30T06:06:04Z,2026-12-30,astatc-setkameua-torole-pohmyk-2026-12-30-sw2,Torianyk Oleh,0.52,-108,1,lost,-1.0334,-1.0334
+963,TT match,paper,2026-12-30T06:08:57Z,2026-12-30,ttelite-sr78279272,Blazej Warpas,0.79,-376,1,lost,-1.0146,-1.0146
+964,TT sets,paper,2026-12-30T06:10:26Z,2026-12-30,astatc-setkameua-torole-pohmyk-2026-12-30-sw2,Pohorilyi Mykola,0.64,-178,1,won,0.5375,0.5375
+965,TT match,paper,2026-12-30T06:11:23Z,2026-12-30,setkameua-hurore-hairus-2026-12-30,Haiseniuk Ruslan,0.61,-156,1,lost,-1.0271,-1.0271
+966,TT sets,paper,2026-12-30T06:11:48Z,2026-12-30,astatc-setkameua-pondmy-konvas-2026-12-30-sw1,Kondratenko Vasyl,0.51,-104,1,lost,-1.0341,-1.0341
+967,TT sets,paper,2026-12-30T06:11:49Z,2026-12-30,astatc-setkameua-kundmy-kuzsta-2026-12-30-sw1,Kuzko Stanislav,0.5,+100,1,lost,-1.0348,-1.0348
+968,TT sets,live,2026-12-30T06:11:49Z,2026-12-30,astatc-setkameua-pondmy-konvas-2026-12-30-sw1,Kondratenko Vasyl,0.36,+178,0.62,open,,
+969,TT match,paper,2026-12-30T06:18:56Z,2026-12-30,ttelite-sr78248708,Zbigniew Nocun,0.6,-150,1,lost,-1.0278,-1.0278
+970,TT match,paper,2026-12-30T06:22:58Z,2026-12-30,setkameua-pondmy-konvas-2026-12-30,Ponomarenko Dmytro,0.54,-117,1,won,0.8199,0.8199
+971,TT sets,paper,2026-12-30T06:23:30Z,2026-12-30,astatc-setkameua-pondmy-konvas-2026-12-30-sw4,Kondratenko Vasyl,0.54,-117,1,won,0.8199,0.8199
+972,TT sets,live,2026-12-30T06:23:31Z,2026-12-30,astatc-setkameua-pondmy-konvas-2026-12-30-sw4,Kondratenko Vasyl,0.54,-117,0.87,open,,
+973,TT match,paper,2026-12-30T06:32:22Z,2026-12-30,setkameua-hurore-hairus-2026-12-30,Hura Orest,0.61,-156,1,won,0.6122,0.6122
+974,TT sets,live,2026-12-30T06:33:10Z,2026-12-30,astatc-setkamecz-dvoada-seejan-2026-12-30-sw1,Seeman Jan,0.5,+100,0.92,open,,
+975,TT match,paper,2026-12-30T06:39:54Z,2026-12-30,setkamecz-kantom-havond-2026-12-30,Kanka Tomas,0.6,-150,1,open,,
+976,BTC 5-min,live,2026-12-30T07:32:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0730z,Down (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+977,BTC 5-min,live,2026-12-30T07:37:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0735z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+978,BTC 5-min,live,2026-12-30T07:41:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0740z,Up (rule A),0.85,-567,0.99,open,,
