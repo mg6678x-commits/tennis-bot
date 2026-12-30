@@ -1300,4 +1300,11 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1299,TT sets,paper,2026-12-30T20:34:36Z,2026-12-30,astatc-setkamemd-ivaana-stadin-2026-12-30-sw4,Ivanov Anatolie,0.77,-335,1,won,0.2827,0.2827
 1300,TT sets,paper,2026-12-30T20:35:32Z,2026-12-30,astatc-setkamecz-marjan-couvac-2026-12-30-sw2,Mares Jan,0.6,-150,1,lost,-1.0278,-1.0278
 1301,BTC 5-min,paper,2026-12-30T20:37:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2035z,Down (rule B),0.93,-1329,0.99,won,0.0694,0.0704
-1302,BTC 5-min,paper,2026-12-30T20:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2045z,Down (rule A),0.9,-900,0.98,won,0.1022,0.1042
+1302,TT sets,paper,2026-12-30T20:41:28Z,2026-12-30,astatc-setkamemd-buiedu-dumvit-2026-12-30-sw1,Buianov Eduard,0.82,-456,1,won,0.207,0.207
+1303,TT sets,paper,2026-12-30T20:42:27Z,2026-12-30,astatc-setkawoua-gormar-shevik-2026-12-30-sw2,Shevchuk Viktoria,0.54,-117,1,lost,-1.032,-1.032
+1304,BTC 5-min,paper,2026-12-30T20:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2045z,Down (rule A),0.9,-900,0.98,won,0.1022,0.1042
+1305,TT sets,paper,2026-12-30T20:46:16Z,2026-12-30,astatc-setkamecz-bertad-hervit-2026-12-30-sw1,Bertho Tadeas,0.55,-122,1,lost,-1.0313,-1.0313
+1306,TT sets,paper,2026-12-30T20:58:00Z,2026-12-30,astatc-setkameua-chuval-bolden-2026-12-30-sw1,Chumak Valentyn,0.76,-317,1,won,0.2991,0.2991
+1307,TT sets,paper,2026-12-30T20:59:22Z,2026-12-30,astatc-setkamemd-plevit-midmih-2026-12-30-sw2,Midori Mihai,0.65,-186,1,lost,-1.0243,-1.0243
+1308,TT sets,paper,2026-12-30T21:03:22Z,2026-12-30,astatc-setkamemd-plevit-midmih-2026-12-30-sw3,Midori Mihai,0.52,-108,1,won,0.8897,0.8897
+1309,BTC 5-min,live,2026-12-30T21:21:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2120z,Up (rule A),0.9,-900,1.0,open,,
