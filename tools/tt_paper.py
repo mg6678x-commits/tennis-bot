@@ -27,9 +27,10 @@ MIN_PRICE = float(os.environ.get("TT_MIN_PRICE", "0.50"))
 MIN_EDGE = float(os.environ.get("TT_MIN_EDGE", "0.08"))
 MAX_SPREAD = 0.06
 # Bet types that were negative in the paper test stay paper only (user rule, Dec 28 2026)
-PAPER_ONLY_LEAGUES = set(filter(None, os.environ.get("TT_PAPER_ONLY_LEAGUES", "setkamecz,setkawoua").split(",")))
+PAPER_ONLY_LEAGUES = set(filter(None, os.environ.get("TT_PAPER_ONLY_LEAGUES", "setkamecz,setkawoua,ttelite").split(",")))
 # live only in leagues that were positive in the paper test; anything new (e.g. czechligapro) stays paper
-LIVE_LEAGUES = set(filter(None, os.environ.get("TT_LIVE_LEAGUES", "setkameua,setkamemd,ttelite").split(",")))
+# Dec 30 2026 (user OK): TT Elite (Poland) back to paper only: 18-16 -22.9% paper, 2-3 live
+LIVE_LEAGUES = set(filter(None, os.environ.get("TT_LIVE_LEAGUES", "setkameua,setkamemd").split(",")))
 PAPER_ONLY_SETS = {int(x) for x in os.environ.get("TT_PAPER_ONLY_SETS", "5").split(",") if x.strip()}
 # live (Dec 29 2026, user OK): pay up to the price that still leaves a 4c edge (was: real price + 1c with 6c
 # edge; 63% of orders didn't fill). The paper signal still needs 8c+ at the snapshot price.
