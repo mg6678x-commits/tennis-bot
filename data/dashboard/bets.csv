@@ -1048,4 +1048,6 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1047,TT match,paper,2026-12-30T10:08:35Z,2026-12-30,setkameua-pondmy-yakste-2026-12-30,Ponomarenko Dmytro,0.83,-488,1,won,0.193,0.193
 1048,TT sets,paper,2026-12-30T10:08:36Z,2026-12-30,astatc-setkameua-pondmy-yakste-2026-12-30-sw2,Ponomarenko Dmytro,0.5,+100,1,won,0.9652,0.9652
 1049,BTC 5-min,live,2026-12-30T10:11:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1010z,Down (rule A),0.91,-1011,0.99,won,0.0919,0.0927
-1050,TT match,paper,2026-12-30T10:17:00Z,2026-12-30,ttelite-sr78279292,Radoslaw Malinowski,0.67,-203,1,open,,
+1050,TT match,paper,2026-12-30T10:17:00Z,2026-12-30,ttelite-sr78279292,Radoslaw Malinowski,0.67,-203,1,won,0.4696,0.4696
+1051,BTC 5-min,paper,2026-12-30T10:31:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1030z,Down (rule A),0.86,-614,0.98,won,0.1501,0.1531
+1052,BTC 5-min,paper,2026-12-30T10:52:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1050z,Up (rule B),0.96,-2400,0.99,open,,
