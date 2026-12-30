@@ -250,7 +250,8 @@ class Paper:
             why = f"paper only: league {league}"
         elif set_no in PAPER_ONLY_SETS:
             why = f"paper only: set {set_no}"
-        limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, 0.96)
+        # Dec 30 2026: pay at most 2c over the price the bot judged (thin books made orders buy up 8-12c)
+        limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, 0.96, round(real + 0.02, 2))
         if not why and limit < real:
             why = f"edge too small at the real price ({(fair - real) * 100:.1f}c)"
         if not why:
@@ -372,7 +373,8 @@ class Paper:
             if not (tt_live.enabled() and os.path.exists(os.path.join(tt_live.ROOT, "TT_SET_LIVE_ON"))):
                 return
             why = None
-            limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, round(SET_MAX_PRICE - 0.01, 2))
+            limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, round(SET_MAX_PRICE - 0.01, 2),
+                        round(real + 0.02, 2))      # Dec 30 2026: at most 2c over the price judged
             rows = _read(SET_ORDERS)
             league = slug.split("-")[0].replace("aec", "")
             if league in SET_PAPER_ONLY_LEAGUES:
