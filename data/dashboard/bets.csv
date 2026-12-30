@@ -981,3 +981,4 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 980,BTC 5-min,live,2026-12-30T08:32:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0830z,Down (rule B),0.9,-900,0.98,won,0.1022,0.1042
 981,BTC 5-min,live,2026-12-30T08:46:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0845z,Down (rule A),0.9,-900,0.98,sold,-0.8236,-0.8396
 982,BTC 5-min,live,2026-12-30T09:06:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0905z,Down (rule A),0.93,-1329,0.98,won,0.0687,0.0704
+983,BTC 5-min,live,2026-12-30T09:27:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-0925z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
