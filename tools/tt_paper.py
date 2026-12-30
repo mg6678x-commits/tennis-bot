@@ -22,6 +22,7 @@ from datetime import datetime, timezone
 from functools import lru_cache
 
 import tt_live   # real orders (only when TT_LIVE_ON exists and keys are set)
+import notify    # phone push for placed bets
 
 MIN_PRICE = float(os.environ.get("TT_MIN_PRICE", "0.50"))
 MIN_EDGE = float(os.environ.get("TT_MIN_EDGE", "0.08"))
@@ -265,6 +266,9 @@ class Paper:
                        fill_px=px if px is not None else "", note=note[:240])
         self.log("TT-LIVE BET" if filled else "TT-LIVE no fill", name, score,
                  f"limit {limit:.2f} filled {filled} @ {px}", note[:80])
+        if filled:
+            notify.bet(f"TT BET: {name} {notify.american(px)}",
+                       f"${filled * (px or limit):.2f} on {name} to win the match. Score {score or '0-0'}.")
 
     def live_summary(self):
         res = {r["slug"]: r for r in _read(f"{DIR}/rec_results.csv")}
@@ -391,6 +395,9 @@ class Paper:
                     note[:240]])
             self.log("TT-SET-LIVE BET" if filled else "TT-SET-LIVE no fill", name, f"set {set_no}", score,
                      f"limit {limit:.2f} filled {filled} @ {px}", note[:80])
+            if filled:
+                notify.bet(f"TT SET BET: {name} set {set_no} {notify.american(px)}",
+                           f"${filled * (px or limit):.2f} on {name} to win set {set_no}. Score {score or '0-0'}.")
         except Exception as e:  # noqa  (never break the recorder)
             self.log("tt set live error", repr(e))
 

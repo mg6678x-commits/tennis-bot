@@ -21,6 +21,7 @@ import requests
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
 import tt_live  # noqa: E402  (signed IOC order helper)
+import notify  # noqa: E402  (phone push for placed bets)
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 GATEWAY = "https://gateway.polymarket.us"
@@ -179,3 +180,7 @@ def consider(ev, m, mins, bid, offer, log=print):
                            side, price, limit, qty, "filled" if filled else "no fill", filled,
                            px if px is not None else "", note[:240]])
     log("PREMATCH BET" if filled else "PREMATCH no fill", fav, lvl, f"price {price:.2f} filled {filled} @ {px}")
+    if filled:
+        cost = filled * (px if px is not None else price)
+        notify.bet(f"Pre-match BET: {fav} {notify.american(px or price)}",
+                   f"${cost:.2f} on {fav} to win ({lvl}, {tname}), starts in {max(mins, 0):.0f} min.")

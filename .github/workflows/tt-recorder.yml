@@ -23,6 +23,7 @@ jobs:
         env:
           PM_US_KEY_ID: ${{ secrets.PM_US_KEY_ID }}
           PM_US_SECRET: ${{ secrets.PM_US_SECRET }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TT_LIVE_MODE: ${{ vars.TT_LIVE_MODE }}
           TT_STAKE: ${{ vars.TT_STAKE }}
           TT_DAILY_STOP: ${{ vars.TT_DAILY_STOP }}
