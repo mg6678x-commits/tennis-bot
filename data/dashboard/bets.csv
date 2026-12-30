@@ -901,5 +901,6 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 900,BTC 5-min,live,2026-12-30T02:17:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0215z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
 901,BTC 5-min,live,2026-12-30T02:27:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0225z,Up (rule B),0.93,-1329,1.0,won,0.0701,0.0704
 902,BTC 5-min,live,2026-12-30T02:36:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0235z,Down (rule A),0.87,-669,0.99,won,0.1392,0.1404
-903,BTC 5-min,live,2026-12-30T02:46:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0245z,Down (rule A),0.88,-733,0.99,open,,
+903,BTC 5-min,live,2026-12-30T02:46:01Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0245z,Down (rule A),0.88,-733,0.99,won,0.1273,0.128
 904,Pre-match favs,live,2026-12-30T02:47:51Z,2026-12-29,itfme-mfit-nichion-2026-12-30,M Rifqi Fitriadi,0.7699,-335,1.05,open,,
+905,BTC 5-min,live,2026-12-30T03:12:00Z,2026-12-29,cpc-btc-updown-5m-2026-12-30-0310z,Up (rule B),0.91,-1011,0.99,won,0.0919,0.0927
