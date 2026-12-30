@@ -1265,6 +1265,17 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1264,TT match,paper,2026-12-30T18:23:49Z,2026-12-30,setkameua-zaiboh-solser-2026-12-30,Solomko Serhii,0.83,-488,1,won,0.193,0.193
 1265,TT match,paper,2026-12-30T18:26:54Z,2026-12-30,setkamemd-bamcri-caland-2026-12-30,Bambuleac Cristian,0.79,-376,1,lost,-1.0146,-1.0146
 1266,TT match,live,2026-12-30T18:26:56Z,2026-12-30,setkamemd-bamcri-caland-2026-12-30,Bambuleac Cristian,0.79,-376,0.91,lost,-0.9218,-1.0146
-1267,TT sets,live,2026-12-30T18:37:42Z,2026-12-30,astatc-setkameua-aldden-priser-2026-12-30-sw2,Priadko Serhii,0.617,-161,1.01,lost,-1.0388,-1.0266
-1268,BTC 5-min,paper,2026-12-30T18:57:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1855z,Down (rule B),0.91,-1011,0.98,won,0.0911,0.0927
-1269,BTC 5-min,paper,2026-12-30T19:02:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1900z,Up (rule B),0.91,-1011,0.98,open,,
+1267,TT sets,paper,2026-12-30T18:35:06Z,2026-12-30,astatc-setkamemd-mitana-cassta-2026-12-30-sw1,Mitul Anatoli,0.56,-127,1,won,0.7551,0.7551
+1268,TT sets,paper,2026-12-30T18:37:18Z,2026-12-30,astatc-setkawoua-laphan-gormar-2026-12-30-sw1,Gordeets Margarita,0.77,-335,1,won,0.2827,0.2827
+1269,TT sets,paper,2026-12-30T18:37:41Z,2026-12-30,astatc-setkameua-aldden-priser-2026-12-30-sw2,Priadko Serhii,0.52,-108,1,lost,-1.0334,-1.0334
+1270,TT sets,live,2026-12-30T18:37:42Z,2026-12-30,astatc-setkameua-aldden-priser-2026-12-30-sw2,Priadko Serhii,0.617,-161,1.01,lost,-1.0388,-1.0266
+1271,TT sets,paper,2026-12-30T18:43:03Z,2026-12-30,astatc-setkamemd-cotole-stadin-2026-12-30-sw2,Stanciu Dinu,0.75,-300,1,won,0.316,0.316
+1272,TT match,paper,2026-12-30T18:51:12Z,2026-12-30,setkameua-aldden-priser-2026-12-30,Aldayev Denis,0.54,-117,1,lost,-1.032,-1.032
+1273,TT sets,paper,2026-12-30T18:51:18Z,2026-12-30,astatc-setkameua-lipole-petyur-2026-12-30-sw3,Lipeiko Oleksandr,0.51,-104,1,lost,-1.0341,-1.0341
+1274,TT match,live,2026-12-30T18:51:18Z,2026-12-30,setkameua-aldden-priser-2026-12-30,Aldayev Denis,0.54,-117,0.77,lost,-0.7969,-1.032
+1275,TT sets,paper,2026-12-30T18:54:57Z,2026-12-30,astatc-setkamecz-marjan-cubmil-2026-12-30-sw4,Mares Jan,0.79,-376,1,lost,-1.0146,-1.0146
+1276,BTC 5-min,paper,2026-12-30T18:57:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1855z,Down (rule B),0.91,-1011,0.98,won,0.0911,0.0927
+1277,TT sets,paper,2026-12-30T18:58:08Z,2026-12-30,astatc-setkameua-azaart-chuval-2026-12-30-sw1,Chumak Valentyn,0.57,-133,1,won,0.7245,0.7245
+1278,BTC 5-min,paper,2026-12-30T19:02:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-1900z,Up (rule B),0.91,-1011,0.98,sold,-0.5429,-0.5524
+1279,TT sets,paper,2026-12-30T19:04:39Z,2026-12-30,astatc-setkamecz-couvac-kucvik-2026-12-30-sw1,Coubal Vaclav,0.5,+100,1,won,0.9652,0.9652
+1280,TT match,paper,2026-12-30T19:16:21Z,2026-12-30,setkawoua-shevik-gorann-2026-12-30,Shevchuk Viktoria,0.57,-133,1,open,,
