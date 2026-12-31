@@ -1,0 +1,55 @@
+time_utc,slug,market,league,player,side,set_no,score,fair,price,source
+2026-12-28T11:05:28.574748+00:00,setkameua-marand-troand-2026-12-28,aec-setkameua-marand-troand-2026-12-28,setkameua,Martyniuk Andrii,long,1,5-3,0.5928,0.51,real fill
+2026-12-28T11:36:27.294597+00:00,setkameua-volyur-kotand-2026-12-28,aec-setkameua-volyur-kotand-2026-12-28,setkameua,Volkov Yurii,long,1,11-11,0.7432,0.56,real fill
+2026-12-28T12:41:20.930144+00:00,setkameua-smevad-marand-2026-12-28,aec-setkameua-smevad-marand-2026-12-28,setkameua,Smetenko Vadym,long,3,"4-11, 11-9, 1-0",0.6337,0.54,real fill
+2026-12-28T13:04:00.921635+00:00,setkameua-horrom-ponser-2026-12-28,aec-setkameua-horrom-ponser-2026-12-28,setkameua,Ponomarenko Serhii,short,1,7-7,0.7588,0.61,real fill
+2026-12-28T13:12:38.024246+00:00,setkameua-dannaz-molant-2026-12-28,aec-setkameua-dannaz-molant-2026-12-28,setkameua,Danyliuk Nazarii,long,1,12-12,0.6221,0.39,real fill
+2026-12-28T13:15:58.570319+00:00,setkameua-koziva-rakser-2026-12-28,aec-setkameua-koziva-rakser-2026-12-28,setkameua,Kozachuk Ivan,long,4,"8-11, 11-9, 11-9, 9-8",0.7815,0.69,real fill
+2026-12-28T19:28:25.005859+00:00,setkameua-hrykos-khaser-2026-12-28,aec-setkameua-hrykos-khaser-2026-12-28,setkameua,Hrynenko Kostiantyn,long,1,8-6,0.7358,0.65,real fill
+2026-12-28T21:40:39.041224+00:00,setkamemd-mitana-pansvi-2026-12-28,aec-setkamemd-mitana-pansvi-2026-12-28,setkamemd,Mitul Anatoli,long,2,"13-11, 8-9",0.6809,0.6,real fill
+2026-12-29T02:20:49.188911+00:00,setkameua-kimdmy-fommyk-2026-12-29,aec-setkameua-kimdmy-fommyk-2026-12-29,setkameua,Kim Dmytro,long,4,"11-3, 2-11, 11-9, 10-9",0.8738,0.77,real fill
+2026-12-29T05:19:03.104105+00:00,ttelite-sr78248820,aec-ttelite-sr78248820,ttelite,Adrian Eliasz,short,2,"7-11, 8-7",0.7696,0.67,real fill
+2026-12-29T08:44:10+00:00,setkameua-stuvla-semser-2026-12-29,aec-setkameua-stuvla-semser-2026-12-29,setkameua,Stukalov Vladyslav,long,2,,,0.55,real fill
+2026-12-29T11:29:52+00:00,setkameua-bonole-vervas-2026-12-29,aec-setkameua-bonole-vervas-2026-12-29,setkameua,Verbianyi Vasyl,short,4,,,0.64,real fill
+2026-12-29T12:12:36+00:00,setkameua-mikole-stuvla-2026-12-29,aec-setkameua-mikole-stuvla-2026-12-29,setkameua,Stukalov Vladyslav,short,2,,,0.56,real fill
+2026-12-29T19:18:28.585526+00:00,setkameua-nebdmy-kotiand-2026-12-29,aec-setkameua-nebdmy-kotiand-2026-12-29,setkameua,Neborak Dmytro,long,3,"8-11, 11-9, 6-3",0.6216,0.57,real fill
+2026-12-29T22:30:01.689011+00:00,ttelite-sr78248042,aec-ttelite-sr78248042,ttelite,Schaniel Krzysztof,short,3,"11-8, 9-11, 2-3",0.6593,0.5,real fill
+2026-12-30T02:04:03.707625+00:00,ttelite-sr78248060,aec-ttelite-sr78248060,ttelite,Grzegorz Marud,short,1,4-3,0.6682,0.54,real fill
+2026-12-30T02:28:21.013245+00:00,ttelite-sr78248062,aec-ttelite-sr78248062,ttelite,Lukasz Wydmuch,short,1,7-8,0.581,0.48,real fill
+2026-12-30T03:29:59.635322+00:00,ttelite-sr78248438,aec-ttelite-sr78248438,ttelite,Marian Lebek,short,3,"11-7, 8-11, 0-1",0.6768,0.58,real fill
+2026-12-30T04:38:48.438135+00:00,setkameua-pitser-usdan-2026-12-30,aec-setkameua-pitser-usdan-2026-12-30,setkameua,Us Danylo,short,1,6-10,0.7275,0.63,real fill
+2026-12-30T06:03:18.943793+00:00,setkameua-torole-pohmyk-2026-12-30,aec-setkameua-torole-pohmyk-2026-12-30,setkameua,Torianyk Oleh,long,1,6-5,0.7885,0.71,real fill
+2026-12-30T06:11:23.894056+00:00,setkameua-hurore-hairus-2026-12-30,aec-setkameua-hurore-hairus-2026-12-30,setkameua,Haiseniuk Ruslan,short,1,9-10,0.7128,0.61,backfill: open-bet cap was full
+2026-12-30T06:18:56.538106+00:00,ttelite-sr78248708,aec-ttelite-sr78248708,ttelite,Zbigniew Nocun,short,3,"11-7, 9-11, 5-6",0.6901,0.6,backfill: open-bet cap was full
+2026-12-30T06:22:58.097227+00:00,setkameua-pondmy-konvas-2026-12-30,aec-setkameua-pondmy-konvas-2026-12-30,setkameua,Ponomarenko Dmytro,long,4,"11-8, 3-11, 11-2, 6-7",0.658,0.54,backfill: open-bet cap was full
+2026-12-30T09:12:45.459849+00:00,setkameua-stemak-semser-2026-12-30,aec-setkameua-stemak-semser-2026-12-30,setkameua,Stetsenko Maksym,long,4,"2-11, 12-10, 11-7, 3-1",0.9116,0.79,real fill
+2026-12-30T12:57:49.847255+00:00,setkameua-pruser-dobvol-2026-12-30,aec-setkameua-pruser-dobvol-2026-12-30,setkameua,Prus Serhii,long,1,4-4,0.6105,0.48,real fill
+2026-12-30T15:39:21.556006+00:00,setkameua-honand-kurval-2026-12-30,aec-setkameua-honand-kurval-2026-12-30,setkameua,Kurliuk Valentyn,short,2,"12-10, 8-10",0.7474,0.55,real fill
+2026-12-30T17:07:32.034011+00:00,setkamemd-stadin-ivaana-2026-12-30,aec-setkamemd-stadin-ivaana-2026-12-30,setkamemd,Stanciu Dinu,long,3,"11-9, 9-11, 6-6",0.5833,0.36,real fill
+2026-12-30T17:14:58.896075+00:00,setkamemd-bamcri-cassta-2026-12-30,aec-setkamemd-bamcri-cassta-2026-12-30,setkamemd,Casapciuc Stanislav,short,1,0-1,0.7416,0.64,backfill: open-bet cap was full
+2026-12-30T17:47:31.755091+00:00,setkameua-kuzgre-chaboh-2026-12-30,aec-setkameua-kuzgre-chaboh-2026-12-30,setkameua,Chaikovskyi Bohdan,short,2,"12-14, 10-10",0.8328,0.69,real fill
+2026-12-30T18:26:56.212239+00:00,setkamemd-bamcri-caland-2026-12-30,aec-setkamemd-bamcri-caland-2026-12-30,setkamemd,Bambuleac Cristian,long,4,"11-8, 3-11, 11-9, 5-2",0.9524,0.79,real fill
+2026-12-30T18:51:18.511112+00:00,setkameua-aldden-priser-2026-12-30,aec-setkameua-aldden-priser-2026-12-30,setkameua,Aldayev Denis,long,4,"7-11, 11-6, 11-6, 12-12",0.7719,0.54,real fill
+2026-12-30T20:10:23.645264+00:00,setkamemd-ivaana-stadin-2026-12-30,aec-setkamemd-ivaana-stadin-2026-12-30,setkamemd,Stanciu Dinu,short,1,8-9,0.6669,0.6041,real fill
+2026-12-30T22:16:53.696893+00:00,setkameua-pohole-krovit-2026-12-30,aec-setkameua-pohole-krovit-2026-12-30,setkameua,Pohonov Oleksandr,long,4,"11-6, 11-4, 6-11, 10-10",0.8026,0.61,real fill
+2026-12-31T03:42:43.157503+00:00,setkameua-cheart-kovole-2026-12-31,aec-setkameua-cheart-kovole-2026-12-31,setkameua,Chepurnyi Artem,long,4,"11-5, 5-11, 11-9, 9-10",0.7023,0.61,real fill
+2026-12-31T05:28:45.054482+00:00,setkameua-dobvol-kozden-2026-12-31,aec-setkameua-dobvol-kozden-2026-12-31,setkameua,Dobrovolskyi Volodymyr,long,1,3-5,0.6676,0.58,real fill
+2026-12-31T06:28:40.512043+00:00,setkameua-zhavit-sukiho-2026-12-31,aec-setkameua-zhavit-sukiho-2026-12-31,setkameua,Zharskyi Vitalii,long,4,"11-7, 11-9, 7-11, 11-11",0.7561,0.63,real fill
+2026-12-31T07:38:51.212766+00:00,setkameua-shupav-zvoyur-2026-12-31,aec-setkameua-shupav-zvoyur-2026-12-31,setkameua,Shulhachyk Pavlo,long,3,"3-11, 11-6, 1-0",0.7369,0.53,real fill
+2026-12-31T07:46:01.205934+00:00,setkameua-slomyk-kozden-2026-12-31,aec-setkameua-slomyk-kozden-2026-12-31,setkameua,Slozka Mykola,long,4,"11-8, 7-11, 12-10, 10-9",0.9363,0.74,backfill: open-bet cap was full
+2026-12-31T09:29:42.172472+00:00,setkameua-stuvla-kovser-2026-12-31,aec-setkameua-stuvla-kovser-2026-12-31,setkameua,Stukalov Vladyslav,long,3,"11-8, 1-11, 1-0",0.6101,0.55,real fill
+2026-12-31T09:56:35.382931+00:00,setkameua-revvad-lukval-2026-12-31,aec-setkameua-revvad-lukval-2026-12-31,setkameua,Reva Vadym,long,1,1-7,0.6379,0.53,real fill
+2026-12-31T10:31:55.618430+00:00,setkameua-sidser-shupav-2026-12-31,aec-setkameua-sidser-shupav-2026-12-31,setkameua,Shulhachyk Pavlo,short,1,3-0,0.6541,0.51,real fill
+2026-12-31T10:32:20.830857+00:00,setkameua-emeiho-volole-2026-12-31,aec-setkameua-emeiho-volole-2026-12-31,setkameua,Emets Ihor,long,3,"10-12, 11-4, 11-10",0.6347,0.54,backfill: open-bet cap was full
+2026-12-31T10:41:07.517678+00:00,setkameua-kurole-hubmak-2026-12-31,aec-setkameua-kurole-hubmak-2026-12-31,setkameua,Hubenko Maksym,short,2,"9-11, 12-12",0.8142,0.73,backfill: open-bet cap was full
+2026-12-31T10:41:53.966285+00:00,setkameua-kotand-kovana-2026-12-31,aec-setkameua-kotand-kovana-2026-12-31,setkameua,Kotiash Andrii,long,1,1-1,0.6538,0.57,backfill: open-bet cap was full
+2026-12-31T12:57:00.625541+00:00,setkamemd-corrad-salvea-2026-12-31,aec-setkamemd-corrad-salvea-2026-12-31,setkamemd,Salcutan Veaceslav,short,3,"11-6, 6-11, 9-9",0.6485,0.38,real fill
+2026-12-31T14:15:51.110797+00:00,setkameua-zinmyk-strole-2026-12-31,aec-setkameua-zinmyk-strole-2026-12-31,setkameua,Strutinskiy Oleksandr,short,2,"8-11, 4-2",0.7375,0.56,real fill
+2026-12-31T14:17:25.533064+00:00,setkameua-solser-mytole-2026-12-31,aec-setkameua-solser-mytole-2026-12-31,setkameua,Solomko Serhii,long,1,9-10,0.5975,0.5,backfill: open-bet cap was full
+2026-12-31T14:33:31.630586+00:00,setkamemd-iasvic-ungmax-2026-12-31,aec-setkamemd-iasvic-ungmax-2026-12-31,setkamemd,Ungurean Maxim,short,1,5-7,0.694,0.46,backfill: open-bet cap was full
+2026-12-31T14:35:16.351259+00:00,setkameua-lusand-fediva-2026-12-31,aec-setkameua-lusand-fediva-2026-12-31,setkameua,Fedoryshyn Ivan,short,1,8-9,0.8235,0.7,backfill: open-bet cap was full
+2026-12-31T14:48:17.124362+00:00,setkamemd-salvea-iusevg-2026-12-31,aec-setkamemd-salvea-iusevg-2026-12-31,setkamemd,Salcutan Veaceslav,long,1,3-3,0.6896,0.53,real fill
+2026-12-31T15:43:32.192340+00:00,setkameua-selole-riayeh-2026-12-31,aec-setkameua-selole-riayeh-2026-12-31,setkameua,Seliuchenko Oleksandr,long,2,"11-7, 5-6",0.6685,0.55,real fill
+2026-12-31T15:51:39.336603+00:00,setkamemd-beldan-ungmax-2026-12-31,aec-setkamemd-beldan-ungmax-2026-12-31,setkamemd,Ungurean Maxim,short,4,"7-11, 13-11, 8-11, 9-10",0.8281,0.74,backfill: open-bet cap was full
+2026-12-31T16:08:35.214490+00:00,setkameua-pohole-voryar-2026-12-31,aec-setkameua-pohole-voryar-2026-12-31,setkameua,Pohonov Oleksandr,long,1,8-6,0.6162,0.52,real fill
+2026-12-31T16:09:45.832774+00:00,setkameua-horrom-levmyh-2026-12-31,aec-setkameua-horrom-levmyh-2026-12-31,setkameua,Horokh Roman,long,2,"6-11, 10-10",0.7036,0.62,backfill: open-bet cap was full

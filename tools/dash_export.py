@@ -9,6 +9,7 @@ Columns: id, bot, mode (live / paper), time_utc, day_et, market, pick, price, od
 result (won / lost / sold / open), pl, pl_per_1.
 - live: real orders, real fills and stakes, P/L after the taker fee (fee rebates not counted).
 - paper: what each bot's rules would have done at $1 a bet at Polymarket US prices, after the taker fee.
+  TT match paper only counts bets the live bot could have bought.
 """
 import argparse
 import csv
@@ -209,16 +210,6 @@ def prematch(T):
 # ------------------------------------------------------------------ table tennis
 def tt(T):
     out = []
-    for r in read(f"{T}/data/tt/paper_settled.csv"):
-        px, pl = fnum(r.get("price")), fnum(r.get("pl_per_1"))
-        if px is None or pl is None:
-            continue
-        out.append(row("TT match", "paper", r["time_utc"], r["slug"], r["player"], px, 1,
-                       "won" if r.get("won") == "1" else "lost", pl))
-    settled = {(r["slug"], r["time_utc"]) for r in read(f"{T}/data/tt/paper_settled.csv")}
-    for r in read(f"{T}/data/tt/paper_bets.csv"):
-        if (r["slug"], r["time_utc"]) not in settled and fnum(r.get("price")):
-            out.append(row("TT match", "paper", r["time_utc"], r["slug"], r["player"], float(r["price"]), 1, "open", None))
     for r in read(f"{T}/data/tt/paper_set_settled.csv"):
         px, pl = fnum(r.get("price")), fnum(r.get("pl_per_1"))
         if px is None or pl is None:
@@ -242,6 +233,20 @@ def tt(T):
     except Exception:  # noqa
         winner_long = None
     resr = {r["slug"]: r for r in read(f"{T}/data/tt/rec_results.csv")}
+    # TT match paper = realistic paper (Dec 31 2026, user request): only bets live could have bought, i.e. real
+    # fills (at the real price) + bets stopped only by the open-bet cap or daily stop, $1 each, since live began
+    # Dec 28. The old paper line also counted bets live could never buy; it is still in data/tt/paper_settled.csv.
+    for r in read(f"{T}/data/tt/realistic_backfill.csv") + read(f"{T}/data/tt/realistic_bets.csv"):
+        px = fnum(r.get("price"))
+        if not px or not 0 < px < 1:
+            continue
+        wl = winner_long((resr.get(r["slug"]) or {}).get("final_score")) if winner_long else None
+        if wl is None and r.get("market"):
+            v = settlement(r["market"])
+            wl = None if v is None else v >= 0.5
+        won = None if wl is None else (wl if r["side"] == "long" else not wl)
+        out.append(row("TT match", "paper", r["time_utc"], r["slug"], r["player"], px, 1,
+                       "open" if won is None else "won" if won else "lost", None if won is None else per1(px, won)))
     for o in read(f"{T}/data/tt/live_orders.csv"):
         sh, px = fnum(o.get("filled_shares")) or 0, fnum(o.get("fill_px"))
         if sh <= 0 or not px:
