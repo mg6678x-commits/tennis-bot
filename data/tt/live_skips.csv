@@ -25,3 +25,5 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2026-12-31T21:10:06.309394+00:00,match,setkamemd-dumvit-buiedu-2026-12-31,aec-setkamemd-dumvit-buiedu-2026-12-31,Dumitriu Vitaliy,long,5,"5-11, 7-11, 11-4, 11-8, 3-2",0.6279,0.52,0.54,,paper only: set 5
 2026-12-31T21:30:07.316796+00:00,match,setkamemd-efriur-buiedu-2026-12-31,aec-setkamemd-efriur-buiedu-2026-12-31,Efros Iuri,long,3,"7-11, 12-10, 3-0",0.5934,0.5,0.52,,price recheck: no book
 2026-12-31T22:05:48.548523+00:00,match,setkamemd-dumvit-cosale-2026-12-31,aec-setkamemd-dumvit-cosale-2026-12-31,Cosogolov Alexandr,short,5,"12-10, 11-5, 7-11, 4-11, 2-3",0.6464,0.56,0.58,,paper only: set 5
+2026-12-31T22:31:39.039230+00:00,match,setkameua-derdmy-hnorom-2026-12-31,aec-setkameua-derdmy-hnorom-2026-12-31,Hnoiovyi Roman,short,1,9-10,0.6334,0.62,0.59,,edge too small at the real price (1.3c)
+2026-12-31T22:40:07.765064+00:00,match,setkameua-kovnaz-necvad-2026-12-31,aec-setkameua-kovnaz-necvad-2026-12-31,Nechyporuk Vadym,short,2,"9-11, 9-8",0.6888,0.62,0.64,0.62,live bets are off
