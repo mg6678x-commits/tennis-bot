@@ -1480,11 +1480,38 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1479,TT sets,paper,2026-12-31T08:08:09Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw1,Volynets Oleh,0.54,-117,1,lost,-1.032,-1.032
 1480,TT sets,paper,2026-12-31T08:12:52Z,2026-12-31,astatc-setkameua-zhavit-hreiur-2026-12-31-sw2,Zharskyi Vitalii,0.52,-108,1,lost,-1.0334,-1.0334
 1481,TT sets,paper,2026-12-31T08:14:23Z,2026-12-31,astatc-setkameua-ziaole-prydmy-2026-12-31-sw3,Ziakun Oleksandr,0.53,-113,1,won,0.8541,0.8541
-1482,TT sets,paper,2026-12-31T08:16:07Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw2,Lipeiko Oleksandr,0.73,-270,1,lost,-1.0188,-1.0188
-1483,TT sets,paper,2026-12-31T08:17:04Z,2026-12-31,astatc-setkamecz-kilvit-cubmil-2026-12-31-sw4,Cuba Milan,0.54,-117,1,lost,-1.032,-1.032
-1484,TT sets,paper,2026-12-31T08:20:05Z,2026-12-31,astatc-setkameua-ziaole-prydmy-2026-12-31-sw4,Ziakun Oleksandr,0.65,-186,1,lost,-1.0243,-1.0243
-1485,BTC 5-min,paper,2026-12-31T08:21:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0820z,Up (rule A),0.91,-1011,0.98,won,0.0911,0.0927
-1486,TT match,paper,2026-12-31T08:23:47Z,2026-12-31,setkameua-lipole-volole-2026-12-31,Volynets Oleh,0.68,-213,1,won,0.4483,0.4483
-1487,TT match,paper,2026-12-31T08:29:45Z,2026-12-31,setkamecz-bridav-kantom-2026-12-31,Brichacek David,0.62,-163,1,open,,
-1488,TT sets,paper,2026-12-31T08:31:44Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw4,Volynets Oleh,0.9,-900,1,won,0.1042,0.1042
-1489,TT match,paper,2026-12-31T08:34:50Z,2026-12-31,setkameua-revvad-leovik-2026-12-31,Leonov Viktor,0.54,-117,1,open,,
+1482,TT sets,paper,2026-12-31T08:14:46Z,2026-12-31,astatc-setkawoua-kurvik-mykyan-2026-12-31-sw2,Mykhailyk Yana,0.52,-108,1,won,0.8897,0.8897
+1483,TT sets,paper,2026-12-31T08:16:07Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw2,Lipeiko Oleksandr,0.73,-270,1,lost,-1.0188,-1.0188
+1484,TT sets,paper,2026-12-31T08:16:18Z,2026-12-31,astatc-setkamecz-bridav-kantom-2026-12-31-sw1,Brichacek David,0.53,-113,1,lost,-1.0327,-1.0327
+1485,TT sets,paper,2026-12-31T08:17:04Z,2026-12-31,astatc-setkamecz-kilvit-cubmil-2026-12-31-sw4,Cuba Milan,0.54,-117,1,lost,-1.032,-1.032
+1486,TT sets,paper,2026-12-31T08:20:05Z,2026-12-31,astatc-setkameua-ziaole-prydmy-2026-12-31-sw4,Ziakun Oleksandr,0.65,-186,1,lost,-1.0243,-1.0243
+1487,BTC 5-min,paper,2026-12-31T08:21:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0820z,Up (rule A),0.91,-1011,0.98,won,0.0911,0.0927
+1488,TT match,paper,2026-12-31T08:23:47Z,2026-12-31,setkameua-lipole-volole-2026-12-31,Volynets Oleh,0.68,-213,1,won,0.4483,0.4483
+1489,TT sets,paper,2026-12-31T08:27:44Z,2026-12-31,astatc-setkamecz-bridav-kantom-2026-12-31-sw3,Brichacek David,0.64,-178,1,lost,-1.025,-1.025
+1490,TT match,paper,2026-12-31T08:29:45Z,2026-12-31,setkamecz-bridav-kantom-2026-12-31,Brichacek David,0.62,-163,1,won,0.5865,0.5865
+1491,TT sets,paper,2026-12-31T08:31:44Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw4,Volynets Oleh,0.9,-900,1,won,0.1042,0.1042
+1492,TT sets,paper,2026-12-31T08:33:27Z,2026-12-31,astatc-setkameua-kuzdmy-hubmak-2026-12-31-sw1,Hubenko Maksym,0.52,-108,1,won,0.8897,0.8897
+1493,TT sets,paper,2026-12-31T08:33:39Z,2026-12-31,astatc-setkamecz-akoart-kilvit-2026-12-31-sw1,Akopyan Artur,0.77,-335,1,lost,-1.016,-1.016
+1494,TT match,paper,2026-12-31T08:34:50Z,2026-12-31,setkameua-revvad-leovik-2026-12-31,Leonov Viktor,0.54,-117,1,won,0.8199,0.8199
+1495,TT sets,paper,2026-12-31T08:37:01Z,2026-12-31,astatc-setkameua-makser-vlaval-2026-12-31-sw1,Maksymiv Serhii,0.5,+100,1,lost,-1.0348,-1.0348
+1496,TT sets,paper,2026-12-31T08:37:51Z,2026-12-31,astatc-setkameua-makser-vlaval-2026-12-31-sw1,Vlasenko Valerii,0.52,-108,1,won,0.8897,0.8897
+1497,TT sets,paper,2026-12-31T08:38:25Z,2026-12-31,astatc-setkameua-zvoyur-honser-2026-12-31-sw2,Zvolynskyi Yurii,0.51,-104,1,lost,-1.0341,-1.0341
+1498,TT sets,paper,2026-12-31T08:40:41Z,2026-12-31,astatc-setkameua-zvoyur-honser-2026-12-31-sw2,Honcharenko Serhii,0.7,-233,1,won,0.4077,0.4077
+1499,TT sets,paper,2026-12-31T08:41:43Z,2026-12-31,astatc-setkamecz-akoart-kilvit-2026-12-31-sw2,Akopyan Artur,0.7,-233,1,won,0.4077,0.4077
+1500,BTC 5-min,paper,2026-12-31T08:42:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0840z,Up (rule B),0.95,-1900,0.99,sold,-0.755,-0.7642
+1501,TT sets,paper,2026-12-31T08:42:33Z,2026-12-31,astatc-setkameua-makser-vlaval-2026-12-31-sw2,Vlasenko Valerii,0.51,-104,1,won,0.9267,0.9267
+1502,TT sets,paper,2026-12-31T08:44:13Z,2026-12-31,astatc-setkameua-makser-vlaval-2026-12-31-sw2,Maksymiv Serhii,0.5,+100,1,lost,-1.0348,-1.0348
+1503,TT sets,paper,2026-12-31T08:46:26Z,2026-12-31,astatc-setkameua-emeiho-kovana-2026-12-31-sw2,Kovalenko Anatolii,0.6,-150,1,won,0.6389,0.6389
+1504,TT sets,paper,2026-12-31T08:48:10Z,2026-12-31,astatc-setkameua-makser-vlaval-2026-12-31-sw3,Maksymiv Serhii,0.6,-150,1,lost,-1.0278,-1.0278
+1505,TT sets,paper,2026-12-31T08:49:10Z,2026-12-31,astatc-setkamecz-akoart-kilvit-2026-12-31-sw4,Akopyan Artur,0.5,+100,1,won,0.9652,0.9652
+1506,TT sets,paper,2026-12-31T08:49:59Z,2026-12-31,astatc-setkameua-zvoyur-honser-2026-12-31-sw4,Zvolynskyi Yurii,0.6,-150,1,won,0.6389,0.6389
+1507,TT sets,live,2026-12-31T08:50:00Z,2026-12-31,astatc-setkameua-zvoyur-honser-2026-12-31-sw4,Zvolynskyi Yurii,0.6,-150,1.01,won,0.6478,0.6389
+1508,TT sets,paper,2026-12-31T08:50:10Z,2026-12-31,astatc-setkameua-emeiho-kovana-2026-12-31-sw3,Emets Ihor,0.55,-122,1,lost,-1.0313,-1.0313
+1509,TT sets,live,2026-12-31T08:50:11Z,2026-12-31,astatc-setkameua-emeiho-kovana-2026-12-31-sw3,Emets Ihor,0.55,-122,1.01,lost,-1.0437,-1.0313
+1510,TT sets,paper,2026-12-31T08:51:26Z,2026-12-31,astatc-setkameua-emeiho-kovana-2026-12-31-sw3,Kovalenko Anatolii,0.61,-156,1,won,0.6122,0.6122
+1511,BTC 5-min,paper,2026-12-31T08:52:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0850z,Down (rule B),0.94,-1567,0.99,sold,-0.3573,-0.362
+1512,TT sets,paper,2026-12-31T08:52:25Z,2026-12-31,astatc-setkamecz-hervit-kukzde-2026-12-31-sw1,Kuksa Zdenek,0.51,-104,1,lost,-1.0341,-1.0341
+1513,TT sets,paper,2026-12-31T08:53:58Z,2026-12-31,astatc-setkamecz-hervit-kukzde-2026-12-31-sw1,Herrmann Vit,0.51,-104,1,won,0.9267,0.9267
+1514,Tennis edge,paper,2026-12-31T09:01:25Z,2026-12-31,itf-zick1-derepa1-2026-12-31,Timofei Derepasko,0.65,-186,1,open,,
+1515,Tennis edge,live,2026-12-31T09:08:40Z,2026-12-31,itf-naw1-grasso1-2026-12-31,Hazem Naw,0.703,-237,1.01,open,,
+1516,Tennis edge,paper,2026-12-31T09:08:40Z,2026-12-31,itf-naw1-grasso1-2026-12-31,Hazem Naw,0.703,-237,1,open,,

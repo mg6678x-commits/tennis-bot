@@ -2447,3 +2447,272 @@ time_utc,game_id,slug,tour,home,away,score,home_ask,away_ask,home_bid,away_bid,p
 2026-12-31T08:58:47+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-3,0.047,0.979,0.005,0.955,0.045,0.0206
 2026-12-31T08:58:47+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,1-3,0.75,0.27,0.73,0.25,0.865,0.7469
 2026-12-31T08:58:47+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-1,0.82,0.19,0.81,0.18,0.645,0.7715
+2026-12-31T08:59:53+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-5,0.02,0.99,0.01,0.98,0.105,0.0089
+2026-12-31T08:59:53+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-1,0.969,0.756,0.212,0.031,0.505,0.8908
+2026-12-31T08:59:53+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 1-2,0.32,0.73,0.27,0.68,0.925,0.5537
+2026-12-31T08:59:53+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 3-3,0.23,0.82,0.18,0.77,0.53,0.2679
+2026-12-31T08:59:53+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-2,0.77,0.3,0.7,0.23,0.3,0.6085
+2026-12-31T08:59:53+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,2-3,0.29,0.73,0.27,0.71,0.435,0.355
+2026-12-31T08:59:53+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-3,0.03,0.996,0.004,0.97,0.045,0.0206
+2026-12-31T08:59:53+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-4,0.38,0.64,0.36,0.62,0.6,0.386
+2026-12-31T08:59:53+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,1-3,0.78,0.26,0.74,0.22,0.865,0.7469
+2026-12-31T08:59:53+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-1,0.86,0.15,0.85,0.14,0.645,0.7715
+2026-12-31T09:01:00+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-5,0.026,0.99,0.01,0.97,0.105,0.0089
+2026-12-31T09:01:00+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-1,0.966,0.178,0.832,0.034,0.505,0.8908
+2026-12-31T09:01:00+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 1-3,0.24,0.79,0.21,0.76,0.925,0.3879
+2026-12-31T09:01:00+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 3-3,0.24,0.8,0.2,0.76,0.53,0.2679
+2026-12-31T09:01:00+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-2,0.78,0.29,0.71,0.22,0.3,0.6085
+2026-12-31T09:01:00+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,2-3,0.32,0.72,0.28,0.68,0.435,0.355
+2026-12-31T09:01:00+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,5-0,0.979,0.041,0.959,0.021,0.945,0.9796
+2026-12-31T09:01:00+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-3,0.047,0.996,0.004,0.961,0.045,0.0206
+2026-12-31T09:01:00+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-4,0.35,0.66,0.34,0.65,0.6,0.386
+2026-12-31T09:01:00+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-3,0.79,0.22,0.78,0.21,0.865,0.7928
+2026-12-31T09:02:07+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-5,0.015,0.99,0.01,0.985,0.105,0.0089
+2026-12-31T09:02:07+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-1,0.966,0.129,0.871,0.033,0.505,0.8908
+2026-12-31T09:02:07+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 1-3,0.19,0.86,0.12,0.81,0.925,0.3879
+2026-12-31T09:02:07+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 3-3,0.22,0.83,0.17,0.78,0.53,0.2679
+2026-12-31T09:02:07+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-2,0.74,0.31,0.69,0.28,0.3,0.6085
+2026-12-31T09:02:07+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,2-3,0.4,0.61,0.39,0.6,0.435,0.355
+2026-12-31T09:02:07+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-4,0.03,0.98,0.02,0.97,0.045,0.0178
+2026-12-31T09:02:07+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-4,0.3,0.71,0.29,0.7,0.6,0.386
+2026-12-31T09:02:07+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-3,0.8,0.26,0.74,0.23,0.865,0.7928
+2026-12-31T09:02:07+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-1,0.84,0.17,0.83,0.16,0.645,0.7715
+2026-12-31T09:03:13+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-5,0.025,0.989,0.011,0.975,0.105,0.0089
+2026-12-31T09:03:13+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-2,0.966,0.129,0.871,0.035,0.505,0.8317
+2026-12-31T09:03:13+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 1-4,0.16,0.88,0.12,0.84,0.925,0.21
+2026-12-31T09:03:13+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 3-3,0.1,0.96,0.04,0.9,0.53,0.2679
+2026-12-31T09:03:13+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-3,0.7,0.35,0.65,0.3,0.3,0.5206
+2026-12-31T09:03:13+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-3,0.47,0.6,0.4,0.53,0.435,0.4402
+2026-12-31T09:03:13+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-4,0.029,0.996,0.004,0.971,0.045,0.0178
+2026-12-31T09:03:13+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-4,0.34,0.68,0.32,0.66,0.6,0.386
+2026-12-31T09:03:13+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-3,0.68,0.33,0.67,0.32,0.865,0.7928
+2026-12-31T09:03:13+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-1,0.78,0.23,0.77,0.22,0.645,0.7715
+2026-12-31T09:04:20+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-2,0.908,0.83,0.18,0.092,0.505,0.8317
+2026-12-31T09:04:20+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 1-4,0.13,0.89,0.11,0.87,0.925,0.21
+2026-12-31T09:04:20+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 3-4,0.1,0.94,0.06,0.9,0.53,0.1601
+2026-12-31T09:04:20+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-3,0.64,0.41,0.59,0.36,0.3,0.5206
+2026-12-31T09:04:20+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-3,0.45,0.57,0.43,0.55,0.435,0.4402
+2026-12-31T09:04:20+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,5-0,0.98,0.029,0.971,0.02,0.945,0.9796
+2026-12-31T09:04:20+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-4,0.045,0.98,0.02,0.955,0.045,0.0178
+2026-12-31T09:04:20+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-4,0.3,0.71,0.29,0.7,0.6,0.386
+2026-12-31T09:04:20+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,1-3,0.61,0.4,0.6,0.39,0.82,0.6886
+2026-12-31T09:04:20+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-3,0.67,0.35,0.65,0.33,0.865,0.7928
+2026-12-31T09:04:20+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-1,0.77,0.25,0.75,0.23,0.645,0.7715
+2026-12-31T09:05:27+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-5,0.01,0.995,0.005,0.99,0.105,0.0089
+2026-12-31T09:05:27+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-2,0.899,0.203,0.797,0.101,0.505,0.8317
+2026-12-31T09:05:27+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 1-4,0.21,0.83,0.17,0.79,0.925,0.21
+2026-12-31T09:05:27+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 3-4,0.21,0.84,0.16,0.79,0.53,0.1601
+2026-12-31T09:05:27+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-3,0.62,0.44,0.56,0.38,0.3,0.5206
+2026-12-31T09:05:27+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-3,0.44,0.67,0.33,0.57,0.435,0.4402
+2026-12-31T09:05:27+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 0-0,0.977,0.029,0.971,0.023,0.945,0.9797
+2026-12-31T09:05:27+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-5,0.026,0.999,0.001,0.974,0.045,0.0167
+2026-12-31T09:05:27+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-5,0.27,0.74,0.26,0.73,0.6,0.34
+2026-12-31T09:05:27+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,1-3,0.64,0.37,0.63,0.36,0.82,0.6886
+2026-12-31T09:05:27+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-4,0.66,0.36,0.64,0.34,0.865,0.7177
+2026-12-31T09:05:27+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.77,0.25,0.75,0.23,0.645,0.7136
+2026-12-31T09:06:34+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-5,0.03,0.99,0.01,0.97,0.105,0.0089
+2026-12-31T09:06:34+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-2,0.834,0.223,0.777,0.166,0.505,0.8317
+2026-12-31T09:06:34+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 2-4,0.18,0.86,0.14,0.82,0.925,0.3057
+2026-12-31T09:06:34+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 4-4,0.22,0.83,0.17,0.78,0.53,0.267
+2026-12-31T09:06:34+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-3,0.56,0.45,0.55,0.44,0.3,0.5206
+2026-12-31T09:06:34+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-3,0.35,0.71,0.29,0.65,0.435,0.4402
+2026-12-31T09:06:34+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 0-0,0.979,0.039,0.961,0.021,0.945,0.9797
+2026-12-31T09:06:34+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-5,0.01,1.0,0.0,0.99,0.045,0.0167
+2026-12-31T09:06:34+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-5,0.29,0.72,0.28,0.71,0.6,0.34
+2026-12-31T09:06:34+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,2-3,0.67,0.34,0.66,0.33,0.82,0.7402
+2026-12-31T09:06:34+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,2-3,0.79,0.23,0.77,0.21,0.88,0.8039
+2026-12-31T09:06:34+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-4,0.64,0.44,0.56,0.36,0.865,0.7177
+2026-12-31T09:06:34+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.8,0.28,0.72,0.2,0.645,0.7136
+2026-12-31T09:07:42+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-5,0.005,0.996,0.004,0.995,0.105,0.0089
+2026-12-31T09:07:42+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 3-2,0.908,0.176,0.824,0.092,0.505,0.8317
+2026-12-31T09:07:42+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 2-4,0.11,0.93,0.07,0.89,0.925,0.3057
+2026-12-31T09:07:42+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 4-4,0.24,0.8,0.2,0.76,0.53,0.267
+2026-12-31T09:07:42+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-4,0.6,0.46,0.54,0.4,0.3,0.4412
+2026-12-31T09:07:42+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-4,0.31,0.71,0.29,0.69,0.435,0.343
+2026-12-31T09:07:42+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-5,0.32,0.71,0.29,0.68,0.6,0.34
+2026-12-31T09:07:42+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,2-3,0.71,0.39,0.61,0.29,0.82,0.7402
+2026-12-31T09:07:42+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,2-3,0.75,0.26,0.74,0.25,0.88,0.8039
+2026-12-31T09:07:42+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-4,0.62,0.42,0.58,0.38,0.865,0.7177
+2026-12-31T09:07:42+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.78,0.26,0.74,0.22,0.645,0.7136
+2026-12-31T09:08:50+00:00,itf-rao1-milova2-2026-12-31,itf-rao1-milova2-2026-12-31,women,Sandeepti Singh Rao,Victoria Milovanova,2-6 3-6,0.001,1.0,0.0,0.999,0.105,0.0
+2026-12-31T09:08:50+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 4-2,0.986,0.1,0.9,0.014,0.505,0.9102
+2026-12-31T09:08:50+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 2-4,0.11,0.94,0.06,0.9,0.925,0.3057
+2026-12-31T09:08:50+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-4,0.29,0.75,0.25,0.71,0.53,0.3946
+2026-12-31T09:08:50+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 2-4,0.65,0.39,0.61,0.34,0.3,0.4412
+2026-12-31T09:08:50+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-4,0.28,0.73,0.27,0.72,0.435,0.343
+2026-12-31T09:08:50+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 1-0,0.975,0.035,0.966,0.025,0.945,0.988
+2026-12-31T09:08:50+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-5,0.28,0.73,0.27,0.72,0.6,0.34
+2026-12-31T09:08:50+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,2-3,0.73,0.28,0.72,0.27,0.82,0.7402
+2026-12-31T09:08:50+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,2-3,0.71,0.32,0.68,0.29,0.88,0.8039
+2026-12-31T09:08:50+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-5,0.54,0.47,0.53,0.46,0.865,0.6414
+2026-12-31T09:08:50+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.82,0.3,0.7,0.18,0.645,0.7136
+2026-12-31T09:09:58+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 4-2,0.984,0.076,0.924,0.017,0.505,0.9102
+2026-12-31T09:09:58+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 2-5,0.05,0.96,0.04,0.95,0.925,0.115
+2026-12-31T09:09:58+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-4,0.27,0.78,0.22,0.73,0.53,0.3946
+2026-12-31T09:09:58+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 3-4,0.66,0.39,0.61,0.34,0.3,0.5104
+2026-12-31T09:09:58+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-4,0.33,0.72,0.28,0.67,0.435,0.343
+2026-12-31T09:09:58+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-5,0.033,1.0,0.0,0.967,0.045,0.0167
+2026-12-31T09:09:58+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-5,0.33,0.72,0.28,0.67,0.6,0.34
+2026-12-31T09:09:58+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,2-3,0.75,0.27,0.73,0.25,0.82,0.7402
+2026-12-31T09:09:58+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,2-3,0.76,0.25,0.75,0.24,0.88,0.8039
+2026-12-31T09:09:58+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-5,0.55,0.46,0.54,0.45,0.865,0.6414
+2026-12-31T09:09:58+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.77,0.25,0.75,0.23,0.645,0.7136
+2026-12-31T09:11:05+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 4-2,0.969,0.11,0.89,0.031,0.505,0.9102
+2026-12-31T09:11:05+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-4,0.25,0.8,0.2,0.75,0.53,0.3946
+2026-12-31T09:11:05+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 3-4,0.7,0.35,0.65,0.3,0.3,0.5104
+2026-12-31T09:11:05+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-4,0.39,0.7,0.3,0.61,0.435,0.343
+2026-12-31T09:11:05+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-5,0.045,0.98,0.02,0.955,0.045,0.0167
+2026-12-31T09:11:05+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-5,0.28,0.73,0.27,0.7,0.6,0.34
+2026-12-31T09:11:05+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,3-3,0.79,0.27,0.73,0.21,0.82,0.7983
+2026-12-31T09:11:05+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,2-3,0.79,0.22,0.78,0.21,0.88,0.8039
+2026-12-31T09:11:05+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-5,0.59,0.43,0.57,0.41,0.865,0.6414
+2026-12-31T09:11:05+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.81,0.26,0.74,0.2,0.645,0.7136
+2026-12-31T09:12:13+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 4-2,0.969,0.12,0.88,0.031,0.505,0.9102
+2026-12-31T09:12:13+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 3-5,0.06,0.95,0.05,0.94,0.925,0.1879
+2026-12-31T09:12:13+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-4,0.25,0.79,0.21,0.75,0.53,0.3946
+2026-12-31T09:12:13+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 3-4,0.74,0.31,0.69,0.26,0.3,0.5104
+2026-12-31T09:12:13+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,3-4,0.37,0.65,0.35,0.63,0.435,0.343
+2026-12-31T09:12:13+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-5,0.27,0.74,0.26,0.73,0.6,0.34
+2026-12-31T09:12:13+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,3-3,0.71,0.3,0.7,0.29,0.82,0.7983
+2026-12-31T09:12:13+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,3-3,0.81,0.2,0.8,0.19,0.88,0.8597
+2026-12-31T09:12:13+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-5,0.63,0.46,0.54,0.37,0.865,0.6414
+2026-12-31T09:12:13+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.78,0.29,0.71,0.22,0.645,0.7136
+2026-12-31T09:13:20+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 3-5,0.04,0.97,0.03,0.96,0.925,0.1879
+2026-12-31T09:13:20+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-5,0.24,0.81,0.19,0.76,0.53,0.2662
+2026-12-31T09:13:20+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 4-4,0.73,0.29,0.71,0.27,0.3,0.6253
+2026-12-31T09:13:20+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,4-4,0.46,0.55,0.45,0.54,0.435,0.4421
+2026-12-31T09:13:20+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 2-0,0.98,0.026,0.974,0.02,0.945,0.9946
+2026-12-31T09:13:20+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-5,0.019,0.99,0.01,0.981,0.045,0.0167
+2026-12-31T09:13:20+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-0,0.25,0.76,0.24,0.75,0.6,0.3216
+2026-12-31T09:13:20+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,3-3,0.73,0.31,0.69,0.27,0.82,0.7983
+2026-12-31T09:13:20+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,3-3,0.82,0.19,0.81,0.18,0.88,0.8597
+2026-12-31T09:13:20+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,2-5,0.63,0.46,0.54,0.36,0.865,0.6414
+2026-12-31T09:13:20+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,3-2,0.82,0.19,0.81,0.18,0.645,0.7136
+2026-12-31T09:14:27+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 4-2,1.0,0.5,0.5,0.0,0.505,0.9102
+2026-12-31T09:14:27+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 3-5,0.06,0.96,0.04,0.95,0.925,0.1879
+2026-12-31T09:14:27+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-5,0.29,0.77,0.23,0.71,0.53,0.2662
+2026-12-31T09:14:27+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 4-4,0.7,0.31,0.69,0.3,0.3,0.6253
+2026-12-31T09:14:27+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,4-4,0.53,0.5,0.5,0.47,0.435,0.4421
+2026-12-31T09:14:27+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-0,0.17,0.88,0.12,0.84,0.6,0.3216
+2026-12-31T09:14:27+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,3-3,0.8,0.22,0.78,0.2,0.82,0.7983
+2026-12-31T09:14:27+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,3-3,0.84,0.17,0.83,0.16,0.88,0.8597
+2026-12-31T09:14:27+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-5,0.6,0.42,0.58,0.4,0.865,0.6745
+2026-12-31T09:14:27+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,4-2,0.8,0.21,0.79,0.2,0.645,0.7848
+2026-12-31T09:15:34+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 5-2,1.0,0.095,0.905,0.0,0.505,0.9705
+2026-12-31T09:15:34+00:00,78314820,utr-paardek-vanasse-2026-12-31,men,"Paardekooper, Stijn","van Assendelft, Jip",3-6 3-5,0.04,0.97,0.03,0.96,0.925,0.1879
+2026-12-31T09:15:34+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-5,0.27,0.78,0.22,0.73,0.53,0.2662
+2026-12-31T09:15:34+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 4-4,0.66,0.35,0.65,0.34,0.3,0.6253
+2026-12-31T09:15:34+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,4-4,0.5,0.51,0.49,0.5,0.435,0.4421
+2026-12-31T09:15:34+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 3-0,0.988,0.032,0.968,0.012,0.945,0.9977
+2026-12-31T09:15:34+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-6 0-0,0.01,1.0,0.0,0.99,0.045,0.0164
+2026-12-31T09:15:34+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-0,0.23,0.87,0.13,0.77,0.6,0.3216
+2026-12-31T09:15:34+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.83,0.18,0.82,0.17,0.82,0.8557
+2026-12-31T09:15:34+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,3-3,0.88,0.14,0.86,0.12,0.88,0.8597
+2026-12-31T09:15:34+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-5,0.55,0.46,0.54,0.45,0.865,0.6745
+2026-12-31T09:15:34+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,4-2,0.82,0.19,0.81,0.18,0.645,0.7848
+2026-12-31T09:16:41+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 5-2,1.0,0.77,0.211,0.0,0.505,0.9705
+2026-12-31T09:16:41+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 5-5,0.24,0.8,0.2,0.76,0.53,0.2662
+2026-12-31T09:16:41+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 4-5,0.65,0.36,0.64,0.35,0.3,0.4844
+2026-12-31T09:16:41+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,4-4,0.6,0.44,0.56,0.42,0.435,0.4421
+2026-12-31T09:16:41+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-0,0.24,0.86,0.14,0.76,0.6,0.3216
+2026-12-31T09:16:41+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,3-3,0.89,0.12,0.88,0.11,0.88,0.8597
+2026-12-31T09:16:41+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-5,0.49,0.52,0.48,0.51,0.865,0.6745
+2026-12-31T09:16:41+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,4-2,0.81,0.2,0.8,0.19,0.645,0.7848
+2026-12-31T09:17:48+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 5-2,1.0,0.34,0.66,0.0,0.505,0.9705
+2026-12-31T09:17:48+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-5,0.28,0.75,0.25,0.72,0.53,0.394
+2026-12-31T09:17:48+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 4-5,0.66,0.39,0.61,0.33,0.3,0.4844
+2026-12-31T09:17:48+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.59,0.43,0.57,0.41,0.435,0.5708
+2026-12-31T09:17:48+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 3-0,0.976,0.049,0.951,0.024,0.945,0.9977
+2026-12-31T09:17:48+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-6 0-0,0.02,0.989,0.011,0.98,0.045,0.0164
+2026-12-31T09:17:48+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-0,0.23,0.82,0.17,0.77,0.6,0.3216
+2026-12-31T09:17:48+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.84,0.21,0.79,0.16,0.82,0.8557
+2026-12-31T09:17:48+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,4-3,0.89,0.12,0.88,0.11,0.88,0.9051
+2026-12-31T09:17:48+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-5,0.52,0.51,0.49,0.48,0.865,0.6745
+2026-12-31T09:17:48+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,4-2,0.84,0.17,0.83,0.16,0.645,0.7848
+2026-12-31T09:18:55+00:00,78314890,utr-barends-ray-2026-12-31,women,"Barendse, Laurie","Ray, Sophie",6-1 5-2,1.0,0.087,0.913,0.0,0.505,0.9705
+2026-12-31T09:18:55+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-5,0.27,0.78,0.22,0.73,0.53,0.394
+2026-12-31T09:18:55+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 4-5,0.75,0.3,0.7,0.25,0.3,0.4844
+2026-12-31T09:18:55+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.58,0.48,0.52,0.42,0.435,0.5708
+2026-12-31T09:18:55+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 3-1,0.989,0.023,0.977,0.011,0.945,0.9947
+2026-12-31T09:18:55+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-0,0.17,0.85,0.15,0.83,0.6,0.3216
+2026-12-31T09:18:55+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.87,0.17,0.83,0.13,0.82,0.8557
+2026-12-31T09:18:55+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,4-3,0.89,0.12,0.9,0.09,0.88,0.9051
+2026-12-31T09:18:55+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-5,0.55,0.54,0.46,0.45,0.865,0.6745
+2026-12-31T09:18:55+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,4-2,0.86,0.2,0.8,0.14,0.645,0.7848
+2026-12-31T09:20:02+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-5,0.26,0.79,0.21,0.75,0.53,0.394
+2026-12-31T09:20:02+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-5,0.77,0.29,0.71,0.23,0.3,0.631
+2026-12-31T09:20:02+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.63,0.46,0.54,0.37,0.435,0.5708
+2026-12-31T09:20:02+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-6 0-0,0.032,0.99,0.01,0.968,0.045,0.0164
+2026-12-31T09:20:02+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-1,0.14,0.9,0.1,0.86,0.6,0.248
+2026-12-31T09:20:02+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.85,0.16,0.84,0.15,0.82,0.8557
+2026-12-31T09:20:02+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,4-3,0.93,0.08,0.92,0.07,0.88,0.9051
+2026-12-31T09:20:02+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-0,0.48,0.53,0.47,0.52,0.865,0.592
+2026-12-31T09:20:02+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,4-2,0.84,0.22,0.78,0.16,0.645,0.7848
+2026-12-31T09:21:08+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-5,0.26,0.79,0.21,0.74,0.53,0.394
+2026-12-31T09:21:08+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-5,0.74,0.31,0.69,0.26,0.3,0.631
+2026-12-31T09:21:08+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.59,0.43,0.57,0.41,0.435,0.5708
+2026-12-31T09:21:08+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-6 0-0,0.047,1.0,0.0,0.953,0.045,0.0164
+2026-12-31T09:21:08+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-1,0.12,0.91,0.09,0.88,0.6,0.248
+2026-12-31T09:21:08+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.83,0.19,0.81,0.17,0.82,0.8557
+2026-12-31T09:21:08+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,4-3,0.92,0.09,0.91,0.08,0.88,0.9051
+2026-12-31T09:21:08+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-0,0.5,0.51,0.49,0.5,0.865,0.592
+2026-12-31T09:21:08+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,4-2,0.85,0.16,0.84,0.15,0.645,0.7848
+2026-12-31T09:22:14+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-6,0.21,0.85,0.15,0.79,0.53,0.265
+2026-12-31T09:22:14+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-6,0.68,0.38,0.57,0.38,0.3,0.4894
+2026-12-31T09:22:14+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.65,0.42,0.58,0.35,0.435,0.5708
+2026-12-31T09:22:14+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-1,0.1,0.95,0.05,0.9,0.6,0.248
+2026-12-31T09:22:14+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.87,0.15,0.85,0.13,0.82,0.8557
+2026-12-31T09:22:14+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,4-3,0.91,0.11,0.89,0.09,0.88,0.9051
+2026-12-31T09:22:14+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-0,0.52,0.49,0.51,0.48,0.865,0.592
+2026-12-31T09:22:14+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,5-2,0.87,0.14,0.86,0.13,0.645,0.8227
+2026-12-31T09:23:20+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-6,0.11,0.94,0.06,0.89,0.53,0.265
+2026-12-31T09:23:20+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-6,0.66,0.41,0.59,0.34,0.3,0.4894
+2026-12-31T09:23:20+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.63,0.42,0.58,0.34,0.435,0.5708
+2026-12-31T09:23:20+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-6 0-1,0.047,1.0,0.0,0.953,0.045,0.0101
+2026-12-31T09:23:20+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-1,0.12,0.96,0.04,0.88,0.6,0.248
+2026-12-31T09:23:20+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.84,0.19,0.81,0.16,0.82,0.8557
+2026-12-31T09:23:20+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,4-3,0.92,0.09,0.91,0.08,0.88,0.9051
+2026-12-31T09:23:20+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-0,0.52,0.51,0.49,0.48,0.865,0.592
+2026-12-31T09:23:20+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,5-2,0.88,0.16,0.84,0.12,0.645,0.8227
+2026-12-31T09:24:26+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-6,0.17,0.89,0.11,0.83,0.53,0.265
+2026-12-31T09:24:26+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-6,0.58,0.43,0.57,0.42,0.3,0.4894
+2026-12-31T09:24:26+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.65,0.37,0.63,0.35,0.435,0.5708
+2026-12-31T09:24:26+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-1,0.11,0.94,0.06,0.89,0.6,0.248
+2026-12-31T09:24:26+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.87,0.2,0.8,0.13,0.82,0.8557
+2026-12-31T09:24:26+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,5-3,0.94,0.09,0.91,0.06,0.88,0.9418
+2026-12-31T09:24:26+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-0,0.46,0.55,0.45,0.54,0.865,0.592
+2026-12-31T09:24:26+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,5-2,0.89,0.14,0.86,0.11,0.645,0.8227
+2026-12-31T09:25:32+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-6,0.14,0.92,0.08,0.82,0.53,0.265
+2026-12-31T09:25:32+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-6,0.52,0.55,0.45,0.47,0.3,0.4894
+2026-12-31T09:25:32+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.57,0.44,0.55,0.43,0.435,0.5708
+2026-12-31T09:25:32+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-2,0.07,0.94,0.06,0.93,0.6,0.1707
+2026-12-31T09:25:32+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.84,0.21,0.79,0.16,0.82,0.8557
+2026-12-31T09:25:32+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,5-3,0.92,0.09,0.91,0.08,0.88,0.9418
+2026-12-31T09:25:32+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-0,0.51,0.5,0.5,0.49,0.865,0.592
+2026-12-31T09:25:32+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,5-2,0.89,0.12,0.88,0.11,0.645,0.8227
+2026-12-31T09:26:38+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-6,0.13,0.95,0.05,0.87,0.53,0.265
+2026-12-31T09:26:38+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-6,0.57,0.47,0.52,0.43,0.3,0.4894
+2026-12-31T09:26:38+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-4,0.48,0.55,0.45,0.52,0.435,0.5708
+2026-12-31T09:26:38+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-2,0.19,0.92,0.08,0.81,0.6,0.1707
+2026-12-31T09:26:38+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-3,0.82,0.22,0.78,0.18,0.82,0.8557
+2026-12-31T09:26:38+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,5-3,0.88,0.13,0.87,0.12,0.88,0.9418
+2026-12-31T09:26:38+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-0,0.42,0.59,0.41,0.58,0.865,0.592
+2026-12-31T09:26:38+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,5-2,0.92,0.14,0.86,0.08,0.645,0.8227
+2026-12-31T09:27:44+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-6,0.07,1.0,0.0,0.93,0.53,0.265
+2026-12-31T09:27:44+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-6,0.5,0.63,0.37,0.5,0.3,0.4894
+2026-12-31T09:27:44+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-5,0.47,0.56,0.44,0.53,0.435,0.4437
+2026-12-31T09:27:44+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-2,0.04,0.98,0.02,0.96,0.6,0.1707
+2026-12-31T09:27:44+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-4,0.76,0.25,0.75,0.24,0.82,0.7894
+2026-12-31T09:27:44+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,5-4,0.88,0.13,0.87,0.12,0.88,0.909
+2026-12-31T09:27:44+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-1,0.42,0.61,0.39,0.58,0.865,0.5001
+2026-12-31T09:27:44+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,5-2,0.89,0.17,0.83,0.11,0.645,0.8227
+2026-12-31T09:28:50+00:00,78314850,utr-stanke-bosse-2026-12-31,men,"Stanke, Cedric","Bosse, Philipp",4-6 6-6,0.01,1.0,0.0,0.99,0.53,0.265
+2026-12-31T09:28:50+00:00,78314946,utr-veljaci-fojcik-2026-12-31,women,"Veljacic, Zejda","Fojcik, Lea",6-1 5-6,0.58,0.43,0.57,0.42,0.3,0.4894
+2026-12-31T09:28:50+00:00,itf-zick1-derepa1-2026-12-31,itf-zick1-derepa1-2026-12-31,men,Sydney Zick,Timofei Derepasko,5-5,0.4,0.61,0.39,0.6,0.435,0.4437
+2026-12-31T09:28:50+00:00,itf-omarkh1-dorokh1-2026-12-31,itf-omarkh1-dorokh1-2026-12-31,men,Amir Omarkhanov,Ivan Dorokhov,6-0 3-2,0.988,0.019,0.981,0.012,0.945,0.9859
+2026-12-31T09:28:50+00:00,itf-pikkaa1-banks1-2026-12-31,itf-pikkaa1-banks1-2026-12-31,women,Charlotte Pikkaart,Amarni Banks,0-6 0-2,0.047,1.0,0.0,0.953,0.045,0.0054
+2026-12-31T09:28:50+00:00,itf-zoppas1-ren2-2026-12-31,itf-zoppas1-ren2-2026-12-31,women,Louna Zoppas,Ke Ren,1-6 0-2,0.08,0.95,0.05,0.92,0.6,0.1707
+2026-12-31T09:28:50+00:00,itf-cirott1-phanth1-2026-12-31,itf-cirott1-phanth1-2026-12-31,women,Astrid Cirotte,Margot Phanthala,4-4,0.79,0.29,0.71,0.21,0.82,0.7894
+2026-12-31T09:28:50+00:00,itf-naw1-grasso1-2026-12-31,itf-naw1-grasso1-2026-12-31,men,Hazem Naw,Facundo Grasso,5-4,0.89,0.15,0.85,0.11,0.88,0.909
+2026-12-31T09:28:50+00:00,itf-han3-zabolo1-2026-12-31,itf-han3-zabolo1-2026-12-31,women,Jiangxue HAN,Eva Zabolotnaia,3-6 0-1,0.33,0.68,0.32,0.67,0.865,0.5001
+2026-12-31T09:28:50+00:00,itf-bosio1-robert2-2026-12-31,itf-bosio1-robert2-2026-12-31,men,Gabriele Bosio,Nicolas Robert,5-2,0.88,0.13,0.87,0.12,0.645,0.8227
