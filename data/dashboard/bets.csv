@@ -1393,7 +1393,13 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1392,TT match,paper,2026-12-31T03:52:10Z,2026-12-30,ttelite-sr78279102,Kacper Adamus,0.69,-223,1,won,0.4277,0.4277
 1393,TT sets,paper,2026-12-31T04:06:49Z,2026-12-30,astatc-setkameua-polmyk-sklmyk-2026-12-31-sw1,Skliar Mykhailo,0.52,-108,1,won,0.8897,0.8897
 1394,BTC 5-min,paper,2026-12-31T04:17:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0415z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
-1395,TT match,paper,2026-12-31T04:17:42Z,2026-12-30,ttelite-sr78313866,Marian Lebek,0.81,-426,1,open,,
-1396,TT match,paper,2026-12-31T04:19:39Z,2026-12-30,ttelite-sr78279570,Andriej Fomin,0.86,-614,1,open,,
-1397,BTC 5-min,paper,2026-12-31T04:42:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0440z,Up (rule B),0.9,-900,0.98,open,,
-1398,Tennis edge,paper,2026-12-31T04:45:39Z,2026-12-30,itf-stromb2-muelle1-2026-12-31,Robert Strombachs,0.64,-178,1,open,,
+1395,TT match,paper,2026-12-31T04:17:42Z,2026-12-30,ttelite-sr78313866,Marian Lebek,0.81,-426,1,won,0.2214,0.2214
+1396,TT match,paper,2026-12-31T04:19:39Z,2026-12-30,ttelite-sr78279570,Andriej Fomin,0.86,-614,1,won,0.1531,0.1531
+1397,TT sets,paper,2026-12-31T04:20:30Z,2026-12-30,astatc-setkameua-stoole-shcdmy-2026-12-31-dh2-sw2,Shchegelskyi Dmytro,0.69,-223,1,won,0.4277,0.4277
+1398,BTC 5-min,paper,2026-12-31T04:42:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0440z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
+1399,Tennis edge,paper,2026-12-31T04:45:39Z,2026-12-30,itf-stromb2-muelle1-2026-12-31,Robert Strombachs,0.64,-178,1,open,,
+1400,BTC 5-min,paper,2026-12-31T04:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0445z,Up (rule A),0.87,-669,0.98,won,0.138,0.1404
+1401,BTC 5-min,paper,2026-12-31T04:57:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0455z,Down (rule B),0.96,-2400,0.99,won,0.0385,0.0389
+1402,Pre-match favs,live,2026-12-31T05:02:44Z,2026-12-31,itfwo-parmun-shrbha-2026-12-31,Shrivalli Rashmikaa Bhamidipaty,0.89,-809,1.03,open,,
+1403,Tennis edge,live,2026-12-31T05:08:23Z,2026-12-31,itf-sornla1-ziegan1-2026-12-31,Pawit Sornlaksup,0.71,-245,1.0,open,,
+1404,Tennis edge,paper,2026-12-31T05:08:23Z,2026-12-31,itf-sornla1-ziegan1-2026-12-31,Pawit Sornlaksup,0.71,-245,1,open,,
