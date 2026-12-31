@@ -1373,7 +1373,7 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1372,TT sets,paper,2026-12-31T02:28:01Z,2026-12-30,astatc-setkameua-tebyar-stoole-2026-12-31-sw2,Storozhenko Oleksandr,0.52,-108,1,won,0.8897,0.8897
 1373,TT match,paper,2026-12-31T02:28:48Z,2026-12-30,setkameua-tebyar-stoole-2026-12-31,Storozhenko Oleksandr,0.65,-186,1,won,0.5141,0.5141
 1374,TT sets,paper,2026-12-31T02:29:19Z,2026-12-30,astatc-setkameua-tebyar-stoole-2026-12-31-sw2,Tebenko Yaroslav,0.5,+100,1,lost,-1.0348,-1.0348
-1375,Pre-match favs,live,2026-12-31T02:29:27Z,2026-12-30,itfme-robstr-calmue-2026-12-31,Robert Strombachs,0.88,-733,1.03,open,,
+1375,Pre-match favs,live,2026-12-31T02:29:27Z,2026-12-30,itfme-robstr-calmue-2026-12-31,Robert Strombachs,0.88,-733,1.03,won,0.1318,0.128
 1376,TT sets,paper,2026-12-31T02:31:04Z,2026-12-30,astatc-setkameua-krovit-voryar-2026-12-31-sw1,Krokhmal Vitalii,0.66,-194,1,won,0.4915,0.4915
 1377,Pre-match favs,live,2026-12-31T02:32:28Z,2026-12-30,itfme-azuvis-moeech-2026-12-31,Moez Echargui,0.87,-669,1.04,open,,
 1378,Pre-match favs,live,2026-12-31T02:32:29Z,2026-12-30,itfme-mfit-riktak-2026-12-31,M Rifqi Fitriadi,0.86,-614,1.03,won,0.158,0.1531
@@ -1393,21 +1393,35 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1392,TT match,paper,2026-12-31T03:52:10Z,2026-12-30,ttelite-sr78279102,Kacper Adamus,0.69,-223,1,won,0.4277,0.4277
 1393,TT sets,paper,2026-12-31T04:06:49Z,2026-12-30,astatc-setkameua-polmyk-sklmyk-2026-12-31-sw1,Skliar Mykhailo,0.52,-108,1,won,0.8897,0.8897
 1394,Pre-match favs,paper,2026-12-31T04:06:53Z,2026-12-30,itf-fitria1-takaha1-2026-12-31,M Rifqi Fitriadi,0.86,-614,1,won,0.1531,0.1531
-1395,BTC 5-min,paper,2026-12-31T04:17:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0415z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
-1396,TT match,paper,2026-12-31T04:17:42Z,2026-12-30,ttelite-sr78313866,Marian Lebek,0.81,-426,1,won,0.2214,0.2214
-1397,TT match,paper,2026-12-31T04:19:39Z,2026-12-30,ttelite-sr78279570,Andriej Fomin,0.86,-614,1,won,0.1531,0.1531
-1398,TT sets,paper,2026-12-31T04:20:30Z,2026-12-30,astatc-setkameua-stoole-shcdmy-2026-12-31-dh2-sw2,Shchegelskyi Dmytro,0.69,-223,1,won,0.4277,0.4277
-1399,TT sets,paper,2026-12-31T04:39:21Z,2026-12-30,astatc-setkameua-fommyk-yakant-2026-12-31-sw1,Yakovenko Anton,0.5,+100,1,lost,-1.0348,-1.0348
-1400,BTC 5-min,paper,2026-12-31T04:42:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0440z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
-1401,TT sets,paper,2026-12-31T04:45:13Z,2026-12-30,astatc-setkameua-fommyk-yakant-2026-12-31-sw3,Yakovenko Anton,0.56,-127,1,won,0.7551,0.7551
-1402,Tennis edge,paper,2026-12-31T04:45:39Z,2026-12-30,itf-stromb2-muelle1-2026-12-31,Robert Strombachs,0.64,-178,1,open,,
-1403,BTC 5-min,paper,2026-12-31T04:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0445z,Up (rule A),0.87,-669,0.98,won,0.138,0.1404
-1404,BTC 5-min,paper,2026-12-31T04:57:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0455z,Down (rule B),0.96,-2400,0.99,won,0.0385,0.0389
-1405,Pre-match favs,live,2026-12-31T05:02:44Z,2026-12-31,itfwo-parmun-shrbha-2026-12-31,Shrivalli Rashmikaa Bhamidipaty,0.89,-809,1.03,open,,
-1406,Tennis edge,live,2026-12-31T05:08:23Z,2026-12-31,itf-sornla1-ziegan1-2026-12-31,Pawit Sornlaksup,0.71,-245,1.0,lost,-1.0213,-1.0202
-1407,Tennis edge,paper,2026-12-31T05:08:23Z,2026-12-31,itf-sornla1-ziegan1-2026-12-31,Pawit Sornlaksup,0.71,-245,1,lost,-1.0202,-1.0202
-1408,TT sets,paper,2026-12-31T05:08:30Z,2026-12-31,astatc-setkameua-plapav-makmyk-2026-12-31-sw3,Makienko Mykhailo,0.52,-108,1,won,0.8897,0.8897
-1409,TT sets,paper,2026-12-31T05:09:27Z,2026-12-31,astatc-setkameua-perand-derart-2026-12-31-sw2,Derevіnskyi Artem,0.59,-144,1,lost,-1.0285,-1.0285
-1410,TT match,paper,2026-12-31T05:15:40Z,2026-12-31,setkameua-plapav-makmyk-2026-12-31,Makienko Mykhailo,0.76,-317,1,lost,-1.0167,-1.0167
-1411,TT match,paper,2026-12-31T05:17:55Z,2026-12-31,setkameua-plapav-makmyk-2026-12-31,Plakushchyi Pavel,0.66,-194,1,won,0.4915,0.4915
-1412,BTC 5-min,paper,2026-12-31T05:31:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0530z,Down (rule A),0.92,-1150,0.98,won,0.0801,0.0814
+1395,Pre-match favs,paper,2026-12-31T04:16:39Z,2026-12-30,itf-seidel1-yamaza1-2026-12-31,Ella Seidel,0.89,-809,1,won,0.116,0.116
+1396,BTC 5-min,paper,2026-12-31T04:17:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0415z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
+1397,TT match,paper,2026-12-31T04:17:42Z,2026-12-30,ttelite-sr78313866,Marian Lebek,0.81,-426,1,won,0.2214,0.2214
+1398,TT match,paper,2026-12-31T04:19:39Z,2026-12-30,ttelite-sr78279570,Andriej Fomin,0.86,-614,1,won,0.1531,0.1531
+1399,TT sets,paper,2026-12-31T04:20:30Z,2026-12-30,astatc-setkameua-stoole-shcdmy-2026-12-31-dh2-sw2,Shchegelskyi Dmytro,0.69,-223,1,won,0.4277,0.4277
+1400,TT sets,paper,2026-12-31T04:39:21Z,2026-12-30,astatc-setkameua-fommyk-yakant-2026-12-31-sw1,Yakovenko Anton,0.5,+100,1,lost,-1.0348,-1.0348
+1401,BTC 5-min,paper,2026-12-31T04:42:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0440z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
+1402,TT sets,paper,2026-12-31T04:45:13Z,2026-12-30,astatc-setkameua-fommyk-yakant-2026-12-31-sw3,Yakovenko Anton,0.56,-127,1,won,0.7551,0.7551
+1403,Tennis edge,paper,2026-12-31T04:45:39Z,2026-12-30,itf-stromb2-muelle1-2026-12-31,Robert Strombachs,0.64,-178,1,won,0.5375,0.5375
+1404,BTC 5-min,paper,2026-12-31T04:46:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0445z,Up (rule A),0.87,-669,0.98,won,0.138,0.1404
+1405,BTC 5-min,paper,2026-12-31T04:57:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0455z,Down (rule B),0.96,-2400,0.99,won,0.0385,0.0389
+1406,Pre-match favs,live,2026-12-31T05:02:44Z,2026-12-31,itfwo-parmun-shrbha-2026-12-31,Shrivalli Rashmikaa Bhamidipaty,0.89,-809,1.03,open,,
+1407,Tennis edge,live,2026-12-31T05:08:23Z,2026-12-31,itf-sornla1-ziegan1-2026-12-31,Pawit Sornlaksup,0.71,-245,1.0,lost,-1.0213,-1.0202
+1408,Tennis edge,paper,2026-12-31T05:08:23Z,2026-12-31,itf-sornla1-ziegan1-2026-12-31,Pawit Sornlaksup,0.71,-245,1,lost,-1.0202,-1.0202
+1409,TT sets,paper,2026-12-31T05:08:30Z,2026-12-31,astatc-setkameua-plapav-makmyk-2026-12-31-sw3,Makienko Mykhailo,0.52,-108,1,won,0.8897,0.8897
+1410,TT sets,paper,2026-12-31T05:09:27Z,2026-12-31,astatc-setkameua-perand-derart-2026-12-31-sw2,Derevіnskyi Artem,0.59,-144,1,lost,-1.0285,-1.0285
+1411,TT match,paper,2026-12-31T05:15:40Z,2026-12-31,setkameua-plapav-makmyk-2026-12-31,Makienko Mykhailo,0.76,-317,1,lost,-1.0167,-1.0167
+1412,TT match,paper,2026-12-31T05:17:55Z,2026-12-31,setkameua-plapav-makmyk-2026-12-31,Plakushchyi Pavel,0.66,-194,1,won,0.4915,0.4915
+1413,TT match,paper,2026-12-31T05:28:42Z,2026-12-31,setkameua-dobvol-kozden-2026-12-31,Dobrovolskyi Volodymyr,0.58,-138,1,open,,
+1414,TT match,live,2026-12-31T05:28:45Z,2026-12-31,setkameua-dobvol-kozden-2026-12-31,Dobrovolskyi Volodymyr,0.58,-138,1.01,won,0.7054,0.6949
+1415,BTC 5-min,paper,2026-12-31T05:31:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0530z,Down (rule A),0.92,-1150,0.98,won,0.0801,0.0814
+1416,TT match,paper,2026-12-31T05:32:59Z,2026-12-31,ttelite-sr78313872,Wojciech Pytlas,0.68,-213,1,won,0.4483,0.4483
+1417,TT match,paper,2026-12-31T05:35:25Z,2026-12-31,ttelite-sr78313622,Adrian Eliasz,0.65,-186,1,lost,-1.0243,-1.0243
+1418,TT match,paper,2026-12-31T05:37:48Z,2026-12-31,ttelite-sr78313562,Frantisek Krcil,0.72,-257,1,lost,-1.0195,-1.0195
+1419,TT sets,paper,2026-12-31T05:38:57Z,2026-12-31,astatc-setkameua-kovole-rubedu-2026-12-31-sw3,Kovalchuk Oleksandr,0.67,-203,1,lost,-1.0229,-1.0229
+1420,TT sets,paper,2026-12-31T05:43:23Z,2026-12-31,astatc-setkawoua-kurali-mykyan-2026-12-31-sw3,Mykhailyk Yana,0.57,-133,1,won,0.7245,0.7245
+1421,TT match,paper,2026-12-31T05:43:48Z,2026-12-31,ttelite-sr78279578,Andriej Fomin,0.7,-233,1,won,0.4077,0.4077
+1422,TT match,paper,2026-12-31T05:43:58Z,2026-12-31,setkawoua-kurali-mykyan-2026-12-31,Kurtenko Alina,0.69,-223,1,lost,-1.0215,-1.0215
+1423,TT sets,paper,2026-12-31T05:44:39Z,2026-12-31,astatc-setkawoua-kurali-mykyan-2026-12-31-sw3,Kurtenko Alina,0.6,-150,1,lost,-1.0278,-1.0278
+1424,TT match,paper,2026-12-31T05:51:04Z,2026-12-31,ttelite-sr78313754,Pawel Adamus,0.61,-156,1,lost,-1.0271,-1.0271
+1425,TT match,paper,2026-12-31T05:52:44Z,2026-12-31,setkawoua-kurali-mykyan-2026-12-31,Mykhailyk Yana,0.82,-456,1,won,0.207,0.207
+1426,BTC 5-min,paper,2026-12-31T06:12:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0610z,Down (rule B),0.94,-1567,0.99,open,,
