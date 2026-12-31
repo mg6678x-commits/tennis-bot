@@ -31530,3 +31530,251 @@ ts,slug,market,kind,start_utc,long,short,live,period,elapsed,score,bid,offer,las
 2026-12-31T18:24:33.860547+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 0-1",0.17,0.18,0.2300
 2026-12-31T18:24:33.860547+00:00,setkamemd-bulale-angvit-2026-12-31,aec-setkamemd-bulale-angvit-2026-12-31,live,2026-12-31T18:00:00Z,Bulat Alexandru,Anghel Vitalie,True,S4,,"15-13, 9-11, 5-11, 8-9",0.28,0.29,0.2800
 2026-12-31T18:24:33.860547+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 4-6",0.49,0.55,0.5500
+2026-12-31T18:24:43.860699+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 2-2",0.23,0.24,0.2700
+2026-12-31T18:24:43.860699+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 0-2",0.15,0.21,0.2100
+2026-12-31T18:24:43.860699+00:00,setkamemd-bulale-angvit-2026-12-31,aec-setkamemd-bulale-angvit-2026-12-31,live,2026-12-31T18:00:00Z,Bulat Alexandru,Anghel Vitalie,True,S4,,"15-13, 9-11, 5-11, 9-9",0.28,0.29,0.2800
+2026-12-31T18:24:43.860699+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 5-6",0.46,0.47,0.4900
+2026-12-31T18:24:56.012498+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 2-3",0.28,0.29,0.2700
+2026-12-31T18:24:56.012498+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 0-2",0.12,0.13,0.1500
+2026-12-31T18:24:56.012498+00:00,setkamemd-bulale-angvit-2026-12-31,aec-setkamemd-bulale-angvit-2026-12-31,live,2026-12-31T18:00:00Z,Bulat Alexandru,Anghel Vitalie,True,S4,,"15-13, 9-11, 5-11, 9-9",0.17,0.41,0.3000
+2026-12-31T18:24:56.012498+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 5-7",0.44,0.5,0.4900
+2026-12-31T18:24:56.012498+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,pre,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,False,,,0-0,,,
+2026-12-31T18:24:56.012498+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,pre,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,False,,,0-0,,,
+2026-12-31T18:24:56.012498+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,pre,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,False,,,0-0,,,
+2026-12-31T18:24:56.012498+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,pre,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,False,,,0-0,,,
+2026-12-31T18:24:56.012498+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,0.36,0.37,0.3600
+2026-12-31T18:24:56.012498+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,0.52,0.53,0.5200
+2026-12-31T18:24:56.012498+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,0.42,0.44,0.4300
+2026-12-31T18:24:56.012498+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,pre,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,False,,,0-0,0.8,0.81,0.8300
+2026-12-31T18:24:56.012498+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,0.29,0.3,0.2900
+2026-12-31T18:25:08.125198+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 3-3",,,
+2026-12-31T18:25:08.125198+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 0-3",,,
+2026-12-31T18:25:08.125198+00:00,setkamemd-bulale-angvit-2026-12-31,aec-setkamemd-bulale-angvit-2026-12-31,live,2026-12-31T18:00:00Z,Bulat Alexandru,Anghel Vitalie,True,S4,,"15-13, 9-11, 5-11, 9-9",,,
+2026-12-31T18:25:08.125198+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 5-8",,,
+2026-12-31T18:25:18.501985+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 3-3",0.23,0.24,0.2600
+2026-12-31T18:25:18.501985+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 0-4",0.04,0.07,0.0500
+2026-12-31T18:25:18.501985+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,0-0,0.58,0.59,0.6000
+2026-12-31T18:25:18.501985+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,0-0,0.44,0.47,0.5100
+2026-12-31T18:25:18.501985+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 6-8",,,
+2026-12-31T18:25:28.650500+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 3-4",0.17,0.18,0.2000
+2026-12-31T18:25:28.650500+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 0-6",0.02,0.03,0.0200
+2026-12-31T18:25:28.650500+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,1-0,0.62,0.63,0.6100
+2026-12-31T18:25:28.650500+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,0-1,0.42,0.43,0.4300
+2026-12-31T18:25:28.650500+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 7-8",0.57,0.58,0.5500
+2026-12-31T18:25:38.704512+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 3-5",0.08,0.14,0.1200
+2026-12-31T18:25:38.704512+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 0-7",0.01,0.02,0.0300
+2026-12-31T18:25:38.704512+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,2-0,0.65,0.69,0.6600
+2026-12-31T18:25:38.704512+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,1-2,0.39,0.4,0.4200
+2026-12-31T18:25:38.704512+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 8-8",0.52,0.63,0.5500
+2026-12-31T18:25:48.704709+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 3-6",0.12,0.19,0.1600
+2026-12-31T18:25:48.704709+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 1-8",,0.02,0.0100
+2026-12-31T18:25:48.704709+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,3-0,0.62,0.66,0.6600
+2026-12-31T18:25:48.704709+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,1-2,0.37,0.43,0.4200
+2026-12-31T18:25:48.704709+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 8-8",0.62,0.69,0.6500
+2026-12-31T18:26:01.029609+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 4-7",0.05,0.06,0.0600
+2026-12-31T18:26:01.029609+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 2-8",,0.03,0.0100
+2026-12-31T18:26:01.029609+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,3-1,0.66,0.7,0.6600
+2026-12-31T18:26:01.029609+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,2-3,0.44,0.49,0.4200
+2026-12-31T18:26:01.029609+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S2,,"11-9, 9-8",0.74,0.75,0.7500
+2026-12-31T18:26:01.029609+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,pre,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,False,,,0-0,0.86,0.87,0.8600
+2026-12-31T18:26:01.029609+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,pre,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,False,,,0-0,0.53,0.54,0.5400
+2026-12-31T18:26:01.029609+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,0.35,0.37,0.3600
+2026-12-31T18:26:01.029609+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,,,
+2026-12-31T18:26:01.029609+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,0.42,0.44,0.4300
+2026-12-31T18:26:01.029609+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,pre,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,False,,,0-0,,,
+2026-12-31T18:26:01.029609+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,,,
+2026-12-31T18:26:01.029609+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,,,
+2026-12-31T18:26:25.145644+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 4-9",0.02,0.03,0.0300
+2026-12-31T18:26:25.145644+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 3-9",,0.02,0.0100
+2026-12-31T18:26:25.145644+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,4-3,0.6,0.65,0.6100
+2026-12-31T18:26:25.145644+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,4-4,0.44,0.45,0.4500
+2026-12-31T18:26:25.145644+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 0-0",,,
+2026-12-31T18:26:40.713789+00:00,setkameua-derand-nazana-2026-12-31,aec-setkameua-derand-nazana-2026-12-31,live,2026-12-31T18:05:00Z,Derevianko Andrii,Nazarov Anatolii,True,S4,,"12-14, 11-7, 11-13, 4-10",,0.01,0.0100
+2026-12-31T18:26:40.713789+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 3-10",,0.01,0.0100
+2026-12-31T18:26:40.713789+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,5-3,0.67,0.71,0.6800
+2026-12-31T18:26:40.713789+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,4-5,0.4,0.41,0.4100
+2026-12-31T18:26:40.713789+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 0-0",,,
+2026-12-31T18:26:50.713963+00:00,setkameua-mytole-kurand-2026-12-31,aec-setkameua-mytole-kurand-2026-12-31,live,2026-12-31T18:10:00Z,Mytsyk Oleksandr,Kurtenko Andrii,True,S4,,"11-6, 7-11, 7-11, 4-10",,,
+2026-12-31T18:26:50.713963+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,6-4,0.64,0.67,0.6700
+2026-12-31T18:26:50.713963+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,4-6,,,
+2026-12-31T18:26:50.713963+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 0-0",0.81,0.82,0.8200
+2026-12-31T18:27:00.714150+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,6-4,0.69,0.7,0.7000
+2026-12-31T18:27:00.714150+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,4-6,0.35,0.39,0.3700
+2026-12-31T18:27:00.714150+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 0-0",0.81,0.82,0.8200
+2026-12-31T18:27:10.714308+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,7-4,0.66,0.67,0.7000
+2026-12-31T18:27:10.714308+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,5-7,0.32,0.34,0.3400
+2026-12-31T18:27:10.714308+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 0-0",0.81,0.82,0.8200
+2026-12-31T18:27:10.714308+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,pre,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,False,,,0-0,0.86,0.87,0.8600
+2026-12-31T18:27:10.714308+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,pre,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,False,,,0-0,0.53,0.54,0.5400
+2026-12-31T18:27:10.714308+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,0.35,0.37,0.3600
+2026-12-31T18:27:10.714308+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,0.51,0.54,0.5200
+2026-12-31T18:27:10.714308+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,,,
+2026-12-31T18:27:10.714308+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,pre,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,False,,,0-0,,,
+2026-12-31T18:27:10.714308+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,,,
+2026-12-31T18:27:10.714308+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,,,
+2026-12-31T18:27:32.270740+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,7-5,0.73,0.74,0.7200
+2026-12-31T18:27:32.270740+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,6-8,0.38,0.45,0.3400
+2026-12-31T18:27:32.270740+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 1-0",0.82,0.83,0.8300
+2026-12-31T18:27:42.270912+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,9-5,0.75,0.76,0.7500
+2026-12-31T18:27:42.270912+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,7-8,0.33,0.38,0.3800
+2026-12-31T18:27:42.270912+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 1-1",0.85,0.86,0.8200
+2026-12-31T18:27:54.399574+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S1,,10-5,0.76,0.77,0.7500
+2026-12-31T18:27:54.399574+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,8-9,0.46,0.47,0.3900
+2026-12-31T18:27:54.399574+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 2-1",0.84,0.87,0.8200
+2026-12-31T18:28:04.399762+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.76,0.77,0.7600
+2026-12-31T18:28:04.399762+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,9-9,0.41,0.54,0.3900
+2026-12-31T18:28:04.399762+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 2-1",0.87,0.89,0.8200
+2026-12-31T18:28:14.399949+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.76,0.77,0.7600
+2026-12-31T18:28:14.399949+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S1,,10-9,0.5,0.64,0.5000
+2026-12-31T18:28:14.399949+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 4-1",0.89,0.9,0.9000
+2026-12-31T18:28:14.399949+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,pre,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,False,,,0-0,,,
+2026-12-31T18:28:14.399949+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,pre,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,False,,,0-0,,,
+2026-12-31T18:28:14.399949+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,,,
+2026-12-31T18:28:14.399949+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,,,
+2026-12-31T18:28:14.399949+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,0.42,0.44,0.4300
+2026-12-31T18:28:14.399949+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,pre,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,False,,,0-0,0.8,0.81,0.8300
+2026-12-31T18:28:14.399949+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,0.46,0.47,0.4700
+2026-12-31T18:28:14.399949+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,0.29,0.3,0.2900
+2026-12-31T18:28:29.434949+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.76,0.77,0.7600
+2026-12-31T18:28:29.434949+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-0",0.65,0.66,0.6400
+2026-12-31T18:28:29.434949+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 4-2",0.89,0.9,0.8900
+2026-12-31T18:28:39.823912+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.76,0.77,0.7600
+2026-12-31T18:28:39.823912+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-0",0.65,0.66,0.6500
+2026-12-31T18:28:39.823912+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 4-2",0.86,0.87,0.8700
+2026-12-31T18:28:49.824049+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.76,0.77,0.7600
+2026-12-31T18:28:49.824049+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-0",0.65,0.66,0.6500
+2026-12-31T18:28:49.824049+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 4-3",0.89,0.9,0.8800
+2026-12-31T18:28:59.824250+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.76,0.77,0.7600
+2026-12-31T18:28:59.824250+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-0",0.65,0.66,0.6500
+2026-12-31T18:28:59.824250+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 5-3",0.93,0.94,0.8800
+2026-12-31T18:29:09.824386+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.75,0.78,0.7500
+2026-12-31T18:29:09.824386+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-0",0.65,0.66,0.6600
+2026-12-31T18:29:09.824386+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-3",0.91,0.92,0.9100
+2026-12-31T18:29:19.824544+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-0",0.75,0.78,0.7500
+2026-12-31T18:29:19.824544+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-0",0.65,0.66,0.6600
+2026-12-31T18:29:19.824544+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-4",0.87,0.88,0.8900
+2026-12-31T18:29:19.824544+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,pre,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,False,,,0-0,,,
+2026-12-31T18:29:19.824544+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,pre,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,False,,,0-0,,,
+2026-12-31T18:29:19.824544+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,,,
+2026-12-31T18:29:19.824544+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,,,
+2026-12-31T18:29:19.824544+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,0.42,0.44,0.4300
+2026-12-31T18:29:19.824544+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,pre,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,False,,,0-0,0.8,0.81,0.8300
+2026-12-31T18:29:19.824544+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,0.46,0.47,0.4700
+2026-12-31T18:29:19.824544+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,0.29,0.3,0.2900
+2026-12-31T18:29:32.028423+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-1",0.7,0.71,0.7200
+2026-12-31T18:29:32.028423+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-0",0.64,0.68,0.6600
+2026-12-31T18:29:32.028423+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-5",0.83,0.84,0.8400
+2026-12-31T18:29:43.922641+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 0-2",,,
+2026-12-31T18:29:43.922641+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 0-1",,,
+2026-12-31T18:29:43.922641+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-6",,,
+2026-12-31T18:29:55.539543+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 1-2",0.76,0.77,0.7500
+2026-12-31T18:29:55.539543+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 1-2",0.6,0.64,0.6000
+2026-12-31T18:29:55.539543+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-7",0.75,0.76,0.7700
+2026-12-31T18:30:05.539793+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 2-2",0.74,0.78,0.7500
+2026-12-31T18:30:05.539793+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 1-2",0.64,0.68,0.6000
+2026-12-31T18:30:05.539793+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-8",0.75,0.76,0.7700
+2026-12-31T18:30:15.846958+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 2-3",0.71,0.75,0.7500
+2026-12-31T18:30:15.846958+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 2-2",0.69,0.73,0.6900
+2026-12-31T18:30:15.846958+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-8",0.72,0.73,0.7200
+2026-12-31T18:30:25.847101+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 2-4",0.7,0.71,0.7100
+2026-12-31T18:30:25.847101+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 3-3",0.67,0.69,0.6800
+2026-12-31T18:30:25.847101+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 6-9",0.74,0.75,0.7400
+2026-12-31T18:30:25.847101+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,,,
+2026-12-31T18:30:25.847101+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,,,
+2026-12-31T18:30:25.847101+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,,,
+2026-12-31T18:30:25.847101+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,,,
+2026-12-31T18:30:25.847101+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,0.29,0.3,0.2900
+2026-12-31T18:30:37.987002+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 2-5",0.64,0.68,0.6700
+2026-12-31T18:30:37.987002+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 3-4",0.65,0.69,0.6500
+2026-12-31T18:30:37.987002+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 7-9",0.71,0.72,0.7700
+2026-12-31T18:30:47.987155+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 2-6",0.61,0.64,0.6400
+2026-12-31T18:30:47.987155+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 4-4",0.6,0.66,0.6500
+2026-12-31T18:30:47.987155+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S3,,"11-9, 11-8, 7-10",0.68,0.69,0.6900
+2026-12-31T18:30:47.987155+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,0-0,0.84,0.85,0.8500
+2026-12-31T18:30:58.098590+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 3-6",0.66,0.67,0.6300
+2026-12-31T18:30:58.098590+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 4-6",0.57,0.6,0.5800
+2026-12-31T18:30:58.098590+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,0-0,0.86,0.87,0.8600
+2026-12-31T18:30:58.098590+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,0-0,0.56,0.59,0.5700
+2026-12-31T18:30:58.098590+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 0-0",0.68,0.69,0.6900
+2026-12-31T18:30:58.098590+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,1-0,0.85,0.88,0.8500
+2026-12-31T18:31:08.241306+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 4-6",0.61,0.66,0.6100
+2026-12-31T18:31:08.241306+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 4-6",0.54,0.55,0.5600
+2026-12-31T18:31:08.241306+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,0-0,0.87,0.9,0.8700
+2026-12-31T18:31:08.241306+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,1-0,,,
+2026-12-31T18:31:08.241306+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 0-0",0.68,0.69,0.6900
+2026-12-31T18:31:08.241306+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,2-0,0.84,0.85,0.8500
+2026-12-31T18:31:21.807812+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 4-7",0.66,0.67,0.6100
+2026-12-31T18:31:21.807812+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 4-7",0.51,0.55,0.5600
+2026-12-31T18:31:21.807812+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,2-0,0.92,0.93,0.9200
+2026-12-31T18:31:21.807812+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,2-0,0.53,0.54,0.6000
+2026-12-31T18:31:21.807812+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 0-0",0.68,0.69,0.6900
+2026-12-31T18:31:21.807812+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,2-1,,,
+2026-12-31T18:31:33.535277+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 5-7",,,
+2026-12-31T18:31:33.535277+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 5-9",,,
+2026-12-31T18:31:33.535277+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,3-0,,,
+2026-12-31T18:31:33.535277+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,2-2,,,
+2026-12-31T18:31:33.535277+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 0-0",0.68,0.69,0.6900
+2026-12-31T18:31:33.535277+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,4-1,0.9,0.91,0.9000
+2026-12-31T18:31:33.535277+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,0.35,0.37,0.3600
+2026-12-31T18:31:33.535277+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,0.51,0.53,0.5100
+2026-12-31T18:31:33.535277+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T18:31:33.535277+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,0.46,0.47,0.4700
+2026-12-31T18:31:33.535277+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,0.3,0.31,0.3000
+2026-12-31T18:31:57.090554+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 7-7",,,
+2026-12-31T18:31:57.090554+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S2,,"11-9, 5-10",,,
+2026-12-31T18:31:57.090554+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,5-0,,,
+2026-12-31T18:31:57.090554+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,5-2,,,
+2026-12-31T18:31:57.090554+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 0-0",0.73,0.74,0.6500
+2026-12-31T18:31:57.090554+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,5-3,0.85,0.86,0.9000
+2026-12-31T18:32:08.780963+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 7-7",0.7,0.71,0.7400
+2026-12-31T18:32:08.780963+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S3,,"11-9, 5-11, 0-0",0.46,0.47,0.4700
+2026-12-31T18:32:08.780963+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,5-2,0.92,0.93,0.9200
+2026-12-31T18:32:08.780963+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,5-3,0.57,0.6,0.6000
+2026-12-31T18:32:08.780963+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 0-0",0.7,0.76,0.6500
+2026-12-31T18:32:08.780963+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,5-3,,,
+2026-12-31T18:32:18.781087+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 7-8",0.75,0.76,0.7400
+2026-12-31T18:32:18.781087+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S3,,"11-9, 5-11, 0-0",0.46,0.47,0.4700
+2026-12-31T18:32:18.781087+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,5-2,0.9,0.92,0.9200
+2026-12-31T18:32:18.781087+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,5-4,0.61,0.64,0.6100
+2026-12-31T18:32:18.781087+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 1-0",0.65,0.72,0.6900
+2026-12-31T18:32:18.781087+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,5-5,0.81,0.83,0.8300
+2026-12-31T18:32:43.729928+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 10-8",0.87,0.88,0.8700
+2026-12-31T18:32:43.729928+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S3,,"11-9, 5-11, 0-0",0.46,0.47,0.4600
+2026-12-31T18:32:43.729928+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,6-4,0.9,0.92,0.9000
+2026-12-31T18:32:43.729928+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,6-5,0.62,0.63,0.6200
+2026-12-31T18:32:43.729928+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 2-2",0.74,0.75,0.7300
+2026-12-31T18:32:43.729928+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,6-6,,,
+2026-12-31T18:32:43.729928+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,0.35,0.37,0.3600
+2026-12-31T18:32:43.729928+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,0.51,0.53,0.5100
+2026-12-31T18:32:43.729928+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T18:32:43.729928+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,0.46,0.47,0.4700
+2026-12-31T18:32:43.729928+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,0.3,0.31,0.3000
+2026-12-31T18:32:58.631171+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 10-8",,,
+2026-12-31T18:32:58.631171+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S3,,"11-9, 5-11, 0-0",,,
+2026-12-31T18:32:58.631171+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,7-4,,,
+2026-12-31T18:32:58.631171+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,7-5,,,
+2026-12-31T18:32:58.631171+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 3-2",0.66,0.73,0.6900
+2026-12-31T18:32:58.631171+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,7-6,0.89,0.91,0.8600
+2026-12-31T18:33:21.996972+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 10-10",0.67,0.68,0.8000
+2026-12-31T18:33:21.996972+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S3,,"11-9, 5-11, 1-1",0.39,0.44,0.4600
+2026-12-31T18:33:21.996972+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,8-4,0.92,0.93,0.9200
+2026-12-31T18:33:21.996972+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,8-6,0.59,0.6,0.6300
+2026-12-31T18:33:21.996972+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 3-3",,,
+2026-12-31T18:33:21.996972+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,10-6,,,
+2026-12-31T18:33:31.997158+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S2,,"11-5, 10-11",0.58,0.59,0.5900
+2026-12-31T18:33:31.997158+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S3,,"11-9, 5-11, 1-3",,,
+2026-12-31T18:33:31.997158+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,8-5,0.93,0.94,0.9300
+2026-12-31T18:33:31.997158+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,8-7,0.5,0.57,0.5400
+2026-12-31T18:33:31.997158+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 4-3",,,
+2026-12-31T18:33:31.997158+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S1,,10-7,,,
+2026-12-31T18:33:44.071783+00:00,setkameua-bolole-melpav-2026-12-31,aec-setkameua-bolole-melpav-2026-12-31,live,2026-12-31T18:25:00Z,Bolnyh Oleksandr,Melnichuk Pavlo,True,S3,,"11-5, 10-12, 0-0",0.58,0.59,0.5800
+2026-12-31T18:33:44.071783+00:00,setkameua-usdan-kobvit-2026-12-31,aec-setkameua-usdan-kobvit-2026-12-31,live,2026-12-31T18:25:00Z,Us Danylo,Kobets Vitalii,True,S3,,"11-9, 5-11, 2-3",0.44,0.45,0.4200
+2026-12-31T18:33:44.071783+00:00,setkameua-badmak-kasart-2026-12-31,aec-setkameua-badmak-kasart-2026-12-31,live,2026-12-31T18:30:00Z,Badai Maksym,Kasyanov Artem,True,S1,,9-5,0.92,0.93,0.9300
+2026-12-31T18:33:44.071783+00:00,setkameua-holevh-ishvad-2026-12-31,aec-setkameua-holevh-ishvad-2026-12-31,live,2026-12-31T18:30:00Z,Holoborodko Evhenii,Ishchuk Vadym,True,S1,,8-8,0.46,0.47,0.5000
+2026-12-31T18:33:44.071783+00:00,setkamemd-marant-sivser-2026-12-31,aec-setkamemd-marant-sivser-2026-12-31,live,2026-12-31T18:15:00Z,Marenco Anton,Sivovol Serghei,True,S4,,"11-9, 11-8, 7-11, 5-3",,,
+2026-12-31T18:33:44.071783+00:00,setkamemd-evsvio-axeion-2026-12-31,aec-setkamemd-evsvio-axeion-2026-12-31,live,2026-12-31T18:30:00Z,Evstratii Viorel,Axenti Ion,True,S2,,"11-7, 0-0",0.91,0.92,0.9100
+2026-12-31T18:33:44.071783+00:00,setkameua-krovit-slovik-2026-12-31,aec-setkameua-krovit-slovik-2026-12-31,pre,2026-12-31T18:35:00Z,Krokhmal Vitalii,Slozka Viktor,False,,,0-0,0.36,0.37,0.3600
+2026-12-31T18:33:44.071783+00:00,setkameua-zinmyk-selole-2026-12-31,aec-setkameua-zinmyk-selole-2026-12-31,pre,2026-12-31T18:35:00Z,Zinov Mykyta,Seliuchenko Oleksandr,False,,,0-0,0.51,0.53,0.5100
+2026-12-31T18:33:44.071783+00:00,setkameua-klykos-yakste-2026-12-31,aec-setkameua-klykos-yakste-2026-12-31,pre,2026-12-31T18:40:00Z,Klymenko Kostiantyn,Yakimenko Stefan,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T18:33:44.071783+00:00,setkamemd-cassta-mitana-2026-12-31,aec-setkamemd-cassta-mitana-2026-12-31,pre,2026-12-31T18:45:00Z,Casapciuc Stanislav,Mitul Anatoli,False,,,0-0,0.46,0.47,0.4700
+2026-12-31T18:33:44.071783+00:00,setkawoua-bonole-ivcole-2026-12-31,aec-setkawoua-bonole-ivcole-2026-12-31,pre,2026-12-31T18:35:00Z,Bondareva Olena,Ivchenko Oleksandra,False,,,0-0,0.3,0.31,0.3000
