@@ -1527,9 +1527,14 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1526,TT sets,paper,2026-12-31T15:47:25Z,2026-12-31,astatc-setkameua-selole-riayeh-2026-12-31-sw3,Seliuchenko Oleksandr,0.51,-104,1,lost,-1.0341,-1.0341
 1527,TT sets,paper,2026-12-31T15:51:39Z,2026-12-31,astatc-setkameua-selole-riayeh-2026-12-31-sw4,Seliuchenko Oleksandr,0.5,+100,1,lost,-1.0348,-1.0348
 1528,TT match,paper,2026-12-31T15:51:39Z,2026-12-31,setkamemd-beldan-ungmax-2026-12-31,Ungurean Maxim,0.74,-285,1,won,0.3333,0.3333
-1529,BTC 5-min,paper,2026-12-31T15:52:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1550z,Down (rule B),0.93,-1329,0.99,open,,
+1529,BTC 5-min,paper,2026-12-31T15:52:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1550z,Down (rule B),0.93,-1329,0.99,won,0.0694,0.0704
 1530,TT sets,paper,2026-12-31T15:53:39Z,2026-12-31,astatc-setkameua-solser-kurand-2026-12-31-sw3,Kurtenko Andrii,0.52,-108,1,lost,-1.0334,-1.0334
-1531,TT sets,paper,2026-12-31T16:03:29Z,2026-12-31,astatc-setkameua-shcyur-lysdav-2026-12-31-sw2,Lysak Davyd,0.65,-186,1,won,0.5141,0.5141
-1532,TT match,paper,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1,open,,
-1533,TT match,live,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1.01,open,,
-1534,TT match,paper,2026-12-31T16:09:45Z,2026-12-31,setkameua-horrom-levmyh-2026-12-31,Horokh Roman,0.62,-163,1,open,,
+1531,BTC 5-min,live,2026-12-31T15:56:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1555z,Down (rule A),0.87,-669,0.98,won,0.138,0.1404
+1532,TT sets,paper,2026-12-31T16:01:43Z,2026-12-31,astatc-setkameua-horrom-levmyh-2026-12-31-sw1,Horokh Roman,0.65,-186,1,lost,-1.0243,-1.0243
+1533,TT sets,paper,2026-12-31T16:03:29Z,2026-12-31,astatc-setkameua-shcyur-lysdav-2026-12-31-sw2,Lysak Davyd,0.65,-186,1,won,0.5141,0.5141
+1534,BTC 5-min,live,2026-12-31T16:06:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1605z,Down (rule A),0.93,-1329,0.99,won,0.0694,0.0704
+1535,TT match,paper,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1,lost,-1.0334,-1.0334
+1536,TT match,live,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1.01,lost,-1.0425,-1.0334
+1537,TT match,paper,2026-12-31T16:09:45Z,2026-12-31,setkameua-horrom-levmyh-2026-12-31,Horokh Roman,0.62,-163,1,won,0.5865,0.5865
+1538,TT sets,paper,2026-12-31T16:12:17Z,2026-12-31,astatc-setkameua-horrom-levmyh-2026-12-31-sw3,Horokh Roman,0.53,-113,1,won,0.8541,0.8541
+1539,BTC 5-min,paper,2026-12-31T16:52:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1650z,Down (rule B),0.95,-1900,0.99,open,,
