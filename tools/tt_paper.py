@@ -37,6 +37,7 @@ PAPER_ONLY_SETS = {int(x) for x in os.environ.get("TT_PAPER_ONLY_SETS", "5").spl
 # edge; 63% of orders didn't fill). The paper signal still needs 8c+ at the snapshot price.
 LIVE_MIN_EDGE = float(os.environ.get("TT_LIVE_MIN_EDGE", "0.04"))
 
+# Dec 31 2026: user paused live set bets (TT_SET_LIVE_ON removed), paper only for now.
 # Set winner bets live (Dec 29 2026, user OK after 94-52 +4.4% in paper): only while the file TT_SET_LIVE_ON
 # exists (checked at every bet, delete it to stop). Same paper signal; skip prices of -300 or shorter (75c+,
 # 7-5 -28% in paper); pay up to fair - 4c. Own daily stop and open-bet cap, log data/tt/live_set_orders.csv.

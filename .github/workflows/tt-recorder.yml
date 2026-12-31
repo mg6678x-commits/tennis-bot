@@ -19,7 +19,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests cryptography
       - name: Record table tennis + Valorant; TT bot (real bets only when TT_LIVE_ON exists)
-        run: timeout 345m python tools/autosave.py --name tt-recorder --seconds 20400 --save data/tt --save data/valorant --watch 'tools/tt_*.py' --watch TT_LIVE_ON -- python tools/tt_recorder.py || true
+        run: timeout 345m python tools/autosave.py --name tt-recorder --seconds 20400 --save data/tt --save data/valorant --watch 'tools/tt_*.py' --watch TT_LIVE_ON --watch TT_SET_LIVE_ON -- python tools/tt_recorder.py || true
         env:
           PM_US_KEY_ID: ${{ secrets.PM_US_KEY_ID }}
           PM_US_SECRET: ${{ secrets.PM_US_SECRET }}
