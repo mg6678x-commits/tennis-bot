@@ -1622,3 +1622,10 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1621,TT sets,paper,2026-12-31T21:38:30Z,2026-12-31,astatc-setkamemd-efriur-buiedu-2026-12-31-sw4,Buianov Eduard,0.58,-138,1,lost,-1.0292,-1.0292
 1622,TT sets,paper,2026-12-31T21:47:20Z,2026-12-31,astatc-setkamemd-dumvit-cosale-2026-12-31-sw1,Cosogolov Alexandr,0.65,-186,1,lost,-1.0243,-1.0243
 1623,TT sets,paper,2026-12-31T21:49:48Z,2026-12-31,astatc-setkamemd-dumvit-cosale-2026-12-31-sw1,Dumitriu Vitaliy,0.68,-213,1,won,0.4483,0.4483
+1624,BTC 5-min,paper,2026-12-31T22:07:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2205z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+1625,TT sets,paper,2026-12-31T22:17:18Z,2026-12-31,astatc-setkameua-kovvla-kanden-2026-12-31-sw1,Kovalchuk Vladyslav,0.7,-233,1,won,0.4077,0.4077
+1626,BTC 5-min,paper,2026-12-31T22:21:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2220z,Up (rule A),0.85,-567,0.99,won,0.1637,0.166
+1627,BTC 5-min,paper,2026-12-31T22:26:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2225z,Down (rule A),0.9,-900,0.98,open,,
+1628,TT sets,paper,2026-12-31T22:33:54Z,2026-12-31,astatc-setkameua-kovvla-kanden-2026-12-31-sw4,Kovalchuk Vladyslav,0.55,-122,1,lost,-1.0313,-1.0313
+1629,TT sets,paper,2026-12-31T22:35:59Z,2026-12-31,astatc-setkamemd-efriur-dumvit-2026-12-31-sw4,Dumitriu Vitaliy,0.79,-376,1,lost,-1.0146,-1.0146
+1630,TT match,paper,2026-12-31T22:40:07Z,2026-12-31,setkameua-kovnaz-necvad-2026-12-31,Nechyporuk Vadym,0.62,-163,1,lost,-1.0264,-1.0264
