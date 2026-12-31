@@ -1356,8 +1356,17 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1355,BTC 5-min,paper,2026-12-31T01:42:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0140z,Down (rule B),0.93,-1329,0.99,won,0.0694,0.0704
 1356,BTC 5-min,live,2026-12-31T01:51:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0150z,Up (rule A),0.9,-900,1.0,won,0.1041,0.1042
 1357,BTC 5-min,paper,2026-12-31T02:02:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0200z,Down (rule B),0.92,-1150,0.98,won,0.0801,0.0814
-1358,Tennis edge,live,2026-12-31T02:10:07Z,2026-12-30,itf-chang2-dougaz1-2026-12-31,Aziz Dougaz,0.73,-270,1.03,open,,
-1359,Tennis edge,paper,2026-12-31T02:10:07Z,2026-12-30,itf-chang2-dougaz1-2026-12-31,Aziz Dougaz,0.73,-270,1,open,,
-1360,BTC 5-min,live,2026-12-31T02:11:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0210z,Up (rule A),0.9,-900,0.97,open,,
-1361,Tennis edge,live,2026-12-31T02:15:52Z,2026-12-30,itf-taguch1-dhamne1-2026-12-31,Manas Dhamne,0.73,-270,1.03,open,,
-1362,Tennis edge,paper,2026-12-31T02:15:52Z,2026-12-30,itf-taguch1-dhamne1-2026-12-31,Manas Dhamne,0.73,-270,1,open,,
+1358,TT match,paper,2026-12-31T02:03:28Z,2026-12-30,setkameua-slovik-pohole-2026-12-31,Pohonov Oleksandr,0.5,+100,1,won,0.9652,0.9652
+1359,TT sets,paper,2026-12-31T02:04:04Z,2026-12-30,astatc-setkameua-plapav-rubedu-2026-12-31-sw3,Plakushchyi Pavel,0.56,-127,1,won,0.7551,0.7551
+1360,Tennis edge,live,2026-12-31T02:10:07Z,2026-12-30,itf-chang2-dougaz1-2026-12-31,Aziz Dougaz,0.73,-270,1.03,open,,
+1361,Tennis edge,paper,2026-12-31T02:10:07Z,2026-12-30,itf-chang2-dougaz1-2026-12-31,Aziz Dougaz,0.73,-270,1,open,,
+1362,TT sets,paper,2026-12-31T02:10:16Z,2026-12-30,astatc-setkameua-slovik-pohole-2026-12-31-sw3,Pohonov Oleksandr,0.71,-245,1,won,0.3883,0.3883
+1363,BTC 5-min,live,2026-12-31T02:11:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0210z,Up (rule A),0.9,-900,0.97,won,0.1012,0.1041
+1364,TT sets,paper,2026-12-31T02:12:34Z,2026-12-30,astatc-setkameua-sklmyk-yakant-2026-12-31-sw2,Yakovenko Anton,0.68,-213,1,won,0.4483,0.4483
+1365,TT match,paper,2026-12-31T02:13:57Z,2026-12-30,ttelite-sr78279094,Piotr Wiciok,0.69,-223,1,won,0.4277,0.4277
+1366,Tennis edge,live,2026-12-31T02:15:52Z,2026-12-30,itf-taguch1-dhamne1-2026-12-31,Manas Dhamne,0.73,-270,1.03,open,,
+1367,Tennis edge,paper,2026-12-31T02:15:52Z,2026-12-30,itf-taguch1-dhamne1-2026-12-31,Manas Dhamne,0.73,-270,1,open,,
+1368,BTC 5-min,live,2026-12-31T02:16:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0215z,Up (rule A),0.92,-1150,0.98,won,0.0801,0.0814
+1369,Pre-match favs,live,2026-12-31T02:29:27Z,2026-12-30,itfme-robstr-calmue-2026-12-31,Robert Strombachs,0.88,-733,1.03,open,,
+1370,Pre-match favs,live,2026-12-31T02:32:28Z,2026-12-30,itfme-azuvis-moeech-2026-12-31,Moez Echargui,0.87,-669,1.04,open,,
+1371,Pre-match favs,live,2026-12-31T02:32:29Z,2026-12-30,itfme-mfit-riktak-2026-12-31,M Rifqi Fitriadi,0.86,-614,1.03,open,,
