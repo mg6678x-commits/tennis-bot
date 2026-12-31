@@ -196,7 +196,7 @@ def norm(s):
 def push(title, body, priority="default", url=None, order=False):
     """Phone push. With live trading on, only placed bets are pushed (order=True);
     every other alert is still logged and recorded, just not sent to the phone."""
-    if live_orders.orders_only() and not order:
+    if live_orders.mute_alerts() and not order:
         log("MUTED (live: only placed bets are pushed):", title)
         return
     if not NTFY_TOPIC:

@@ -24,7 +24,8 @@ API = "https://api.polymarket.us"
 MODE = os.environ.get("LIVE_MODE", "off").strip().lower()
 # Kill switch (Dec 28 2026): a PAUSE_LIVE file in the repo forces paper mode whatever LIVE_MODE says.
 # Delete the file (and restart the bot) to bet for real again.
-if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "PAUSE_LIVE")):
+PAUSED = os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "PAUSE_LIVE"))
+if PAUSED:
     MODE = "off"
 # Real bets = rule stake x multiplier. Dec 21 2026 (user): 4x at a $100 bankroll ($12 / $8 / $4.20),
 # scaling with the live balance (x2 at $50, x8 at $200), never below 2x ($6 / $4 / $2.10).
@@ -46,6 +47,11 @@ def enabled():
 def orders_only():
     """Live trading on: phone pushes only for bets actually placed (user's choice, Dec 17 2026)."""
     return MODE == "live" and enabled()
+
+
+def mute_alerts():
+    """Unplaced alerts stay off the phone while live, and while paused (pausing must not bring them back)."""
+    return PAUSED or orders_only()
 
 
 def _sign(method, path):
