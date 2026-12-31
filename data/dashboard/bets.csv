@@ -1600,6 +1600,14 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1599,TT sets,paper,2026-12-31T19:32:33Z,2026-12-31,astatc-setkamemd-angvit-axeion-2026-12-31-sw1,Anghel Vitalie,0.64,-178,1,lost,-1.025,-1.025
 1600,TT sets,paper,2026-12-31T20:02:41Z,2026-12-31,astatc-setkameua-zhyole-holevh-2026-12-31-sw1,Zhyrnov Oleksandr,0.77,-335,1,won,0.2827,0.2827
 1601,BTC 5-min,paper,2026-12-31T20:06:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2005z,Down (rule A),0.85,-567,0.99,won,0.1637,0.166
-1602,BTC 5-min,paper,2026-12-31T20:11:01Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2010z,Down (rule A),0.85,-567,0.99,open,,
-1603,TT sets,paper,2026-12-31T20:11:57Z,2026-12-31,astatc-setkameua-zhyole-holevh-2026-12-31-sw3,Zhyrnov Oleksandr,0.57,-133,1,won,0.7245,0.7245
-1604,TT sets,paper,2026-12-31T20:13:49Z,2026-12-31,astatc-setkameua-lobval-kobvit-2026-12-31-sw4,Lobas Valentyn,0.81,-426,1,lost,-1.0132,-1.0132
+1602,TT sets,paper,2026-12-31T20:10:56Z,2026-12-31,astatc-setkameua-voryar-krovit-2026-12-31-sw2,Krokhmal Vitalii,0.67,-203,1,won,0.4696,0.4696
+1603,BTC 5-min,paper,2026-12-31T20:11:01Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2010z,Down (rule A),0.85,-567,0.99,won,0.1637,0.166
+1604,TT sets,paper,2026-12-31T20:11:57Z,2026-12-31,astatc-setkameua-zhyole-holevh-2026-12-31-sw3,Zhyrnov Oleksandr,0.57,-133,1,won,0.7245,0.7245
+1605,TT sets,paper,2026-12-31T20:12:40Z,2026-12-31,astatc-setkawoua-shevik-tymkse-2026-12-31-sw2,Tymchenko Ksenia,0.78,-355,1,won,0.2668,0.2668
+1606,TT sets,paper,2026-12-31T20:13:25Z,2026-12-31,astatc-setkameua-nazana-riayeh-2026-12-31-sw2,Riadynskyi Yehor,0.53,-113,1,lost,-1.0327,-1.0327
+1607,TT sets,paper,2026-12-31T20:13:49Z,2026-12-31,astatc-setkameua-lobval-kobvit-2026-12-31-sw4,Lobas Valentyn,0.81,-426,1,lost,-1.0132,-1.0132
+1608,TT sets,paper,2026-12-31T20:15:02Z,2026-12-31,astatc-setkameua-voryar-krovit-2026-12-31-sw3,Vorsulyak Yaroslav,0.58,-138,1,won,0.6949,0.6949
+1609,TT match,paper,2026-12-31T20:17:35Z,2026-12-31,setkameua-nazana-riayeh-2026-12-31,Riadynskyi Yehor,0.81,-426,1,lost,-1.0132,-1.0132
+1610,TT sets,paper,2026-12-31T20:23:39Z,2026-12-31,astatc-setkamemd-efriur-cosale-2026-12-31-sw1,Cosogolov Alexandr,0.63,-170,1,won,0.5616,0.5616
+1611,TT sets,paper,2026-12-31T20:25:59Z,2026-12-31,astatc-setkameua-kroyan-usdan-2026-12-31-sw1,Krol Yan,0.75,-300,1,won,0.316,0.316
+1612,TT sets,paper,2026-12-31T20:28:33Z,2026-12-31,astatc-setkameua-nazana-riayeh-2026-12-31-sw4,Riadynskyi Yehor,0.74,-285,1,won,0.3333,0.3333
