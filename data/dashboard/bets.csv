@@ -1618,4 +1618,6 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1617,TT sets,paper,2026-12-31T11:50:28Z,2026-12-31,astatc-setkamecz-kocmar-vysmar-2026-12-31-sw2,Vyskocil Marek,0.53,-113,1,lost,-1.0327,-1.0327
 1618,TT sets,paper,2026-12-31T11:51:19Z,2026-12-31,astatc-setkameua-skhser-kurand-2026-12-31-sw2,Kurtenko Andrii,0.54,-117,1,won,0.8199,0.8199
 1619,TT sets,paper,2026-12-31T11:59:13Z,2026-12-31,astatc-setkamecz-kocmar-vysmar-2026-12-31-sw3,Vyskocil Marek,0.67,-203,1,won,0.4696,0.4696
-1620,BTC 5-min,paper,2026-12-31T12:01:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1200z,Down (rule A),0.9,-900,0.98,open,,
+1620,BTC 5-min,paper,2026-12-31T12:01:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1200z,Down (rule A),0.9,-900,0.98,won,0.1022,0.1042
+1621,BTC 5-min,paper,2026-12-31T12:22:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1220z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+1622,Tennis edge,paper,2026-12-31T12:31:58Z,2026-12-31,itf-kivatt1-cuenin1-2026-12-31,Sean Cuenin,0.72,-257,1,open,,
