@@ -1328,3 +1328,5 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1327,TT sets,paper,2026-12-30T22:57:26Z,2026-12-30,astatc-setkamemd-midmih-dumvit-2026-12-30-sw3,Dumitriu Vitaliy,0.62,-163,1,won,0.5865,0.5865
 1328,TT sets,paper,2026-12-30T23:00:50Z,2026-12-30,astatc-setkameua-cheart-rubedu-2026-12-30-sw2,Chepurnyi Artem,0.53,-113,1,lost,-1.0327,-1.0327
 1329,BTC 5-min,live,2026-12-30T23:01:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2300z,Up (rule A),0.94,-1567,0.99,won,0.0589,0.0597
+1330,TT sets,paper,2026-12-30T23:15:34Z,2026-12-30,astatc-setkameua-fommyk-perand-2026-12-30-sw3,Fomin Mykyta,0.64,-178,1,lost,-1.025,-1.025
+1331,BTC 5-min,paper,2026-12-30T23:27:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-30-2325z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
