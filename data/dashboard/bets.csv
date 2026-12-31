@@ -1660,8 +1660,8 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1659,BTC 5-min,paper,2026-12-31T13:32:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1330z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
 1660,TT sets,paper,2026-12-31T13:34:47Z,2026-12-31,astatc-setkameua-senmyk-bolole-2026-12-31-sw2,Bolnyh Oleksandr,0.51,-104,1,won,0.9267,0.9267
 1661,TT sets,paper,2026-12-31T13:35:59Z,2026-12-31,astatc-setkameua-kusser-levmyh-2026-12-31-sw2,Kushnirenko Serhii,0.63,-170,1,won,0.5616,0.5616
-1662,Tennis edge,live,2026-12-31T13:36:28Z,2026-12-31,itf-dlimi1-pereir3-2026-12-31,Yassine Dlimi,0.53,-113,0.91,open,,
-1663,Tennis edge,paper,2026-12-31T13:36:28Z,2026-12-31,itf-dlimi1-pereir3-2026-12-31,Yassine Dlimi,0.53,-113,1,open,,
+1662,Tennis edge,live,2026-12-31T13:36:28Z,2026-12-31,itf-dlimi1-pereir3-2026-12-31,Yassine Dlimi,0.53,-113,0.91,lost,-0.9359,-1.0327
+1663,Tennis edge,paper,2026-12-31T13:36:28Z,2026-12-31,itf-dlimi1-pereir3-2026-12-31,Yassine Dlimi,0.53,-113,1,lost,-1.0327,-1.0327
 1664,TT sets,paper,2026-12-31T13:36:46Z,2026-12-31,astatc-setkameua-kuzdmy-prydmy-2026-12-31-sw2,Kuzmenko Dmytro,0.57,-133,1,lost,-1.0299,-1.0299
 1665,TT sets,paper,2026-12-31T13:38:06Z,2026-12-31,astatc-setkameua-droand-holevh-2026-12-31-sw3,Droshchynskyi Andrii,0.58,-138,1,lost,-1.0292,-1.0292
 1666,TT sets,paper,2026-12-31T13:41:24Z,2026-12-31,astatc-setkamemd-iasvic-beldan-2026-12-31-sw4,Belibov Daniel,0.57,-133,1,won,0.7245,0.7245
@@ -1705,6 +1705,24 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1704,TT sets,paper,2026-12-31T15:06:05Z,2026-12-31,astatc-setkameua-balser-levmyh-2026-12-31-sw2,Balabei Serhii,0.56,-127,1,lost,-1.0306,-1.0306
 1705,TT sets,paper,2026-12-31T15:08:49Z,2026-12-31,astatc-setkameua-badmak-chuhser-2026-12-31-sw2,Chuhai Serhii,0.61,-156,1,won,0.6122,0.6122
 1706,TT sets,paper,2026-12-31T15:08:49Z,2026-12-31,astatc-setkameua-balser-levmyh-2026-12-31-sw3,Balabei Serhii,0.62,-163,1,won,0.5865,0.5865
-1707,TT sets,paper,2026-12-31T15:11:44Z,2026-12-31,astatc-setkamemd-turvic-iasvic-2026-12-31-sw3,Iasciuc Victor,0.66,-194,1,won,0.4915,0.4915
-1708,TT sets,paper,2026-12-31T15:13:54Z,2026-12-31,astatc-setkameua-badmak-chuhser-2026-12-31-sw3,Chuhai Serhii,0.61,-156,1,lost,-1.0271,-1.0271
-1709,BTC 5-min,paper,2026-12-31T15:17:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1515z,Up (rule B),0.92,-1150,0.98,sold,-0.4628,-0.4701
+1707,TT sets,paper,2026-12-31T15:08:50Z,2026-12-31,astatc-setkameua-derand-strole-2026-12-31-sw1,Derevianko Andrii,0.58,-138,1,lost,-1.0292,-1.0292
+1708,TT sets,paper,2026-12-31T15:11:44Z,2026-12-31,astatc-setkamemd-turvic-iasvic-2026-12-31-sw3,Iasciuc Victor,0.66,-194,1,won,0.4915,0.4915
+1709,TT sets,paper,2026-12-31T15:13:19Z,2026-12-31,astatc-setkameua-mytole-yakste-2026-12-31-sw1,Yakimenko Stefan,0.5,+100,1,won,0.9652,0.9652
+1710,TT sets,paper,2026-12-31T15:13:54Z,2026-12-31,astatc-setkameua-badmak-chuhser-2026-12-31-sw3,Chuhai Serhii,0.61,-156,1,lost,-1.0271,-1.0271
+1711,BTC 5-min,paper,2026-12-31T15:17:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1515z,Up (rule B),0.92,-1150,0.98,sold,-0.4628,-0.4701
+1712,TT sets,paper,2026-12-31T15:26:28Z,2026-12-31,astatc-setkameua-senmyk-sydvik-2026-12-31-sw1,Sydorchuk Viktor,0.57,-133,1,won,0.7245,0.7245
+1713,TT sets,paper,2026-12-31T15:26:28Z,2026-12-31,astatc-setkameua-slavad-marmak-2026-12-31-sw1,Slabyshev Vadym,0.62,-163,1,won,0.5865,0.5865
+1714,TT sets,paper,2026-12-31T15:31:36Z,2026-12-31,astatc-setkameua-kasart-lusand-2026-12-31-sw1,Kasyanov Artem,0.53,-113,1,lost,-1.0327,-1.0327
+1715,TT match,paper,2026-12-31T15:32:25Z,2026-12-31,setkamemd-beldan-ungmax-2026-12-31,Belibov Daniel,0.66,-194,1,lost,-1.0236,-1.0236
+1716,TT sets,paper,2026-12-31T15:33:51Z,2026-12-31,astatc-setkameua-droand-efiiva-2026-12-31-sw1,Droshchynskyi Andrii,0.51,-104,1,lost,-1.0341,-1.0341
+1717,TT match,paper,2026-12-31T15:38:39Z,2026-12-31,setkawoua-ivcole-tymkse-2026-12-31,Ivchenko Oleksandra,0.54,-117,1,open,,
+1718,TT sets,paper,2026-12-31T15:39:04Z,2026-12-31,astatc-setkameua-kasart-lusand-2026-12-31-sw2,Lushchyk Andrii,0.5,+100,1,lost,-1.0348,-1.0348
+1719,TT sets,paper,2026-12-31T15:39:04Z,2026-12-31,astatc-setkamemd-beldan-ungmax-2026-12-31-sw2,Ungurean Maxim,0.86,-614,1,lost,-1.0097,-1.0097
+1720,TT sets,paper,2026-12-31T15:39:49Z,2026-12-31,astatc-setkameua-kusser-ponser-2026-12-31-sw3,Ponomarenko Serhii,0.61,-156,1,lost,-1.0271,-1.0271
+1721,TT sets,paper,2026-12-31T15:40:01Z,2026-12-31,astatc-setkameua-shcdmy-nazavr-2026-12-31-sw2,Shchegelskyi Dmytro,0.51,-104,1,won,0.9267,0.9267
+1722,BTC 5-min,paper,2026-12-31T15:42:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1540z,Down (rule B),0.96,-2400,0.99,won,0.0385,0.0389
+1723,TT match,paper,2026-12-31T15:43:30Z,2026-12-31,setkameua-selole-riayeh-2026-12-31,Seliuchenko Oleksandr,0.55,-122,1,open,,
+1724,TT match,live,2026-12-31T15:43:32Z,2026-12-31,setkameua-selole-riayeh-2026-12-31,Seliuchenko Oleksandr,0.55,-122,1.01,lost,-1.0437,-1.0313
+1725,TT sets,paper,2026-12-31T15:43:43Z,2026-12-31,astatc-setkamemd-beldan-ungmax-2026-12-31-sw3,Belibov Daniel,0.67,-203,1,lost,-1.0229,-1.0229
+1726,TT match,paper,2026-12-31T15:51:39Z,2026-12-31,setkamemd-beldan-ungmax-2026-12-31,Ungurean Maxim,0.74,-285,1,won,0.3333,0.3333
+1727,BTC 5-min,paper,2026-12-31T15:52:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1550z,Down (rule B),0.93,-1329,0.99,open,,
