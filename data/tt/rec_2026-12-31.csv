@@ -4159,3 +4159,961 @@ ts,slug,market,kind,start_utc,long,short,live,period,elapsed,score,bid,offer,las
 2026-12-31T02:25:23.351756+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 5-4",0.28,0.35,0.3400
 2026-12-31T02:25:33.351912+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,0-0,0.36,0.43,0.4600
 2026-12-31T02:25:33.351912+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 5-4",0.27,0.28,0.3400
+2026-12-31T02:25:43.352069+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,0-1,0.43,0.44,0.4600
+2026-12-31T02:25:43.352069+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 5-5",0.25,0.3,0.2700
+2026-12-31T02:25:53.352227+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,1-1,0.46,0.51,0.4800
+2026-12-31T02:25:53.352227+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 5-6",0.22,0.23,0.2200
+2026-12-31T02:26:03.352379+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,2-1,0.52,0.53,0.4800
+2026-12-31T02:26:03.352379+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 5-6",0.21,0.26,0.2100
+2026-12-31T02:26:03.352379+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,pre,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,False,,,0-0,,,
+2026-12-31T02:26:03.352379+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,pre,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,False,,,0-0,,,
+2026-12-31T02:26:03.352379+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,pre,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,False,,,0-0,,,
+2026-12-31T02:26:03.352379+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,pre,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,False,,,0-0,,,
+2026-12-31T02:26:03.352379+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,0.39,0.43,
+2026-12-31T02:26:03.352379+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,pre,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,False,,,0-0,0.57,0.59,0.5900
+2026-12-31T02:26:03.352379+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T02:26:03.352379+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,,NS,,,0.49,0.62,
+2026-12-31T02:26:03.352379+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,
+2026-12-31T02:26:18.361135+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,4-1,,,
+2026-12-31T02:26:18.361135+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 6-6",,,
+2026-12-31T02:26:28.361302+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,5-1,0.63,0.64,0.6200
+2026-12-31T02:26:28.361302+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 6-6",0.22,0.23,0.2800
+2026-12-31T02:26:38.361445+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,1-0,0.5,0.61,0.5500
+2026-12-31T02:26:38.361445+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,6-1,0.62,0.63,0.6300
+2026-12-31T02:26:38.361445+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 6-7",0.19,0.25,0.1900
+2026-12-31T02:26:48.361610+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,2-0,0.59,0.65,0.5500
+2026-12-31T02:26:48.361610+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,6-2,0.57,0.61,0.6300
+2026-12-31T02:26:48.361610+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 6-7",0.23,0.3,0.1900
+2026-12-31T02:26:58.361737+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,3-0,0.63,0.69,0.5200
+2026-12-31T02:26:58.361737+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,6-4,0.51,0.52,0.6300
+2026-12-31T02:26:58.361737+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 7-8",0.18,0.25,0.2200
+2026-12-31T02:27:08.361880+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,3-1,0.59,0.65,0.5200
+2026-12-31T02:27:08.361880+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,6-5,0.46,0.47,0.6300
+2026-12-31T02:27:08.361880+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 7-9",0.14,0.19,0.1700
+2026-12-31T02:27:08.361880+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,pre,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,False,,,0-0,0.5,0.66,
+2026-12-31T02:27:08.361880+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,pre,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,False,,,0-0,0.27,0.47,
+2026-12-31T02:27:08.361880+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,pre,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,False,,,0-0,0.52,0.68,
+2026-12-31T02:27:08.361880+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,pre,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,False,,,0-0,0.07,0.91,
+2026-12-31T02:27:08.361880+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,,,
+2026-12-31T02:27:08.361880+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,pre,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,False,,,0-0,,,
+2026-12-31T02:27:08.361880+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,,,
+2026-12-31T02:27:08.361880+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,,NS,,,,,
+2026-12-31T02:27:08.361880+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,
+2026-12-31T02:27:20.020072+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,4-1,0.63,0.69,0.5200
+2026-12-31T02:27:20.020072+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,6-6,0.43,0.48,0.6300
+2026-12-31T02:27:20.020072+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 7-9",0.11,0.13,0.1600
+2026-12-31T02:27:30.194950+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,5-1,0.66,0.73,0.5200
+2026-12-31T02:27:30.194950+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,6-6,0.5,0.51,0.4900
+2026-12-31T02:27:30.194950+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 7-10",0.13,0.14,0.1300
+2026-12-31T02:27:40.195097+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,6-1,0.74,0.77,0.5200
+2026-12-31T02:27:40.195097+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,7-6,0.45,0.46,0.4900
+2026-12-31T02:27:40.195097+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 8-10",0.11,0.15,0.1300
+2026-12-31T02:27:50.195247+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,7-1,0.71,0.76,0.7800
+2026-12-31T02:27:50.195247+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,7-7,0.39,0.4,0.4900
+2026-12-31T02:27:50.195247+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 8-10",0.18,0.19,0.1600
+2026-12-31T02:28:03.308367+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,8-2,,,
+2026-12-31T02:28:03.308367+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,7-8,,,
+2026-12-31T02:28:03.308367+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 9-10",,,
+2026-12-31T02:28:13.308527+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,9-3,0.72,0.78,0.7800
+2026-12-31T02:28:13.308527+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,8-8,0.38,0.39,0.4300
+2026-12-31T02:28:13.308527+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 10-10",0.35,0.36,0.3400
+2026-12-31T02:28:13.308527+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,pre,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,False,,,0-0,0.45,0.62,
+2026-12-31T02:28:13.308527+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,pre,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,False,,,0-0,0.27,0.43,
+2026-12-31T02:28:13.308527+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,pre,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,False,,,0-0,0.51,0.68,
+2026-12-31T02:28:13.308527+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,pre,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,False,,,0-0,0.08,0.91,
+2026-12-31T02:28:13.308527+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,0.39,0.43,
+2026-12-31T02:28:13.308527+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,pre,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,False,,,0-0,0.58,0.59,0.5900
+2026-12-31T02:28:13.308527+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T02:28:13.308527+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,,NS,,,,,
+2026-12-31T02:28:13.308527+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,,,
+2026-12-31T02:28:34.031330+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,10-4,0.7,0.79,0.7800
+2026-12-31T02:28:34.031330+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,8-10,0.35,0.36,0.4300
+2026-12-31T02:28:34.031330+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 11-11",,,
+2026-12-31T02:28:48.725060+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,10-4,0.72,0.78,0.7800
+2026-12-31T02:28:48.725060+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,9-10,0.45,0.46,0.4300
+2026-12-31T02:28:48.725060+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 11-11",0.35,0.36,0.3500
+2026-12-31T02:28:59.615282+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 0-0",0.72,0.78,0.7800
+2026-12-31T02:28:59.615282+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,10-10,0.39,0.52,0.5200
+2026-12-31T02:28:59.615282+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 12-11",0.27,0.28,0.2800
+2026-12-31T02:29:09.615442+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 0-1",0.69,0.75,0.7800
+2026-12-31T02:29:09.615442+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,10-10,0.33,0.4,0.5200
+2026-12-31T02:29:09.615442+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 12-12",0.35,0.36,0.3500
+2026-12-31T02:29:19.615625+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 0-1",0.72,0.81,0.7800
+2026-12-31T02:29:19.615625+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,10-11,0.45,0.46,0.4300
+2026-12-31T02:29:19.615625+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 13-12",0.27,0.28,0.4400
+2026-12-31T02:29:19.615625+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,pre,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,False,,,0-0,,,
+2026-12-31T02:29:19.615625+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,pre,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,False,,,0-0,,,
+2026-12-31T02:29:19.615625+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,pre,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,False,,,0-0,,,
+2026-12-31T02:29:19.615625+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,pre,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,False,,,0-0,,,
+2026-12-31T02:29:19.615625+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,0.39,0.43,
+2026-12-31T02:29:19.615625+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,pre,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,False,,,0-0,0.58,0.59,0.5900
+2026-12-31T02:29:19.615625+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T02:29:19.615625+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,,NS,,,0.49,0.57,
+2026-12-31T02:29:19.615625+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,
+2026-12-31T02:29:32.763308+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 1-1",,,
+2026-12-31T02:29:32.763308+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,11-11,,,
+2026-12-31T02:29:32.763308+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 13-13",,,
+2026-12-31T02:29:44.262693+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 2-1",0.72,0.8,0.8000
+2026-12-31T02:29:44.262693+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,11-12,0.45,0.46,0.4300
+2026-12-31T02:29:44.262693+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 14-13",0.3,0.43,0.3500
+2026-12-31T02:29:54.262849+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 3-2",0.72,0.82,0.7600
+2026-12-31T02:29:54.262849+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,12-12,0.42,0.49,0.4500
+2026-12-31T02:29:54.262849+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 14-13",0.27,0.28,0.2800
+2026-12-31T02:30:04.262984+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 3-3",0.68,0.8,0.7600
+2026-12-31T02:30:04.262984+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,12-12,0.36,0.37,0.4500
+2026-12-31T02:30:04.262984+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 14-14",0.2,0.34,0.2800
+2026-12-31T02:30:14.263138+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 4-3",0.72,0.82,0.7600
+2026-12-31T02:30:14.263138+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,12-13,0.45,0.46,0.4400
+2026-12-31T02:30:14.263138+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,0-0,0.61,0.66,0.5900
+2026-12-31T02:30:14.263138+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 14-14",0.2,0.34,0.2800
+2026-12-31T02:30:24.303260+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,0-1,0.42,0.65,
+2026-12-31T02:30:24.303260+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 6-3",0.81,0.82,0.7600
+2026-12-31T02:30:24.303260+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,13-13,0.55,0.56,0.5300
+2026-12-31T02:30:24.303260+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,1-0,0.66,0.69,0.5900
+2026-12-31T02:30:24.303260+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 15-14",,,
+2026-12-31T02:30:24.303260+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,0.39,0.42,
+2026-12-31T02:30:24.303260+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T02:30:24.303260+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.56,
+2026-12-31T02:30:24.303260+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.7,0.6900
+2026-12-31T02:30:39.075032+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,1-1,,,
+2026-12-31T02:30:39.075032+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,LIVE,,0-0,,,
+2026-12-31T02:30:39.075032+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,LIVE,,0-0,,,
+2026-12-31T02:30:39.075032+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 6-4",,,
+2026-12-31T02:30:39.075032+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,14-14,0.28,0.29,0.4600
+2026-12-31T02:30:39.075032+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,2-0,0.69,0.71,0.7000
+2026-12-31T02:30:39.075032+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 15-15",0.27,0.28,0.3500
+2026-12-31T02:30:53.610387+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,2-1,0.57,0.61,
+2026-12-31T02:30:53.610387+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,LIVE,,0-0,0.42,0.46,0.4000
+2026-12-31T02:30:53.610387+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,LIVE,,0-0,0.46,0.81,
+2026-12-31T02:30:53.610387+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 7-4",0.84,0.89,0.8600
+2026-12-31T02:30:53.610387+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S1,,14-15,,,
+2026-12-31T02:30:53.610387+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,3-0,,,
+2026-12-31T02:30:53.610387+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 15-15",,,
+2026-12-31T02:31:15.619310+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,3-1,0.52,0.69,
+2026-12-31T02:31:15.619310+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,LIVE,,0-0,0.38,0.51,0.5100
+2026-12-31T02:31:15.619310+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,LIVE,,0-0,0.47,0.61,
+2026-12-31T02:31:15.619310+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 8-5",0.84,0.87,0.8600
+2026-12-31T02:31:15.619310+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,0-0,0.08,0.92,
+2026-12-31T02:31:15.619310+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 0-0",0.28,0.29,0.2900
+2026-12-31T02:31:15.619310+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,3-2,0.65,0.66,0.6500
+2026-12-31T02:31:15.619310+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 15-16",0.27,0.28,0.2400
+2026-12-31T02:31:25.619461+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,3-1,0.52,0.69,
+2026-12-31T02:31:25.619461+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,5-2,0.43,0.54,0.5100
+2026-12-31T02:31:25.619461+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,2-4,0.37,0.63,
+2026-12-31T02:31:25.619461+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 8-6",0.82,0.83,0.8600
+2026-12-31T02:31:25.619461+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,1-1,,,
+2026-12-31T02:31:25.619461+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 0-0",,,
+2026-12-31T02:31:25.619461+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,4-2,,,
+2026-12-31T02:31:25.619461+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 16-16",,,
+2026-12-31T02:31:25.619461+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,0.39,0.41,
+2026-12-31T02:31:25.619461+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,0.42,0.44,0.4400
+2026-12-31T02:31:25.619461+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.56,
+2026-12-31T02:31:25.619461+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.7,0.6900
+2026-12-31T02:31:37.714596+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,4-1,,,
+2026-12-31T02:31:37.714596+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,6-2,,,
+2026-12-31T02:31:37.714596+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,2-6,,,
+2026-12-31T02:31:37.714596+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 8-8",,,
+2026-12-31T02:31:37.714596+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,2-1,0.08,0.92,
+2026-12-31T02:31:37.714596+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 0-0",0.28,0.29,0.2900
+2026-12-31T02:31:37.714596+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,4-3,0.56,0.61,0.6500
+2026-12-31T02:31:37.714596+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 17-16",0.18,0.19,0.2800
+2026-12-31T02:31:49.126678+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,5-1,0.7,0.78,
+2026-12-31T02:31:49.126678+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,7-2,0.6,0.63,0.6300
+2026-12-31T02:31:49.126678+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,2-7,0.26,0.52,
+2026-12-31T02:31:49.126678+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 9-8",0.76,0.78,0.8600
+2026-12-31T02:31:49.126678+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,4-1,,,
+2026-12-31T02:31:49.126678+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 0-0",,,
+2026-12-31T02:31:49.126678+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,4-4,,,
+2026-12-31T02:31:49.126678+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 17-17",,,
+2026-12-31T02:31:59.126827+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,5-2,0.6,0.77,
+2026-12-31T02:31:59.126827+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,8-3,0.61,0.65,0.6300
+2026-12-31T02:31:59.126827+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,3-7,,,
+2026-12-31T02:31:59.126827+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 9-9",0.75,0.86,0.8600
+2026-12-31T02:31:59.126827+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,4-2,0.08,0.92,
+2026-12-31T02:31:59.126827+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 0-0",0.28,0.29,0.2900
+2026-12-31T02:31:59.126827+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,4-4,0.56,0.61,0.6500
+2026-12-31T02:31:59.126827+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 17-18",,,
+2026-12-31T02:32:12.614861+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,5-2,0.56,0.73,
+2026-12-31T02:32:12.614861+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,8-4,0.58,0.63,0.6300
+2026-12-31T02:32:12.614861+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,4-7,0.37,0.49,
+2026-12-31T02:32:12.614861+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 9-10",0.74,0.76,0.7500
+2026-12-31T02:32:12.614861+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,4-2,,,
+2026-12-31T02:32:12.614861+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 0-1",,,
+2026-12-31T02:32:12.614861+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,5-4,,,
+2026-12-31T02:32:12.614861+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S2,,"8-11, 17-18",,,
+2026-12-31T02:32:22.615019+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-2,0.6,0.77,
+2026-12-31T02:32:22.615019+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,9-4,0.62,0.65,0.6300
+2026-12-31T02:32:22.615019+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,4-9,0.36,0.39,0.4200
+2026-12-31T02:32:22.615019+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 11-10",0.8,0.85,0.7500
+2026-12-31T02:32:22.615019+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,4-2,,,
+2026-12-31T02:32:22.615019+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 1-1",,,
+2026-12-31T02:32:22.615019+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,6-4,,,
+2026-12-31T02:32:22.615019+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-0",,,
+2026-12-31T02:32:33.986241+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-2,0.7,0.78,
+2026-12-31T02:32:33.986241+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,9-5,0.53,0.66,0.6300
+2026-12-31T02:32:33.986241+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,4-9,,,
+2026-12-31T02:32:33.986241+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 0-0",0.9,0.92,0.8900
+2026-12-31T02:32:33.986241+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,4-3,,,
+2026-12-31T02:32:33.986241+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 1-2",0.24,0.25,0.2500
+2026-12-31T02:32:33.986241+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,6-5,0.63,0.64,0.6600
+2026-12-31T02:32:33.986241+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-0",,,
+2026-12-31T02:32:33.986241+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,0.39,0.42,
+2026-12-31T02:32:33.986241+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,0.42,0.43,0.4400
+2026-12-31T02:32:33.986241+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.56,
+2026-12-31T02:32:33.986241+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.7,0.6900
+2026-12-31T02:32:49.244857+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-4,,,
+2026-12-31T02:32:49.244857+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,10-6,,,
+2026-12-31T02:32:49.244857+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,4-11,,,
+2026-12-31T02:32:49.244857+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 0-0",,,
+2026-12-31T02:32:49.244857+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,4-4,0.08,0.92,
+2026-12-31T02:32:49.244857+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 1-3",0.2,0.21,0.1900
+2026-12-31T02:32:49.244857+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,7-5,0.7,0.73,0.7100
+2026-12-31T02:32:49.244857+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-0",0.1,0.11,0.1000
+2026-12-31T02:33:03.602999+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-4,0.58,0.74,
+2026-12-31T02:33:03.602999+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,11-6,0.63,0.67,0.6300
+2026-12-31T02:33:03.602999+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,4-11,0.22,0.45,0.3900
+2026-12-31T02:33:03.602999+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 1-0",0.91,0.93,0.9100
+2026-12-31T02:33:03.602999+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,6-4,,,
+2026-12-31T02:33:03.602999+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 1-4",,,
+2026-12-31T02:33:03.602999+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,8-5,,,
+2026-12-31T02:33:03.602999+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-0",,,
+2026-12-31T02:33:13.603144+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-5,,,
+2026-12-31T02:33:13.603144+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,11-6,,,
+2026-12-31T02:33:13.603144+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S1,,4-11,0.22,0.41,0.3900
+2026-12-31T02:33:13.603144+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 2-0",0.92,0.94,0.9100
+2026-12-31T02:33:13.603144+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,7-5,0.08,0.92,
+2026-12-31T02:33:13.603144+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 2-4",,,
+2026-12-31T02:33:13.603144+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,9-5,,,
+2026-12-31T02:33:13.603144+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-0",0.09,0.11,0.1200
+2026-12-31T02:33:28.657967+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-6,0.6,0.67,
+2026-12-31T02:33:28.657967+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S1,,11-6,0.55,0.71,0.6300
+2026-12-31T02:33:28.657967+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 1-0",0.33,0.44,0.4000
+2026-12-31T02:33:28.657967+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 2-1",0.9,0.92,0.9100
+2026-12-31T02:33:28.657967+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,8-5,,,
+2026-12-31T02:33:28.657967+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 3-4",,,
+2026-12-31T02:33:28.657967+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S1,,10-5,,,
+2026-12-31T02:33:28.657967+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-0",,,
+2026-12-31T02:33:38.690452+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-7,0.52,0.57,
+2026-12-31T02:33:38.690452+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 0-2",0.51,0.66,0.6300
+2026-12-31T02:33:38.690452+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 1-2",0.29,0.4,0.4000
+2026-12-31T02:33:38.690452+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 2-2",0.88,0.91,0.9000
+2026-12-31T02:33:38.690452+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,9-5,0.08,0.92,
+2026-12-31T02:33:38.690452+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 4-5",0.2,0.21,0.2000
+2026-12-31T02:33:38.690452+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 0-0",0.77,0.78,0.7700
+2026-12-31T02:33:38.690452+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-0",0.08,0.09,0.1200
+2026-12-31T02:33:38.690452+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,,,
+2026-12-31T02:33:38.690452+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,,,
+2026-12-31T02:33:38.690452+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,,,
+2026-12-31T02:33:38.690452+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,,,
+2026-12-31T02:33:50.319534+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-8,0.47,0.53,
+2026-12-31T02:33:50.319534+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 0-2",0.48,0.65,0.6300
+2026-12-31T02:33:50.319534+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 1-3",0.16,0.36,0.2000
+2026-12-31T02:33:50.319534+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 2-3",0.88,0.92,0.9000
+2026-12-31T02:33:50.319534+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,9-6,,,
+2026-12-31T02:33:50.319534+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 4-6",,,
+2026-12-31T02:33:50.319534+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 0-0",,,
+2026-12-31T02:33:50.319534+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-1",,,
+2026-12-31T02:34:03.694617+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-8,,,
+2026-12-31T02:34:03.694617+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 0-4",,,
+2026-12-31T02:34:03.694617+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 2-3",,,
+2026-12-31T02:34:03.694617+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 4-3",,,
+2026-12-31T02:34:03.694617+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 0-0",0.09,0.96,0.9200
+2026-12-31T02:34:03.694617+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 5-6",0.23,0.24,0.2300
+2026-12-31T02:34:03.694617+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 0-0",0.77,0.78,0.7700
+2026-12-31T02:34:03.694617+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 0-2",0.09,0.11,0.0800
+2026-12-31T02:34:15.141903+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-9,,,
+2026-12-31T02:34:15.141903+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 1-4",,,
+2026-12-31T02:34:15.141903+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 2-3",,,
+2026-12-31T02:34:15.141903+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 4-4",,,
+2026-12-31T02:34:15.141903+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 0-0",0.91,0.96,0.9200
+2026-12-31T02:34:15.141903+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 5-7",0.28,0.29,0.2600
+2026-12-31T02:34:15.141903+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 0-0",0.77,0.78,0.7800
+2026-12-31T02:34:15.141903+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 1-2",0.12,0.13,0.1200
+2026-12-31T02:34:29.490704+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,7-10,0.34,0.36,0.4200
+2026-12-31T02:34:29.490704+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 1-5",0.43,0.55,0.6300
+2026-12-31T02:34:29.490704+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 3-4",0.24,0.41,0.2000
+2026-12-31T02:34:29.490704+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 5-4",0.94,0.96,0.9400
+2026-12-31T02:34:29.490704+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 1-0",,,
+2026-12-31T02:34:29.490704+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 6-7",,,
+2026-12-31T02:34:29.490704+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 0-0",,,
+2026-12-31T02:34:29.490704+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 3-2",,,
+2026-12-31T02:34:41.360314+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,8-10,0.31,0.44,0.4100
+2026-12-31T02:34:41.360314+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 2-5",0.5,0.54,0.6300
+2026-12-31T02:34:41.360314+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 3-5",0.23,0.27,0.2000
+2026-12-31T02:34:41.360314+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 7-4",0.95,0.96,0.9400
+2026-12-31T02:34:41.360314+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 1-1",,,
+2026-12-31T02:34:41.360314+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 7-7",,,
+2026-12-31T02:34:41.360314+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 0-0",,,
+2026-12-31T02:34:41.360314+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 4-2",,,
+2026-12-31T02:34:41.360314+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,pre,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,False,,,0-0,,,
+2026-12-31T02:34:41.360314+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,pre,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,False,,,0-0,,,
+2026-12-31T02:34:41.360314+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,,,
+2026-12-31T02:34:41.360314+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,,,
+2026-12-31T02:35:00.532219+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,10-10,0.54,0.58,0.5600
+2026-12-31T02:35:00.532219+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 3-6",,,
+2026-12-31T02:35:00.532219+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 5-5",0.28,0.41,0.2000
+2026-12-31T02:35:00.532219+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 8-5",0.95,0.97,0.9600
+2026-12-31T02:35:00.532219+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 2-2",0.91,0.96,0.9200
+2026-12-31T02:35:00.532219+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 8-8",0.26,0.34,0.3100
+2026-12-31T02:35:00.532219+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 1-0",0.82,0.83,0.7700
+2026-12-31T02:35:00.532219+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 5-2",,,
+2026-12-31T02:35:24.550602+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,11-10,,,
+2026-12-31T02:35:24.550602+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 5-6",0.57,0.62,0.6300
+2026-12-31T02:35:24.550602+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 6-7",0.2,0.38,0.2000
+2026-12-31T02:35:24.550602+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 10-6",0.97,0.98,0.9700
+2026-12-31T02:35:24.550602+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 2-3",0.87,0.93,0.9100
+2026-12-31T02:35:24.550602+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S2,,"14-16, 10-8",0.42,0.43,0.4300
+2026-12-31T02:35:24.550602+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 3-0",0.85,0.88,0.8300
+2026-12-31T02:35:24.550602+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,1-0,,,
+2026-12-31T02:35:24.550602+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 6-2",,,
+2026-12-31T02:35:39.131645+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,11-11,0.42,0.56,0.6200
+2026-12-31T02:35:39.131645+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 6-6",0.56,0.69,0.6300
+2026-12-31T02:35:39.131645+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 6-9",0.06,0.28,0.2000
+2026-12-31T02:35:39.131645+00:00,ttelite-sr78278984,aec-ttelite-sr78278984,live,2026-12-31T02:25:00Z,Slawomir Pabjanczyk,Krzysztof Malcher,True,LIVE,,"11-4, 12-10, 11-6",0.99,,0.9900
+2026-12-31T02:35:39.131645+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 2-5",,,
+2026-12-31T02:35:39.131645+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 0-0",,,
+2026-12-31T02:35:39.131645+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 3-1",,,
+2026-12-31T02:35:39.131645+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,1-1,,,
+2026-12-31T02:35:39.131645+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 7-3",0.22,0.23,0.2200
+2026-12-31T02:35:53.759917+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,11-11,0.44,0.6,0.6200
+2026-12-31T02:35:53.759917+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 6-7",0.51,0.64,0.6200
+2026-12-31T02:35:53.759917+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 6-10",0.13,0.25,0.1300
+2026-12-31T02:35:53.759917+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 2-6",0.06,0.94,0.9100
+2026-12-31T02:35:53.759917+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,0-0,,,
+2026-12-31T02:35:53.759917+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 0-0",,,
+2026-12-31T02:35:53.759917+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 5-1",,,
+2026-12-31T02:35:53.759917+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,2-2,,,
+2026-12-31T02:35:53.759917+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 8-3",0.22,0.23,0.2200
+2026-12-31T02:35:53.759917+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,,,
+2026-12-31T02:35:53.759917+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,,,
+2026-12-31T02:35:53.759917+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,,NS,,,,,
+2026-12-31T02:35:53.759917+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,,,
+2026-12-31T02:36:13.078989+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,12-11,,,
+2026-12-31T02:36:13.078989+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 7-8",,,
+2026-12-31T02:36:13.078989+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 7-11",0.12,0.15,0.1300
+2026-12-31T02:36:13.078989+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-8",,,
+2026-12-31T02:36:13.078989+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,1-0,0.15,0.69,
+2026-12-31T02:36:13.078989+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 0-0",0.46,0.47,0.4700
+2026-12-31T02:36:13.078989+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 6-1",0.89,0.9,0.9000
+2026-12-31T02:36:13.078989+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,3-2,0.49,0.5,0.4500
+2026-12-31T02:36:13.078989+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-4",,,
+2026-12-31T02:36:35.721528+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,12-12,0.43,0.58,0.5600
+2026-12-31T02:36:35.721528+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 8-10",0.48,0.58,0.6200
+2026-12-31T02:36:35.721528+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 7-11",0.12,0.13,0.1300
+2026-12-31T02:36:35.721528+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-10",0.07,0.73,0.9100
+2026-12-31T02:36:35.721528+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,2-0,,,
+2026-12-31T02:36:35.721528+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 0-0",,,
+2026-12-31T02:36:35.721528+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 6-3",,,
+2026-12-31T02:36:35.721528+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,5-2,,,
+2026-12-31T02:36:35.721528+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-5",0.2,0.21,0.2000
+2026-12-31T02:36:47.136599+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,12-12,0.42,0.6,0.5600
+2026-12-31T02:36:47.136599+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 8-10",0.43,0.6,0.6200
+2026-12-31T02:36:47.136599+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 7-11",0.12,0.13,0.1300
+2026-12-31T02:36:47.136599+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 0-0",0.07,0.73,0.9100
+2026-12-31T02:36:47.136599+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,2-1,,,
+2026-12-31T02:36:47.136599+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 0-0",,,
+2026-12-31T02:36:47.136599+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 6-4",,,
+2026-12-31T02:36:47.136599+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,6-2,,,
+2026-12-31T02:36:47.136599+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",0.2,0.21,0.2000
+2026-12-31T02:36:58.955343+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,12-14,0.33,0.55,0.5600
+2026-12-31T02:36:58.955343+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 9-10",0.46,0.66,0.6200
+2026-12-31T02:36:58.955343+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S2,,"4-11, 7-11",0.12,0.13,0.1300
+2026-12-31T02:36:58.955343+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 0-0",0.07,0.73,0.9100
+2026-12-31T02:36:58.955343+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,2-2,,,
+2026-12-31T02:36:58.955343+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 1-0",,,
+2026-12-31T02:36:58.955343+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 7-4",,,
+2026-12-31T02:36:58.955343+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,8-2,,,
+2026-12-31T02:36:58.955343+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",0.2,0.21,0.2000
+2026-12-31T02:36:58.955343+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:36:58.955343+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.55,
+2026-12-31T02:36:58.955343+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,,NS,,,0.34,0.62,
+2026-12-31T02:36:58.955343+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,0.6900
+2026-12-31T02:37:13.807472+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,12-14,,,
+2026-12-31T02:37:13.807472+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 10-10",,,
+2026-12-31T02:37:13.807472+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 1-1",,,
+2026-12-31T02:37:13.807472+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 1-0",,,
+2026-12-31T02:37:13.807472+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,2-2,0.36,0.54,
+2026-12-31T02:37:13.807472+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 1-1",,,
+2026-12-31T02:37:13.807472+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 8-4",0.91,0.93,0.9300
+2026-12-31T02:37:13.807472+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S1,,10-3,0.67,0.68,0.6800
+2026-12-31T02:37:13.807472+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",0.2,0.21,0.2100
+2026-12-31T02:37:37.811068+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,12-14,0.23,0.37,0.5600
+2026-12-31T02:37:37.811068+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 11-11",0.54,0.71,0.6200
+2026-12-31T02:37:37.811068+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 3-1",0.08,0.26,0.1800
+2026-12-31T02:37:37.811068+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 3-0",0.78,0.86,0.9100
+2026-12-31T02:37:37.811068+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,3-3,,,
+2026-12-31T02:37:37.811068+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 3-2",,,
+2026-12-31T02:37:37.811068+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S2,,"11-5, 10-4",,,
+2026-12-31T02:37:37.811068+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 0-0",,,
+2026-12-31T02:37:37.811068+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",0.2,0.21,0.2100
+2026-12-31T02:37:47.860258+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S1,,12-14,0.23,0.37,0.5600
+2026-12-31T02:37:47.860258+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 11-12",0.54,0.6,0.6200
+2026-12-31T02:37:47.860258+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 4-1",0.1,0.22,0.1800
+2026-12-31T02:37:47.860258+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 4-0",0.81,0.83,0.9100
+2026-12-31T02:37:47.860258+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,3-3,,,
+2026-12-31T02:37:47.860258+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 3-2",,,
+2026-12-31T02:37:47.860258+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 0-0",,,
+2026-12-31T02:37:47.860258+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 0-0",,,
+2026-12-31T02:37:47.860258+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",0.2,0.21,0.2100
+2026-12-31T02:38:02.279998+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 1-0",0.27,0.39,0.5600
+2026-12-31T02:38:02.279998+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 12-12",0.6,0.69,0.6200
+2026-12-31T02:38:02.279998+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 5-1",0.13,0.27,0.1800
+2026-12-31T02:38:02.279998+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 5-1",0.82,0.86,0.9100
+2026-12-31T02:38:02.279998+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,3-4,0.36,0.55,
+2026-12-31T02:38:02.279998+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 3-3",0.53,0.54,0.5400
+2026-12-31T02:38:02.279998+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 0-0",0.93,0.94,0.9300
+2026-12-31T02:38:02.279998+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 0-0",,,
+2026-12-31T02:38:02.279998+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",,,
+2026-12-31T02:38:02.279998+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:38:02.279998+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.54,
+2026-12-31T02:38:02.279998+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,,NS,,,0.34,0.62,
+2026-12-31T02:38:02.279998+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,0.6900
+2026-12-31T02:38:26.652638+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 1-2",,,
+2026-12-31T02:38:26.652638+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 14-13",,,
+2026-12-31T02:38:26.652638+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 7-2",,,
+2026-12-31T02:38:26.652638+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 6-2",,,
+2026-12-31T02:38:26.652638+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,4-5,0.4,0.59,
+2026-12-31T02:38:26.652638+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 5-3",0.6,0.61,0.6300
+2026-12-31T02:38:26.652638+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 0-0",0.93,0.94,0.9300
+2026-12-31T02:38:26.652638+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 0-0",0.68,0.69,0.6800
+2026-12-31T02:38:26.652638+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",0.2,0.21,0.2000
+2026-12-31T02:38:48.886652+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 1-4",0.17,0.27,0.2200
+2026-12-31T02:38:48.886652+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 15-13",0.73,0.89,0.7100
+2026-12-31T02:38:48.886652+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 8-3",0.24,0.29,0.2800
+2026-12-31T02:38:48.886652+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 6-4",0.1,0.88,0.8600
+2026-12-31T02:38:48.886652+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,5-6,0.4,0.49,
+2026-12-31T02:38:48.886652+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 6-4",0.61,0.62,0.6100
+2026-12-31T02:38:48.886652+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 0-0",,,
+2026-12-31T02:38:48.886652+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 1-1",,,
+2026-12-31T02:38:48.886652+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 9-6",,,
+2026-12-31T02:39:00.561800+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 2-4",0.17,0.28,0.2200
+2026-12-31T02:39:00.561800+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 15-13",0.73,0.89,0.7100
+2026-12-31T02:39:00.561800+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 8-4",0.23,0.27,0.2800
+2026-12-31T02:39:00.561800+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 6-5",0.1,0.7,0.8600
+2026-12-31T02:39:00.561800+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,5-7,0.35,0.43,
+2026-12-31T02:39:00.561800+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 7-5",,,
+2026-12-31T02:39:00.561800+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 0-0",,,
+2026-12-31T02:39:00.561800+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 2-1",,,
+2026-12-31T02:39:00.561800+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S3,,"8-11, 17-19, 10-6",,,
+2026-12-31T02:39:12.077449+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 3-4",,,
+2026-12-31T02:39:12.077449+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S2,,"11-6, 15-13",,,
+2026-12-31T02:39:12.077449+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 10-4",,,
+2026-12-31T02:39:12.077449+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 7-6",,,
+2026-12-31T02:39:12.077449+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,5-8,0.35,0.41,0.3800
+2026-12-31T02:39:12.077449+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 8-5",0.57,0.58,0.6400
+2026-12-31T02:39:12.077449+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 0-2",0.89,0.9,0.9400
+2026-12-31T02:39:12.077449+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 2-3",0.61,0.68,0.6500
+2026-12-31T02:39:12.077449+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 0-0",0.22,0.23,0.2200
+2026-12-31T02:39:12.077449+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:39:12.077449+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.54,
+2026-12-31T02:39:12.077449+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,,NS,,,0.34,0.62,
+2026-12-31T02:39:12.077449+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,0.6900
+2026-12-31T02:39:42.347925+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 5-4",,,
+2026-12-31T02:39:42.347925+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 1-0",,,
+2026-12-31T02:39:42.347925+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S3,,"4-11, 7-11, 11-4",,,
+2026-12-31T02:39:42.347925+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 10-6",,,
+2026-12-31T02:39:42.347925+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,6-8,0.3,0.35,0.3800
+2026-12-31T02:39:42.347925+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 9-7",0.58,0.59,0.6400
+2026-12-31T02:39:42.347925+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 2-3",0.92,0.94,0.9400
+2026-12-31T02:39:42.347925+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 3-5",0.53,0.54,0.5900
+2026-12-31T02:39:42.347925+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 0-0",,,
+2026-12-31T02:40:07.607012+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 7-4",0.44,0.53,0.5000
+2026-12-31T02:40:07.607012+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 3-0",0.91,0.93,0.9300
+2026-12-31T02:40:07.607012+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 0-1",0.21,0.33,0.2800
+2026-12-31T02:40:07.607012+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 0-0",0.83,0.89,0.8600
+2026-12-31T02:40:07.607012+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,6-9,0.34,0.38,0.3800
+2026-12-31T02:40:07.607012+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 9-8",,,
+2026-12-31T02:40:07.607012+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 4-3",,,
+2026-12-31T02:40:07.607012+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 3-7",,,
+2026-12-31T02:40:07.607012+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 0-0",,,
+2026-12-31T02:40:19.360746+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 8-4",0.49,0.57,0.5400
+2026-12-31T02:40:19.360746+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 3-1",0.92,0.94,0.9300
+2026-12-31T02:40:19.360746+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 1-1",0.26,0.32,0.2800
+2026-12-31T02:40:19.360746+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 0-0",0.83,0.89,0.8600
+2026-12-31T02:40:19.360746+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,7-10,0.24,0.35,0.3300
+2026-12-31T02:40:19.360746+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S3,,"14-16, 11-8, 10-8",,,
+2026-12-31T02:40:19.360746+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 4-4",,,
+2026-12-31T02:40:19.360746+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 4-8",,,
+2026-12-31T02:40:19.360746+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 0-0",,,
+2026-12-31T02:40:19.360746+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:40:19.360746+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.46,0.63,
+2026-12-31T02:40:19.360746+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:40:19.360746+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.53,
+2026-12-31T02:40:19.360746+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,0.34,0.62,
+2026-12-31T02:40:19.360746+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,,NS,,,0.6,0.68,
+2026-12-31T02:40:19.360746+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,0.6900
+2026-12-31T02:40:19.360746+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:40:40.233626+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 10-4",,,
+2026-12-31T02:40:40.233626+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 5-2",,,
+2026-12-31T02:40:40.233626+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 1-2",,,
+2026-12-31T02:40:40.233626+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 1-0",,,
+2026-12-31T02:40:40.233626+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,9-10,0.27,0.33,0.3300
+2026-12-31T02:40:40.233626+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 0-0",0.74,0.75,0.7400
+2026-12-31T02:40:40.233626+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 6-4",0.96,0.97,0.9700
+2026-12-31T02:40:40.233626+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S2,,"11-3, 5-9",0.47,0.48,0.4700
+2026-12-31T02:40:40.233626+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 0-2",0.06,0.07,0.1100
+2026-12-31T02:41:08.630998+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 11-5",0.56,0.61,0.5700
+2026-12-31T02:41:08.630998+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 6-3",0.89,0.97,0.9600
+2026-12-31T02:41:08.630998+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 2-4",0.12,0.24,0.2800
+2026-12-31T02:41:08.630998+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 4-1",0.95,0.96,0.9400
+2026-12-31T02:41:08.630998+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 0-0",,,
+2026-12-31T02:41:08.630998+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 0-0",,,
+2026-12-31T02:41:08.630998+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 7-4",,,
+2026-12-31T02:41:08.630998+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 0-0",,,
+2026-12-31T02:41:08.630998+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 0-4",0.06,0.07,0.1100
+2026-12-31T02:41:20.171643+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 11-5",0.56,0.61,0.5700
+2026-12-31T02:41:20.171643+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 6-5",0.9,0.91,0.9600
+2026-12-31T02:41:20.171643+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 3-5",0.06,0.32,0.2800
+2026-12-31T02:41:20.171643+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 5-2",0.81,0.96,0.9400
+2026-12-31T02:41:20.171643+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 0-1",,,
+2026-12-31T02:41:20.171643+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 0-0",,,
+2026-12-31T02:41:20.171643+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 7-4",,,
+2026-12-31T02:41:20.171643+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 0-0",,,
+2026-12-31T02:41:20.171643+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 1-4",0.05,0.08,0.0700
+2026-12-31T02:41:20.171643+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:41:20.171643+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.46,0.62,
+2026-12-31T02:41:20.171643+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:41:20.171643+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.53,
+2026-12-31T02:41:20.171643+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,,,
+2026-12-31T02:41:20.171643+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,,NS,,,,,
+2026-12-31T02:41:20.171643+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,,,
+2026-12-31T02:41:20.171643+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:41:43.946068+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 11-5",0.56,0.61,0.5700
+2026-12-31T02:41:43.946068+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 7-5",0.91,0.95,0.9100
+2026-12-31T02:41:43.946068+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 5-5",0.31,0.35,0.2800
+2026-12-31T02:41:43.946068+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 6-3",0.21,0.95,0.9600
+2026-12-31T02:41:43.946068+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 1-3",,,
+2026-12-31T02:41:43.946068+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 0-0",,,
+2026-12-31T02:41:43.946068+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 7-4",,,
+2026-12-31T02:41:43.946068+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 0-0",,,
+2026-12-31T02:41:43.946068+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 1-5",0.07,0.11,0.0900
+2026-12-31T02:41:58.811608+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S2,,"12-14, 11-5",0.52,0.64,0.5700
+2026-12-31T02:41:58.811608+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 8-6",0.94,0.96,0.9100
+2026-12-31T02:41:58.811608+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 7-5",0.33,0.47,0.4600
+2026-12-31T02:41:58.811608+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 7-4",0.21,0.97,0.9600
+2026-12-31T02:41:58.811608+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 1-4",,,
+2026-12-31T02:41:58.811608+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 1-1",,,
+2026-12-31T02:41:58.811608+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 7-4",,,
+2026-12-31T02:41:58.811608+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 0-0",,,
+2026-12-31T02:41:58.811608+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 2-5",0.05,0.06,0.0900
+2026-12-31T02:42:10.389151+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 1-0",0.53,0.68,0.5700
+2026-12-31T02:42:10.389151+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 8-7",0.91,0.93,0.9100
+2026-12-31T02:42:10.389151+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 7-5",0.39,0.4,0.4600
+2026-12-31T02:42:10.389151+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 8-4",0.09,0.98,0.9700
+2026-12-31T02:42:10.389151+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 1-6",0.12,0.13,0.1400
+2026-12-31T02:42:10.389151+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 1-2",,,
+2026-12-31T02:42:10.389151+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 9-4",,,
+2026-12-31T02:42:10.389151+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 0-0",,,
+2026-12-31T02:42:10.389151+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 2-5",,,
+2026-12-31T02:42:20.389305+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 1-0",0.54,0.67,0.5700
+2026-12-31T02:42:20.389305+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 8-7",,,
+2026-12-31T02:42:20.389305+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 8-5",0.42,0.56,0.4800
+2026-12-31T02:42:20.389305+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 9-5",0.09,0.98,0.9700
+2026-12-31T02:42:20.389305+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 1-7",,,
+2026-12-31T02:42:20.389305+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 1-3",,,
+2026-12-31T02:42:20.389305+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 10-4",,,
+2026-12-31T02:42:20.389305+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 1-0",0.58,0.64,0.4800
+2026-12-31T02:42:20.389305+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 2-6",0.11,0.12,0.0900
+2026-12-31T02:42:20.389305+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:42:20.389305+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.46,0.62,
+2026-12-31T02:42:20.389305+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:42:20.389305+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.49,0.53,
+2026-12-31T02:42:20.389305+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,0.34,0.62,
+2026-12-31T02:42:20.389305+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,,NS,,,0.6,0.68,
+2026-12-31T02:42:20.389305+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,,,
+2026-12-31T02:42:20.389305+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:42:56.574416+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 2-1",0.57,0.68,0.5700
+2026-12-31T02:42:56.574416+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 10-9",0.93,0.95,0.9300
+2026-12-31T02:42:56.574416+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 9-6",0.46,0.55,0.5000
+2026-12-31T02:42:56.574416+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 11-7",0.99,,0.9900
+2026-12-31T02:42:56.574416+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-8",0.07,0.11,0.1100
+2026-12-31T02:42:56.574416+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 3-4",0.64,0.65,0.6500
+2026-12-31T02:42:56.574416+00:00,setkameua-krovit-voryar-2026-12-31,aec-setkameua-krovit-voryar-2026-12-31,live,2026-12-31T02:30:00Z,Krokhmal Vitalii,Vorsulyak Yaroslav,True,S3,,"11-5, 11-4, 10-6",,,
+2026-12-31T02:42:56.574416+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 3-2",,,
+2026-12-31T02:42:56.574416+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 4-7",,,
+2026-12-31T02:43:08.442395+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 3-1",0.64,0.72,0.5700
+2026-12-31T02:43:08.442395+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 10-9",0.92,0.97,0.9500
+2026-12-31T02:43:08.442395+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 9-8",0.32,0.51,0.5000
+2026-12-31T02:43:08.442395+00:00,ttelite-sr78279562,aec-ttelite-sr78279562,live,2026-12-31T02:30:00Z,Andriej Fomin,Zenon Machon,True,LIVE,,"11-6, 3-11, 11-7, 11-7",0.99,,0.9900
+2026-12-31T02:43:08.442395+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-10",,,
+2026-12-31T02:43:08.442395+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 3-5",,,
+2026-12-31T02:43:08.442395+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 4-2",,,
+2026-12-31T02:43:08.442395+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 4-7",,,
+2026-12-31T02:43:20.145766+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 4-1",0.7,0.75,0.5700
+2026-12-31T02:43:20.145766+00:00,czechligapro-id2503634978276942,aec-czechligapro-id2503634978276942,live,2026-12-31T02:30:00Z,Tomas Kulhanek,Vladimir Postelt,True,S3,,"11-6, 15-13, 11-9",0.99,,0.9900
+2026-12-31T02:43:20.145766+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 9-8",0.26,0.56,0.5000
+2026-12-31T02:43:20.145766+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 0-0",0.07,0.09,0.1100
+2026-12-31T02:43:20.145766+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 4-5",,,
+2026-12-31T02:43:20.145766+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 4-4",,,
+2026-12-31T02:43:20.145766+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 4-8",,,
+2026-12-31T02:43:30.145913+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 5-1",0.75,0.77,0.5700
+2026-12-31T02:43:30.145913+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 9-9",,,
+2026-12-31T02:43:30.145913+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 0-0",0.07,0.09,0.1100
+2026-12-31T02:43:30.145913+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 4-6",0.68,0.69,0.6300
+2026-12-31T02:43:30.145913+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 4-4",,,
+2026-12-31T02:43:30.145913+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 4-8",,,
+2026-12-31T02:43:30.145913+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:43:30.145913+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.46,0.62,
+2026-12-31T02:43:30.145913+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:43:30.145913+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,,,0-0,0.51,0.54,
+2026-12-31T02:43:30.145913+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,,,
+2026-12-31T02:43:30.145913+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,,NS,,,,,
+2026-12-31T02:43:30.145913+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,,,
+2026-12-31T02:43:30.145913+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:43:54.393172+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 6-1",0.75,0.82,0.5700
+2026-12-31T02:43:54.393172+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 10-9",0.26,0.53,0.4100
+2026-12-31T02:43:54.393172+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 0-0",0.07,0.12,0.0900
+2026-12-31T02:43:54.393172+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 5-7",0.68,0.69,0.6300
+2026-12-31T02:43:54.393172+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 6-4",,,
+2026-12-31T02:43:54.393172+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 5-10",0.01,0.02,0.0100
+2026-12-31T02:44:04.393317+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 6-2",0.73,0.8,0.5700
+2026-12-31T02:44:04.393317+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 11-9",0.44,0.54,0.5300
+2026-12-31T02:44:04.393317+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 1-0",0.09,0.13,0.0900
+2026-12-31T02:44:04.393317+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 6-7",0.62,0.63,0.6300
+2026-12-31T02:44:04.393317+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 7-4",0.69,0.7,0.5700
+2026-12-31T02:44:04.393317+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 6-10",,0.02,0.0100
+2026-12-31T02:44:14.393479+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 6-2",0.73,0.8,0.5700
+2026-12-31T02:44:14.393479+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 11-9",0.42,0.54,0.5300
+2026-12-31T02:44:14.393479+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 2-0",0.08,0.15,0.0900
+2026-12-31T02:44:14.393479+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 6-7",0.62,0.63,0.6300
+2026-12-31T02:44:14.393479+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 8-4",,,
+2026-12-31T02:44:14.393479+00:00,setkameua-tebyar-stoole-2026-12-31,aec-setkameua-tebyar-stoole-2026-12-31,live,2026-12-31T02:15:00Z,Tebenko Yaroslav,Storozhenko Oleksandr,True,S4,,"8-11, 17-19, 11-6, 6-10",,,
+2026-12-31T02:44:26.041096+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 6-2",0.79,0.8,0.5700
+2026-12-31T02:44:26.041096+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 11-9",0.42,0.54,0.5300
+2026-12-31T02:44:26.041096+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 3-0",0.12,0.17,0.0900
+2026-12-31T02:44:26.041096+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 6-8",0.67,0.68,0.6600
+2026-12-31T02:44:26.041096+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 9-4",,,
+2026-12-31T02:44:36.073022+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 7-2",0.76,0.82,0.5700
+2026-12-31T02:44:36.073022+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S4,,"4-11, 7-11, 11-4, 11-9",0.42,0.54,0.5300
+2026-12-31T02:44:36.073022+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 4-0",0.11,0.17,0.1300
+2026-12-31T02:44:36.073022+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 7-8",0.75,0.76,0.6000
+2026-12-31T02:44:36.073022+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 9-5",,,
+2026-12-31T02:44:36.073022+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:44:36.073022+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.65,
+2026-12-31T02:44:36.073022+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:44:36.073022+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,pre,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,False,ENDED,,0-0,0.49,0.71,
+2026-12-31T02:44:36.073022+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,0.34,0.62,
+2026-12-31T02:44:36.073022+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,,NS,,,0.59,0.67,
+2026-12-31T02:44:36.073022+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,pre,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,False,,,0-0,0.67,0.68,0.6900
+2026-12-31T02:44:36.073022+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,0.66,0.78,0.6500
+2026-12-31T02:44:50.748807+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 8-2",,,
+2026-12-31T02:44:50.748807+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 1-0",,,
+2026-12-31T02:44:50.748807+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 5-0",,,
+2026-12-31T02:44:50.748807+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 8-8",,,
+2026-12-31T02:44:50.748807+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 9-7",0.66,0.67,0.6700
+2026-12-31T02:45:02.248624+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 9-2",0.81,0.85,0.5700
+2026-12-31T02:45:02.248624+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 1-1",0.51,0.53,0.5100
+2026-12-31T02:45:02.248624+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 5-1",0.15,0.19,0.2100
+2026-12-31T02:45:02.248624+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 8-9",0.76,0.77,0.7500
+2026-12-31T02:45:02.248624+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 9-8",,,
+2026-12-31T02:45:12.248770+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 10-2",0.77,0.87,0.5700
+2026-12-31T02:45:12.248770+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 1-1",0.42,0.61,0.5300
+2026-12-31T02:45:12.248770+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 6-2",0.14,0.19,0.2100
+2026-12-31T02:45:12.248770+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 9-9",0.67,0.85,0.7600
+2026-12-31T02:45:12.248770+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 10-8",,,
+2026-12-31T02:45:23.565992+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 10-2",,,
+2026-12-31T02:45:23.565992+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 2-1",0.56,0.63,0.6200
+2026-12-31T02:45:23.565992+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 7-2",0.16,0.2,0.2100
+2026-12-31T02:45:23.565992+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S4,,"14-16, 11-8, 11-8, 9-10",0.62,0.68,0.6500
+2026-12-31T02:45:23.565992+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S3,,"11-3, 5-11, 10-9",0.72,0.73,0.7200
+2026-12-31T02:45:38.468639+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 11-2",0.83,0.87,0.5700
+2026-12-31T02:45:38.468639+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 4-1",0.74,0.79,0.6200
+2026-12-31T02:45:38.468639+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 7-2",0.17,0.18,0.2100
+2026-12-31T02:45:38.468639+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 0-0",0.52,0.53,0.5500
+2026-12-31T02:45:38.468639+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 0-0",,,
+2026-12-31T02:45:38.468639+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,1-1,,,
+2026-12-31T02:45:38.468639+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:45:38.468639+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.64,
+2026-12-31T02:45:38.468639+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:45:38.468639+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T02:45:38.468639+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,0.34,0.62,
+2026-12-31T02:45:38.468639+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,0.59,0.68,
+2026-12-31T02:45:38.468639+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,0.66,0.79,0.6500
+2026-12-31T02:45:50.249921+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 11-2",,,
+2026-12-31T02:45:50.249921+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 5-1",,,
+2026-12-31T02:45:50.249921+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 7-4",,,
+2026-12-31T02:45:50.249921+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 0-0",,,
+2026-12-31T02:45:50.249921+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 0-0",0.72,0.73,0.7200
+2026-12-31T02:45:50.249921+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,3-1,0.6,0.77,
+2026-12-31T02:46:04.584930+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 11-2",0.83,0.87,0.5700
+2026-12-31T02:46:04.584930+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 5-2",0.77,0.82,0.6200
+2026-12-31T02:46:04.584930+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 8-4",0.15,0.18,0.2100
+2026-12-31T02:46:04.584930+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 0-0",0.51,0.52,0.5200
+2026-12-31T02:46:04.584930+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 0-0",,,
+2026-12-31T02:46:04.584930+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,4-1,,,
+2026-12-31T02:46:16.078251+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 11-2",0.83,0.87,0.5700
+2026-12-31T02:46:16.078251+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 6-2",0.86,0.88,0.6200
+2026-12-31T02:46:16.078251+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 8-5",0.13,0.16,0.1300
+2026-12-31T02:46:16.078251+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 0-0",0.51,0.52,0.5200
+2026-12-31T02:46:16.078251+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 0-0",,,
+2026-12-31T02:46:16.078251+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,5-2,,,
+2026-12-31T02:46:26.078402+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 11-2",0.83,0.87,0.5700
+2026-12-31T02:46:26.078402+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 6-3",0.75,0.9,0.6200
+2026-12-31T02:46:26.078402+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 8-6",0.14,0.19,0.1300
+2026-12-31T02:46:26.078402+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 0-0",0.51,0.52,0.5200
+2026-12-31T02:46:26.078402+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 0-0",,,
+2026-12-31T02:46:26.078402+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,6-2,,,
+2026-12-31T02:46:36.078573+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S3,,"12-14, 11-5, 11-2",,,
+2026-12-31T02:46:36.078573+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 8-3",,,
+2026-12-31T02:46:36.078573+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 9-6",0.16,0.22,0.1300
+2026-12-31T02:46:36.078573+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 0-0",0.51,0.52,0.5200
+2026-12-31T02:46:36.078573+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 0-0",0.68,0.69,0.7300
+2026-12-31T02:46:36.078573+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,7-2,0.78,0.82,
+2026-12-31T02:46:51.165494+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 1-1",0.82,0.84,0.7500
+2026-12-31T02:46:51.165494+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 9-3",0.97,0.99,0.9800
+2026-12-31T02:46:51.165494+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 10-7",0.14,0.22,0.1300
+2026-12-31T02:46:51.165494+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 1-0",0.51,0.52,0.6000
+2026-12-31T02:46:51.165494+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 0-1",,,
+2026-12-31T02:46:51.165494+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,8-3,,,
+2026-12-31T02:46:51.165494+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:46:51.165494+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.64,
+2026-12-31T02:46:51.165494+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:46:51.165494+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T02:46:51.165494+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,,,
+2026-12-31T02:46:51.165494+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,,,
+2026-12-31T02:46:51.165494+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:47:11.933811+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 1-2",0.78,0.87,0.7500
+2026-12-31T02:47:11.933811+00:00,czechligapro-id2503634978276954,aec-czechligapro-id2503634978276954,live,2026-12-31T02:30:00Z,Martin Sochor,Marek Placek,True,S5,,"4-11, 7-11, 11-4, 11-9, 10-4",,,
+2026-12-31T02:47:11.933811+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 0-0",0.18,0.22,0.1700
+2026-12-31T02:47:11.933811+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-1",0.51,0.52,0.5300
+2026-12-31T02:47:11.933811+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 1-2",,,
+2026-12-31T02:47:11.933811+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,9-5,,,
+2026-12-31T02:47:26.643908+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 1-2",0.74,0.84,0.7500
+2026-12-31T02:47:26.643908+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 0-0",0.25,0.27,0.2500
+2026-12-31T02:47:26.643908+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-3",0.33,0.48,0.4300
+2026-12-31T02:47:26.643908+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 1-4",0.51,0.52,0.6000
+2026-12-31T02:47:26.643908+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,9-6,0.79,0.8,
+2026-12-31T02:47:26.643908+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,0-0,0.67,0.73,0.7000
+2026-12-31T02:47:36.644088+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 2-2",0.82,0.86,0.7500
+2026-12-31T02:47:36.644088+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 1-0",0.2,0.3,0.2500
+2026-12-31T02:47:36.644088+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-4",0.31,0.32,0.3300
+2026-12-31T02:47:36.644088+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 1-6",0.5,0.51,0.6000
+2026-12-31T02:47:36.644088+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,10-6,,,
+2026-12-31T02:47:36.644088+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,1-0,,,
+2026-12-31T02:47:46.644237+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 3-2",0.86,0.88,0.8800
+2026-12-31T02:47:46.644237+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 1-0",0.15,0.26,0.2500
+2026-12-31T02:47:46.644237+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-4",0.22,0.23,0.3300
+2026-12-31T02:47:46.644237+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 2-6",0.5,0.55,0.5100
+2026-12-31T02:47:46.644237+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 0-0",0.78,0.82,0.7800
+2026-12-31T02:47:46.644237+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,1-2,0.65,0.66,0.7000
+2026-12-31T02:47:56.644385+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 4-2",0.87,0.92,0.8900
+2026-12-31T02:47:56.644385+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 1-2",0.11,0.2,0.2500
+2026-12-31T02:47:56.644385+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-5",0.22,0.23,0.2300
+2026-12-31T02:47:56.644385+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 2-6",0.53,0.6,0.5100
+2026-12-31T02:47:56.644385+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 1-0",0.77,0.82,0.7800
+2026-12-31T02:47:56.644385+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,2-2,0.59,0.65,0.7000
+2026-12-31T02:47:56.644385+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:47:56.644385+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.64,
+2026-12-31T02:47:56.644385+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:47:56.644385+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T02:47:56.644385+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,,,
+2026-12-31T02:47:56.644385+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,,,
+2026-12-31T02:47:56.644385+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:48:17.793063+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 4-2",0.87,0.93,0.8900
+2026-12-31T02:48:17.793063+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 1-3",0.15,0.18,0.2500
+2026-12-31T02:48:17.793063+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-5",0.16,0.29,0.2900
+2026-12-31T02:48:17.793063+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 3-7",0.55,0.56,0.5100
+2026-12-31T02:48:17.793063+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 2-1",0.77,0.82,0.7800
+2026-12-31T02:48:17.793063+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,2-4,0.58,0.64,0.6000
+2026-12-31T02:48:27.793217+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 4-2",0.87,0.94,0.9500
+2026-12-31T02:48:27.793217+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 2-3",0.18,0.22,0.2500
+2026-12-31T02:48:27.793217+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-5",0.16,0.29,0.2900
+2026-12-31T02:48:27.793217+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 4-7",0.59,0.6,0.5100
+2026-12-31T02:48:27.793217+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 3-2",0.78,0.81,0.8300
+2026-12-31T02:48:27.793217+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,4-4,0.66,0.72,0.6800
+2026-12-31T02:48:42.608825+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 4-2",0.87,0.94,0.9500
+2026-12-31T02:48:42.608825+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 3-4",0.15,0.18,0.1300
+2026-12-31T02:48:42.608825+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-5",0.16,0.29,0.2900
+2026-12-31T02:48:42.608825+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 5-7",0.55,0.65,0.6000
+2026-12-31T02:48:42.608825+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 4-3",0.8,0.82,0.8300
+2026-12-31T02:48:42.608825+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,6-4,,,
+2026-12-31T02:48:52.608990+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 4-2",,,
+2026-12-31T02:48:52.608990+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 3-4",0.09,0.13,0.1300
+2026-12-31T02:48:52.608990+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-5",0.16,0.29,0.2900
+2026-12-31T02:48:52.608990+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 5-7",0.62,0.69,0.6000
+2026-12-31T02:48:52.608990+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 4-4",,,
+2026-12-31T02:48:52.608990+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,7-4,,,
+2026-12-31T02:49:07.425658+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 4-2",0.87,0.95,0.8700
+2026-12-31T02:49:07.425658+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 3-5",0.12,0.17,0.1300
+2026-12-31T02:49:07.425658+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-5",0.14,0.19,0.1400
+2026-12-31T02:49:07.425658+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 6-8",0.53,0.54,0.6000
+2026-12-31T02:49:07.425658+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 5-4",0.8,0.84,0.8300
+2026-12-31T02:49:07.425658+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S1,,9-5,0.81,0.82,0.8100
+2026-12-31T02:49:07.425658+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,,,
+2026-12-31T02:49:07.425658+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.64,
+2026-12-31T02:49:07.425658+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.37,0.38,0.3800
+2026-12-31T02:49:07.425658+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,0.46,0.47,0.4600
+2026-12-31T02:49:07.425658+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,0.34,0.62,
+2026-12-31T02:49:07.425658+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,,,
+2026-12-31T02:49:07.425658+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:49:26.795630+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 5-3",0.87,0.93,0.8700
+2026-12-31T02:49:26.795630+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 4-5",0.14,0.18,0.2000
+2026-12-31T02:49:26.795630+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-7",0.08,0.09,0.0800
+2026-12-31T02:49:26.795630+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 6-10",0.47,0.5,0.6000
+2026-12-31T02:49:26.795630+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 6-5",0.83,0.85,0.8300
+2026-12-31T02:49:26.795630+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 0-0",0.82,0.83,0.8200
+2026-12-31T02:49:36.795773+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 5-3",0.88,0.96,0.8700
+2026-12-31T02:49:36.795773+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 5-6",0.08,0.11,0.2000
+2026-12-31T02:49:36.795773+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-7",0.07,0.08,0.0800
+2026-12-31T02:49:36.795773+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 6-10",0.5,0.51,0.6000
+2026-12-31T02:49:36.795773+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 7-5",,,
+2026-12-31T02:49:36.795773+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 0-0",,,
+2026-12-31T02:49:47.244998+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 6-3",0.89,0.97,0.8700
+2026-12-31T02:49:47.244998+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 5-7",0.06,0.08,0.2000
+2026-12-31T02:49:47.244998+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-7",0.07,0.08,0.0800
+2026-12-31T02:49:47.244998+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 7-10",0.54,0.55,0.6000
+2026-12-31T02:49:47.244998+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 7-6",0.83,0.85,0.8600
+2026-12-31T02:49:47.244998+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 0-0",,,
+2026-12-31T02:49:57.245155+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 7-3",0.88,0.97,0.8700
+2026-12-31T02:49:57.245155+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 5-8",0.08,0.11,0.2000
+2026-12-31T02:49:57.245155+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-7",0.07,0.08,0.0800
+2026-12-31T02:49:57.245155+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 8-10",0.51,0.58,0.6000
+2026-12-31T02:49:57.245155+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 8-6",0.9,0.92,0.8900
+2026-12-31T02:49:57.245155+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 0-0",,,
+2026-12-31T02:50:07.245313+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 7-3",0.93,0.97,0.8700
+2026-12-31T02:50:07.245313+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 5-8",0.12,0.16,0.2000
+2026-12-31T02:50:07.245313+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-7",0.07,0.08,0.0800
+2026-12-31T02:50:07.245313+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 8-10",0.58,0.65,0.6000
+2026-12-31T02:50:07.245313+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 9-6",,,
+2026-12-31T02:50:07.245313+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 0-0",0.82,0.83,0.8200
+2026-12-31T02:50:20.712829+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 7-3",,,
+2026-12-31T02:50:20.712829+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 7-8",0.06,0.11,0.2000
+2026-12-31T02:50:20.712829+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-7",0.07,0.08,0.0800
+2026-12-31T02:50:20.712829+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 9-10",0.65,0.86,0.7000
+2026-12-31T02:50:20.712829+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 10-7",0.91,0.92,0.8900
+2026-12-31T02:50:20.712829+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 0-0",,,
+2026-12-31T02:50:20.712829+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,
+2026-12-31T02:50:20.712829+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,,,
+2026-12-31T02:50:20.712829+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.35,0.36,0.3500
+2026-12-31T02:50:20.712829+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,,,
+2026-12-31T02:50:20.712829+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,,,
+2026-12-31T02:50:20.712829+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,,,
+2026-12-31T02:50:20.712829+00:00,ttelite-sr78278988,aec-ttelite-sr78278988,pre,2026-12-31T03:10:00Z,Michal Machelski,Krzysztof Malcher,,NS,,,,,
+2026-12-31T02:50:20.712829+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:50:48.890649+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 8-4",0.96,0.99,0.9900
+2026-12-31T02:50:48.890649+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 7-11",,0.01,0.0100
+2026-12-31T02:50:48.890649+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 2-8",0.04,0.1,0.0700
+2026-12-31T02:50:48.890649+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 10-11",0.73,0.74,0.6300
+2026-12-31T02:50:48.890649+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 10-9",0.92,0.94,0.8900
+2026-12-31T02:50:48.890649+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 3-0",0.89,0.92,0.8300
+2026-12-31T02:51:00.916357+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 9-4",0.98,,0.9900
+2026-12-31T02:51:00.916357+00:00,ttelite-sr78279096,aec-ttelite-sr78279096,live,2026-12-31T02:35:00Z,Kacper Adamus,Marian Lebek,True,LIVE,,"9-11, 3-11, 11-7, 7-11",,0.01,0.0100
+2026-12-31T02:51:00.916357+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 3-8",0.02,0.03,0.0200
+2026-12-31T02:51:00.916357+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 11-11",0.86,0.87,0.8600
+2026-12-31T02:51:00.916357+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 0-0",0.92,0.94,0.8900
+2026-12-31T02:51:00.916357+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 3-0",0.87,0.9,0.8300
+2026-12-31T02:51:10.916515+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 9-4",,,
+2026-12-31T02:51:10.916515+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 3-9",,,
+2026-12-31T02:51:10.916515+00:00,setkameua-polmyk-fommyk-2026-12-31,aec-setkameua-polmyk-fommyk-2026-12-31,live,2026-12-31T02:35:00Z,Polysynskyi Mykola,Fomin Mykyta,True,S4,,"11-3, 5-11, 11-9, 12-11",,,
+2026-12-31T02:51:10.916515+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 1-0",,,
+2026-12-31T02:51:10.916515+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 3-1",0.89,0.9,0.8300
+2026-12-31T02:51:25.380109+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-4",0.98,,0.9900
+2026-12-31T02:51:25.380109+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 4-9",0.06,0.07,0.0600
+2026-12-31T02:51:25.380109+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 3-0",0.93,0.96,0.9400
+2026-12-31T02:51:25.380109+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 4-2",0.89,0.9,0.8300
+2026-12-31T02:51:25.380109+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,,,
+2026-12-31T02:51:25.380109+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,,,
+2026-12-31T02:51:25.380109+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,,,
+2026-12-31T02:51:25.380109+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,,,
+2026-12-31T02:51:25.380109+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,0.34,0.62,
+2026-12-31T02:51:25.380109+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,0.61,0.63,
+2026-12-31T02:51:25.380109+00:00,ttelite-sr78278988,aec-ttelite-sr78278988,pre,2026-12-31T03:10:00Z,Michal Machelski,Krzysztof Malcher,,NS,,,0.47,0.52,0.5100
+2026-12-31T02:51:25.380109+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,0.66,0.81,0.6500
+2026-12-31T02:51:37.103839+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-5",0.94,,0.9900
+2026-12-31T02:51:37.103839+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 5-9",,,
+2026-12-31T02:51:37.103839+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 4-0",,,
+2026-12-31T02:51:37.103839+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 5-2",,,
+2026-12-31T02:51:51.622402+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-5",0.91,,0.9900
+2026-12-31T02:51:51.622402+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 6-9",0.11,0.12,0.1200
+2026-12-31T02:51:51.622402+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 5-1",0.96,0.98,0.9700
+2026-12-31T02:51:51.622402+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 6-3",0.92,0.93,0.9100
+2026-12-31T02:52:01.622546+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-6",0.93,,0.9900
+2026-12-31T02:52:01.622546+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 6-9",0.11,0.12,0.1200
+2026-12-31T02:52:01.622546+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 5-3",0.93,0.98,0.9700
+2026-12-31T02:52:01.622546+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 7-3",0.91,0.92,0.9300
+2026-12-31T02:52:11.622690+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-7",0.87,,0.9200
+2026-12-31T02:52:11.622690+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 6-9",0.11,0.12,0.1100
+2026-12-31T02:52:11.622690+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 5-4",0.93,0.97,0.9700
+2026-12-31T02:52:11.622690+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 7-4",0.92,0.93,0.9300
+2026-12-31T02:52:21.622855+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-8",0.89,0.91,0.8600
+2026-12-31T02:52:21.622855+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 6-9",0.11,0.12,0.1100
+2026-12-31T02:52:21.622855+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 5-4",0.95,0.97,0.9700
+2026-12-31T02:52:21.622855+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 8-4",0.91,0.92,0.9300
+2026-12-31T02:52:31.698855+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-8",0.89,0.91,0.9100
+2026-12-31T02:52:31.698855+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 6-9",0.02,0.07,0.0300
+2026-12-31T02:52:31.698855+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 6-5",0.95,0.97,0.9700
+2026-12-31T02:52:31.698855+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S2,,"11-5, 8-5",0.93,0.94,0.9300
+2026-12-31T02:52:31.698855+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,,,
+2026-12-31T02:52:31.698855+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,,,
+2026-12-31T02:52:31.698855+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,,,
+2026-12-31T02:52:31.698855+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,,,
+2026-12-31T02:52:31.698855+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,,,0-0,0.34,0.61,0.6200
+2026-12-31T02:52:31.698855+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,0.61,0.64,
+2026-12-31T02:52:31.698855+00:00,ttelite-sr78278988,aec-ttelite-sr78278988,pre,2026-12-31T03:10:00Z,Michal Machelski,Krzysztof Malcher,,NS,,,0.47,0.52,0.5100
+2026-12-31T02:52:31.698855+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,0.66,0.79,0.6500
+2026-12-31T02:52:45.003469+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-8",,,
+2026-12-31T02:52:45.003469+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 6-10",,,
+2026-12-31T02:52:45.003469+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 7-5",,,
+2026-12-31T02:52:45.003469+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 0-0",,,
+2026-12-31T02:52:56.527733+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-9",0.74,0.77,0.7700
+2026-12-31T02:52:56.527733+00:00,setkameua-cheart-makmyk-2026-12-31,aec-setkameua-cheart-makmyk-2026-12-31,live,2026-12-31T02:25:00Z,Chepurnyi Artem,Makienko Mykhailo,True,S5,,"14-16, 11-8, 11-8, 9-11, 7-10",,0.01,0.0100
+2026-12-31T02:52:56.527733+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 8-5",0.96,0.98,0.9700
+2026-12-31T02:52:56.527733+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 0-0",0.93,0.94,0.9300
+2026-12-31T02:53:06.527914+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-9",0.81,0.84,0.8100
+2026-12-31T02:53:06.527914+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 8-6",0.94,0.98,0.9700
+2026-12-31T02:53:06.527914+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 0-0",0.93,0.94,0.9300
+2026-12-31T02:53:16.528072+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 10-10",0.71,0.92,0.8400
+2026-12-31T02:53:16.528072+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 8-7",0.96,0.98,0.9700
+2026-12-31T02:53:16.528072+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 0-0",0.93,0.94,0.9300
+2026-12-31T02:53:26.528223+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 11-10",0.71,,0.7100
+2026-12-31T02:53:26.528223+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 9-7",0.96,0.99,0.9800
+2026-12-31T02:53:26.528223+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 0-0",0.93,0.94,0.9300
+2026-12-31T02:53:36.528375+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 11-11",0.71,,0.7100
+2026-12-31T02:53:36.528375+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 10-7",0.97,0.99,0.9800
+2026-12-31T02:53:36.528375+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 0-0",0.93,0.94,0.9300
+2026-12-31T02:53:36.528375+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,,,
+2026-12-31T02:53:36.528375+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.64,0.6400
+2026-12-31T02:53:36.528375+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,,,
+2026-12-31T02:53:36.528375+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,,,
+2026-12-31T02:53:36.528375+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,ENDED,,0-0,,,
+2026-12-31T02:53:36.528375+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,0.61,0.63,0.6400
+2026-12-31T02:53:36.528375+00:00,ttelite-sr78278988,aec-ttelite-sr78278988,pre,2026-12-31T03:10:00Z,Michal Machelski,Krzysztof Malcher,,NS,,,0.47,0.52,0.5200
+2026-12-31T02:53:36.528375+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,0.66,0.79,0.6500
+2026-12-31T02:53:46.843596+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 11-11",0.7,0.89,0.8100
+2026-12-31T02:53:46.843596+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 10-8",,,
+2026-12-31T02:53:46.843596+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 0-0",,,
+2026-12-31T02:53:56.843737+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 11-12",0.69,0.7,0.6900
+2026-12-31T02:53:56.843737+00:00,ttelite-sr78278986,aec-ttelite-sr78278986,live,2026-12-31T02:45:00Z,Jacek Oracz,Jakub Skorupa,True,LIVE,,"11-6, 11-9, 11-8",0.99,,0.9900
+2026-12-31T02:53:56.843737+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 1-0",0.96,0.97,0.9500
+2026-12-31T02:54:06.843878+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 11-12",0.72,0.74,0.8900
+2026-12-31T02:54:06.843878+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 2-0",0.94,0.95,0.9500
+2026-12-31T02:54:16.844044+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 11-12",0.71,0.72,0.7100
+2026-12-31T02:54:16.844044+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 2-2",0.93,0.94,0.9400
+2026-12-31T02:54:26.844196+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 12-12",0.72,0.82,0.7400
+2026-12-31T02:54:26.844196+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 2-3",0.93,0.95,0.9400
+2026-12-31T02:54:36.844347+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 12-12",0.69,0.89,0.6900
+2026-12-31T02:54:36.844347+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 3-3",0.95,0.96,0.9600
+2026-12-31T02:54:36.844347+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.58,0.5700
+2026-12-31T02:54:36.844347+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.64,0.6400
+2026-12-31T02:54:36.844347+00:00,setkameua-kovvea-plapav-2026-12-31,aec-setkameua-kovvea-plapav-2026-12-31,pre,2026-12-31T02:55:00Z,Kovalenko Veacheslav,Plakushchyi Pavel,False,,,0-0,0.36,0.37,0.3700
+2026-12-31T02:54:36.844347+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,0.46,0.47,0.4700
+2026-12-31T02:54:36.844347+00:00,ttelite-sr78279564,aec-ttelite-sr78279564,pre,2026-12-31T02:55:00Z,Arkadiusz Skupinski,Marcin Malcher,False,ENDED,,0-0,,,
+2026-12-31T02:54:36.844347+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,,,
+2026-12-31T02:54:36.844347+00:00,ttelite-sr78278988,aec-ttelite-sr78278988,pre,2026-12-31T03:10:00Z,Michal Machelski,Krzysztof Malcher,,NS,,,,,
+2026-12-31T02:54:36.844347+00:00,czechligapro-id2503634978315034,aec-czechligapro-id2503634978315034,pre,2026-12-31T03:00:00Z,Alesh Bayer,Milan Musil,False,,,0-0,,,
+2026-12-31T02:54:47.186445+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 12-13",0.62,0.82,0.7000
+2026-12-31T02:54:47.186445+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 5-3",0.95,0.97,0.9600
+2026-12-31T02:54:57.186611+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 13-13",0.81,0.84,0.8500
+2026-12-31T02:54:57.186611+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 5-4",0.96,0.97,0.9700
+2026-12-31T02:55:07.186734+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 13-14",0.62,0.84,0.7000
+2026-12-31T02:55:07.186734+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 6-4",0.97,0.98,0.9800
+2026-12-31T02:55:17.186875+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 13-14",0.62,0.81,0.6200
+2026-12-31T02:55:17.186875+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 8-4",0.98,0.99,0.9900
+2026-12-31T02:55:27.187059+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 13-15",0.57,0.6,0.5700
+2026-12-31T02:55:27.187059+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 8-5",0.96,0.98,0.9900
+2026-12-31T02:55:37.187234+00:00,czechligapro-id2503634978276906,aec-czechligapro-id2503634978276906,live,2026-12-31T02:30:00Z,Vojtech Stach,Leos Havrda,True,S4,,"12-14, 11-5, 11-2, 13-15",0.57,0.59,0.5800
+2026-12-31T02:55:37.187234+00:00,setkameua-shcdmy-mosvas-2026-12-31,aec-setkameua-shcdmy-mosvas-2026-12-31,live,2026-12-31T02:45:00Z,Shchegelskyi Dmytro,Moshovskyi Vasyl,True,S3,,"11-5, 11-5, 8-6",0.96,0.97,0.9700
+2026-12-31T02:55:37.187234+00:00,czechligapro-id2503634978277004,aec-czechligapro-id2503634978277004,pre,2026-12-31T03:00:00Z,David Mutl,Jiri Grohsgott,False,,,0-0,0.5,0.57,0.5700
+2026-12-31T02:55:37.187234+00:00,czechligapro-id2503634978285704,aec-czechligapro-id2503634978285704,pre,2026-12-31T03:00:00Z,Tomas Chvatal,Jiri Plachy,False,,,0-0,0.44,0.64,0.6400
+2026-12-31T02:55:37.187234+00:00,setkameua-sklmyk-perand-2026-12-31,aec-setkameua-sklmyk-perand-2026-12-31,pre,2026-12-31T03:05:00Z,Skliar Mykhailo,Peretiatko Andrii,False,,,0-0,0.46,0.47,0.4700
+2026-12-31T02:55:37.187234+00:00,ttelite-sr78279098,aec-ttelite-sr78279098,pre,2026-12-31T03:00:00Z,Mariusz Koczyba,Piotr Wiciok,False,,,0-0,0.61,0.64,0.6400
