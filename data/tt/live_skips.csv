@@ -1,3 +1,7 @@
 time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_price,reason
 2026-12-31T16:17:47.903732+00:00,match,setkawoua-bonole-shevik-2026-12-31,aec-setkawoua-bonole-shevik-2026-12-31,Shevchuk Viktoria,short,3,"9-11, 11-5, 0-0",0.6175,0.53,0.55,,paper only: league setkawoua
 2026-12-31T16:21:18.744591+00:00,match,setkameua-zinmyk-nazana-2026-12-31,aec-setkameua-zinmyk-nazana-2026-12-31,Nazarov Anatolii,short,3,"8-11, 11-9, 4-5",0.5819,0.55,0.54,,edge too small at the real price (3.2c)
+2026-12-31T16:40:35.177080+00:00,match,setkawoua-gorann-ivcole-2026-12-31,aec-setkawoua-gorann-ivcole-2026-12-31,Ivchenko Oleksandra,short,1,9-10,0.6841,0.59,0.61,,paper only: league setkawoua
+2026-12-31T16:41:08.408513+00:00,match,setkameua-marmak-kobvit-2026-12-31,aec-setkameua-marmak-kobvit-2026-12-31,Kobets Vitalii,short,4,"8-11, 8-11, 11-5, 9-9",0.7399,0.62,0.64,,price recheck: no book
+2026-12-31T16:42:06.385428+00:00,match,setkameua-sydvik-bolole-2026-12-31,aec-setkameua-sydvik-bolole-2026-12-31,Sydorchuk Viktor,long,4,"11-7, 4-11, 11-3, 10-10",0.6775,0.56,0.58,,price recheck: no book
+2026-12-31T16:54:18.866085+00:00,match,setkamemd-sivser-cassta-2026-12-31,aec-setkamemd-sivser-cassta-2026-12-31,Casapciuc Stanislav,short,2,"10-12, 8-10",0.8632,0.84,0.82,,edge too small at the real price (2.3c)
