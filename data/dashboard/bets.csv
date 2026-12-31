@@ -1557,10 +1557,27 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1556,Tennis edge,live,2026-12-31T10:19:11Z,2026-12-31,itf-olszak1-ciocca1-2026-12-31,Sam Olszakowski,0.56,-127,0.96,open,,
 1557,Tennis edge,paper,2026-12-31T10:19:11Z,2026-12-31,itf-olszak1-ciocca1-2026-12-31,Sam Olszakowski,0.56,-127,1,open,,
 1558,TT sets,paper,2026-12-31T10:19:59Z,2026-12-31,astatc-setkamecz-veiluk-vysmar-2026-12-31-sw1,Veigl Lukas,0.75,-300,1,lost,-1.0174,-1.0174
-1559,TT sets,paper,2026-12-31T10:29:28Z,2026-12-31,astatc-setkamecz-veiluk-vysmar-2026-12-31-sw3,Vyskocil Marek,0.7,-233,1,lost,-1.0209,-1.0209
-1560,TT match,paper,2026-12-31T10:31:54Z,2026-12-31,setkameua-sidser-shupav-2026-12-31,Shulhachyk Pavlo,0.51,-104,1,open,,
-1561,TT match,live,2026-12-31T10:31:55Z,2026-12-31,setkameua-sidser-shupav-2026-12-31,Shulhachyk Pavlo,0.51,-104,1.01,open,,
-1562,TT match,paper,2026-12-31T10:32:20Z,2026-12-31,setkameua-emeiho-volole-2026-12-31,Emets Ihor,0.54,-117,1,open,,
-1563,TT sets,paper,2026-12-31T10:32:44Z,2026-12-31,astatc-setkamecz-veiluk-vysmar-2026-12-31-sw4,Vyskocil Marek,0.57,-133,1,lost,-1.0299,-1.0299
-1564,Tennis edge,paper,2026-12-31T10:34:12Z,2026-12-31,itf-clarke6-djuric1-2026-12-31,Branko Djuric,0.64,-178,1,open,,
-1565,TT sets,live,2026-12-31T10:36:20Z,2026-12-31,astatc-setkameua-pruser-slomyk-2026-12-31-sw2,Slozka Mykola,0.54,-117,0.03,won,0.0221,0.8199
+1559,TT sets,paper,2026-12-31T10:20:31Z,2026-12-31,astatc-setkameua-emeiho-volole-2026-12-31-sw1,Emets Ihor,0.74,-285,1,lost,-1.0181,-1.0181
+1560,TT sets,paper,2026-12-31T10:29:28Z,2026-12-31,astatc-setkamecz-veiluk-vysmar-2026-12-31-sw3,Vyskocil Marek,0.7,-233,1,lost,-1.0209,-1.0209
+1561,TT match,paper,2026-12-31T10:31:54Z,2026-12-31,setkameua-sidser-shupav-2026-12-31,Shulhachyk Pavlo,0.51,-104,1,lost,-1.0341,-1.0341
+1562,TT match,live,2026-12-31T10:31:55Z,2026-12-31,setkameua-sidser-shupav-2026-12-31,Shulhachyk Pavlo,0.51,-104,1.01,lost,-1.0442,-1.0341
+1563,TT match,paper,2026-12-31T10:32:20Z,2026-12-31,setkameua-emeiho-volole-2026-12-31,Emets Ihor,0.54,-117,1,won,0.8199,0.8199
+1564,TT sets,paper,2026-12-31T10:32:44Z,2026-12-31,astatc-setkamecz-veiluk-vysmar-2026-12-31-sw4,Vyskocil Marek,0.57,-133,1,lost,-1.0299,-1.0299
+1565,Pre-match favs,paper,2026-12-31T10:33:26Z,2026-12-31,itf-nijboe1-aubrio1-2026-12-31,Ryan Nijboer,0.82,-456,1,won,0.207,0.207
+1566,Tennis edge,paper,2026-12-31T10:34:12Z,2026-12-31,itf-clarke6-djuric1-2026-12-31,Branko Djuric,0.64,-178,1,open,,
+1567,TT sets,paper,2026-12-31T10:36:19Z,2026-12-31,astatc-setkameua-pruser-slomyk-2026-12-31-sw2,Slozka Mykola,0.54,-117,1,won,0.8199,0.8199
+1568,TT sets,live,2026-12-31T10:36:20Z,2026-12-31,astatc-setkameua-pruser-slomyk-2026-12-31-sw2,Slozka Mykola,0.54,-117,0.03,won,0.0221,0.8199
+1569,TT sets,paper,2026-12-31T10:37:06Z,2026-12-31,astatc-setkameua-sidser-shupav-2026-12-31-sw2,Shulhachyk Pavlo,0.56,-127,1,won,0.7551,0.7551
+1570,TT sets,live,2026-12-31T10:37:07Z,2026-12-31,astatc-setkameua-sidser-shupav-2026-12-31-sw2,Shulhachyk Pavlo,0.56,-127,1.01,won,0.7654,0.7551
+1571,TT sets,paper,2026-12-31T10:37:08Z,2026-12-31,astatc-setkamecz-schfra-kalste-2026-12-31-sw1,Kalensky Stepan,0.54,-117,1,won,0.8199,0.8199
+1572,TT sets,paper,2026-12-31T10:40:01Z,2026-12-31,astatc-setkamecz-schfra-kalste-2026-12-31-sw2,Kalensky Stepan,0.6,-150,1,lost,-1.0278,-1.0278
+1573,BTC 5-min,live,2026-12-31T10:41:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1040z,Up (rule A),0.88,-733,0.98,won,0.1251,0.1281
+1574,TT match,paper,2026-12-31T10:41:07Z,2026-12-31,setkameua-kurole-hubmak-2026-12-31,Hubenko Maksym,0.73,-270,1,won,0.3511,0.3511
+1575,TT match,paper,2026-12-31T10:41:53Z,2026-12-31,setkameua-kotand-kovana-2026-12-31,Kotiash Andrii,0.57,-133,1,lost,-1.0299,-1.0299
+1576,TT sets,paper,2026-12-31T10:43:15Z,2026-12-31,astatc-setkameua-sidser-shupav-2026-12-31-sw3,Shulhachyk Pavlo,0.85,-567,1,won,0.166,0.166
+1577,TT sets,paper,2026-12-31T10:44:35Z,2026-12-31,astatc-setkameua-kurole-hubmak-2026-12-31-sw3,Hubenko Maksym,0.59,-144,1,won,0.6664,0.6664
+1578,TT sets,paper,2026-12-31T10:50:13Z,2026-12-31,astatc-setkameua-kotand-kovana-2026-12-31-sw3,Kotiash Andrii,0.59,-144,1,lost,-1.0285,-1.0285
+1579,TT sets,paper,2026-12-31T10:50:54Z,2026-12-31,astatc-setkamecz-schfra-kalste-2026-12-31-sw4,Kalensky Stepan,0.53,-113,1,lost,-1.0327,-1.0327
+1580,TT sets,live,2026-12-31T10:50:55Z,2026-12-31,astatc-setkamecz-schfra-kalste-2026-12-31-sw4,Kalensky Stepan,0.53,-113,1.01,lost,-1.0399,-1.0327
+1581,TT sets,paper,2026-12-31T10:54:19Z,2026-12-31,astatc-setkamecz-kocmar-listom-2026-12-31-sw2,Kocvara Martin,0.79,-376,1,won,0.2512,0.2512
+1582,Tennis edge,paper,2026-12-31T11:23:12Z,2026-12-31,itf-serazh1-wyk1-2026-12-31,Kris van Wyk,0.85,-567,1,open,,
