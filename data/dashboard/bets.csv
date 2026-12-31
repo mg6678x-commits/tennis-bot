@@ -1471,5 +1471,20 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1470,TT sets,paper,2026-12-31T07:43:58Z,2026-12-31,astatc-setkamecz-bridav-hervit-2026-12-31-sw3,Brichacek David,0.53,-113,1,lost,-1.0327,-1.0327
 1471,TT match,paper,2026-12-31T07:46:01Z,2026-12-31,setkameua-slomyk-kozden-2026-12-31,Slozka Mykola,0.74,-285,1,won,0.3333,0.3333
 1472,TT sets,paper,2026-12-31T07:47:26Z,2026-12-31,astatc-setkameua-vlaval-chaboh-2026-12-31-sw3,Chaikovskyi Bohdan,0.53,-113,1,won,0.8541,0.8541
-1473,BTC 5-min,paper,2026-12-31T07:57:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0755z,Down (rule B),0.9,-900,0.98,won,0.1022,0.1042
-1474,TT match,paper,2026-12-31T08:03:05Z,2026-12-31,setkamecz-kilvit-cubmil-2026-12-31,Cuba Milan,0.53,-113,1,open,,
+1473,TT sets,paper,2026-12-31T07:52:06Z,2026-12-31,astatc-setkamecz-kantom-kukzde-2026-12-31-sw1,Kanka Tomas,0.5,+100,1,lost,-1.0348,-1.0348
+1474,TT sets,paper,2026-12-31T07:54:24Z,2026-12-31,astatc-setkameua-kovser-buriho-2026-12-31-sw1,Burak Ihor,0.52,-108,1,won,0.8897,0.8897
+1475,BTC 5-min,paper,2026-12-31T07:57:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0755z,Down (rule B),0.9,-900,0.98,won,0.1022,0.1042
+1476,TT sets,paper,2026-12-31T08:01:10Z,2026-12-31,astatc-setkameua-kovser-buriho-2026-12-31-sw2,Kovalenko Serhii,0.76,-317,1,won,0.2991,0.2991
+1477,TT match,paper,2026-12-31T08:03:05Z,2026-12-31,setkamecz-kilvit-cubmil-2026-12-31,Cuba Milan,0.53,-113,1,lost,-1.0327,-1.0327
+1478,TT sets,paper,2026-12-31T08:05:15Z,2026-12-31,astatc-setkameua-pruser-kolyur-2026-12-31-sw2,Kolos Yurii,0.51,-104,1,won,0.9267,0.9267
+1479,TT sets,paper,2026-12-31T08:08:09Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw1,Volynets Oleh,0.54,-117,1,lost,-1.032,-1.032
+1480,TT sets,paper,2026-12-31T08:12:52Z,2026-12-31,astatc-setkameua-zhavit-hreiur-2026-12-31-sw2,Zharskyi Vitalii,0.52,-108,1,lost,-1.0334,-1.0334
+1481,TT sets,paper,2026-12-31T08:14:23Z,2026-12-31,astatc-setkameua-ziaole-prydmy-2026-12-31-sw3,Ziakun Oleksandr,0.53,-113,1,won,0.8541,0.8541
+1482,TT sets,paper,2026-12-31T08:16:07Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw2,Lipeiko Oleksandr,0.73,-270,1,lost,-1.0188,-1.0188
+1483,TT sets,paper,2026-12-31T08:17:04Z,2026-12-31,astatc-setkamecz-kilvit-cubmil-2026-12-31-sw4,Cuba Milan,0.54,-117,1,lost,-1.032,-1.032
+1484,TT sets,paper,2026-12-31T08:20:05Z,2026-12-31,astatc-setkameua-ziaole-prydmy-2026-12-31-sw4,Ziakun Oleksandr,0.65,-186,1,lost,-1.0243,-1.0243
+1485,BTC 5-min,paper,2026-12-31T08:21:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-0820z,Up (rule A),0.91,-1011,0.98,won,0.0911,0.0927
+1486,TT match,paper,2026-12-31T08:23:47Z,2026-12-31,setkameua-lipole-volole-2026-12-31,Volynets Oleh,0.68,-213,1,won,0.4483,0.4483
+1487,TT match,paper,2026-12-31T08:29:45Z,2026-12-31,setkamecz-bridav-kantom-2026-12-31,Brichacek David,0.62,-163,1,open,,
+1488,TT sets,paper,2026-12-31T08:31:44Z,2026-12-31,astatc-setkameua-lipole-volole-2026-12-31-sw4,Volynets Oleh,0.9,-900,1,won,0.1042,0.1042
+1489,TT match,paper,2026-12-31T08:34:50Z,2026-12-31,setkameua-revvad-leovik-2026-12-31,Leonov Viktor,0.54,-117,1,open,,
