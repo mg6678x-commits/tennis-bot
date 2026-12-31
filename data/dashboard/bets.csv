@@ -1345,3 +1345,8 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1344,BTC 5-min,paper,2026-12-31T00:37:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0035z,Up (rule B),0.93,-1329,0.99,sold,-0.4896,-0.4967
 1345,BTC 5-min,paper,2026-12-31T00:42:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0040z,Up (rule B),0.94,-1567,0.99,won,0.0589,0.0597
 1346,BTC 5-min,live,2026-12-31T00:56:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0055z,Up (rule A),0.85,-567,0.97,won,0.1609,0.166
+1347,TT match,paper,2026-12-31T00:58:49Z,2026-12-30,setkameua-slovik-krovit-2026-12-31,Krokhmal Vitalii,0.52,-108,1,won,0.8897,0.8897
+1348,TT match,paper,2026-12-31T00:59:26Z,2026-12-30,setkameua-slovik-krovit-2026-12-31,Slozka Viktor,0.5,+100,1,lost,-1.0348,-1.0348
+1349,TT sets,paper,2026-12-31T01:04:47Z,2026-12-30,astatc-setkameua-slovik-voryar-2026-12-31-sw1,Slozka Viktor,0.57,-133,1,won,0.7245,0.7245
+1350,TT sets,paper,2026-12-31T01:15:10Z,2026-12-30,astatc-setkameua-slovik-voryar-2026-12-31-sw3,Slozka Viktor,0.81,-426,1,won,0.2214,0.2214
+1351,BTC 5-min,paper,2026-12-31T01:42:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0140z,Down (rule B),0.93,-1329,0.99,open,,
