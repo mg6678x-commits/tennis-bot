@@ -15073,3 +15073,961 @@ ts,slug,market,kind,start_utc,long,short,live,period,elapsed,score,bid,offer,las
 2026-12-31T08:36:17.599697+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
 2026-12-31T08:36:17.599697+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,pre,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,False,,,0-0,,,
 2026-12-31T08:36:38.574617+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S2,,"11-9, 10-1",0.88,0.9,0.7500
+2026-12-31T08:36:38.574617+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S2,,"11-2, 8-3",,,
+2026-12-31T08:36:38.574617+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S2,,"7-11, 5-3",0.14,0.29,0.2100
+2026-12-31T08:36:38.574617+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S2,,"7-11, 11-5",,,
+2026-12-31T08:36:38.574617+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S2,,"11-9, 4-6",0.56,0.63,0.5500
+2026-12-31T08:36:38.574617+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S2,,"6-11, 4-1",0.27,0.28,0.2500
+2026-12-31T08:36:38.574617+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 0-3",,,
+2026-12-31T08:36:38.574617+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 0-0",,,
+2026-12-31T08:36:38.574617+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S2,,"7-11, 2-1",,,
+2026-12-31T08:36:38.574617+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S1,,4-3,,,
+2026-12-31T08:36:38.574617+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S4,,"8-11, 11-7, 10-12, 7-5",0.4,0.41,0.4000
+2026-12-31T08:36:38.574617+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 0-0",0.36,0.37,0.3700
+2026-12-31T08:36:38.574617+00:00,setkawoua-kurvik-mykyan-2026-12-31,aec-setkawoua-kurvik-mykyan-2026-12-31,live,2026-12-31T08:00:00Z,Kurtenko Viktoriia,Mykhailyk Yana,True,S5,,"11-8, 7-11, 5-11, 11-9, 10-7",0.88,0.89,0.8800
+2026-12-31T08:37:03.169520+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S2,,"11-9, 11-1",0.86,0.9,0.7500
+2026-12-31T08:37:03.169520+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S2,,"11-2, 10-3",0.95,0.97,0.9500
+2026-12-31T08:37:03.169520+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S2,,"7-11, 6-4",0.15,0.27,0.2600
+2026-12-31T08:37:03.169520+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S2,,"7-11, 11-5",0.39,0.51,0.5000
+2026-12-31T08:37:03.169520+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S2,,"11-9, 4-8",,,
+2026-12-31T08:37:03.169520+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S2,,"6-11, 5-2",,,
+2026-12-31T08:37:03.169520+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 2-3",,,
+2026-12-31T08:37:03.169520+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 0-0",,,
+2026-12-31T08:37:03.169520+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S2,,"7-11, 4-1",0.22,0.23,0.2400
+2026-12-31T08:37:03.169520+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S1,,5-4,0.47,0.48,0.5000
+2026-12-31T08:37:03.169520+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S4,,"8-11, 11-7, 10-12, 7-5",0.44,0.48,0.4400
+2026-12-31T08:37:03.169520+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 0-0",0.36,0.37,0.3700
+2026-12-31T08:37:03.169520+00:00,setkawoua-kurvik-mykyan-2026-12-31,aec-setkawoua-kurvik-mykyan-2026-12-31,live,2026-12-31T08:00:00Z,Kurtenko Viktoriia,Mykhailyk Yana,True,S5,,"11-8, 7-11, 5-11, 11-9, 10-8",,,
+2026-12-31T08:37:27.126330+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S2,,"11-9, 11-1",0.89,0.9,0.7500
+2026-12-31T08:37:27.126330+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S2,,"11-2, 11-3",0.91,0.97,0.9500
+2026-12-31T08:37:27.126330+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S2,,"7-11, 7-5",0.18,0.28,0.2600
+2026-12-31T08:37:27.126330+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S3,,"7-11, 11-5, 0-2",0.29,0.42,0.5000
+2026-12-31T08:37:27.126330+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S2,,"11-9, 5-10",,,
+2026-12-31T08:37:27.126330+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S2,,"6-11, 7-3",,,
+2026-12-31T08:37:27.126330+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 3-4",,,
+2026-12-31T08:37:27.126330+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 0-1",,,
+2026-12-31T08:37:27.126330+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S2,,"7-11, 5-2",,,
+2026-12-31T08:37:27.126330+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S1,,5-6,0.47,0.48,0.4300
+2026-12-31T08:37:27.126330+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S4,,"8-11, 11-7, 10-12, 8-6",0.29,0.42,0.4600
+2026-12-31T08:37:27.126330+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 0-0",0.34,0.38,0.3700
+2026-12-31T08:37:27.126330+00:00,setkawoua-kurvik-mykyan-2026-12-31,aec-setkawoua-kurvik-mykyan-2026-12-31,live,2026-12-31T08:00:00Z,Kurtenko Viktoriia,Mykhailyk Yana,True,S5,,"11-8, 7-11, 5-11, 11-9, 10-9",0.55,0.56,0.5600
+2026-12-31T08:37:27.126330+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,0.6,0.61,0.6100
+2026-12-31T08:37:27.126330+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.57,0.58,0.5300
+2026-12-31T08:37:27.126330+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,0.23,0.24,0.2600
+2026-12-31T08:37:27.126330+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,pre,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,False,,,0-0,0.51,0.52,0.5200
+2026-12-31T08:38:03.333782+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S3,,"11-9, 11-1, 0-2",,,
+2026-12-31T08:38:03.333782+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S2,,"11-2, 11-3",,,
+2026-12-31T08:38:03.333782+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S2,,"7-11, 10-5",,,
+2026-12-31T08:38:03.333782+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S3,,"7-11, 11-5, 4-3",,,
+2026-12-31T08:38:03.333782+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S2,,"11-9, 5-11",0.43,0.56,0.5500
+2026-12-31T08:38:03.333782+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S2,,"6-11, 7-5",0.22,0.28,0.2500
+2026-12-31T08:38:03.333782+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 6-4",0.45,0.54,0.5600
+2026-12-31T08:38:03.333782+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 2-2",0.52,0.53,0.5400
+2026-12-31T08:38:03.333782+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S2,,"7-11, 6-4",0.2,0.23,0.2300
+2026-12-31T08:38:03.333782+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S1,,7-7,,,
+2026-12-31T08:38:03.333782+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,0-0,,,
+2026-12-31T08:38:03.333782+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S4,,"8-11, 11-7, 10-12, 8-8",,,
+2026-12-31T08:38:03.333782+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 1-0",,,
+2026-12-31T08:38:03.333782+00:00,setkawoua-kurvik-mykyan-2026-12-31,aec-setkawoua-kurvik-mykyan-2026-12-31,live,2026-12-31T08:00:00Z,Kurtenko Viktoriia,Mykhailyk Yana,True,S5,,"11-8, 7-11, 5-11, 11-9, 10-11",,,
+2026-12-31T08:38:37.976433+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S3,,"11-9, 11-1, 3-2",0.91,0.94,0.8600
+2026-12-31T08:38:37.976433+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S3,,"11-2, 11-3, 2-1",0.92,0.96,0.9500
+2026-12-31T08:38:37.976433+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S2,,"7-11, 11-6",0.28,0.4,0.3700
+2026-12-31T08:38:37.976433+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S3,,"7-11, 11-5, 5-3",0.5,0.63,0.3800
+2026-12-31T08:38:37.976433+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 0-1",,,
+2026-12-31T08:38:37.976433+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S2,,"6-11, 8-7",,,
+2026-12-31T08:38:37.976433+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 7-6",,,
+2026-12-31T08:38:37.976433+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 3-4",,,
+2026-12-31T08:38:37.976433+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S2,,"7-11, 8-6",0.15,0.16,0.2200
+2026-12-31T08:38:37.976433+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S1,,7-9,0.28,0.29,0.2800
+2026-12-31T08:38:37.976433+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,3-0,0.69,0.7,0.6900
+2026-12-31T08:38:37.976433+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S4,,"8-11, 11-7, 10-12, 9-9",0.13,0.14,0.1400
+2026-12-31T08:38:37.976433+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 2-2",0.37,0.44,0.3600
+2026-12-31T08:38:37.976433+00:00,setkawoua-kurvik-mykyan-2026-12-31,aec-setkawoua-kurvik-mykyan-2026-12-31,live,2026-12-31T08:00:00Z,Kurtenko Viktoriia,Mykhailyk Yana,True,S5,,"11-8, 7-11, 5-11, 11-9, 11-11",0.77,0.78,0.7700
+2026-12-31T08:38:37.976433+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,,,
+2026-12-31T08:38:37.976433+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,,,
+2026-12-31T08:38:37.976433+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:38:37.976433+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,pre,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,False,,,0-0,,,
+2026-12-31T08:39:01.901477+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S3,,"11-9, 11-1, 4-3",0.83,0.95,0.9100
+2026-12-31T08:39:01.901477+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S3,,"11-2, 11-3, 4-1",0.95,0.97,0.9600
+2026-12-31T08:39:01.901477+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S2,,"7-11, 11-6",0.29,0.42,0.3700
+2026-12-31T08:39:01.901477+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S3,,"7-11, 11-5, 7-4",,,
+2026-12-31T08:39:01.901477+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 0-4",0.29,0.44,0.5500
+2026-12-31T08:39:01.901477+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S2,,"6-11, 9-9",0.12,0.23,0.2100
+2026-12-31T08:39:01.901477+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 8-7",,,
+2026-12-31T08:39:01.901477+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 4-5",,,
+2026-12-31T08:39:01.901477+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S2,,"7-11, 8-8",,,
+2026-12-31T08:39:01.901477+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 0-0",0.28,0.29,0.2800
+2026-12-31T08:39:01.901477+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,4-1,0.69,0.7,0.6700
+2026-12-31T08:39:01.901477+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S4,,"8-11, 11-7, 10-12, 9-10",0.15,0.38,0.2700
+2026-12-31T08:39:01.901477+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 4-2",0.41,0.46,0.3600
+2026-12-31T08:39:01.901477+00:00,setkawoua-kurvik-mykyan-2026-12-31,aec-setkawoua-kurvik-mykyan-2026-12-31,live,2026-12-31T08:00:00Z,Kurtenko Viktoriia,Mykhailyk Yana,True,S5,,"11-8, 7-11, 5-11, 11-9, 12-11",0.56,0.98,0.5600
+2026-12-31T08:39:31.710824+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S3,,"11-9, 11-1, 7-3",0.97,0.98,0.9700
+2026-12-31T08:39:31.710824+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S3,,"11-2, 11-3, 7-1",0.99,,0.9900
+2026-12-31T08:39:31.710824+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S3,,"7-11, 11-6, 1-1",0.41,0.44,0.3700
+2026-12-31T08:39:31.710824+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S3,,"7-11, 11-5, 9-5",0.6,0.72,0.5400
+2026-12-31T08:39:31.710824+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 2-5",,,
+2026-12-31T08:39:31.710824+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S2,,"6-11, 10-10",,,
+2026-12-31T08:39:31.710824+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 8-9",,,
+2026-12-31T08:39:31.710824+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 5-6",,,
+2026-12-31T08:39:31.710824+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 0-0",,,
+2026-12-31T08:39:31.710824+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 0-0",,,
+2026-12-31T08:39:31.710824+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,5-2,,,
+2026-12-31T08:39:31.710824+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S4,,"8-11, 11-7, 10-12, 11-10",,,
+2026-12-31T08:39:31.710824+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 4-3",0.44,0.47,0.4800
+2026-12-31T08:39:55.536603+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S3,,"11-9, 11-1, 10-3",0.99,,0.9900
+2026-12-31T08:39:55.536603+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S3,,"11-2, 11-3, 9-1",0.99,,0.9900
+2026-12-31T08:39:55.536603+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S3,,"7-11, 11-6, 2-4",0.22,0.35,0.3700
+2026-12-31T08:39:55.536603+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S3,,"7-11, 11-5, 11-5",0.68,0.81,0.5400
+2026-12-31T08:39:55.536603+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 3-6",,,
+2026-12-31T08:39:55.536603+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 0-0",,,
+2026-12-31T08:39:55.536603+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 9-9",,,
+2026-12-31T08:39:55.536603+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 5-8",,,
+2026-12-31T08:39:55.536603+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 0-0",0.04,0.05,0.1100
+2026-12-31T08:39:55.536603+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 0-0",0.23,0.24,0.2200
+2026-12-31T08:39:55.536603+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,7-3,0.74,0.75,0.7200
+2026-12-31T08:39:55.536603+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 0-0",0.52,0.53,0.5200
+2026-12-31T08:39:55.536603+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 6-3",0.46,0.47,0.4800
+2026-12-31T08:39:55.536603+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,0.61,0.62,0.6100
+2026-12-31T08:39:55.536603+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.57,0.58,0.5300
+2026-12-31T08:39:55.536603+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,0.23,0.24,0.2600
+2026-12-31T08:39:55.536603+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,pre,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,False,,,0-0,0.51,0.52,0.5200
+2026-12-31T08:40:19.277154+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S3,,"11-9, 11-1, 10-3",,,
+2026-12-31T08:40:19.277154+00:00,czechligapro-id2503634978306188,aec-czechligapro-id2503634978306188,live,2026-12-31T08:30:00Z,Ludek Madle,Andrii Tkachenko,True,S3,,"11-2, 11-3, 10-2",,,
+2026-12-31T08:40:19.277154+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S3,,"7-11, 11-6, 3-5",,,
+2026-12-31T08:40:19.277154+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S3,,"7-11, 11-5, 11-5",,,
+2026-12-31T08:40:19.277154+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 5-6",0.43,0.56,0.5500
+2026-12-31T08:40:19.277154+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 0-0",0.05,0.06,0.0600
+2026-12-31T08:40:19.277154+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S3,,"9-11, 12-10, 10-10",0.24,0.25,0.2700
+2026-12-31T08:40:19.277154+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 5-10",0.3,0.31,0.3000
+2026-12-31T08:40:19.277154+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 0-0",0.06,0.07,0.1100
+2026-12-31T08:40:19.277154+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 1-2",0.18,0.19,0.2100
+2026-12-31T08:40:19.277154+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,8-4,0.75,0.76,0.7300
+2026-12-31T08:40:19.277154+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 0-0",0.52,0.53,0.5200
+2026-12-31T08:40:19.277154+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 7-5",,,
+2026-12-31T08:40:53.798821+00:00,czechligapro-id2503634978306132,aec-czechligapro-id2503634978306132,live,2026-12-31T08:30:00Z,Jan Szotkowski,Rostislav Niezgoda,True,S3,,"11-9, 11-1, 11-3",0.99,,0.9900
+2026-12-31T08:40:53.798821+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S3,,"7-11, 11-6, 4-7",0.18,0.3,0.3700
+2026-12-31T08:40:53.798821+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 1-2",0.63,0.69,0.5400
+2026-12-31T08:40:53.798821+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 7-7",0.41,0.56,0.5500
+2026-12-31T08:40:53.798821+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 0-0",,,
+2026-12-31T08:40:53.798821+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S4,,"9-11, 12-10, 10-12, 0-0",,,
+2026-12-31T08:40:53.798821+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 9-10",,,
+2026-12-31T08:40:53.798821+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 3-0",,,
+2026-12-31T08:40:53.798821+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 2-5",0.14,0.15,0.1700
+2026-12-31T08:40:53.798821+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,9-6,0.76,0.77,0.7400
+2026-12-31T08:40:53.798821+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 0-0",0.57,0.63,0.5900
+2026-12-31T08:40:53.798821+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 7-6",0.39,0.45,0.4100
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S3,,"7-11, 11-6, 4-9",0.18,0.2,0.3700
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 3-3",0.67,0.7,0.5400
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 8-9",0.32,0.51,0.4200
+2026-12-31T08:41:23.097725+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 2-2",0.03,0.06,0.0700
+2026-12-31T08:41:23.097725+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S4,,"9-11, 12-10, 10-12, 0-0",0.24,0.25,0.2500
+2026-12-31T08:41:23.097725+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S2,,"7-11, 10-11",,,
+2026-12-31T08:41:23.097725+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 3-2",,,
+2026-12-31T08:41:23.097725+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 2-7",,,
+2026-12-31T08:41:23.097725+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,10-7,,,
+2026-12-31T08:41:23.097725+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 1-1",,,
+2026-12-31T08:41:23.097725+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 9-7",,,
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.45,0.66,
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.18,0.23,0.2400
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:41:23.097725+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,,,
+2026-12-31T08:41:23.097725+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,,,
+2026-12-31T08:41:23.097725+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,,,
+2026-12-31T08:41:23.097725+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:41:23.097725+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,0.7,0.71,0.7000
+2026-12-31T08:41:23.097725+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T08:41:23.097725+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,pre,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,False,,,0-0,0.52,0.53,0.5200
+2026-12-31T08:41:23.097725+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:41:23.097725+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:42:09.153089+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S3,,"7-11, 11-6, 5-11",,,
+2026-12-31T08:42:09.153089+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 5-5",,,
+2026-12-31T08:42:09.153089+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 9-11",,,
+2026-12-31T08:42:09.153089+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 4-5",,,
+2026-12-31T08:42:09.153089+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S4,,"9-11, 12-10, 10-12, 2-0",0.31,0.37,0.3500
+2026-12-31T08:42:09.153089+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 0-0",0.24,0.25,0.4100
+2026-12-31T08:42:09.153089+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 5-5",,,
+2026-12-31T08:42:09.153089+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 4-8",0.17,0.18,0.1600
+2026-12-31T08:42:09.153089+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S1,,10-10,0.67,0.68,0.6700
+2026-12-31T08:42:09.153089+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 3-2",,,
+2026-12-31T08:42:09.153089+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S2,,"10-12, 10-8",0.54,0.55,0.5100
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S3,,"7-11, 11-6, 5-11",0.11,0.15,0.3700
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 7-6",0.72,0.87,0.5400
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S3,,"11-9, 5-11, 9-11",0.2,0.29,0.4200
+2026-12-31T08:42:45.008849+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 4-8",0.01,0.02,0.0100
+2026-12-31T08:42:45.008849+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S4,,"9-11, 12-10, 10-12, 5-1",,,
+2026-12-31T08:42:45.008849+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 0-0",,,
+2026-12-31T08:42:45.008849+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 6-8",,,
+2026-12-31T08:42:45.008849+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 8-8",,,
+2026-12-31T08:42:45.008849+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 0-0",0.76,0.77,0.7700
+2026-12-31T08:42:45.008849+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 3-4",0.51,0.52,0.5100
+2026-12-31T08:42:45.008849+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 0-0",0.54,0.55,0.5500
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.45,0.66,
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.18,0.23,0.2400
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:42:45.008849+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:42:45.008849+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,,,
+2026-12-31T08:42:45.008849+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,,,
+2026-12-31T08:42:45.008849+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:42:45.008849+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:42:45.008849+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T08:42:45.008849+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,pre,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,False,,,0-0,0.52,0.53,0.5200
+2026-12-31T08:42:45.008849+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:42:45.008849+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:43:13.829160+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 0-1",0.1,0.23,0.3700
+2026-12-31T08:43:13.829160+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 8-7",0.74,0.89,0.5400
+2026-12-31T08:43:13.829160+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 2-1",0.23,0.35,0.4200
+2026-12-31T08:43:13.829160+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 6-9",0.01,0.02,0.0100
+2026-12-31T08:43:13.829160+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S4,,"9-11, 12-10, 10-12, 6-2",0.39,0.44,0.4700
+2026-12-31T08:43:13.829160+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 0-1",,,
+2026-12-31T08:43:13.829160+00:00,setkameua-kuzdmy-hubmak-2026-12-31,aec-setkameua-kuzdmy-hubmak-2026-12-31,live,2026-12-31T08:30:00Z,Kuzmenko Dmytro,Hubenko Maksym,True,S3,,"7-11, 8-11, 6-10",,,
+2026-12-31T08:43:13.829160+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 9-10",,,
+2026-12-31T08:43:13.829160+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 0-0",,,
+2026-12-31T08:43:13.829160+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 4-4",0.62,0.63,0.6300
+2026-12-31T08:43:13.829160+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 0-0",0.54,0.55,0.5500
+2026-12-31T08:43:39.210414+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 1-2",,,
+2026-12-31T08:43:39.210414+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 9-8",,,
+2026-12-31T08:43:39.210414+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 4-2",,,
+2026-12-31T08:43:39.210414+00:00,setkameua-dobvol-slomyk-2026-12-31,aec-setkameua-dobvol-slomyk-2026-12-31,live,2026-12-31T08:25:00Z,Dobrovolskyi Volodymyr,Slozka Mykola,True,S3,,"6-11, 10-12, 7-10",,,
+2026-12-31T08:43:39.210414+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S4,,"9-11, 12-10, 10-12, 7-4",0.48,0.49,0.4400
+2026-12-31T08:43:39.210414+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 2-2",0.22,0.23,0.2400
+2026-12-31T08:43:39.210414+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 10-10",0.36,0.37,0.3400
+2026-12-31T08:43:39.210414+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 0-0",0.79,0.8,0.7700
+2026-12-31T08:43:39.210414+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 5-4",0.82,0.83,0.8200
+2026-12-31T08:43:39.210414+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 0-0",0.45,0.46,0.4500
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 2-3",0.11,0.14,0.1100
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 10-9",0.86,0.87,0.9100
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 5-2",0.34,0.48,0.4200
+2026-12-31T08:44:03.469668+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S4,,"9-11, 12-10, 10-12, 9-4",0.46,0.5,0.4400
+2026-12-31T08:44:03.469668+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 3-3",0.16,0.21,0.2400
+2026-12-31T08:44:03.469668+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 11-10",0.28,0.29,0.2800
+2026-12-31T08:44:03.469668+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 1-0",,,
+2026-12-31T08:44:03.469668+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 7-4",,,
+2026-12-31T08:44:03.469668+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 0-2",,,
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.45,0.66,
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.18,0.23,0.2400
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:44:03.469668+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:44:03.469668+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T08:44:03.469668+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,,,
+2026-12-31T08:44:03.469668+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:44:03.469668+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:44:03.469668+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:44:03.469668+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,pre,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,False,,,0-0,0.53,0.55,0.5300
+2026-12-31T08:44:03.469668+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5600
+2026-12-31T08:44:03.469668+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:44:37.497990+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 3-3",,,
+2026-12-31T08:44:37.497990+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 10-11",,,
+2026-12-31T08:44:37.497990+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 8-3",,,
+2026-12-31T08:44:37.497990+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 0-0",,,
+2026-12-31T08:44:37.497990+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 5-4",0.26,0.27,0.2600
+2026-12-31T08:44:37.497990+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 12-11",0.28,0.29,0.2900
+2026-12-31T08:44:37.497990+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 2-1",0.72,0.73,0.7300
+2026-12-31T08:44:37.497990+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 8-5",0.91,0.95,0.9400
+2026-12-31T08:44:37.497990+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 1-4",0.35,0.36,0.3600
+2026-12-31T08:45:00.543240+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 4-4",0.11,0.21,0.1600
+2026-12-31T08:45:00.543240+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 10-12",0.48,0.51,0.9100
+2026-12-31T08:45:00.543240+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 8-5",0.36,0.52,0.4200
+2026-12-31T08:45:00.543240+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 0-0",0.5,0.51,0.5000
+2026-12-31T08:45:00.543240+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 6-5",0.29,0.3,0.2900
+2026-12-31T08:45:00.543240+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 12-13",,,
+2026-12-31T08:45:00.543240+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 2-3",,,
+2026-12-31T08:45:00.543240+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 9-5",,,
+2026-12-31T08:45:00.543240+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 1-5",,,
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 4-4",0.11,0.21,0.1600
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S4,,"7-11, 11-5, 11-5, 10-12",,,
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 9-5",,,
+2026-12-31T08:45:10.586121+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 0-0",0.5,0.51,0.5000
+2026-12-31T08:45:10.586121+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 7-5",,,
+2026-12-31T08:45:10.586121+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S2,,"7-11, 12-13",,,
+2026-12-31T08:45:10.586121+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 2-4",0.65,0.66,0.7100
+2026-12-31T08:45:10.586121+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 9-6",0.68,0.69,0.6700
+2026-12-31T08:45:10.586121+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 2-5",0.38,0.39,0.4000
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.45,0.66,
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.18,0.23,0.2400
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:45:10.586121+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,,,
+2026-12-31T08:45:10.586121+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,,,
+2026-12-31T08:45:10.586121+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,,,
+2026-12-31T08:45:10.586121+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:45:10.586121+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,0.7,0.71,0.7000
+2026-12-31T08:45:10.586121+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T08:45:10.586121+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6100
+2026-12-31T08:45:10.586121+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:45:10.586121+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5600
+2026-12-31T08:45:10.586121+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:45:40.729757+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 5-5",,,
+2026-12-31T08:45:40.729757+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 1-1",,,
+2026-12-31T08:45:40.729757+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 11-6",,,
+2026-12-31T08:45:40.729757+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 0-0",,,
+2026-12-31T08:45:40.729757+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S3,,"7-11, 11-13, 10-6",0.37,0.38,0.3700
+2026-12-31T08:45:40.729757+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 0-0",0.1,0.11,0.1100
+2026-12-31T08:45:40.729757+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 2-5",0.65,0.69,0.7100
+2026-12-31T08:45:40.729757+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 9-9",0.45,0.53,0.5000
+2026-12-31T08:45:40.729757+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 3-6",0.3,0.31,0.3100
+2026-12-31T08:46:03.527020+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 6-5",0.16,0.28,0.1800
+2026-12-31T08:46:03.527020+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 3-2",0.51,0.63,0.5700
+2026-12-31T08:46:03.527020+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 11-6",0.44,0.61,0.4200
+2026-12-31T08:46:03.527020+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 1-2",0.46,0.54,0.3400
+2026-12-31T08:46:03.527020+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 0-0",,,
+2026-12-31T08:46:03.527020+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 0-0",,,
+2026-12-31T08:46:03.527020+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 3-5",,,
+2026-12-31T08:46:03.527020+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 10-9",,,
+2026-12-31T08:46:03.527020+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 3-8",0.28,0.29,0.3100
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 6-6",0.16,0.18,0.1800
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 4-2",0.69,0.72,0.5700
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S4,,"11-9, 5-11, 9-11, 11-6",0.5,0.61,0.4200
+2026-12-31T08:46:15.234177+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 2-2",0.44,0.6,0.4300
+2026-12-31T08:46:15.234177+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 0-0",,,
+2026-12-31T08:46:15.234177+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 0-0",,,
+2026-12-31T08:46:15.234177+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 3-6",,,
+2026-12-31T08:46:15.234177+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 10-9",,,
+2026-12-31T08:46:15.234177+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S3,,"10-12, 11-8, 3-9",0.27,0.28,0.3100
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.45,0.66,
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.21,0.23,0.2400
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:46:15.234177+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:46:15.234177+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T08:46:15.234177+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.54,0.57,0.5400
+2026-12-31T08:46:15.234177+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:46:15.234177+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:46:15.234177+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:46:15.234177+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:46:15.234177+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:46:15.234177+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5600
+2026-12-31T08:46:15.234177+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:46:50.307921+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 8-6",0.22,0.35,0.2300
+2026-12-31T08:46:50.307921+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 5-3",0.62,0.75,0.7500
+2026-12-31T08:46:50.307921+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 1-0",0.52,0.69,0.4200
+2026-12-31T08:46:50.307921+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 4-2",0.53,0.71,0.5300
+2026-12-31T08:46:50.307921+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 0-0",0.37,0.38,0.3800
+2026-12-31T08:46:50.307921+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 1-1",,,
+2026-12-31T08:46:50.307921+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 5-7",,,
+2026-12-31T08:46:50.307921+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 11-10",,,
+2026-12-31T08:46:50.307921+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 0-0",,,
+2026-12-31T08:47:05.978610+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 9-6",0.31,0.33,0.2300
+2026-12-31T08:47:05.978610+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 6-3",0.73,0.83,0.7500
+2026-12-31T08:47:05.978610+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 1-0",0.66,0.69,0.4200
+2026-12-31T08:47:05.978610+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 4-3",,,
+2026-12-31T08:47:05.978610+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 0-0",,,
+2026-12-31T08:47:05.978610+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 2-1",,,
+2026-12-31T08:47:05.978610+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 6-7",,,
+2026-12-31T08:47:05.978610+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 11-11",0.74,0.75,0.7400
+2026-12-31T08:47:05.978610+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 0-0",0.26,0.27,0.2600
+2026-12-31T08:47:05.978610+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,0-0,0.87,0.88,0.8800
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 9-8",0.25,0.28,0.2300
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 6-4",0.64,0.83,0.7300
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 3-0",0.66,0.84,0.4200
+2026-12-31T08:47:20.915470+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 5-3",0.75,0.88,0.7500
+2026-12-31T08:47:20.915470+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 1-1",0.42,0.43,0.4200
+2026-12-31T08:47:20.915470+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 3-2",,,
+2026-12-31T08:47:20.915470+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 6-8",,,
+2026-12-31T08:47:20.915470+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 12-11",,,
+2026-12-31T08:47:20.915470+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 0-0",,,
+2026-12-31T08:47:20.915470+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,2-0,0.84,0.85,0.8500
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T08:47:20.915470+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.54,0.57,0.5400
+2026-12-31T08:47:20.915470+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,0.7,0.71,0.7000
+2026-12-31T08:47:20.915470+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T08:47:20.915470+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6100
+2026-12-31T08:47:20.915470+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,,,
+2026-12-31T08:47:20.915470+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:47:58.444782+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 10-8",0.2,0.49,0.3100
+2026-12-31T08:47:58.444782+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 9-4",0.9,0.97,0.9500
+2026-12-31T08:47:58.444782+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 4-2",0.59,0.77,0.6700
+2026-12-31T08:47:58.444782+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-4",0.67,0.85,0.7700
+2026-12-31T08:47:58.444782+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 4-2",0.44,0.52,0.4900
+2026-12-31T08:47:58.444782+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 5-2",0.16,0.17,0.1500
+2026-12-31T08:47:58.444782+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S2,,"12-10, 6-10",,,
+2026-12-31T08:47:58.444782+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 12-12",,,
+2026-12-31T08:47:58.444782+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 0-0",,,
+2026-12-31T08:47:58.444782+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,3-2,,,
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978306202,aec-czechligapro-id2503634978306202,live,2026-12-31T08:30:00Z,Vitek Dvorak,Milan Klement,True,S4,,"7-11, 11-6, 5-11, 10-10",0.16,0.2,0.3100
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 9-7",,,
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 5-2",0.7,0.85,0.6900
+2026-12-31T08:48:21.825532+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-5",,,
+2026-12-31T08:48:21.825532+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 5-2",,,
+2026-12-31T08:48:21.825532+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 5-5",,,
+2026-12-31T08:48:21.825532+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 0-0",0.55,0.56,0.5600
+2026-12-31T08:48:21.825532+00:00,setkamecz-bridav-kantom-2026-12-31,aec-setkamecz-bridav-kantom-2026-12-31,live,2026-12-31T08:15:00Z,Brichacek David,Kanka Tomas,True,S5,,"8-11, 11-7, 10-12, 12-10, 13-12",,,
+2026-12-31T08:48:21.825532+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 1-1",0.26,0.33,0.2500
+2026-12-31T08:48:21.825532+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,4-2,0.89,0.9,0.8900
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,,,
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,,,
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.21,0.23,0.2400
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,,,
+2026-12-31T08:48:21.825532+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:48:21.825532+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T08:48:21.825532+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.54,0.57,0.5400
+2026-12-31T08:48:21.825532+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:48:21.825532+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:48:21.825532+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:48:21.825532+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:48:21.825532+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:48:21.825532+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:48:21.825532+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:48:59.121350+00:00,czechligapro-id2503634978307132,aec-czechligapro-id2503634978307132,live,2026-12-31T08:30:00Z,Michal Vavrecka,Radovan Polasek,True,S5,,"7-11, 11-5, 11-5, 10-12, 10-8",0.76,0.97,0.9500
+2026-12-31T08:48:59.121350+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 7-3",0.76,0.89,0.6900
+2026-12-31T08:48:59.121350+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-6",0.54,0.76,0.6400
+2026-12-31T08:48:59.121350+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 5-4",0.5,0.51,0.5000
+2026-12-31T08:48:59.121350+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 6-6",,,
+2026-12-31T08:48:59.121350+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 0-0",,,
+2026-12-31T08:48:59.121350+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 3-2",,,
+2026-12-31T08:48:59.121350+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,5-4,,,
+2026-12-31T08:49:11.805407+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 8-3",0.83,0.9,0.6900
+2026-12-31T08:49:11.805407+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-6",0.4,0.61,0.4000
+2026-12-31T08:49:11.805407+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 6-4",0.45,0.54,0.4500
+2026-12-31T08:49:11.805407+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 6-7",0.1,0.11,0.0800
+2026-12-31T08:49:11.805407+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 0-0",,,
+2026-12-31T08:49:11.805407+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 3-3",,,
+2026-12-31T08:49:11.805407+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,6-4,,,
+2026-12-31T08:49:22.372328+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 8-4",0.84,0.93,0.9500
+2026-12-31T08:49:22.372328+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-7",,,
+2026-12-31T08:49:22.372328+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 6-4",,,
+2026-12-31T08:49:22.372328+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 7-7",0.06,0.08,0.0800
+2026-12-31T08:49:22.372328+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 1-0",,,
+2026-12-31T08:49:22.372328+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 3-3",,,
+2026-12-31T08:49:22.372328+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,6-5,0.85,0.86,0.8300
+2026-12-31T08:49:22.372328+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.46,0.64,
+2026-12-31T08:49:22.372328+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:49:22.372328+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.21,0.23,0.2400
+2026-12-31T08:49:22.372328+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:49:22.372328+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:49:22.372328+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,pre,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T08:49:22.372328+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,,,
+2026-12-31T08:49:22.372328+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:49:22.372328+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:49:22.372328+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:49:22.372328+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6100
+2026-12-31T08:49:22.372328+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:49:22.372328+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:49:22.372328+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:49:48.055701+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 9-5",,,
+2026-12-31T08:49:48.055701+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-8",,,
+2026-12-31T08:49:48.055701+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 7-5",,,
+2026-12-31T08:49:48.055701+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 7-8",,,
+2026-12-31T08:49:48.055701+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 2-0",0.6,0.61,0.5200
+2026-12-31T08:49:48.055701+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 5-3",0.27,0.35,0.3400
+2026-12-31T08:49:48.055701+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,7-6,0.9,0.91,0.9000
+2026-12-31T08:50:13.005192+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 10-7",,,
+2026-12-31T08:50:13.005192+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-9",,,
+2026-12-31T08:50:13.005192+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 7-7",,,
+2026-12-31T08:50:13.005192+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 9-8",0.18,0.19,0.0800
+2026-12-31T08:50:13.005192+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 3-2",,,
+2026-12-31T08:50:13.005192+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 6-4",0.41,0.42,0.3800
+2026-12-31T08:50:13.005192+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,0-0,0.43,0.48,0.4600
+2026-12-31T08:50:13.005192+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,9-6,0.91,0.92,0.8900
+2026-12-31T08:50:27.438063+00:00,czechligapro-id2503634978307234,aec-czechligapro-id2503634978307234,live,2026-12-31T08:30:00Z,Lubor Sulava,Jan Pleskot,True,S5,,"11-9, 5-11, 9-11, 11-6, 11-7",0.99,,0.9900
+2026-12-31T08:50:27.438063+00:00,setkameua-revvad-leovik-2026-12-31,aec-setkameua-revvad-leovik-2026-12-31,live,2026-12-31T08:25:00Z,Reva Vadym,Leonov Viktor,True,S5,,"9-11, 12-10, 10-12, 11-5, 7-10",,0.01,0.0100
+2026-12-31T08:50:27.438063+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 7-7",0.36,0.37,0.3700
+2026-12-31T08:50:27.438063+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 10-8",0.18,0.19,0.1900
+2026-12-31T08:50:27.438063+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 3-3",,,
+2026-12-31T08:50:27.438063+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 6-4",,,
+2026-12-31T08:50:27.438063+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,0-1,,,
+2026-12-31T08:50:27.438063+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S1,,10-6,,,
+2026-12-31T08:50:27.438063+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.46,0.64,
+2026-12-31T08:50:27.438063+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:50:27.438063+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.21,0.23,0.2400
+2026-12-31T08:50:27.438063+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:50:27.438063+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:50:27.438063+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.56,0.57,0.5400
+2026-12-31T08:50:27.438063+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,0.23,0.24,0.2600
+2026-12-31T08:50:27.438063+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:50:27.438063+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:50:27.438063+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:50:27.438063+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,,,
+2026-12-31T08:50:27.438063+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:50:27.438063+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:50:50.530707+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 7-7",0.27,0.43,0.3700
+2026-12-31T08:50:50.530707+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 10-9",0.07,0.14,0.1900
+2026-12-31T08:50:50.530707+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 3-5",0.43,0.44,0.4300
+2026-12-31T08:50:50.530707+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 7-5",0.37,0.38,0.4200
+2026-12-31T08:50:50.530707+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,0-3,,,
+2026-12-31T08:50:50.530707+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 0-0",,,
+2026-12-31T08:51:12.125512+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 8-7",0.36,0.51,0.3600
+2026-12-31T08:51:12.125512+00:00,setkameua-makser-vlaval-2026-12-31,aec-setkameua-makser-vlaval-2026-12-31,live,2026-12-31T08:35:00Z,Maksymiv Serhii,Vlasenko Valerii,True,S3,,"7-11, 12-14, 10-11",,0.01,0.0100
+2026-12-31T08:51:12.125512+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 3-6",0.41,0.42,0.4100
+2026-12-31T08:51:12.125512+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 7-6",0.38,0.39,0.3800
+2026-12-31T08:51:12.125512+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,1-4,0.44,0.45,0.4600
+2026-12-31T08:51:12.125512+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 0-0",0.91,0.93,0.9300
+2026-12-31T08:51:38.226145+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 9-8",0.36,0.37,0.3700
+2026-12-31T08:51:38.226145+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 5-6",0.42,0.51,0.4600
+2026-12-31T08:51:38.226145+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S1,,1-1,0.66,0.67,0.6300
+2026-12-31T08:51:38.226145+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 8-7",0.4,0.41,0.4000
+2026-12-31T08:51:38.226145+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,2-5,0.38,0.39,0.4100
+2026-12-31T08:51:38.226145+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 0-0",,,
+2026-12-31T08:51:38.226145+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.49,0.64,
+2026-12-31T08:51:38.226145+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:51:38.226145+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.21,0.23,0.2400
+2026-12-31T08:51:38.226145+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:51:38.226145+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:51:38.226145+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.56,0.57,0.5400
+2026-12-31T08:51:38.226145+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:51:38.226145+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:51:38.226145+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:51:38.226145+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:51:38.226145+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:51:38.226145+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:51:38.226145+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:52:02.666657+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S4,,"7-11, 11-13, 11-6, 9-10",0.33,0.34,0.3200
+2026-12-31T08:52:02.666657+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 5-7",0.34,0.35,0.3500
+2026-12-31T08:52:02.666657+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S1,,2-1,0.69,0.7,0.6700
+2026-12-31T08:52:02.666657+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 9-7",0.33,0.34,0.4000
+2026-12-31T08:52:02.666657+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,3-6,0.43,0.44,0.4100
+2026-12-31T08:52:02.666657+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 3-0",,,
+2026-12-31T08:52:36.171441+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 0-0",0.61,0.62,0.6200
+2026-12-31T08:52:36.171441+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 7-8",0.52,0.53,0.5200
+2026-12-31T08:52:36.171441+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S1,,5-1,0.77,0.78,0.7800
+2026-12-31T08:52:36.171441+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 10-8",0.42,0.43,0.4300
+2026-12-31T08:52:36.171441+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,6-6,,,
+2026-12-31T08:52:36.171441+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 5-0",,,
+2026-12-31T08:52:46.171596+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 0-0",0.61,0.62,0.6100
+2026-12-31T08:52:46.171596+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 8-8",0.43,0.44,0.5900
+2026-12-31T08:52:46.171596+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S1,,6-1,0.79,0.8,0.7900
+2026-12-31T08:52:46.171596+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S4,,"10-12, 11-8, 3-11, 10-8",0.49,0.5,0.4900
+2026-12-31T08:52:46.171596+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,7-6,0.52,0.53,0.5300
+2026-12-31T08:52:46.171596+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 6-1",,,
+2026-12-31T08:52:46.171596+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,,,
+2026-12-31T08:52:46.171596+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,,,
+2026-12-31T08:52:46.171596+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.21,0.23,0.2400
+2026-12-31T08:52:46.171596+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:52:46.171596+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:52:46.171596+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.56,0.57,0.5400
+2026-12-31T08:52:46.171596+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:52:46.171596+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:52:46.171596+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,0.45,0.46,0.4600
+2026-12-31T08:52:46.171596+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6100
+2026-12-31T08:52:46.171596+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:52:46.171596+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:52:46.171596+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:53:07.293597+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 0-0",,,
+2026-12-31T08:53:07.293597+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S3,,"12-10, 6-11, 8-10",,,
+2026-12-31T08:53:07.293597+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S1,,7-1,,,
+2026-12-31T08:53:07.293597+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 0-0",,,
+2026-12-31T08:53:07.293597+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,7-8,0.53,0.64,0.4900
+2026-12-31T08:53:07.293597+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 7-2",0.97,0.98,0.9700
+2026-12-31T08:53:28.725081+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 0-0",,,
+2026-12-31T08:53:28.725081+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 0-0",0.27,0.28,0.2800
+2026-12-31T08:53:28.725081+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S1,,9-1,0.82,0.83,0.8200
+2026-12-31T08:53:28.725081+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 0-0",0.49,0.5,0.5000
+2026-12-31T08:53:28.725081+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,9-8,0.66,0.67,0.6500
+2026-12-31T08:53:28.725081+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 9-4",0.97,0.98,0.9700
+2026-12-31T08:53:38.725233+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 0-0",0.76,0.77,0.6400
+2026-12-31T08:53:38.725233+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 0-0",0.27,0.28,0.2800
+2026-12-31T08:53:38.725233+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S1,,10-1,0.82,0.83,0.8200
+2026-12-31T08:53:38.725233+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 0-0",0.49,0.5,0.5000
+2026-12-31T08:53:38.725233+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,10-8,0.62,0.63,0.6500
+2026-12-31T08:53:38.725233+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S2,,"11-6, 10-4",0.97,0.98,0.9700
+2026-12-31T08:53:48.725379+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 1-0",,,
+2026-12-31T08:53:48.725379+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 0-0",,,
+2026-12-31T08:53:48.725379+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 0-0",,,
+2026-12-31T08:53:48.725379+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 0-0",0.49,0.5,0.4900
+2026-12-31T08:53:48.725379+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,10-9,,,
+2026-12-31T08:53:48.725379+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 0-0",,,
+2026-12-31T08:53:48.725379+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.49,0.62,
+2026-12-31T08:53:48.725379+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.35,0.56,
+2026-12-31T08:53:48.725379+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.23,0.24,0.2400
+2026-12-31T08:53:48.725379+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.63,
+2026-12-31T08:53:48.725379+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:53:48.725379+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,0.56,0.57,0.5400
+2026-12-31T08:53:48.725379+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,0.23,0.24,0.2600
+2026-12-31T08:53:48.725379+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:53:48.725379+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:53:48.725379+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:53:48.725379+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,,,
+2026-12-31T08:53:48.725379+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.57,0.58,0.5700
+2026-12-31T08:53:48.725379+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1900
+2026-12-31T08:54:21.087830+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 3-1",0.84,0.85,0.8500
+2026-12-31T08:54:21.087830+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 0-0",0.27,0.28,0.2800
+2026-12-31T08:54:21.087830+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 0-0",0.83,0.84,0.8400
+2026-12-31T08:54:21.087830+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 1-0",0.5,0.51,0.5000
+2026-12-31T08:54:21.087830+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S1,,11-10,0.71,0.72,0.5400
+2026-12-31T08:54:21.087830+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 0-0",0.97,0.98,0.9800
+2026-12-31T08:54:42.203755+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 5-1",0.89,0.9,0.8900
+2026-12-31T08:54:42.203755+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 0-0",0.31,0.32,0.3100
+2026-12-31T08:54:42.203755+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 0-0",0.83,0.84,0.8400
+2026-12-31T08:54:42.203755+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 1-1",0.52,0.67,0.5900
+2026-12-31T08:54:42.203755+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 0-0",0.71,0.72,0.7100
+2026-12-31T08:54:42.203755+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 0-0",0.97,0.98,0.9800
+2026-12-31T08:54:54.194543+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 5-1",,,
+2026-12-31T08:54:54.194543+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 1-0",,,
+2026-12-31T08:54:54.194543+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 1-0",,,
+2026-12-31T08:54:54.194543+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 2-1",,,
+2026-12-31T08:54:54.194543+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 0-0",0.71,0.72,0.7100
+2026-12-31T08:54:54.194543+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 0-0",0.98,0.99,0.9900
+2026-12-31T08:54:54.194543+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.49,0.62,
+2026-12-31T08:54:54.194543+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.37,0.56,
+2026-12-31T08:54:54.194543+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.21,0.25,0.2200
+2026-12-31T08:54:54.194543+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.61,
+2026-12-31T08:54:54.194543+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.52,0.62,
+2026-12-31T08:54:54.194543+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,pre,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,False,,,0-0,,,
+2026-12-31T08:54:54.194543+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,pre,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,False,,,0-0,,,
+2026-12-31T08:54:54.194543+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:54:54.194543+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:54:54.194543+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T08:54:54.194543+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:54:54.194543+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.58,0.59,0.5700
+2026-12-31T08:54:54.194543+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1700
+2026-12-31T08:55:22.725266+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 6-2",0.95,0.96,0.9600
+2026-12-31T08:55:22.725266+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 2-2",0.26,0.27,0.2600
+2026-12-31T08:55:22.725266+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 3-0",0.89,0.9,0.9000
+2026-12-31T08:55:22.725266+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 3-1",0.74,0.81,0.8100
+2026-12-31T08:55:22.725266+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 0-0",,,
+2026-12-31T08:55:22.725266+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 2-2",,,
+2026-12-31T08:55:42.759952+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 7-3",0.9,0.95,0.9300
+2026-12-31T08:55:42.759952+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 3-2",0.26,0.27,0.3200
+2026-12-31T08:55:42.759952+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 3-1",0.9,0.91,0.9000
+2026-12-31T08:55:42.759952+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,0-0,0.57,0.58,0.5500
+2026-12-31T08:55:42.759952+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,0-0,0.24,0.27,0.2400
+2026-12-31T08:55:42.759952+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 4-2",0.7,0.71,0.7000
+2026-12-31T08:55:42.759952+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 1-0",,,
+2026-12-31T08:55:42.759952+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 4-2",,,
+2026-12-31T08:55:52.768334+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 7-3",0.95,0.96,0.9000
+2026-12-31T08:55:52.768334+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 3-3",0.26,0.27,0.2700
+2026-12-31T08:55:52.768334+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 4-1",0.91,0.92,0.9200
+2026-12-31T08:55:52.768334+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,1-0,,,
+2026-12-31T08:55:52.768334+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,1-0,,,
+2026-12-31T08:55:52.768334+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 4-2",,,
+2026-12-31T08:55:52.768334+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 1-1",,,
+2026-12-31T08:55:52.768334+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 4-2",0.98,0.99,0.9800
+2026-12-31T08:56:04.694116+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 8-3",0.93,0.94,0.9400
+2026-12-31T08:56:04.694116+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 3-3",0.2,0.21,0.2700
+2026-12-31T08:56:04.694116+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 5-2",0.91,0.92,0.9200
+2026-12-31T08:56:04.694116+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,1-1,0.48,0.49,0.5000
+2026-12-31T08:56:04.694116+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,2-0,0.26,0.27,0.3000
+2026-12-31T08:56:04.694116+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 4-2",,,
+2026-12-31T08:56:04.694116+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 1-2",,,
+2026-12-31T08:56:04.694116+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 4-3",,,
+2026-12-31T08:56:04.694116+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.49,0.62,
+2026-12-31T08:56:04.694116+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.37,0.56,
+2026-12-31T08:56:04.694116+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.19,0.25,0.2200
+2026-12-31T08:56:04.694116+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.61,
+2026-12-31T08:56:04.694116+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.52,0.62,
+2026-12-31T08:56:04.694116+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,0.7,0.71,0.7000
+2026-12-31T08:56:04.694116+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:56:04.694116+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:56:04.694116+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,,,
+2026-12-31T08:56:04.694116+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,,,
+2026-12-31T08:56:04.694116+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1700
+2026-12-31T08:56:30.876189+00:00,setkameua-zvoyur-honser-2026-12-31,aec-setkameua-zvoyur-honser-2026-12-31,live,2026-12-31T08:30:00Z,Zvolynskyi Yurii,Honcharenko Serhii,True,S5,,"7-11, 11-13, 11-6, 12-10, 9-4",0.98,0.99,0.9900
+2026-12-31T08:56:30.876189+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 3-4",0.2,0.21,0.2100
+2026-12-31T08:56:30.876189+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 6-3",0.91,0.92,0.9200
+2026-12-31T08:56:30.876189+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,2-2,0.61,0.62,0.5700
+2026-12-31T08:56:30.876189+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,2-3,0.22,0.23,0.2400
+2026-12-31T08:56:30.876189+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-3",0.7,0.71,0.7000
+2026-12-31T08:56:30.876189+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 3-3",0.67,0.68,0.6600
+2026-12-31T08:56:30.876189+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 5-5",,,
+2026-12-31T08:56:51.585940+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 3-4",0.17,0.25,0.2100
+2026-12-31T08:56:51.585940+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 7-4",0.9,0.91,0.9100
+2026-12-31T08:56:51.585940+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,4-4,0.49,0.5,0.5400
+2026-12-31T08:56:51.585940+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,3-5,0.21,0.22,0.2400
+2026-12-31T08:56:51.585940+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-4",0.5,0.51,0.6200
+2026-12-31T08:56:51.585940+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 4-4",,,
+2026-12-31T08:56:51.585940+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 5-7",,,
+2026-12-31T08:57:01.809640+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 3-4",,,
+2026-12-31T08:57:01.809640+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 7-5",,,
+2026-12-31T08:57:01.809640+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,4-5,,,
+2026-12-31T08:57:01.809640+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,4-5,,,
+2026-12-31T08:57:01.809640+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-5",0.38,0.39,0.3900
+2026-12-31T08:57:01.809640+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 5-4",0.73,0.79,0.7700
+2026-12-31T08:57:01.809640+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 6-7",0.97,0.99,0.9800
+2026-12-31T08:57:16.257464+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 3-5",,,
+2026-12-31T08:57:16.257464+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S2,,"11-1, 8-5",,,
+2026-12-31T08:57:16.257464+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,5-5,,,
+2026-12-31T08:57:16.257464+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,5-6,,,
+2026-12-31T08:57:16.257464+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-6",0.37,0.38,0.3800
+2026-12-31T08:57:16.257464+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 6-4",0.79,0.8,0.8000
+2026-12-31T08:57:16.257464+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 7-7",0.97,0.99,0.9800
+2026-12-31T08:57:16.257464+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.49,0.64,
+2026-12-31T08:57:16.257464+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.37,0.56,
+2026-12-31T08:57:16.257464+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.18,0.3,0.2300
+2026-12-31T08:57:16.257464+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.47,0.61,
+2026-12-31T08:57:16.257464+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.52,0.62,
+2026-12-31T08:57:16.257464+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:57:16.257464+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:57:16.257464+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:57:16.257464+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,,,
+2026-12-31T08:57:16.257464+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.58,0.59,0.5800
+2026-12-31T08:57:16.257464+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.18,0.19,0.1700
+2026-12-31T08:57:50.254194+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 6-5",0.39,0.4,0.4000
+2026-12-31T08:57:50.254194+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 0-0",0.95,0.96,0.9500
+2026-12-31T08:57:50.254194+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,7-6,0.6,0.61,0.6500
+2026-12-31T08:57:50.254194+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,8-7,0.21,0.22,0.2300
+2026-12-31T08:57:50.254194+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-6",,,
+2026-12-31T08:57:50.254194+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 7-5",,,
+2026-12-31T08:57:50.254194+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 8-8",,,
+2026-12-31T08:58:13.749465+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 7-5",0.44,0.45,0.4000
+2026-12-31T08:58:13.749465+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 0-0",0.95,0.96,0.9600
+2026-12-31T08:58:13.749465+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,9-7,0.66,0.67,0.6100
+2026-12-31T08:58:13.749465+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S1,,8-10,0.13,0.14,0.1600
+2026-12-31T08:58:13.749465+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-6",,,
+2026-12-31T08:58:13.749465+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 7-7",,,
+2026-12-31T08:58:13.749465+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 9-8",,,
+2026-12-31T08:58:23.749610+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 8-5",0.42,0.48,0.4800
+2026-12-31T08:58:23.749610+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 0-0",,,
+2026-12-31T08:58:23.749610+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,9-7,,,
+2026-12-31T08:58:23.749610+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 0-0",0.13,0.14,0.1400
+2026-12-31T08:58:23.749610+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-6",0.27,0.48,0.3800
+2026-12-31T08:58:23.749610+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 7-8",,,
+2026-12-31T08:58:23.749610+00:00,setkawoua-kurali-kololh-2026-12-31,aec-setkawoua-kurali-kololh-2026-12-31,live,2026-12-31T08:30:00Z,Kurtenko Alina,Kolbasenko Olha,True,S3,,"11-6, 11-4, 10-8",,,
+2026-12-31T08:58:23.749610+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,0.49,0.59,
+2026-12-31T08:58:23.749610+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,0.44,0.56,
+2026-12-31T08:58:23.749610+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,0.18,0.31,0.2300
+2026-12-31T08:58:23.749610+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,0.49,0.63,
+2026-12-31T08:58:23.749610+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,,,
+2026-12-31T08:58:23.749610+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,,,
+2026-12-31T08:58:23.749610+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,,,
+2026-12-31T08:58:23.749610+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,,,
+2026-12-31T08:58:23.749610+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:58:23.749610+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.58,0.59,0.5800
+2026-12-31T08:58:23.749610+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.17,0.19,0.1800
+2026-12-31T08:58:50.153215+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 9-6",0.5,0.51,0.5000
+2026-12-31T08:58:50.153215+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 0-0",0.94,0.96,0.9600
+2026-12-31T08:58:50.153215+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S1,,10-9,0.63,0.64,0.6800
+2026-12-31T08:58:50.153215+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 0-0",0.13,0.14,0.1400
+2026-12-31T08:58:50.153215+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-8",,,
+2026-12-31T08:58:50.153215+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 7-10",,,
+2026-12-31T08:59:02.167109+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S4,,"12-10, 6-11, 8-11, 10-6",0.5,0.51,0.5100
+2026-12-31T08:59:02.167109+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 0-1",0.93,0.94,0.9600
+2026-12-31T08:59:02.167109+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 0-0",0.72,0.73,0.7300
+2026-12-31T08:59:02.167109+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 0-0",0.13,0.14,0.1400
+2026-12-31T08:59:02.167109+00:00,setkamecz-akoart-kilvit-2026-12-31,aec-setkamecz-akoart-kilvit-2026-12-31,live,2026-12-31T08:30:00Z,Akopyan Artur,Kilian Vit,True,S5,,"10-12, 11-8, 3-11, 11-8, 5-8",,,
+2026-12-31T08:59:02.167109+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 8-10",,,
+2026-12-31T08:59:23.569156+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 0-0",0.52,0.53,0.5200
+2026-12-31T08:59:23.569156+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 0-3",0.9,0.92,0.9600
+2026-12-31T08:59:23.569156+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 0-0",0.72,0.73,0.7200
+2026-12-31T08:59:23.569156+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 0-0",0.11,0.13,0.1300
+2026-12-31T08:59:23.569156+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 9-10",,,
+2026-12-31T08:59:38.457823+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 0-0",0.52,0.53,0.5200
+2026-12-31T08:59:38.457823+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 0-4",0.9,0.91,0.9000
+2026-12-31T08:59:38.457823+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 0-0",0.72,0.73,0.7200
+2026-12-31T08:59:38.457823+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 0-1",0.09,0.11,0.1100
+2026-12-31T08:59:38.457823+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 11-10",0.76,0.83,0.7900
+2026-12-31T08:59:38.457823+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,pre,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,False,,,0-0,,,
+2026-12-31T08:59:38.457823+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,pre,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,False,,,0-0,,,
+2026-12-31T08:59:38.457823+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,pre,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,False,,,0-0,,,
+2026-12-31T08:59:38.457823+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,pre,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,False,,,0-0,,,
+2026-12-31T08:59:38.457823+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,pre,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,False,,,0-0,0.5,0.62,
+2026-12-31T08:59:38.457823+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,pre,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,False,,,0-0,0.69,0.7,0.7000
+2026-12-31T08:59:38.457823+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,pre,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,False,,,0-0,0.44,0.45,0.4500
+2026-12-31T08:59:38.457823+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T08:59:38.457823+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T08:59:38.457823+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,pre,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,False,,,0-0,0.58,0.59,0.5800
+2026-12-31T08:59:38.457823+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,pre,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,False,,,0-0,0.17,0.18,0.1800
+2026-12-31T08:59:53.556750+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 0-0",,,
+2026-12-31T08:59:53.556750+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 2-4",,,
+2026-12-31T08:59:53.556750+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 0-0",,,
+2026-12-31T08:59:53.556750+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 1-2",,,
+2026-12-31T08:59:53.556750+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 11-11",,,
+2026-12-31T09:00:17.241458+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,LIVE,,0-0,0.45,0.5,
+2026-12-31T09:00:17.241458+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,LIVE,,0-0,0.4,0.75,
+2026-12-31T09:00:17.241458+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 0-0",0.61,0.62,0.6000
+2026-12-31T09:00:17.241458+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 3-5",0.92,0.94,0.9100
+2026-12-31T09:00:17.241458+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 0-0",0.76,0.77,0.7700
+2026-12-31T09:00:17.241458+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 1-4",0.07,0.08,0.1000
+2026-12-31T09:00:17.241458+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,0-0,0.41,0.47,0.4400
+2026-12-31T09:00:17.241458+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 11-12",,,
+2026-12-31T09:00:27.307822+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,1-1,0.41,0.55,
+2026-12-31T09:00:27.307822+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,LIVE,,0-0,0.46,0.59,
+2026-12-31T09:00:27.307822+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,LIVE,,0-0,0.1,0.41,0.2300
+2026-12-31T09:00:27.307822+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,0-1,0.48,0.64,
+2026-12-31T09:00:27.307822+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,1-0,,,
+2026-12-31T09:00:27.307822+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 1-0",0.7,0.71,0.6200
+2026-12-31T09:00:27.307822+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 4-5",,,
+2026-12-31T09:00:27.307822+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 1-0",,,
+2026-12-31T09:00:27.307822+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 1-5",,,
+2026-12-31T09:00:27.307822+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,0-0,0.29,0.3,0.3300
+2026-12-31T09:00:27.307822+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 12-12",0.79,0.8,0.6100
+2026-12-31T09:00:41.929414+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,1-2,0.39,0.55,
+2026-12-31T09:00:41.929414+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,0-2,0.46,0.49,
+2026-12-31T09:00:41.929414+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,1-0,0.23,0.34,0.2600
+2026-12-31T09:00:41.929414+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,1-1,0.52,0.69,
+2026-12-31T09:00:41.929414+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,1-1,,,
+2026-12-31T09:00:41.929414+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 2-0",,,
+2026-12-31T09:00:41.929414+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 5-5",,,
+2026-12-31T09:00:41.929414+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 1-0",,,
+2026-12-31T09:00:41.929414+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 3-5",0.09,0.11,0.0800
+2026-12-31T09:00:41.929414+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,0-0,0.73,0.74,0.7400
+2026-12-31T09:00:41.929414+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,0-2,0.27,0.28,0.3300
+2026-12-31T09:00:41.929414+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S2,,"12-10, 13-12",0.87,0.89,0.6100
+2026-12-31T09:00:41.929414+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T09:00:41.929414+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T09:00:41.929414+00:00,setkameua-stuvla-kovser-2026-12-31,aec-setkameua-stuvla-kovser-2026-12-31,pre,2026-12-31T09:20:00Z,Stukalov Vladyslav,Kovalenko Serhii,False,,,0-0,0.58,0.59,0.5800
+2026-12-31T09:01:10.893319+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,3-3,0.45,0.59,
+2026-12-31T09:01:10.893319+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,3-2,0.49,0.66,
+2026-12-31T09:01:10.893319+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,4-1,0.35,0.39,0.3600
+2026-12-31T09:01:10.893319+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,2-3,0.47,0.65,
+2026-12-31T09:01:10.893319+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,3-2,0.56,0.66,
+2026-12-31T09:01:10.893319+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 2-2",0.45,0.61,0.4400
+2026-12-31T09:01:10.893319+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 6-6",,,
+2026-12-31T09:01:10.893319+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 3-1",,,
+2026-12-31T09:01:10.893319+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 4-7",,,
+2026-12-31T09:01:10.893319+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,3-1,,,
+2026-12-31T09:01:10.893319+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,0-4,,,
+2026-12-31T09:01:10.893319+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 0-0",,,
+2026-12-31T09:01:35.570342+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,5-4,0.45,0.62,
+2026-12-31T09:01:35.570342+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,4-2,0.52,0.69,
+2026-12-31T09:01:35.570342+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,5-3,0.32,0.41,0.3100
+2026-12-31T09:01:35.570342+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,5-3,0.61,0.73,
+2026-12-31T09:01:35.570342+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,4-3,,,
+2026-12-31T09:01:35.570342+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 3-2",,,
+2026-12-31T09:01:35.570342+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 8-6",,,
+2026-12-31T09:01:35.570342+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 4-2",,,
+2026-12-31T09:01:35.570342+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 4-9",,,
+2026-12-31T09:01:35.570342+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,4-2,,,
+2026-12-31T09:01:35.570342+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,2-4,0.31,0.32,0.3200
+2026-12-31T09:01:35.570342+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 0-0",0.88,0.89,0.8800
+2026-12-31T09:01:59.379329+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,6-5,0.45,0.59,
+2026-12-31T09:01:59.379329+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,5-2,0.67,0.72,
+2026-12-31T09:01:59.379329+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,5-4,0.25,0.36,0.2900
+2026-12-31T09:01:59.379329+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,6-4,0.58,0.73,
+2026-12-31T09:01:59.379329+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,4-5,0.48,0.64,
+2026-12-31T09:01:59.379329+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 3-3",0.63,0.64,0.6300
+2026-12-31T09:01:59.379329+00:00,setkameua-buriho-ponole-2026-12-31,aec-setkameua-buriho-ponole-2026-12-31,live,2026-12-31T08:50:00Z,Burak Ihor,Ponomarenko Oleh,True,S3,,"11-1, 11-6, 10-6",0.99,,0.9900
+2026-12-31T09:01:59.379329+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 4-4",,,
+2026-12-31T09:01:59.379329+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S2,,"9-11, 6-10",,,
+2026-12-31T09:01:59.379329+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,4-4,,,
+2026-12-31T09:01:59.379329+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,3-5,,,
+2026-12-31T09:01:59.379329+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 0-0",0.9,0.91,0.8900
+2026-12-31T09:01:59.379329+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,0-0,0.62,0.69,0.6600
+2026-12-31T09:01:59.379329+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T09:01:59.379329+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T09:01:59.379329+00:00,setkameua-stuvla-kovser-2026-12-31,aec-setkameua-stuvla-kovser-2026-12-31,pre,2026-12-31T09:20:00Z,Stukalov Vladyslav,Kovalenko Serhii,False,,,0-0,0.56,0.59,0.5700
+2026-12-31T09:02:26.299939+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,8-6,,,
+2026-12-31T09:02:26.299939+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,7-3,0.66,0.74,
+2026-12-31T09:02:26.299939+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,7-4,,,
+2026-12-31T09:02:26.299939+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,6-6,,,
+2026-12-31T09:02:26.299939+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,6-5,0.49,0.61,
+2026-12-31T09:02:26.299939+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 4-4",0.63,0.64,0.6300
+2026-12-31T09:02:26.299939+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 6-5",,,
+2026-12-31T09:02:26.299939+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 0-0",0.03,0.04,0.0500
+2026-12-31T09:02:26.299939+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,5-5,0.69,0.7,0.7200
+2026-12-31T09:02:26.299939+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,3-7,,,
+2026-12-31T09:02:26.299939+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 1-0",,,
+2026-12-31T09:02:26.299939+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,2-1,,,
+2026-12-31T09:02:51.410021+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,8-8,0.42,0.58,
+2026-12-31T09:02:51.410021+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,7-5,0.56,0.7,
+2026-12-31T09:02:51.410021+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,9-5,0.43,0.5,0.5200
+2026-12-31T09:02:51.410021+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,7-8,0.44,0.59,
+2026-12-31T09:02:51.410021+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,6-7,,,
+2026-12-31T09:02:51.410021+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 5-4",,,
+2026-12-31T09:02:51.410021+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 7-5",,,
+2026-12-31T09:02:51.410021+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 0-0",,,
+2026-12-31T09:02:51.410021+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,6-6,0.72,0.73,0.7100
+2026-12-31T09:02:51.410021+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S1,,3-10,0.21,0.22,0.2200
+2026-12-31T09:02:51.410021+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 3-0",0.95,0.96,0.9700
+2026-12-31T09:02:51.410021+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,2-3,0.51,0.58,0.5500
+2026-12-31T09:03:12.243984+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,8-10,0.29,0.45,
+2026-12-31T09:03:12.243984+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,8-6,0.54,0.7,
+2026-12-31T09:03:12.243984+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,9-6,0.38,0.41,0.5200
+2026-12-31T09:03:12.243984+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,7-9,0.4,0.54,
+2026-12-31T09:03:12.243984+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,7-8,,,
+2026-12-31T09:03:12.243984+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 6-4",,,
+2026-12-31T09:03:12.243984+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 8-6",,,
+2026-12-31T09:03:12.243984+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 0-0",,,
+2026-12-31T09:03:12.243984+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,7-6,,,
+2026-12-31T09:03:12.243984+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S2,,"3-11, 0-0",0.21,0.22,0.2200
+2026-12-31T09:03:12.243984+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 4-1",,,
+2026-12-31T09:03:12.243984+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,3-4,0.51,0.57,0.5000
+2026-12-31T09:03:12.243984+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,live,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,True,S1,,0-0,0.22,0.23,0.2000
+2026-12-31T09:03:12.243984+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T09:03:12.243984+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T09:03:12.243984+00:00,setkameua-stuvla-kovser-2026-12-31,aec-setkameua-stuvla-kovser-2026-12-31,pre,2026-12-31T09:20:00Z,Stukalov Vladyslav,Kovalenko Serhii,False,,,0-0,0.56,0.59,0.5700
+2026-12-31T09:03:48.283889+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,8-11,0.23,0.4,
+2026-12-31T09:03:48.283889+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,10-6,0.71,0.75,
+2026-12-31T09:03:48.283889+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,11-7,0.4,0.55,0.5000
+2026-12-31T09:03:48.283889+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,7-11,0.25,0.4,
+2026-12-31T09:03:48.283889+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,9-9,,,
+2026-12-31T09:03:48.283889+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 8-4",,,
+2026-12-31T09:03:48.283889+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 9-8",,,
+2026-12-31T09:03:48.283889+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 1-2",,,
+2026-12-31T09:03:48.283889+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,9-7,0.78,0.79,0.7500
+2026-12-31T09:03:48.283889+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S2,,"3-11, 0-0",0.17,0.18,0.2100
+2026-12-31T09:03:48.283889+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 5-2",0.97,0.98,0.9600
+2026-12-31T09:03:48.283889+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,4-6,0.48,0.49,0.5100
+2026-12-31T09:03:48.283889+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,live,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,True,S1,,4-0,0.32,0.33,0.3200
+2026-12-31T09:03:59.981937+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S1,,8-11,,,
+2026-12-31T09:03:59.981937+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,11-6,,,
+2026-12-31T09:03:59.981937+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S1,,11-7,,,
+2026-12-31T09:03:59.981937+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S1,,7-11,,,
+2026-12-31T09:03:59.981937+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,10-9,0.68,0.85,
+2026-12-31T09:03:59.981937+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 9-4",0.98,0.99,0.9800
+2026-12-31T09:03:59.981937+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S2,,"11-9, 10-8",0.83,0.86,0.8100
+2026-12-31T09:03:59.981937+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 1-3",0.02,0.03,0.0300
+2026-12-31T09:03:59.981937+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,9-7,0.82,0.83,0.8300
+2026-12-31T09:03:59.981937+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S2,,"3-11, 0-0",,,
+2026-12-31T09:03:59.981937+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 6-2",0.97,0.98,0.9600
+2026-12-31T09:03:59.981937+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,5-6,0.52,0.53,0.5200
+2026-12-31T09:03:59.981937+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,live,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,True,S1,,5-0,,,
+2026-12-31T09:04:35.461213+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S2,,"8-11, 1-2",0.19,0.35,0.2400
+2026-12-31T09:04:35.461213+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S1,,11-6,0.63,0.8,
+2026-12-31T09:04:35.461213+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S2,,"11-7, 1-0",0.58,0.6,0.6000
+2026-12-31T09:04:35.461213+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S2,,"7-11, 3-0",0.4,0.51,0.4000
+2026-12-31T09:04:35.461213+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,11-9,,,
+2026-12-31T09:04:35.461213+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 10-4",,,
+2026-12-31T09:04:35.461213+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S3,,"11-9, 11-9, 0-0",,,
+2026-12-31T09:04:35.461213+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 3-5",,,
+2026-12-31T09:04:35.461213+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S1,,10-9,0.83,0.84,0.8300
+2026-12-31T09:04:35.461213+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S2,,"3-11, 0-3",0.08,0.09,0.1000
+2026-12-31T09:04:35.461213+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 8-3",0.98,0.99,0.9900
+2026-12-31T09:04:35.461213+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,6-8,0.39,0.4,0.4000
+2026-12-31T09:04:35.461213+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,live,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,True,S1,,6-2,,,
+2026-12-31T09:04:35.461213+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,pre,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,False,,,0-0,0.61,0.62,0.6200
+2026-12-31T09:04:35.461213+00:00,setkameua-kotand-lipole-2026-12-31,aec-setkameua-kotand-lipole-2026-12-31,pre,2026-12-31T09:05:00Z,Kotiash Andrii,Lipeiko Oleksandr,False,,,0-0,0.61,0.62,0.6400
+2026-12-31T09:04:35.461213+00:00,setkameua-stuvla-kovser-2026-12-31,aec-setkameua-stuvla-kovser-2026-12-31,pre,2026-12-31T09:20:00Z,Stukalov Vladyslav,Kovalenko Serhii,False,,,0-0,0.56,0.59,0.5700
+2026-12-31T09:04:57.951581+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S2,,"8-11, 2-3",0.19,0.36,0.2200
+2026-12-31T09:04:57.951581+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S2,,"11-6, 1-1",0.75,0.8,
+2026-12-31T09:04:57.951581+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S2,,"11-7, 3-1",0.64,0.67,0.6700
+2026-12-31T09:04:57.951581+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S2,,"7-11, 4-0",0.4,0.54,0.4000
+2026-12-31T09:04:57.951581+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S1,,11-9,,,
+2026-12-31T09:04:57.951581+00:00,setkameua-emeiho-kovana-2026-12-31,aec-setkameua-emeiho-kovana-2026-12-31,live,2026-12-31T08:35:00Z,Emets Ihor,Kovalenko Anatolii,True,S5,,"12-10, 6-11, 8-11, 11-6, 10-4",,,
+2026-12-31T09:04:57.951581+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S3,,"11-9, 11-9, 0-0",,,
+2026-12-31T09:04:57.951581+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 5-5",,,
+2026-12-31T09:04:57.951581+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S2,,"11-9, 0-0",0.83,0.84,0.8300
+2026-12-31T09:04:57.951581+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S2,,"3-11, 0-5",0.09,0.1,0.0900
+2026-12-31T09:04:57.951581+00:00,setkamecz-hervit-kukzde-2026-12-31,aec-setkamecz-hervit-kukzde-2026-12-31,live,2026-12-31T08:45:00Z,Herrmann Vit,Kuksa Zdenek,True,S3,,"12-10, 14-12, 9-3",0.98,0.99,0.9900
+2026-12-31T09:04:57.951581+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S1,,6-10,0.38,0.39,0.4000
+2026-12-31T09:04:57.951581+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,live,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,True,S1,,7-3,0.3,0.31,0.3300
+2026-12-31T09:05:34.554985+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S2,,"8-11, 5-4",0.27,0.44,0.2200
+2026-12-31T09:05:34.554985+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S2,,"11-6, 2-2",0.65,0.82,
+2026-12-31T09:05:34.554985+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S2,,"11-7, 5-3",0.57,0.68,0.7100
+2026-12-31T09:05:34.554985+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S2,,"7-11, 5-1",0.4,0.56,0.4000
+2026-12-31T09:05:34.554985+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S2,,"11-9, 0-2",0.64,0.69,
+2026-12-31T09:05:34.554985+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S3,,"11-9, 11-9, 0-0",0.88,0.89,0.8800
+2026-12-31T09:05:34.554985+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 6-7",,,
+2026-12-31T09:05:34.554985+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S2,,"11-9, 0-0",,,
+2026-12-31T09:05:34.554985+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S2,,"3-11, 1-7",,,
+2026-12-31T09:05:34.554985+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S2,,"7-11, 0-0",,,
+2026-12-31T09:05:34.554985+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,live,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,True,S1,,7-6,,,
+2026-12-31T09:06:00.239201+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S2,,"8-11, 6-6",0.23,0.38,0.2200
+2026-12-31T09:06:00.239201+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S2,,"11-6, 4-2",0.7,0.85,
+2026-12-31T09:06:00.239201+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S2,,"11-7, 6-3",0.64,0.73,0.7300
+2026-12-31T09:06:00.239201+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S2,,"7-11, 6-2",0.52,0.55,0.5400
+2026-12-31T09:06:00.239201+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S2,,"11-9, 2-3",0.65,0.82,
+2026-12-31T09:06:00.239201+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S3,,"11-9, 11-9, 1-0",0.91,0.92,0.8900
+2026-12-31T09:06:00.239201+00:00,setkameua-lukval-serrus-2026-12-31,aec-setkameua-lukval-serrus-2026-12-31,live,2026-12-31T08:55:00Z,Lukianevych Valerii,Serhiienko Ruslan,True,S3,,"9-11, 6-11, 7-9",,,
+2026-12-31T09:06:00.239201+00:00,setkameua-shupav-simvia-2026-12-31,aec-setkameua-shupav-simvia-2026-12-31,live,2026-12-31T09:00:00Z,Shulhachyk Pavlo,Simchuk Viacheslav,True,S2,,"11-9, 1-0",,,
+2026-12-31T09:06:00.239201+00:00,setkameua-kurole-malser-2026-12-31,aec-setkameua-kurole-malser-2026-12-31,live,2026-12-31T09:00:00Z,Kurylenko Oleh,Maliuk Serhii,True,S2,,"3-11, 2-9",,,
+2026-12-31T09:06:00.239201+00:00,setkameua-hreiur-sukiho-2026-12-31,aec-setkameua-hreiur-sukiho-2026-12-31,live,2026-12-31T09:05:00Z,Hrekh Iurii,Sukovatyi Ihor,True,S1,,1-1,,,
+2026-12-31T09:06:00.239201+00:00,setkamecz-vydmil-cubmil-2026-12-31,aec-setkamecz-vydmil-cubmil-2026-12-31,live,2026-12-31T09:00:00Z,Vydra Milan,Cuba Milan,True,S2,,"7-11, 0-0",,,
+2026-12-31T09:06:00.239201+00:00,setkawoua-melolh-kurvik-2026-12-31,aec-setkawoua-melolh-kurvik-2026-12-31,live,2026-12-31T09:00:00Z,Melnyk Olha,Kurtenko Viktoriia,True,S1,,8-7,,,
+2026-12-31T09:06:00.239201+00:00,setkameua-stuvla-kovser-2026-12-31,aec-setkameua-stuvla-kovser-2026-12-31,pre,2026-12-31T09:20:00Z,Stukalov Vladyslav,Kovalenko Serhii,False,,,0-0,0.56,0.59,0.5700
+2026-12-31T09:06:00.239201+00:00,setkameua-pruser-kozden-2026-12-31,aec-setkameua-pruser-kozden-2026-12-31,pre,2026-12-31T09:25:00Z,Prus Serhii,Kozoriz Denys,False,,,0-0,0.71,0.72,0.7200
+2026-12-31T09:06:00.239201+00:00,setkameua-sydand-azaart-2026-12-31,aec-setkameua-sydand-azaart-2026-12-31,pre,2026-12-31T09:25:00Z,Sydorenko Andrii,Azarov Artem,False,,,0-0,0.23,0.24,0.2400
+2026-12-31T09:06:24.356272+00:00,czechligapro-id2503634978306122,aec-czechligapro-id2503634978306122,live,2026-12-31T09:00:00Z,Rostislav Niezgoda,Jan Dzida,True,S2,,"8-11, 8-6",0.35,0.49,0.2200
+2026-12-31T09:06:24.356272+00:00,czechligapro-id2503634978306178,aec-czechligapro-id2503634978306178,live,2026-12-31T09:00:00Z,Milan Klement,Michal Regner,True,S2,,"11-6, 5-2",0.73,0.87,
+2026-12-31T09:06:24.356272+00:00,czechligapro-id2503634978306198,aec-czechligapro-id2503634978306198,live,2026-12-31T09:00:00Z,Andrii Tkachenko,Michal Syroha,True,S2,,"11-7, 7-4",0.68,0.73,0.7300
+2026-12-31T09:06:24.356272+00:00,czechligapro-id2503634978307118,aec-czechligapro-id2503634978307118,live,2026-12-31T09:00:00Z,Jan Pleskot,Jan Briska,True,S2,,"7-11, 7-3",0.43,0.56,0.5800
+2026-12-31T09:06:24.356272+00:00,czechligapro-id2503634978307190,aec-czechligapro-id2503634978307190,live,2026-12-31T09:00:00Z,Radovan Polasek,Libor Prikasky,True,S2,,"11-9, 3-4",0.65,0.81,
+2026-12-31T09:06:24.356272+00:00,setkameua-kolyur-potmyk-2026-12-31,aec-setkameua-kolyur-potmyk-2026-12-31,live,2026-12-31T08:55:00Z,Kolos Yurii,Potapov Mykhailo,True,S3,,"11-9, 11-9, 2-2",,,
