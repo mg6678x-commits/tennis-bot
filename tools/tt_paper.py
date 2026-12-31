@@ -301,8 +301,6 @@ class Paper:
     def _maybe_live(self, slug, mslug, name, side, set_no, fair, real, score):
         league = slug.split("-")[0].replace("aec", "")
         why = None
-        if not tt_live.enabled():
-            return
         if league in PAPER_ONLY_LEAGUES or league not in LIVE_LEAGUES:
             why = f"paper only: league {league}"
         elif set_no in PAPER_ONLY_SETS:
@@ -316,7 +314,9 @@ class Paper:
             # recheck the price first even when the cap or stop blocks the bet, so realistic paper can count it
             block = None
             open_n, day_pl = self._live_state()
-            if day_pl <= -tt_live.DAILY_STOP:
+            if not tt_live.enabled():           # live bets off: realistic paper keeps running, nothing is sent
+                block = "live bets are off"
+            elif day_pl <= -tt_live.DAILY_STOP:
                 block = f"daily stop (today {day_pl:+.2f})"
             elif open_n >= tt_live.MAX_OPEN:
                 block = f"{open_n} bets already open"
