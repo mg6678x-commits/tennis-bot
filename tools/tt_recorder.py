@@ -190,6 +190,7 @@ def main():
     global PAPER
     if "table-tennis" in TAGS:
         PAPER = Paper(book_full, log=lambda *a: print(datetime.now(timezone.utc).strftime("%H:%M:%S"), *a, flush=True))
+        PAPER.refresh_open()
         PAPER.settle()
     last_pre = 0.0
     while time.time() - t0 < RUN_SECONDS and not os.path.exists(".stop_requested"):   # autosave.py restart
@@ -232,6 +233,8 @@ def main():
                 print("error", t, repr(e), flush=True)
         if loop - last_pre >= PRE_EVERY:
             last_pre = loop
+            if PAPER:
+                PAPER.refresh_open()        # results of bets whose match end was missed
             for t in TAGS:
                 with open(f"{folder(t)}/rec_log.txt", "w") as f:
                     f.write(f"{now.isoformat()} {stats[t]} live_now={len(seen_live[t])} calls={CALLS}\n")

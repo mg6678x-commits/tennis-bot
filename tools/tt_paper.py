@@ -58,6 +58,14 @@ GATEWAY = "https://gateway.polymarket.us"
 RECHECK_WAIT = float(os.environ.get("TT_RECHECK_WAIT", "") or 1.0)
 RECHECK_DROP = float(os.environ.get("TT_RECHECK_DROP", "") or 0.04)
 
+# Dec 31 2026 (user OK): every bet live skipped is saved with the reason, and "realistic paper" counts only
+# bets live could have bought (live rules passed, price still there ~1 s later; real fills use the real price).
+SKIPS = "data/tt/live_skips.csv"
+SKIP_COLS = ["time_utc", "type", "slug", "market", "player", "side", "set_no", "score", "fair", "price", "limit",
+             "recheck_price", "reason"]
+REAL_PAPER = "data/tt/realistic_bets.csv"
+REAL_COLS = ["time_utc", "slug", "market", "league", "player", "side", "set_no", "score", "fair", "price", "source"]
+
 FEE_THETA = 0.0695          # US API taker fee coefficient (same as tennis)
 DIR = "data/tt"
 BETS = f"{DIR}/paper_bets.csv"
@@ -207,19 +215,67 @@ class Paper:
             self.log("tt paper error", repr(e))
 
     # ------------------------------------------------------------------ live (real orders)
+    _match_result = {}          # market -> settlement (long side), only for matches without a final score
+
     def _recheck(self, mslug, side, seen):
-        """None if the price still stands, else why to skip. side: long/short (or yes/no)."""
+        """(why to skip or None, price now or None). side: long/short (or yes/no)."""
         if RECHECK_WAIT <= 0:
-            return None
+            return None, seen
         time.sleep(RECHECK_WAIT)
         try:
             bid, offer = self.book_fn(mslug)[:2]
             now = float(offer) if side in ("long", "yes") else 1 - float(bid)
         except (TypeError, ValueError, IndexError):
-            return "price recheck: no book"
+            return "price recheck: no book", None
         if now <= seen - RECHECK_DROP + 1e-9:
-            return f"price dropped {seen:.2f} -> {now:.2f} in {RECHECK_WAIT:.0f}s (news against us)"
-        return None
+            return f"price dropped {seen:.2f} -> {now:.2f} in {RECHECK_WAIT:.0f}s (news against us)", now
+        return None, now
+
+    def _skip(self, kind, slug, market, name, side, set_no, score, fair, real, limit, now, why):
+        """Save why a real bet was not placed (never breaks the bot)."""
+        try:
+            _write(SKIPS, SKIP_COLS, [datetime.now(timezone.utc).isoformat(), kind, slug, market, name, side, set_no,
+                                      score, round(fair, 4), round(real, 4), limit,
+                                      "" if now is None else round(now, 4), why])
+        except Exception as e:  # noqa
+            self.log("tt skip log error", repr(e))
+
+    def _realistic(self, slug, market, name, side, set_no, score, fair, price, source):
+        try:
+            _write(REAL_PAPER, REAL_COLS, [datetime.now(timezone.utc).isoformat(), slug, market,
+                                           slug.split("-")[0].replace("aec", ""), name, side, set_no, score,
+                                           round(fair, 4), round(price, 4), source])
+        except Exception as e:  # noqa
+            self.log("tt realistic log error", repr(e))
+
+    def _long_payout(self, slug, market, res):
+        """What one long share paid (1 / 0), from the final score, else Polymarket's own result; None = open."""
+        wl = winner_long((res.get(slug) or {}).get("final_score"))
+        return self._match_result.get(market) if wl is None else float(wl)
+
+    def refresh_open(self, min_age=1200):
+        """Ask Polymarket for the result of bets with no final score (the recorder can miss a match's end;
+        those bets used to count as open for good and filled up the open-bet cap). Called about once a minute."""
+        try:
+            res = {r["slug"]: r for r in _read(f"{DIR}/rec_results.csv")}
+            now = datetime.now(timezone.utc)
+            todo = {}
+            for o in [o for o in tt_live.rows() if float(o["filled_shares"] or 0) > 0] + _read(REAL_PAPER):
+                if (o.get("market") and self._long_payout(o["slug"], o["market"], res) is None
+                        and (now - datetime.fromisoformat(o["time_utc"])).total_seconds() >= min_age):
+                    todo[o["market"]] = o["player"]
+            for market, player in list(todo.items())[:10]:
+                try:
+                    r = tt_live.requests.get(f"{GATEWAY}/v1/markets/{market}/settlement",
+                                             params={"_": time.time_ns()}, timeout=8)
+                    v = r.json().get("settlement") if r.status_code == 200 else None
+                    if v is not None:
+                        self._match_result[market] = float(v)
+                        self.log("TT result from Polymarket:", player, market, v)
+                except Exception:  # noqa  (asked again next time)
+                    pass
+        except Exception as e:  # noqa
+            self.log("tt refresh error", repr(e))
 
     def _live_state(self):
         """(open live bets, today's settled live P/L) from data/tt/live_orders.csv + results."""
@@ -233,13 +289,13 @@ class Paper:
                 continue
             if sh <= 0:
                 continue
-            wl = winner_long((res.get(o["slug"]) or {}).get("final_score"))
-            if wl is None:
+            v = self._long_payout(o["slug"], o["market"], res)
+            if v is None:
                 open_n += 1
                 continue
-            won = wl if o["side"] == "long" else not wl
+            pay = v if o["side"] == "long" else 1 - v
             if o["time_utc"][:10] == today:
-                day_pl += sh * ((1 if won else 0) - px) - FEE_THETA * sh * px * (1 - px)
+                day_pl += sh * (pay - px) - FEE_THETA * sh * px * (1 - px)
         return open_n, day_pl
 
     def _maybe_live(self, slug, mslug, name, side, set_no, fair, real, score):
@@ -255,21 +311,30 @@ class Paper:
         limit = min(math.floor((fair - LIVE_MIN_EDGE) * 100 + 1e-9) / 100, 0.96, round(real + 0.02, 2))
         if not why and limit < real:
             why = f"edge too small at the real price ({(fair - real) * 100:.1f}c)"
+        now = None
         if not why:
+            # recheck the price first even when the cap or stop blocks the bet, so realistic paper can count it
+            block = None
             open_n, day_pl = self._live_state()
             if day_pl <= -tt_live.DAILY_STOP:
-                why = f"daily stop (today {day_pl:+.2f})"
+                block = f"daily stop (today {day_pl:+.2f})"
             elif open_n >= tt_live.MAX_OPEN:
-                why = f"{open_n} bets already open"
-        if not why:
-            why = self._recheck(mslug, side, real)
+                block = f"{open_n} bets already open"
+            why, now = self._recheck(mslug, side, real)
+            if block and not why:
+                why = block
+                if now <= limit + 1e-9:
+                    self._realistic(slug, mslug, name, side, set_no, score, fair, now, "not sent: " + block)
         if why:
             self.log("TT-LIVE skip", name, why)
+            self._skip("match", slug, mslug, name, side, set_no, score, fair, real, limit, now, why)
             return
         filled, px, note, qty = tt_live.buy(mslug, side, limit)
         tt_live.record(slug=slug, market=mslug, player=name, side=side, set_no=set_no, fair=round(fair, 4),
                        limit=limit, qty=qty, status="filled" if filled else "no fill", filled_shares=filled,
                        fill_px=px if px is not None else "", note=note[:240])
+        if filled:
+            self._realistic(slug, mslug, name, side, set_no, score, fair, px or limit, "real fill")
         self.log("TT-LIVE BET" if filled else "TT-LIVE no fill", name, score,
                  f"limit {limit:.2f} filled {filled} @ {px}", note[:80])
         if filled:
@@ -285,17 +350,33 @@ class Paper:
                 sh, px = float(o["filled_shares"] or 0), float(o["fill_px"] or 0)
             except ValueError:
                 continue
-            wl = winner_long((res.get(o["slug"]) or {}).get("final_score"))
-            if sh <= 0 or wl is None:
+            v = self._long_payout(o["slug"], o["market"], res)
+            if sh <= 0 or v is None:
                 continue
-            won = wl if o["side"] == "long" else not wl
-            w += won
-            l += not won
+            pay = v if o["side"] == "long" else 1 - v
+            w += pay > 0.5
+            l += pay <= 0.5
             staked += sh * px
-            pl += sh * ((1 if won else 0) - px) - FEE_THETA * sh * px * (1 - px)
+            pl += sh * (pay - px) - FEE_THETA * sh * px * (1 - px)
         if w + l:
             return f"LIVE (real money): {w}-{l}  P/L ${pl:+.2f} on ${staked:.2f} bet ({pl / staked * 100:+.1f}%)"
         return "LIVE (real money): no settled bets yet"
+
+    def realistic_summary(self):
+        res = {r["slug"]: r for r in _read(f"{DIR}/rec_results.csv")}
+        w = n = 0
+        pl = 0.0
+        for b in _read(REAL_PAPER):
+            v = self._long_payout(b["slug"], b["market"], res)
+            if v is None:
+                continue
+            px, pay = float(b["price"]), v if b["side"] == "long" else 1 - v
+            n += 1
+            w += pay > 0.5
+            pl += pay / px - 1 - fee(px) / px
+        if n:
+            return f"REALISTIC PAPER (only bets live could buy, since Dec 31): {w}-{n - w}  ROI {pl / n * 100:+.1f}%"
+        return "REALISTIC PAPER (only bets live could buy, since Dec 31): no settled bets yet"
 
     # ------------------------------------------------------------------ set winner markets (paper + live)
     def see_set(self, ev, set_market, set_no, yes_name, long_name, short_name, score, bid, offer, depth_bid,
@@ -395,10 +476,12 @@ class Paper:
                     why = f"daily stop (today {day_pl:+.2f})"
                 elif open_n >= SET_MAX_OPEN:
                     why = f"{open_n} set bets already open"
+            now = None
             if not why:
-                why = self._recheck(mslug, side, real)
+                why, now = self._recheck(mslug, side, real)
             if why:
                 self.log("TT-SET-LIVE skip", name, f"set {set_no}", why)
+                self._skip("set", slug, mslug, name, side, set_no, score, fair, real, limit, now, why)
                 return
             filled, px, note, qty = tt_live.buy(mslug, "long" if side == "yes" else "short", limit)
             _write(SET_ORDERS, SET_ORDER_COLS,
@@ -492,6 +575,7 @@ class Paper:
         lines.append(f"open: {open_n}")
         lines.append("")
         lines.append(self.live_summary())
+        lines.append(self.realistic_summary())
         lines += self.settle_sets()
         with open(SUMMARY, "w") as f:
             f.write("\n".join(lines) + "\n")
