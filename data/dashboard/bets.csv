@@ -1379,8 +1379,8 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1378,Pre-match favs,live,2026-12-31T02:32:29Z,2026-12-30,itfme-mfit-riktak-2026-12-31,M Rifqi Fitriadi,0.86,-614,1.03,open,,
 1379,BTC 5-min,paper,2026-12-31T02:47:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0245z,Up (rule B),0.91,-1011,0.98,won,0.0911,0.0927
 1380,BTC 5-min,live,2026-12-31T02:51:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0250z,Up (rule A),0.89,-809,0.99,won,0.1145,0.1159
-1381,Tennis edge,live,2026-12-31T02:54:22Z,2026-12-30,itf-mukund1-weber1-2026-12-31,Arthur Weber,0.87,-669,0.94,open,,
-1382,Tennis edge,paper,2026-12-31T02:54:22Z,2026-12-30,itf-mukund1-weber1-2026-12-31,Arthur Weber,0.87,-669,1,open,,
+1381,Tennis edge,live,2026-12-31T02:54:22Z,2026-12-30,itf-mukund1-weber1-2026-12-31,Arthur Weber,0.87,-669,0.94,lost,-0.9481,-1.009
+1382,Tennis edge,paper,2026-12-31T02:54:22Z,2026-12-30,itf-mukund1-weber1-2026-12-31,Arthur Weber,0.87,-669,1,lost,-1.009,-1.009
 1383,TT sets,paper,2026-12-31T02:55:37Z,2026-12-30,astatc-setkameua-shcdmy-mosvas-2026-12-31-sw3,Shchegelskyi Dmytro,0.73,-270,1,lost,-1.0188,-1.0188
 1384,BTC 5-min,paper,2026-12-31T02:57:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0255z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
 1385,TT sets,paper,2026-12-31T03:18:10Z,2026-12-30,astatc-setkameua-kovvla-tebyar-2026-12-31-sw1,Tebenko Yaroslav,0.67,-203,1,won,0.4696,0.4696
@@ -1390,4 +1390,10 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1389,TT match,live,2026-12-31T03:42:43Z,2026-12-30,setkameua-cheart-kovole-2026-12-31,Chepurnyi Artem,0.61,-156,1.01,won,0.62,0.6122
 1390,Pre-match favs,live,2026-12-31T03:47:37Z,2026-12-30,itfwo-ellsei-ikuyam-2026-12-31,Ella Seidel,0.86,-614,1.03,open,,
 1391,BTC 5-min,paper,2026-12-31T03:51:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0350z,Up (rule A),0.88,-733,0.99,won,0.1262,0.128
-1392,TT match,paper,2026-12-31T03:52:10Z,2026-12-30,ttelite-sr78279102,Kacper Adamus,0.69,-223,1,open,,
+1392,TT match,paper,2026-12-31T03:52:10Z,2026-12-30,ttelite-sr78279102,Kacper Adamus,0.69,-223,1,won,0.4277,0.4277
+1393,TT sets,paper,2026-12-31T04:06:49Z,2026-12-30,astatc-setkameua-polmyk-sklmyk-2026-12-31-sw1,Skliar Mykhailo,0.52,-108,1,won,0.8897,0.8897
+1394,BTC 5-min,paper,2026-12-31T04:17:00Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0415z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
+1395,TT match,paper,2026-12-31T04:17:42Z,2026-12-30,ttelite-sr78313866,Marian Lebek,0.81,-426,1,open,,
+1396,TT match,paper,2026-12-31T04:19:39Z,2026-12-30,ttelite-sr78279570,Andriej Fomin,0.86,-614,1,open,,
+1397,BTC 5-min,paper,2026-12-31T04:42:01Z,2026-12-30,cpc-btc-updown-5m-2026-12-31-0440z,Up (rule B),0.9,-900,0.98,open,,
+1398,Tennis edge,paper,2026-12-31T04:45:39Z,2026-12-30,itf-stromb2-muelle1-2026-12-31,Robert Strombachs,0.64,-178,1,open,,
