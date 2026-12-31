@@ -1533,8 +1533,25 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1532,TT sets,paper,2026-12-31T16:01:43Z,2026-12-31,astatc-setkameua-horrom-levmyh-2026-12-31-sw1,Horokh Roman,0.65,-186,1,lost,-1.0243,-1.0243
 1533,TT sets,paper,2026-12-31T16:03:29Z,2026-12-31,astatc-setkameua-shcyur-lysdav-2026-12-31-sw2,Lysak Davyd,0.65,-186,1,won,0.5141,0.5141
 1534,BTC 5-min,live,2026-12-31T16:06:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1605z,Down (rule A),0.93,-1329,0.99,won,0.0694,0.0704
-1535,TT match,paper,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1,lost,-1.0334,-1.0334
-1536,TT match,live,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1.01,lost,-1.0425,-1.0334
-1537,TT match,paper,2026-12-31T16:09:45Z,2026-12-31,setkameua-horrom-levmyh-2026-12-31,Horokh Roman,0.62,-163,1,won,0.5865,0.5865
-1538,TT sets,paper,2026-12-31T16:12:17Z,2026-12-31,astatc-setkameua-horrom-levmyh-2026-12-31-sw3,Horokh Roman,0.53,-113,1,won,0.8541,0.8541
-1539,BTC 5-min,paper,2026-12-31T16:52:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1650z,Down (rule B),0.95,-1900,0.99,open,,
+1535,TT sets,paper,2026-12-31T16:06:49Z,2026-12-31,astatc-setkameua-tiumak-zhyole-2026-12-31-sw1,Zhyrnov Oleksandr,0.53,-113,1,won,0.8541,0.8541
+1536,TT sets,paper,2026-12-31T16:07:23Z,2026-12-31,astatc-setkameua-zinmyk-nazana-2026-12-31-sw1,Nazarov Anatolii,0.5,+100,1,won,0.9652,0.9652
+1537,TT match,paper,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1,lost,-1.0334,-1.0334
+1538,TT match,live,2026-12-31T16:08:35Z,2026-12-31,setkameua-pohole-voryar-2026-12-31,Pohonov Oleksandr,0.52,-108,1.01,lost,-1.0425,-1.0334
+1539,TT sets,paper,2026-12-31T16:09:01Z,2026-12-31,astatc-setkawoua-bonole-shevik-2026-12-31-sw1,Shevchuk Viktoria,0.57,-133,1,won,0.7245,0.7245
+1540,TT match,paper,2026-12-31T16:09:45Z,2026-12-31,setkameua-horrom-levmyh-2026-12-31,Horokh Roman,0.62,-163,1,won,0.5865,0.5865
+1541,TT sets,paper,2026-12-31T16:11:04Z,2026-12-31,astatc-setkawoua-bonole-shevik-2026-12-31-sw1,Bondareva Olena,0.63,-170,1,lost,-1.0257,-1.0257
+1542,TT sets,paper,2026-12-31T16:12:17Z,2026-12-31,astatc-setkameua-horrom-levmyh-2026-12-31-sw3,Horokh Roman,0.53,-113,1,won,0.8541,0.8541
+1543,TT sets,paper,2026-12-31T16:12:29Z,2026-12-31,astatc-setkameua-skhser-mytole-2026-12-31-sw1,Mytsyk Oleksandr,0.63,-170,1,won,0.5616,0.5616
+1544,TT sets,paper,2026-12-31T16:14:57Z,2026-12-31,astatc-setkameua-pohole-voryar-2026-12-31-sw2,Pohonov Oleksandr,0.5,+100,1,lost,-1.0348,-1.0348
+1545,TT sets,paper,2026-12-31T16:17:00Z,2026-12-31,astatc-setkameua-zinmyk-nazana-2026-12-31-sw2,Zinov Mykyta,0.71,-245,1,won,0.3883,0.3883
+1546,TT sets,paper,2026-12-31T16:18:23Z,2026-12-31,astatc-setkameua-skhser-mytole-2026-12-31-sw2,Mytsyk Oleksandr,0.72,-257,1,lost,-1.0195,-1.0195
+1547,TT sets,paper,2026-12-31T16:20:10Z,2026-12-31,astatc-setkameua-pohole-voryar-2026-12-31-sw3,Vorsulyak Yaroslav,0.52,-108,1,lost,-1.0334,-1.0334
+1548,TT sets,paper,2026-12-31T16:20:11Z,2026-12-31,astatc-setkawoua-bonole-shevik-2026-12-31-sw3,Shevchuk Viktoria,0.54,-117,1,lost,-1.032,-1.032
+1549,TT sets,paper,2026-12-31T16:21:52Z,2026-12-31,astatc-setkameua-zinmyk-nazana-2026-12-31-sw3,Nazarov Anatolii,0.64,-178,1,won,0.5375,0.5375
+1550,TT sets,paper,2026-12-31T16:22:35Z,2026-12-31,astatc-setkameua-skhser-mytole-2026-12-31-sw3,Mytsyk Oleksandr,0.64,-178,1,won,0.5375,0.5375
+1551,TT sets,paper,2026-12-31T16:25:22Z,2026-12-31,astatc-setkamemd-marant-mitana-2026-12-31-sw2,Marenco Anton,0.67,-203,1,won,0.4696,0.4696
+1552,TT sets,paper,2026-12-31T16:26:28Z,2026-12-31,astatc-setkameua-zinmyk-nazana-2026-12-31-sw4,Nazarov Anatolii,0.76,-317,1,won,0.2991,0.2991
+1553,TT sets,paper,2026-12-31T16:31:19Z,2026-12-31,astatc-setkameua-marmak-kobvit-2026-12-31-sw2,Marchuk Maksym,0.53,-113,1,lost,-1.0327,-1.0327
+1554,TT sets,paper,2026-12-31T16:32:21Z,2026-12-31,astatc-setkameua-lusand-chuhser-2026-12-31-sw1,Lushchyk Andrii,0.55,-122,1,lost,-1.0313,-1.0313
+1555,TT sets,paper,2026-12-31T16:47:56Z,2026-12-31,astatc-setkameua-derand-selole-2026-12-31-sw3,Seliuchenko Oleksandr,0.56,-127,1,won,0.7551,0.7551
+1556,BTC 5-min,paper,2026-12-31T16:52:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-1650z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
