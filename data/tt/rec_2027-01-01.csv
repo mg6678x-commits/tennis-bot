@@ -26678,3 +26678,827 @@ ts,slug,market,kind,start_utc,long,short,live,period,elapsed,score,bid,offer,las
 2027-01-01T15:52:37.370600+00:00,setkameua-mars-chovol-2027-01-01,aec-setkameua-mars-chovol-2027-01-01,live,2027-01-01T15:30:00Z,Marushchak Vitalii S.,Chornobab Volodymyr,True,S4,,"10-12, 11-3, 11-8, 11-10",0.82,0.9,0.8600
 2027-01-01T15:52:37.370600+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 1-5",0.06,0.07,0.0600
 2027-01-01T15:52:37.370600+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 4-1",0.53,0.54,0.5400
+2027-01-01T15:52:37.370600+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S2,,"11-8, 4-5",,,
+2027-01-01T15:52:37.370600+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S1,,6-5,,,
+2027-01-01T15:52:49.805857+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 1-5",0.52,0.59,0.5500
+2027-01-01T15:52:49.805857+00:00,setkameua-mars-chovol-2027-01-01,aec-setkameua-mars-chovol-2027-01-01,live,2027-01-01T15:30:00Z,Marushchak Vitalii S.,Chornobab Volodymyr,True,S4,,"10-12, 11-3, 11-8, 11-10",0.99,,0.9900
+2027-01-01T15:52:49.805857+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 2-5",0.04,0.05,0.0600
+2027-01-01T15:52:49.805857+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 4-1",0.49,0.5,0.5400
+2027-01-01T15:52:49.805857+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S2,,"11-8, 4-6",0.64,0.65,0.6600
+2027-01-01T15:52:49.805857+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S1,,6-6,0.35,0.36,
+2027-01-01T15:52:59.805997+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 2-5",,,
+2027-01-01T15:52:59.805997+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 2-6",,,
+2027-01-01T15:52:59.805997+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 4-2",,,
+2027-01-01T15:52:59.805997+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S2,,"11-8, 5-6",,,
+2027-01-01T15:52:59.805997+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S1,,6-6,0.41,0.42,
+2027-01-01T15:53:14.599067+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 3-5",0.56,0.63,0.5900
+2027-01-01T15:53:14.599067+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 3-6",0.03,0.04,0.0400
+2027-01-01T15:53:14.599067+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 5-2",0.51,0.57,0.5400
+2027-01-01T15:53:14.599067+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S2,,"11-8, 5-7",0.55,0.56,0.5500
+2027-01-01T15:53:14.599067+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S1,,7-6,,,
+2027-01-01T15:53:26.344141+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 3-5",0.6,0.68,0.5900
+2027-01-01T15:53:26.344141+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 3-7",0.02,0.03,0.0300
+2027-01-01T15:53:26.344141+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 5-2",0.57,0.58,0.5700
+2027-01-01T15:53:26.344141+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S2,,"11-8, 5-8",0.51,0.52,0.5500
+2027-01-01T15:53:26.344141+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S1,,8-7,,,
+2027-01-01T15:53:26.344141+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.52,0.53,0.5300
+2027-01-01T15:53:26.344141+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,pre,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,False,,,0-0,,,
+2027-01-01T15:53:26.344141+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,pre,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,False,,,0-0,0.67,0.68,0.6700
+2027-01-01T15:53:26.344141+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,pre,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,False,,,0-0,0.85,0.86,0.8600
+2027-01-01T15:53:26.344141+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,pre,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,False,,,0-0,0.44,0.45,
+2027-01-01T15:53:26.344141+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,pre,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,False,,,0-0,,,
+2027-01-01T15:53:26.344141+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,,,
+2027-01-01T15:53:26.344141+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,,,
+2027-01-01T15:53:26.344141+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,0.35,0.36,0.3100
+2027-01-01T15:53:26.344141+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,pre,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,False,,,0-0,0.62,0.63,0.6000
+2027-01-01T15:53:50.852666+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 6-5",0.8,0.81,0.8100
+2027-01-01T15:53:50.852666+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 4-9",0.02,0.03,0.0200
+2027-01-01T15:53:50.852666+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 7-3",0.58,0.59,0.5900
+2027-01-01T15:53:50.852666+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S2,,"11-8, 6-10",0.49,0.51,0.5000
+2027-01-01T15:53:50.852666+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S1,,9-9,0.31,0.38,0.3300
+2027-01-01T15:54:14.317462+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 7-5",0.71,0.8,0.8000
+2027-01-01T15:54:14.317462+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 5-10",,0.02,0.0100
+2027-01-01T15:54:14.317462+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 8-3",0.64,0.65,0.5900
+2027-01-01T15:54:14.317462+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 0-0",0.48,0.49,0.4800
+2027-01-01T15:54:14.317462+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S1,,9-10,0.18,0.19,0.3300
+2027-01-01T15:54:24.317609+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 7-7",0.75,0.76,0.7000
+2027-01-01T15:54:24.317609+00:00,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,live,2027-01-01T15:35:00Z,Melashenko Oleksandr,Ponomarenko Tymur,True,S4,,"12-10, 7-11, 13-15, 6-10",,0.01,0.0100
+2027-01-01T15:54:24.317609+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 9-3",0.64,0.65,0.5900
+2027-01-01T15:54:24.317609+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 0-0",0.48,0.49,0.4800
+2027-01-01T15:54:24.317609+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 0-0",,,
+2027-01-01T15:54:36.408751+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 8-7",0.67,0.73,0.7000
+2027-01-01T15:54:36.408751+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 9-3",0.65,0.66,0.5900
+2027-01-01T15:54:36.408751+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 0-0",0.48,0.49,0.4800
+2027-01-01T15:54:36.408751+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 0-0",0.18,0.19,0.1900
+2027-01-01T15:54:36.408751+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,,,
+2027-01-01T15:54:36.408751+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,pre,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,False,,,0-0,,,
+2027-01-01T15:54:36.408751+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,pre,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,False,,,0-0,,,
+2027-01-01T15:54:36.408751+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,pre,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,False,,,0-0,,,
+2027-01-01T15:54:36.408751+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,pre,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,False,,,0-0,0.44,0.45,
+2027-01-01T15:54:36.408751+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,pre,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,False,,,0-0,0.2,0.21,0.2100
+2027-01-01T15:54:36.408751+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,0.61,0.64,0.6500
+2027-01-01T15:54:36.408751+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,0.3,0.31,0.3100
+2027-01-01T15:54:36.408751+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,0.35,0.36,0.3100
+2027-01-01T15:54:36.408751+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,pre,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,False,,,0-0,0.62,0.63,0.6000
+2027-01-01T15:54:51.884641+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 8-8",,,
+2027-01-01T15:54:51.884641+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S3,,"11-3, 6-11, 10-4",,,
+2027-01-01T15:54:51.884641+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 0-0",,,
+2027-01-01T15:54:51.884641+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 0-0",,,
+2027-01-01T15:55:07.179864+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 9-8",0.69,0.7,0.7000
+2027-01-01T15:55:07.179864+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-0",0.66,0.67,0.6600
+2027-01-01T15:55:07.179864+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 0-0",0.46,0.5,0.4800
+2027-01-01T15:55:07.179864+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 0-0",0.18,0.19,0.1900
+2027-01-01T15:55:17.180019+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 9-9",0.59,0.78,0.7000
+2027-01-01T15:55:17.180019+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-0",0.66,0.67,0.6600
+2027-01-01T15:55:17.180019+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 0-0",0.49,0.55,0.5200
+2027-01-01T15:55:17.180019+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 0-0",0.18,0.19,0.1900
+2027-01-01T15:55:27.180169+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 9-9",0.54,0.61,0.5700
+2027-01-01T15:55:27.180169+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-0",0.66,0.67,0.6600
+2027-01-01T15:55:27.180169+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,0-0,0.46,0.52,0.5200
+2027-01-01T15:55:27.180169+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 1-0",0.49,0.56,0.5200
+2027-01-01T15:55:27.180169+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 0-0",0.16,0.17,0.1700
+2027-01-01T15:55:37.180306+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S3,,"7-11, 11-5, 9-10",0.44,0.45,0.4500
+2027-01-01T15:55:37.180306+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-0",0.66,0.67,0.6600
+2027-01-01T15:55:37.180306+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,0-1,0.47,0.48,0.5200
+2027-01-01T15:55:37.180306+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 1-0",0.48,0.49,0.5200
+2027-01-01T15:55:37.180306+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 0-1",0.19,0.2,0.1700
+2027-01-01T15:55:37.180306+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.52,0.54,0.5400
+2027-01-01T15:55:37.180306+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,pre,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,False,,,0-0,0.85,0.86,0.8600
+2027-01-01T15:55:37.180306+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,pre,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,False,,,0-0,0.44,0.45,
+2027-01-01T15:55:37.180306+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,pre,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,False,,,0-0,0.2,0.21,0.2100
+2027-01-01T15:55:37.180306+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,,,
+2027-01-01T15:55:37.180306+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,,,
+2027-01-01T15:55:37.180306+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,,,
+2027-01-01T15:55:37.180306+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T15:55:37.180306+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,pre,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,False,,,0-0,0.62,0.63,0.6000
+2027-01-01T15:55:37.180306+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.37,0.45,0.3600
+2027-01-01T15:56:01.095318+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 0-0",0.44,0.45,0.4500
+2027-01-01T15:56:01.095318+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-0",0.66,0.67,0.6600
+2027-01-01T15:56:01.095318+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,1-4,0.36,0.38,0.5200
+2027-01-01T15:56:01.095318+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 2-1",0.48,0.49,0.4900
+2027-01-01T15:56:01.095318+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 1-2",0.14,0.15,0.1700
+2027-01-01T15:56:11.216048+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 0-0",,,
+2027-01-01T15:56:11.216048+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-0",,,
+2027-01-01T15:56:11.216048+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,1-5,,,
+2027-01-01T15:56:11.216048+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 2-2",,,
+2027-01-01T15:56:11.216048+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 1-3",0.14,0.2,0.1700
+2027-01-01T15:56:23.786617+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 0-0",,,
+2027-01-01T15:56:23.786617+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-0",,,
+2027-01-01T15:56:23.786617+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,2-6,,,
+2027-01-01T15:56:23.786617+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 2-2",,,
+2027-01-01T15:56:23.786617+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 2-3",0.14,0.15,0.1700
+2027-01-01T15:56:34.031918+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 0-0",,,
+2027-01-01T15:56:34.031918+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-1",,,
+2027-01-01T15:56:34.031918+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,3-6,,,
+2027-01-01T15:56:34.031918+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 2-3",,,
+2027-01-01T15:56:34.031918+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 2-3",0.11,0.16,0.1700
+2027-01-01T15:56:45.425006+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 0-0",0.45,0.52,0.4800
+2027-01-01T15:56:45.425006+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-1",0.58,0.59,0.6600
+2027-01-01T15:56:45.425006+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,3-7,0.3,0.31,0.3400
+2027-01-01T15:56:45.425006+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 2-4",0.39,0.47,0.4300
+2027-01-01T15:56:45.425006+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 2-4",0.11,0.16,0.1700
+2027-01-01T15:56:45.425006+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,,,
+2027-01-01T15:56:45.425006+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,pre,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,False,,,0-0,,,
+2027-01-01T15:56:45.425006+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,pre,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,False,,,0-0,,,
+2027-01-01T15:56:45.425006+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,pre,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,False,,,0-0,,,
+2027-01-01T15:56:45.425006+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,0.61,0.64,0.6500
+2027-01-01T15:56:45.425006+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,0.3,0.31,0.3100
+2027-01-01T15:56:45.425006+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,,,
+2027-01-01T15:56:45.425006+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T15:56:45.425006+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,pre,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,False,,,0-0,,,
+2027-01-01T15:56:45.425006+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T15:57:06.626112+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 2-0",0.5,0.56,0.4800
+2027-01-01T15:57:06.626112+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-2",0.5,0.56,0.5800
+2027-01-01T15:57:06.626112+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,4-9,0.3,0.33,0.2900
+2027-01-01T15:57:06.626112+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,1-0,0.68,0.69,0.6800
+2027-01-01T15:57:06.626112+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 4-4",0.5,0.57,0.5300
+2027-01-01T15:57:06.626112+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 2-5",,,
+2027-01-01T15:57:28.587573+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 3-0",0.54,0.55,0.6000
+2027-01-01T15:57:28.587573+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-4",0.46,0.47,0.4600
+2027-01-01T15:57:28.587573+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S1,,5-10,0.29,0.3,0.3000
+2027-01-01T15:57:28.587573+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,2-1,0.66,0.71,0.6800
+2027-01-01T15:57:28.587573+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 6-4",0.51,0.6,0.6000
+2027-01-01T15:57:28.587573+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 3-6",0.11,0.17,0.1700
+2027-01-01T15:57:38.587737+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 3-0",0.57,0.58,0.6000
+2027-01-01T15:57:38.587737+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-5",0.44,0.48,0.4600
+2027-01-01T15:57:38.587737+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 0-0",0.29,0.3,0.3000
+2027-01-01T15:57:38.587737+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,2-2,0.67,0.68,0.6700
+2027-01-01T15:57:38.587737+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 6-5",0.49,0.5,0.4900
+2027-01-01T15:57:38.587737+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 4-6",,,
+2027-01-01T15:57:50.383923+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 4-1",,,
+2027-01-01T15:57:50.383923+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 0-5",,,
+2027-01-01T15:57:50.383923+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 0-0",,,
+2027-01-01T15:57:50.383923+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,3-3,,,
+2027-01-01T15:57:50.383923+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 6-6",0.35,0.46,0.5000
+2027-01-01T15:57:50.383923+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 5-7",0.1,0.17,0.1300
+2027-01-01T15:57:50.383923+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.52,0.55,0.5400
+2027-01-01T15:57:50.383923+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,pre,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,False,,,0-0,0.85,0.86,0.8600
+2027-01-01T15:57:50.383923+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,pre,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,False,,,0-0,0.44,0.45,
+2027-01-01T15:57:50.383923+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,pre,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,False,,,0-0,0.2,0.21,0.2100
+2027-01-01T15:57:50.383923+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,0.63,0.64,0.6500
+2027-01-01T15:57:50.383923+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,,,
+2027-01-01T15:57:50.383923+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,,,
+2027-01-01T15:57:50.383923+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T15:57:50.383923+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,pre,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,False,,,0-0,,,
+2027-01-01T15:57:50.383923+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T15:58:20.635349+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 4-2",0.51,0.57,0.5500
+2027-01-01T15:58:20.635349+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 2-6",0.45,0.49,0.4500
+2027-01-01T15:58:20.635349+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 0-0",0.29,0.3,0.3000
+2027-01-01T15:58:20.635349+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,4-4,,,
+2027-01-01T15:58:20.635349+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S3,,"11-8, 6-11, 6-8",0.22,0.23,0.2900
+2027-01-01T15:58:20.635349+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 5-8",0.09,0.16,0.1300
+2027-01-01T15:58:47.278378+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 7-2",0.63,0.64,0.6600
+2027-01-01T15:58:47.278378+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 3-7",0.44,0.48,0.4400
+2027-01-01T15:58:47.278378+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 1-0",0.28,0.29,0.3000
+2027-01-01T15:58:47.278378+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,6-5,0.68,0.69,0.6600
+2027-01-01T15:58:47.278378+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 0-0",0.22,0.23,0.2200
+2027-01-01T15:58:47.278378+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 7-9",,,
+2027-01-01T15:58:57.278526+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 7-3",0.62,0.64,0.6400
+2027-01-01T15:58:57.278526+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 3-7",0.49,0.5,0.4400
+2027-01-01T15:58:57.278526+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 1-1",0.29,0.3,0.3000
+2027-01-01T15:58:57.278526+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,6-6,0.58,0.66,0.6600
+2027-01-01T15:58:57.278526+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 0-0",0.22,0.23,0.2200
+2027-01-01T15:58:57.278526+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S2,,"9-11, 8-9",0.21,0.22,0.1000
+2027-01-01T15:58:57.278526+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.52,0.55,0.5400
+2027-01-01T15:58:57.278526+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,pre,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,False,,,0-0,0.85,0.86,0.8600
+2027-01-01T15:58:57.278526+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,pre,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,False,,,0-0,0.44,0.45,
+2027-01-01T15:58:57.278526+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,pre,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,False,,,0-0,0.2,0.21,0.2100
+2027-01-01T15:58:57.278526+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,0.63,0.64,0.6500
+2027-01-01T15:58:57.278526+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,,,
+2027-01-01T15:58:57.278526+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,,,
+2027-01-01T15:58:57.278526+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T15:58:57.278526+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,pre,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,False,,,0-0,,,
+2027-01-01T15:58:57.278526+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.45,0.46,0.4100
+2027-01-01T15:59:36.616184+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 8-4",0.65,0.66,0.6300
+2027-01-01T15:59:36.616184+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 4-7",0.49,0.5,0.4900
+2027-01-01T15:59:36.616184+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 4-3",0.35,0.39,0.3000
+2027-01-01T15:59:36.616184+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,8-7,0.61,0.72,0.6600
+2027-01-01T15:59:36.616184+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 0-0",0.2,0.25,0.2200
+2027-01-01T15:59:36.616184+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 0-0",,,
+2027-01-01T15:59:47.735474+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 9-4",0.67,0.68,0.6300
+2027-01-01T15:59:47.735474+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 4-7",0.53,0.54,0.4900
+2027-01-01T15:59:47.735474+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 5-3",0.37,0.38,0.3500
+2027-01-01T15:59:47.735474+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,8-8,0.54,0.64,0.6200
+2027-01-01T15:59:47.735474+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 0-0",,,
+2027-01-01T15:59:47.735474+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 0-0",,,
+2027-01-01T15:59:59.880227+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S4,,"7-11, 11-5, 9-11, 10-4",0.67,0.68,0.6800
+2027-01-01T15:59:59.880227+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 5-7",0.53,0.54,0.5300
+2027-01-01T15:59:59.880227+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 6-4",0.41,0.42,0.3500
+2027-01-01T15:59:59.880227+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,9-9,0.58,0.74,0.6400
+2027-01-01T15:59:59.880227+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 1-1",0.26,0.27,0.2600
+2027-01-01T15:59:59.880227+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 0-0",,,
+2027-01-01T15:59:59.880227+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.52,0.53,0.5400
+2027-01-01T15:59:59.880227+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,pre,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,False,,,0-0,0.85,0.86,0.8600
+2027-01-01T15:59:59.880227+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,pre,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,False,,,0-0,0.44,0.45,
+2027-01-01T15:59:59.880227+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,pre,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,False,,,0-0,0.2,0.21,0.2100
+2027-01-01T15:59:59.880227+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,,,
+2027-01-01T15:59:59.880227+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,,,
+2027-01-01T15:59:59.880227+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,,,
+2027-01-01T15:59:59.880227+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T15:59:59.880227+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,pre,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,False,,,0-0,0.62,0.63,0.6000
+2027-01-01T15:59:59.880227+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.45,0.47,0.4400
+2027-01-01T16:00:25.878265+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 0-0",0.67,0.68,0.6800
+2027-01-01T16:00:25.878265+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 5-8",0.49,0.5,0.5000
+2027-01-01T16:00:25.878265+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 8-4",0.46,0.47,0.3500
+2027-01-01T16:00:25.878265+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,10-10,0.73,0.78,0.5300
+2027-01-01T16:00:25.878265+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 3-1",,,
+2027-01-01T16:00:25.878265+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S1,,0-0,,,
+2027-01-01T16:00:25.878265+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 0-0",,,
+2027-01-01T16:00:38.876790+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 0-0",0.67,0.68,0.6800
+2027-01-01T16:00:38.876790+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 5-8",0.53,0.54,0.5300
+2027-01-01T16:00:38.876790+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 9-4",0.46,0.47,0.4700
+2027-01-01T16:00:38.876790+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,11-10,0.59,0.74,0.5300
+2027-01-01T16:00:38.876790+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 4-2",,,
+2027-01-01T16:00:38.876790+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S1,,1-1,,,
+2027-01-01T16:00:38.876790+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 0-0",,,
+2027-01-01T16:00:48.939570+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 0-0",0.67,0.68,0.6800
+2027-01-01T16:00:48.939570+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 6-8",,,
+2027-01-01T16:00:48.939570+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 9-5",,,
+2027-01-01T16:00:48.939570+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,11-11,0.72,0.79,0.7600
+2027-01-01T16:00:48.939570+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,0-0,0.17,0.73,0.2200
+2027-01-01T16:00:48.939570+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 4-2",0.28,0.29,0.3200
+2027-01-01T16:00:48.939570+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S1,,1-2,0.65,0.66,0.6500
+2027-01-01T16:00:48.939570+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 0-1",0.06,0.1,0.0700
+2027-01-01T16:01:03.750393+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 0-0",0.67,0.68,0.6800
+2027-01-01T16:01:03.750393+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 7-8",0.59,0.6,0.5900
+2027-01-01T16:01:03.750393+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 9-7",0.45,0.46,0.4700
+2027-01-01T16:01:03.750393+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S1,,12-11,0.57,0.58,0.7600
+2027-01-01T16:01:03.750393+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,0-1,0.14,0.18,0.1700
+2027-01-01T16:01:03.750393+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 4-3",,,
+2027-01-01T16:01:03.750393+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S1,,2-3,,,
+2027-01-01T16:01:03.750393+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 1-1",,,
+2027-01-01T16:01:03.750393+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.52,0.54,0.5400
+2027-01-01T16:01:03.750393+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,0.63,0.64,0.6500
+2027-01-01T16:01:03.750393+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,0.26,0.28,0.2600
+2027-01-01T16:01:03.750393+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,0.35,0.36,0.3100
+2027-01-01T16:01:03.750393+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,0.25,0.26,0.2100
+2027-01-01T16:01:03.750393+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.45,0.46,0.4400
+2027-01-01T16:01:26.275997+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 0-0",,,
+2027-01-01T16:01:26.275997+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 7-8",,,
+2027-01-01T16:01:26.275997+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S2,,"5-11, 10-8",,,
+2027-01-01T16:01:26.275997+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 0-0",,,
+2027-01-01T16:01:26.275997+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S1,,1-0,0.84,0.87,0.8600
+2027-01-01T16:01:26.275997+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,1-2,0.14,0.15,0.1700
+2027-01-01T16:01:26.275997+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 5-3",0.41,0.44,0.3200
+2027-01-01T16:01:26.275997+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S1,,2-4,0.5,0.51,0.5100
+2027-01-01T16:01:26.275997+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 3-1",0.08,0.09,0.1100
+2027-01-01T16:01:51.628753+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 1-2",0.57,0.73,0.6200
+2027-01-01T16:01:51.628753+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 7-8",0.59,0.6,0.5900
+2027-01-01T16:01:51.628753+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 0-0",0.48,0.49,0.4800
+2027-01-01T16:01:51.628753+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 0-0",0.47,0.48,0.7600
+2027-01-01T16:01:51.628753+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S1,,2-1,,,
+2027-01-01T16:01:51.628753+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,1-4,,,
+2027-01-01T16:01:51.628753+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 7-3",,,
+2027-01-01T16:01:51.628753+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S1,,2-6,,,
+2027-01-01T16:01:51.628753+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 3-3",,,
+2027-01-01T16:02:12.592661+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 2-2",0.73,0.74,0.5700
+2027-01-01T16:02:12.592661+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 7-8",0.52,0.67,0.5900
+2027-01-01T16:02:12.592661+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 0-0",0.48,0.49,0.4800
+2027-01-01T16:02:12.592661+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 0-0",0.47,0.48,0.4800
+2027-01-01T16:02:12.592661+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S1,,4-1,0.88,0.89,0.8800
+2027-01-01T16:02:12.592661+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,0-0,0.45,0.52,0.4800
+2027-01-01T16:02:12.592661+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,3-4,,,
+2027-01-01T16:02:12.592661+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 8-4",,,
+2027-01-01T16:02:12.592661+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S1,,3-7,,,
+2027-01-01T16:02:12.592661+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 4-3",,,
+2027-01-01T16:02:12.592661+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.53,0.54,0.5400
+2027-01-01T16:02:12.592661+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,0.63,0.64,0.6500
+2027-01-01T16:02:12.592661+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,0.27,0.28,0.2600
+2027-01-01T16:02:12.592661+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,0.22,0.23,0.2500
+2027-01-01T16:02:12.592661+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T16:02:12.592661+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T16:02:46.244841+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 3-3",0.73,0.74,0.7200
+2027-01-01T16:02:46.244841+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 8-8",0.8,0.81,0.8000
+2027-01-01T16:02:46.244841+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 1-0",,,
+2027-01-01T16:02:46.244841+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 2-0",0.57,0.6,0.5500
+2027-01-01T16:02:46.244841+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S1,,6-3,,,
+2027-01-01T16:02:46.244841+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,3-0,,,
+2027-01-01T16:02:46.244841+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,3-6,,,
+2027-01-01T16:02:46.244841+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 8-6",0.46,0.47,0.4700
+2027-01-01T16:02:46.244841+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 0-0",0.4,0.41,0.4000
+2027-01-01T16:02:46.244841+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 6-4",0.08,0.09,0.1100
+2027-01-01T16:03:07.128991+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 5-3",0.82,0.83,0.8100
+2027-01-01T16:03:07.128991+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 9-8",0.69,0.7,0.6900
+2027-01-01T16:03:07.128991+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 2-1",0.54,0.55,0.5900
+2027-01-01T16:03:07.128991+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 4-0",0.6,0.63,0.6200
+2027-01-01T16:03:07.128991+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S1,,7-4,0.88,0.89,0.8700
+2027-01-01T16:03:07.128991+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,3-2,,,
+2027-01-01T16:03:07.128991+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,6-6,,,
+2027-01-01T16:03:07.128991+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S4,,"11-8, 6-11, 6-11, 10-6",,,
+2027-01-01T16:03:07.128991+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 0-0",,,
+2027-01-01T16:03:07.128991+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 6-6",0.08,0.09,0.1100
+2027-01-01T16:03:30.995998+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 5-3",0.76,0.85,0.8500
+2027-01-01T16:03:30.995998+00:00,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,live,2027-01-01T15:35:00Z,Kozachuk Ivan,Rak Serhii,True,S4,,"11-3, 6-11, 11-4, 9-9",0.83,0.84,0.8300
+2027-01-01T16:03:30.995998+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 3-3",0.39,0.47,0.5000
+2027-01-01T16:03:30.995998+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 4-2",0.59,0.6,0.6200
+2027-01-01T16:03:30.995998+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S1,,9-4,0.89,0.9,0.8900
+2027-01-01T16:03:30.995998+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,4-3,0.46,0.53,0.5300
+2027-01-01T16:03:30.995998+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,7-7,0.21,0.28,0.2500
+2027-01-01T16:03:30.995998+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 0-0",,,
+2027-01-01T16:03:30.995998+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 0-0",,,
+2027-01-01T16:03:30.995998+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 7-7",,,
+2027-01-01T16:03:30.995998+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,,,
+2027-01-01T16:03:30.995998+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,,,
+2027-01-01T16:03:30.995998+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,,,
+2027-01-01T16:03:30.995998+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,,,
+2027-01-01T16:03:30.995998+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,0.25,0.26,0.2100
+2027-01-01T16:03:30.995998+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.45,0.46,0.4400
+2027-01-01T16:04:04.667435+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 7-3",,,
+2027-01-01T16:04:04.667435+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 4-6",,,
+2027-01-01T16:04:04.667435+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 5-3",,,
+2027-01-01T16:04:04.667435+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 0-0",,,
+2027-01-01T16:04:04.667435+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,5-4,0.46,0.53,0.5300
+2027-01-01T16:04:04.667435+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,8-9,0.24,0.25,0.2100
+2027-01-01T16:04:04.667435+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 0-0",0.49,0.5,0.4900
+2027-01-01T16:04:04.667435+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 0-1",0.43,0.44,0.4000
+2027-01-01T16:04:04.667435+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 8-9",0.02,0.03,0.0300
+2027-01-01T16:04:38.327704+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 9-4",0.95,0.98,0.9800
+2027-01-01T16:04:38.327704+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 5-7",0.35,0.48,0.3700
+2027-01-01T16:04:38.327704+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 7-3",0.64,0.65,0.6400
+2027-01-01T16:04:38.327704+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 0-0",0.89,0.9,0.9000
+2027-01-01T16:04:38.327704+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,6-6,0.49,0.5,0.5300
+2027-01-01T16:04:38.327704+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S1,,10-9,0.41,0.42,0.3100
+2027-01-01T16:04:38.327704+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 1-0",,,
+2027-01-01T16:04:38.327704+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 2-1",,,
+2027-01-01T16:04:38.327704+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 8-10",,,
+2027-01-01T16:04:38.327704+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.53,0.54,0.5400
+2027-01-01T16:04:38.327704+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,pre,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,False,,,0-0,0.62,0.63,0.6700
+2027-01-01T16:04:38.327704+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,pre,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,False,,,0-0,0.27,0.28,0.2600
+2027-01-01T16:04:38.327704+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,pre,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,False,,,0-0,,,
+2027-01-01T16:04:38.327704+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,0.25,0.26,0.2100
+2027-01-01T16:04:38.327704+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.45,0.46,0.4400
+2027-01-01T16:04:57.891836+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 9-5",0.94,0.95,0.9500
+2027-01-01T16:04:57.891836+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 6-8",0.33,0.46,0.3800
+2027-01-01T16:04:57.891836+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 9-3",0.64,0.65,0.6400
+2027-01-01T16:04:57.891836+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 0-0",0.88,0.89,0.8900
+2027-01-01T16:04:57.891836+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,8-6,0.5,0.51,0.5300
+2027-01-01T16:04:57.891836+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 0-0",0.41,0.42,0.3100
+2027-01-01T16:04:57.891836+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 1-1",,,
+2027-01-01T16:04:57.891836+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 2-2",,,
+2027-01-01T16:04:57.891836+00:00,setkamemd-buiedu-dumvit-2027-01-01,aec-setkamemd-buiedu-dumvit-2027-01-01,live,2027-01-01T15:50:00Z,Buianov Eduard,Dumitriu Vitaliy,True,S3,,"9-11, 9-11, 10-10",,,
+2027-01-01T16:05:22.045562+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 9-6",0.91,0.97,0.9100
+2027-01-01T16:05:22.045562+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 9-8",0.54,0.61,0.5700
+2027-01-01T16:05:22.045562+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 10-4",0.64,0.65,0.6500
+2027-01-01T16:05:22.045562+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 0-2",0.87,0.88,0.8900
+2027-01-01T16:05:22.045562+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,9-7,,,
+2027-01-01T16:05:22.045562+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 0-0",,,
+2027-01-01T16:05:22.045562+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 3-1",,,
+2027-01-01T16:05:22.045562+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 3-3",,,
+2027-01-01T16:05:32.543833+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 9-6",0.98,0.99,0.9100
+2027-01-01T16:05:32.543833+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 9-8",,,
+2027-01-01T16:05:32.543833+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S2,,"12-14, 10-4",0.64,0.65,0.6500
+2027-01-01T16:05:32.543833+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 1-2",0.89,0.9,0.8900
+2027-01-01T16:05:32.543833+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S1,,9-7,0.62,0.63,0.5300
+2027-01-01T16:05:32.543833+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 0-0",,,
+2027-01-01T16:05:32.543833+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 4-1",,,
+2027-01-01T16:05:32.543833+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 3-3",,,
+2027-01-01T16:05:54.948593+00:00,setkameua-tsokos-kuzsta-2027-01-01,aec-setkameua-tsokos-kuzsta-2027-01-01,live,2027-01-01T15:40:00Z,Tsoi Kostiantyn,Kuzko Stanislav,True,S5,,"7-11, 11-5, 9-11, 11-5, 10-6",0.99,,0.9600
+2027-01-01T16:05:54.948593+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 10-9",0.48,0.49,0.5100
+2027-01-01T16:05:54.948593+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 0-0",0.64,0.65,0.6500
+2027-01-01T16:05:54.948593+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 2-3",0.89,0.9,0.8900
+2027-01-01T16:05:54.948593+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 0-0",,,
+2027-01-01T16:05:54.948593+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 0-0",,,
+2027-01-01T16:05:54.948593+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,0-0,,,
+2027-01-01T16:05:54.948593+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 5-2",,,
+2027-01-01T16:05:54.948593+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 4-4",0.25,0.31,0.3900
+2027-01-01T16:05:54.948593+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.55,0.57,0.5500
+2027-01-01T16:05:54.948593+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.4,0.41,0.4100
+2027-01-01T16:05:54.948593+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:05:54.948593+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,0.25,0.26,0.2100
+2027-01-01T16:05:54.948593+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.45,0.46,0.4400
+2027-01-01T16:06:10.196612+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S3,,"5-11, 11-8, 10-10",,,
+2027-01-01T16:06:10.196612+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 0-0",,,
+2027-01-01T16:06:10.196612+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 3-3",,,
+2027-01-01T16:06:10.196612+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 0-0",,,
+2027-01-01T16:06:10.196612+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 2-0",0.52,0.53,0.5300
+2027-01-01T16:06:10.196612+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S1,,1-0,0.67,0.72,0.6800
+2027-01-01T16:06:10.196612+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,1-1,0.3,0.31,0.3000
+2027-01-01T16:06:10.196612+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 5-2",0.6,0.61,0.7800
+2027-01-01T16:06:10.196612+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 4-6",0.32,0.33,0.3900
+2027-01-01T16:06:45.329395+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 0-0",,,
+2027-01-01T16:06:45.329395+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 0-0",,,
+2027-01-01T16:06:45.329395+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 4-5",,,
+2027-01-01T16:06:45.329395+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 0-0",,,
+2027-01-01T16:06:45.329395+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 4-1",0.64,0.65,0.6500
+2027-01-01T16:06:45.329395+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S1,,5-0,0.75,0.78,0.6800
+2027-01-01T16:06:45.329395+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,1-3,0.26,0.27,0.2700
+2027-01-01T16:06:45.329395+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 5-4",0.81,0.82,0.8100
+2027-01-01T16:06:45.329395+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 6-6",,,
+2027-01-01T16:07:09.671823+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 0-0",0.73,0.74,0.7300
+2027-01-01T16:07:09.671823+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 0-0",0.58,0.64,0.6100
+2027-01-01T16:07:09.671823+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 6-5",0.91,0.92,0.9100
+2027-01-01T16:07:09.671823+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 0-1",0.6,0.65,0.6200
+2027-01-01T16:07:09.671823+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 6-2",,,
+2027-01-01T16:07:09.671823+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S1,,5-2,,,
+2027-01-01T16:07:09.671823+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,2-4,,,
+2027-01-01T16:07:09.671823+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,0-1,,,
+2027-01-01T16:07:09.671823+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 7-4",0.9,0.95,0.9400
+2027-01-01T16:07:09.671823+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 7-7",0.26,0.33,0.3800
+2027-01-01T16:07:09.671823+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.55,0.57,0.5500
+2027-01-01T16:07:09.671823+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.4,0.41,0.4100
+2027-01-01T16:07:09.671823+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:07:09.671823+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,0.25,0.26,0.2100
+2027-01-01T16:07:09.671823+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T16:07:44.592810+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 0-1",0.7,0.78,0.6900
+2027-01-01T16:07:44.592810+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 2-1",0.74,0.75,0.6800
+2027-01-01T16:07:44.592810+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 7-8",0.88,0.89,0.8800
+2027-01-01T16:07:44.592810+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 1-3",0.56,0.61,0.6200
+2027-01-01T16:07:44.592810+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 6-5",,,
+2027-01-01T16:07:44.592810+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S1,,6-4,,,
+2027-01-01T16:07:44.592810+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,4-5,,,
+2027-01-01T16:07:44.592810+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,2-3,,,
+2027-01-01T16:07:44.592810+00:00,setkamecz-braale-krajan-2027-01-01,aec-setkamecz-braale-krajan-2027-01-01,live,2027-01-01T15:45:00Z,Brandtl Ales,Krames Jan Sr,True,S5,,"11-8, 6-11, 6-11, 11-7, 10-4",0.99,,0.9900
+2027-01-01T16:07:44.592810+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 7-9",0.21,0.22,0.2900
+2027-01-01T16:08:09.514113+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 2-2",,,
+2027-01-01T16:08:09.514113+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 4-1",,,
+2027-01-01T16:08:09.514113+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 8-9",,,
+2027-01-01T16:08:09.514113+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 1-5",,,
+2027-01-01T16:08:09.514113+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 8-6",0.46,0.47,0.4700
+2027-01-01T16:08:09.514113+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S1,,8-5,0.74,0.75,0.7600
+2027-01-01T16:08:09.514113+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,5-7,0.21,0.22,0.2200
+2027-01-01T16:08:09.514113+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,2-5,0.14,0.15,0.1700
+2027-01-01T16:08:09.514113+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 8-10",0.16,0.17,0.1700
+2027-01-01T16:08:21.316719+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 2-3",,,
+2027-01-01T16:08:21.316719+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 4-2",,,
+2027-01-01T16:08:21.316719+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S2,,"11-6, 8-10",,,
+2027-01-01T16:08:21.316719+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 1-5",,,
+2027-01-01T16:08:21.316719+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 8-7",0.4,0.54,0.4300
+2027-01-01T16:08:21.316719+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S1,,9-6,0.79,0.8,0.8000
+2027-01-01T16:08:21.316719+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,5-7,0.18,0.19,0.2200
+2027-01-01T16:08:21.316719+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,3-6,0.16,0.17,0.1500
+2027-01-01T16:08:21.316719+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S2,,"3-11, 8-10",0.16,0.17,0.1700
+2027-01-01T16:08:21.316719+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.55,0.57,0.5500
+2027-01-01T16:08:21.316719+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.4,0.41,0.4100
+2027-01-01T16:08:21.316719+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:08:21.316719+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,0.25,0.26,0.2100
+2027-01-01T16:08:21.316719+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T16:09:07.081949+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 3-5",0.67,0.68,0.6700
+2027-01-01T16:09:07.081949+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 8-3",0.85,0.86,0.8600
+2027-01-01T16:09:07.081949+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 0-0",0.76,0.77,0.7700
+2027-01-01T16:09:07.081949+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 2-8",0.45,0.46,0.4900
+2027-01-01T16:09:07.081949+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 9-9",0.38,0.57,0.4700
+2027-01-01T16:09:07.081949+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 0-0",,,
+2027-01-01T16:09:07.081949+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,6-10,,,
+2027-01-01T16:09:07.081949+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,6-8,,,
+2027-01-01T16:09:07.081949+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 0-0",,,
+2027-01-01T16:09:20.167617+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 4-5",,,
+2027-01-01T16:09:20.167617+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S3,,"12-14, 11-4, 9-3",,,
+2027-01-01T16:09:20.167617+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 0-0",,,
+2027-01-01T16:09:20.167617+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S2,,"11-7, 2-10",,,
+2027-01-01T16:09:20.167617+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 9-9",0.38,0.57,0.4800
+2027-01-01T16:09:20.167617+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 0-0",0.79,0.8,0.8000
+2027-01-01T16:09:20.167617+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,8-10,0.25,0.26,0.2100
+2027-01-01T16:09:20.167617+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,6-10,,,
+2027-01-01T16:09:20.167617+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 0-0",0.14,0.19,0.1600
+2027-01-01T16:09:48.780487+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 6-5",0.87,0.88,0.8700
+2027-01-01T16:09:48.780487+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 0-0",0.86,0.87,0.8700
+2027-01-01T16:09:48.780487+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 0-0",0.78,0.82,0.8000
+2027-01-01T16:09:48.780487+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 0-0",0.44,0.45,0.4900
+2027-01-01T16:09:48.780487+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 10-11",0.47,0.48,0.4800
+2027-01-01T16:09:48.780487+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 0-0",0.78,0.83,0.8000
+2027-01-01T16:09:48.780487+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S1,,9-10,,,
+2027-01-01T16:09:48.780487+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,8-10,,,
+2027-01-01T16:09:48.780487+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 0-1",,,
+2027-01-01T16:09:48.780487+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,pre,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,False,,,0-0,0.56,0.57,0.5500
+2027-01-01T16:09:48.780487+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.4,0.41,0.4100
+2027-01-01T16:09:48.780487+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:09:48.780487+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,0.25,0.26,0.2100
+2027-01-01T16:09:48.780487+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,0.45,0.46,0.4400
+2027-01-01T16:10:25.601499+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 8-6",,,
+2027-01-01T16:10:25.601499+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 0-0",,,
+2027-01-01T16:10:25.601499+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 2-2",,,
+2027-01-01T16:10:25.601499+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 0-0",,,
+2027-01-01T16:10:25.601499+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S2,,"11-9, 12-12",,,
+2027-01-01T16:10:25.601499+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 1-2",,,
+2027-01-01T16:10:25.601499+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 0-0",0.18,0.19,0.2000
+2027-01-01T16:10:25.601499+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,10-11,0.25,0.26,0.1900
+2027-01-01T16:10:25.601499+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 1-3",0.09,0.1,0.1000
+2027-01-01T16:11:02.177173+00:00,setkameua-andrus-dobvol-2027-01-01,aec-setkameua-andrus-dobvol-2027-01-01,live,2027-01-01T15:55:00Z,Andrishak Ruslan,Dobrovolskyi Volodymyr,True,S4,,"5-11, 11-8, 12-10, 10-7",0.99,,0.9900
+2027-01-01T16:11:02.177173+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 1-0",0.9,0.94,0.9200
+2027-01-01T16:11:02.177173+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 4-2",0.85,0.86,0.8500
+2027-01-01T16:11:02.177173+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 1-0",0.43,0.44,0.4500
+2027-01-01T16:11:02.177173+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 0-0",0.72,0.73,0.7200
+2027-01-01T16:11:02.177173+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 2-4",,,
+2027-01-01T16:11:02.177173+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 0-0",,,
+2027-01-01T16:11:02.177173+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,12-12,,,
+2027-01-01T16:11:02.177173+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 1-3",,,
+2027-01-01T16:11:02.177173+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.4,0.41,0.4100
+2027-01-01T16:11:02.177173+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,,,
+2027-01-01T16:11:02.177173+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,0.46,0.47,0.4400
+2027-01-01T16:11:02.177173+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.71,0.72,0.7300
+2027-01-01T16:11:02.177173+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,,,
+2027-01-01T16:11:02.177173+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T16:11:02.177173+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T16:11:02.177173+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,0.41,0.42,0.4200
+2027-01-01T16:11:26.274652+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S1,,1-0,0.69,0.7,0.7000
+2027-01-01T16:11:26.274652+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 2-1",0.87,0.88,0.8700
+2027-01-01T16:11:26.274652+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 6-2",0.86,0.87,0.8700
+2027-01-01T16:11:26.274652+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 1-2",0.35,0.41,0.3800
+2027-01-01T16:11:26.274652+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 0-0",,,
+2027-01-01T16:11:26.274652+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 2-6",,,
+2027-01-01T16:11:26.274652+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 1-1",,,
+2027-01-01T16:11:26.274652+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,14-13,,,
+2027-01-01T16:11:26.274652+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 1-3",0.09,0.1,0.1000
+2027-01-01T16:11:51.032626+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S1,,4-0,0.76,0.77,0.7200
+2027-01-01T16:11:51.032626+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 3-2",0.84,0.88,0.8700
+2027-01-01T16:11:51.032626+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 6-4",0.79,0.8,0.8700
+2027-01-01T16:11:51.032626+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 2-2",0.35,0.42,0.4300
+2027-01-01T16:11:51.032626+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 0-0",0.72,0.73,0.7300
+2027-01-01T16:11:51.032626+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 2-8",,,
+2027-01-01T16:11:51.032626+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 1-3",,,
+2027-01-01T16:11:51.032626+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,14-14,,,
+2027-01-01T16:11:51.032626+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 1-3",,,
+2027-01-01T16:12:01.173421+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S1,,5-0,,,
+2027-01-01T16:12:01.173421+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 3-3",,,
+2027-01-01T16:12:01.173421+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 6-5",0.82,0.83,0.7900
+2027-01-01T16:12:01.173421+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 2-3",0.33,0.34,0.4300
+2027-01-01T16:12:01.173421+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 0-0",,,
+2027-01-01T16:12:01.173421+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 3-8",,,
+2027-01-01T16:12:01.173421+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 2-3",0.13,0.14,0.1400
+2027-01-01T16:12:01.173421+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,14-14,,,
+2027-01-01T16:12:01.173421+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 1-3",0.09,0.1,0.0900
+2027-01-01T16:12:35.798533+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S1,,5-1,0.78,0.79,0.7400
+2027-01-01T16:12:35.798533+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 5-4",0.89,0.9,0.9300
+2027-01-01T16:12:35.798533+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 7-6",0.83,0.84,0.7600
+2027-01-01T16:12:35.798533+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 3-4",0.34,0.41,0.4300
+2027-01-01T16:12:35.798533+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 1-1",,,
+2027-01-01T16:12:35.798533+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 3-10",,,
+2027-01-01T16:12:35.798533+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 3-4",,,
+2027-01-01T16:12:35.798533+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S1,,16-15,,,
+2027-01-01T16:12:35.798533+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 2-3",0.12,0.13,0.1200
+2027-01-01T16:12:35.798533+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.35,0.36,0.3600
+2027-01-01T16:12:35.798533+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:12:35.798533+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,0.46,0.47,0.4400
+2027-01-01T16:12:35.798533+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.71,0.72,0.7300
+2027-01-01T16:12:35.798533+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,,,
+2027-01-01T16:12:35.798533+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T16:12:35.798533+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T16:12:35.798533+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,,,
+2027-01-01T16:12:57.147165+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S1,,8-1,0.8,0.81,0.7900
+2027-01-01T16:12:57.147165+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 6-6",,,
+2027-01-01T16:12:57.147165+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S3,,"11-6, 8-11, 9-6",0.89,0.9,0.7600
+2027-01-01T16:12:57.147165+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 3-5",0.36,0.37,0.4300
+2027-01-01T16:12:57.147165+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 2-3",0.74,0.75,0.7300
+2027-01-01T16:12:57.147165+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S2,,"11-7, 5-10",0.61,0.62,0.6200
+2027-01-01T16:12:57.147165+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 4-5",0.13,0.18,0.1300
+2027-01-01T16:12:57.147165+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 0-0",,,
+2027-01-01T16:12:57.147165+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 3-4",,,
+2027-01-01T16:13:21.322353+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S1,,10-1,0.81,0.82,0.8100
+2027-01-01T16:13:21.322353+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 8-7",0.83,0.84,0.9300
+2027-01-01T16:13:21.322353+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 0-0",0.9,0.91,0.7600
+2027-01-01T16:13:21.322353+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 4-6",0.28,0.35,0.4300
+2027-01-01T16:13:21.322353+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 3-3",0.76,0.82,0.7300
+2027-01-01T16:13:21.322353+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 0-0",0.61,0.62,0.6200
+2027-01-01T16:13:21.322353+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 4-6",,,
+2027-01-01T16:13:21.322353+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 0-0",,,
+2027-01-01T16:13:21.322353+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 4-5",,,
+2027-01-01T16:13:31.436631+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 0-0",,,
+2027-01-01T16:13:31.436631+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 8-8",,,
+2027-01-01T16:13:31.436631+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 0-0",,,
+2027-01-01T16:13:31.436631+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 4-6",,,
+2027-01-01T16:13:31.436631+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 4-3",0.79,0.8,0.8000
+2027-01-01T16:13:31.436631+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 0-0",0.61,0.62,0.6200
+2027-01-01T16:13:31.436631+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 4-7",0.08,0.09,0.1200
+2027-01-01T16:13:31.436631+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 0-0",0.45,0.46,0.4600
+2027-01-01T16:13:31.436631+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 4-6",0.08,0.12,0.1000
+2027-01-01T16:14:06.568713+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 0-0",,,
+2027-01-01T16:14:06.568713+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 10-10",,,
+2027-01-01T16:14:06.568713+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 0-0",,,
+2027-01-01T16:14:06.568713+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 6-6",,,
+2027-01-01T16:14:06.568713+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 6-4",,,
+2027-01-01T16:14:06.568713+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 0-0",0.62,0.68,0.6200
+2027-01-01T16:14:06.568713+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 5-8",0.09,0.14,0.0900
+2027-01-01T16:14:06.568713+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 0-1",,,
+2027-01-01T16:14:06.568713+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 5-7",0.1,0.11,0.1000
+2027-01-01T16:14:06.568713+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.35,0.36,0.3600
+2027-01-01T16:14:06.568713+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:14:06.568713+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,0.46,0.47,0.4400
+2027-01-01T16:14:06.568713+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.71,0.72,0.7300
+2027-01-01T16:14:06.568713+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,0.72,0.73,0.7200
+2027-01-01T16:14:06.568713+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,pre,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,False,,,0-0,,,
+2027-01-01T16:14:06.568713+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,pre,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,False,,,0-0,,,
+2027-01-01T16:14:06.568713+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,,,
+2027-01-01T16:14:39.438132+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 0-0",0.83,0.86,0.8200
+2027-01-01T16:14:39.438132+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 12-11",0.83,0.95,0.7500
+2027-01-01T16:14:39.438132+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 1-0",0.94,0.95,0.9400
+2027-01-01T16:14:39.438132+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 7-7",0.42,0.43,0.3700
+2027-01-01T16:14:39.438132+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 8-5",0.95,0.96,0.9500
+2027-01-01T16:14:39.438132+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 2-0",,,
+2027-01-01T16:14:39.438132+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 6-9",,,
+2027-01-01T16:14:39.438132+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 1-3",,,
+2027-01-01T16:14:39.438132+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 7-7",,,
+2027-01-01T16:14:52.304002+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 1-0",0.81,0.84,0.8200
+2027-01-01T16:14:52.304002+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 12-11",0.83,0.95,0.7500
+2027-01-01T16:14:52.304002+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 2-1",0.91,0.94,0.9400
+2027-01-01T16:14:52.304002+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 7-7",0.36,0.37,0.3700
+2027-01-01T16:14:52.304002+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 9-5",,,
+2027-01-01T16:14:52.304002+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 3-0",,,
+2027-01-01T16:14:52.304002+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 7-9",,,
+2027-01-01T16:14:52.304002+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 2-3",,,
+2027-01-01T16:14:52.304002+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 7-8",,,
+2027-01-01T16:15:17.053515+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 1-3",0.78,0.79,0.8200
+2027-01-01T16:15:17.053515+00:00,setkameua-tuzole-masyev-2027-01-01,aec-setkameua-tuzole-masyev-2027-01-01,live,2027-01-01T15:55:00Z,Tuzhylin Oleksandr,Masko Yevhenii,True,S4,,"12-14, 11-4, 11-5, 13-12",0.83,0.95,0.8300
+2027-01-01T16:15:17.053515+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 3-2",0.94,0.95,0.9400
+2027-01-01T16:15:17.053515+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 8-8",0.44,0.45,0.3700
+2027-01-01T16:15:17.053515+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 10-6",0.96,0.97,0.9900
+2027-01-01T16:15:17.053515+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 5-2",,,
+2027-01-01T16:15:17.053515+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 8-10",,,
+2027-01-01T16:15:17.053515+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 3-4",,,
+2027-01-01T16:15:17.053515+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 8-9",,,
+2027-01-01T16:15:17.053515+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,0-0,0.44,0.5,0.4600
+2027-01-01T16:15:17.053515+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,,,
+2027-01-01T16:15:17.053515+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,,,
+2027-01-01T16:15:17.053515+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,,,
+2027-01-01T16:15:17.053515+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,,,
+2027-01-01T16:15:17.053515+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,0.72,0.73,0.7200
+2027-01-01T16:15:17.053515+00:00,setkameua-derdmy-melole-2027-01-01-dh2,aec-setkameua-derdmy-melole-2027-01-01-dh2,pre,2027-01-01T16:35:00Z,Derevinskyi Dmytro,Melashenko Oleksandr,False,,,0-0,0.63,0.64,0.6100
+2027-01-01T16:15:17.053515+00:00,setkameua-riayeh-deimak-2027-01-01,aec-setkameua-riayeh-deimak-2027-01-01,pre,2027-01-01T16:35:00Z,Riadynskyi Yehor,Deineha Maksym,False,,,0-0,0.58,0.59,
+2027-01-01T16:15:17.053515+00:00,setkameua-rakser-shcden-2027-01-01,aec-setkameua-rakser-shcden-2027-01-01,pre,2027-01-01T16:35:00Z,Rak Serhii,Shcherbak Denys,False,,,0-0,0.59,0.6,0.5700
+2027-01-01T16:15:17.053515+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,0.41,0.42,0.4200
+2027-01-01T16:15:41.320750+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 3-3",,,
+2027-01-01T16:15:41.320750+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 5-3",,,
+2027-01-01T16:15:41.320750+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 8-9",,,
+2027-01-01T16:15:41.320750+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 10-8",,,
+2027-01-01T16:15:41.320750+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 6-3",0.79,0.8,0.7600
+2027-01-01T16:15:41.320750+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S2,,"9-11, 9-10",0.06,0.07,0.0800
+2027-01-01T16:15:41.320750+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 4-5",0.42,0.43,0.3800
+2027-01-01T16:15:41.320750+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,0-1,0.28,0.33,0.2900
+2027-01-01T16:15:41.320750+00:00,setkamecz-sempet-kolleo-2027-01-01,aec-setkamecz-sempet-kolleo-2027-01-01,live,2027-01-01T16:00:00Z,Semrad Petr,Kolman Leon,True,S3,,"3-11, 8-11, 9-10",,,
+2027-01-01T16:15:41.320750+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,2-0,,,
+2027-01-01T16:16:18.224420+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 6-5",,,
+2027-01-01T16:16:18.224420+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 6-5",,,
+2027-01-01T16:16:18.224420+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S3,,"11-7, 2-11, 9-9",,,
+2027-01-01T16:16:18.224420+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 10-9",,,
+2027-01-01T16:16:18.224420+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S3,,"11-7, 5-11, 10-3",0.83,0.84,0.8000
+2027-01-01T16:16:18.224420+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 0-0",0.06,0.07,0.0800
+2027-01-01T16:16:18.224420+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 5-7",0.38,0.39,0.4200
+2027-01-01T16:16:18.224420+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,3-2,0.42,0.43,0.2900
+2027-01-01T16:16:18.224420+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,3-1,0.52,0.56,0.5200
+2027-01-01T16:16:18.224420+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.35,0.36,0.3600
+2027-01-01T16:16:18.224420+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:16:18.224420+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,0.46,0.47,0.4400
+2027-01-01T16:16:18.224420+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.71,0.72,0.7300
+2027-01-01T16:16:18.224420+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,0.72,0.73,0.7200
+2027-01-01T16:16:18.224420+00:00,setkameua-derdmy-melole-2027-01-01-dh2,aec-setkameua-derdmy-melole-2027-01-01-dh2,pre,2027-01-01T16:35:00Z,Derevinskyi Dmytro,Melashenko Oleksandr,False,,,0-0,0.63,0.64,0.6100
+2027-01-01T16:16:18.224420+00:00,setkameua-riayeh-deimak-2027-01-01,aec-setkameua-riayeh-deimak-2027-01-01,pre,2027-01-01T16:35:00Z,Riadynskyi Yehor,Deineha Maksym,False,,,0-0,0.58,0.59,
+2027-01-01T16:16:18.224420+00:00,setkameua-rakser-shcden-2027-01-01,aec-setkameua-rakser-shcden-2027-01-01,pre,2027-01-01T16:35:00Z,Rak Serhii,Shcherbak Denys,False,,,0-0,,,
+2027-01-01T16:16:18.224420+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,,,
+2027-01-01T16:16:50.561579+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 7-6",,,
+2027-01-01T16:16:50.561579+00:00,setkameua-badmak-lusand-2027-01-01,aec-setkameua-badmak-lusand-2027-01-01,live,2027-01-01T16:00:00Z,Badai Maksym,Lushchyk Andrii,True,S4,,"11-6, 8-11, 11-6, 9-5",,,
+2027-01-01T16:16:50.561579+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 0-0",,,
+2027-01-01T16:16:50.561579+00:00,setkameua-sverom-kurval-2027-01-01,aec-setkameua-sverom-kurval-2027-01-01,live,2027-01-01T16:00:00Z,Sveshnykov Roman,Kurliuk Valentyn,True,S3,,"11-9, 14-12, 10-9",,,
+2027-01-01T16:16:50.561579+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 0-0",0.83,0.84,0.8000
+2027-01-01T16:16:50.561579+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 0-0",0.05,0.07,0.0800
+2027-01-01T16:16:50.561579+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 6-9",0.41,0.42,0.4100
+2027-01-01T16:16:50.561579+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,6-3,0.34,0.35,0.4300
+2027-01-01T16:16:50.561579+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,4-2,0.45,0.5,0.4800
+2027-01-01T16:17:26.959317+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 8-8",0.86,0.87,0.8700
+2027-01-01T16:17:26.959317+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 0-0",0.7,0.71,0.7000
+2027-01-01T16:17:26.959317+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 0-0",0.87,0.88,0.8600
+2027-01-01T16:17:26.959317+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 1-0",0.05,0.08,0.0700
+2027-01-01T16:17:26.959317+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S2,,"17-15, 8-10",0.32,0.38,0.3200
+2027-01-01T16:17:26.959317+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,7-6,,,
+2027-01-01T16:17:26.959317+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,5-3,,,
+2027-01-01T16:17:26.959317+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.35,0.36,0.3600
+2027-01-01T16:17:26.959317+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:17:26.959317+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,0.46,0.47,0.4400
+2027-01-01T16:17:26.959317+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.71,0.72,0.7300
+2027-01-01T16:17:26.959317+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,0.72,0.73,0.7200
+2027-01-01T16:17:26.959317+00:00,setkameua-derdmy-melole-2027-01-01-dh2,aec-setkameua-derdmy-melole-2027-01-01-dh2,pre,2027-01-01T16:35:00Z,Derevinskyi Dmytro,Melashenko Oleksandr,False,,,0-0,0.63,0.64,0.6100
+2027-01-01T16:17:26.959317+00:00,setkameua-riayeh-deimak-2027-01-01,aec-setkameua-riayeh-deimak-2027-01-01,pre,2027-01-01T16:35:00Z,Riadynskyi Yehor,Deineha Maksym,False,,,0-0,0.58,0.59,
+2027-01-01T16:17:26.959317+00:00,setkameua-rakser-shcden-2027-01-01,aec-setkameua-rakser-shcden-2027-01-01,pre,2027-01-01T16:35:00Z,Rak Serhii,Shcherbak Denys,False,,,0-0,,,
+2027-01-01T16:17:26.959317+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,,,
+2027-01-01T16:17:48.453030+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 9-9",0.75,0.87,0.8200
+2027-01-01T16:17:48.453030+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 0-0",,,
+2027-01-01T16:17:48.453030+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 1-0",0.87,0.88,0.8600
+2027-01-01T16:17:48.453030+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 1-2",0.03,0.05,0.0500
+2027-01-01T16:17:48.453030+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 0-0",0.3,0.31,0.3100
+2027-01-01T16:17:48.453030+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,8-7,0.35,0.42,0.3600
+2027-01-01T16:17:48.453030+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,5-7,0.33,0.34,0.3400
+2027-01-01T16:18:13.430350+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 10-9",0.75,0.86,0.8700
+2027-01-01T16:18:13.430350+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 0-1",0.62,0.63,0.6200
+2027-01-01T16:18:13.430350+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 2-2",0.87,0.88,0.8600
+2027-01-01T16:18:13.430350+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 1-4",0.03,0.04,0.0300
+2027-01-01T16:18:13.430350+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 0-0",0.3,0.31,0.3000
+2027-01-01T16:18:13.430350+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,10-8,,,
+2027-01-01T16:18:13.430350+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,5-7,,,
+2027-01-01T16:18:23.519158+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S2,,"11-1, 10-10",,,
+2027-01-01T16:18:23.519158+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 0-2",,,
+2027-01-01T16:18:23.519158+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 3-2",0.9,0.91,0.9000
+2027-01-01T16:18:23.519158+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 2-4",0.03,0.04,0.0300
+2027-01-01T16:18:23.519158+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 0-0",,,
+2027-01-01T16:18:23.519158+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,10-9,,,
+2027-01-01T16:18:23.519158+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,6-7,0.26,0.29,0.2800
+2027-01-01T16:18:50.177232+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 0-0",0.65,0.66,0.6500
+2027-01-01T16:18:50.177232+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 2-2",0.75,0.76,0.7300
+2027-01-01T16:18:50.177232+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 5-3",0.94,0.95,0.9300
+2027-01-01T16:18:50.177232+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 3-5",0.02,0.03,0.0200
+2027-01-01T16:18:50.177232+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 0-0",,,
+2027-01-01T16:18:50.177232+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,11-11,,,
+2027-01-01T16:18:50.177232+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S1,,6-10,,,
+2027-01-01T16:18:50.177232+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,,,
+2027-01-01T16:18:50.177232+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:18:50.177232+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,0.46,0.47,0.4400
+2027-01-01T16:18:50.177232+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.71,0.72,0.7300
+2027-01-01T16:18:50.177232+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,,,
+2027-01-01T16:18:50.177232+00:00,setkameua-derdmy-melole-2027-01-01-dh2,aec-setkameua-derdmy-melole-2027-01-01-dh2,pre,2027-01-01T16:35:00Z,Derevinskyi Dmytro,Melashenko Oleksandr,False,,,0-0,,,
+2027-01-01T16:18:50.177232+00:00,setkameua-riayeh-deimak-2027-01-01,aec-setkameua-riayeh-deimak-2027-01-01,pre,2027-01-01T16:35:00Z,Riadynskyi Yehor,Deineha Maksym,False,,,0-0,,,
+2027-01-01T16:18:50.177232+00:00,setkameua-rakser-shcden-2027-01-01,aec-setkameua-rakser-shcden-2027-01-01,pre,2027-01-01T16:35:00Z,Rak Serhii,Shcherbak Denys,False,,,0-0,0.59,0.6,0.5700
+2027-01-01T16:18:50.177232+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,0.41,0.42,0.4200
+2027-01-01T16:19:14.549367+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 0-0",0.65,0.66,0.6500
+2027-01-01T16:19:14.549367+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 3-3",0.67,0.76,0.7200
+2027-01-01T16:19:14.549367+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 7-3",0.95,0.98,0.9800
+2027-01-01T16:19:14.549367+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 4-6",0.02,0.03,0.0400
+2027-01-01T16:19:14.549367+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 1-1",,,
+2027-01-01T16:19:14.549367+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S1,,13-12,,,
+2027-01-01T16:19:14.549367+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 0-0",,,
+2027-01-01T16:19:35.604438+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 0-0",0.65,0.66,0.6500
+2027-01-01T16:19:35.604438+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 3-4",0.61,0.69,0.6900
+2027-01-01T16:19:35.604438+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 8-3",0.96,,0.9800
+2027-01-01T16:19:35.604438+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 4-8",0.01,0.02,0.0100
+2027-01-01T16:19:35.604438+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 1-3",,,
+2027-01-01T16:19:35.604438+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 0-0",,,
+2027-01-01T16:19:35.604438+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 0-0",,,
+2027-01-01T16:19:45.729078+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 0-0",,,
+2027-01-01T16:19:45.729078+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 3-4",0.59,0.6,0.6000
+2027-01-01T16:19:45.729078+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 8-5",0.95,0.98,0.9800
+2027-01-01T16:19:45.729078+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 4-8",,0.02,0.0100
+2027-01-01T16:19:45.729078+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 2-3",,,
+2027-01-01T16:19:45.729078+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 0-0",,,
+2027-01-01T16:19:45.729078+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 0-0",,,
+2027-01-01T16:19:58.430831+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 0-1",0.55,0.56,0.5500
+2027-01-01T16:19:58.430831+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 3-5",0.56,0.63,0.6000
+2027-01-01T16:19:58.430831+00:00,setkameua-kroyan-hrykos-2027-01-01,aec-setkameua-kroyan-hrykos-2027-01-01,live,2027-01-01T16:05:00Z,Krol Yan,Hrynenko Kostiantyn,True,S4,,"11-7, 5-11, 11-3, 9-5",0.96,,0.9800
+2027-01-01T16:19:58.430831+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 4-9",,0.01,0.0100
+2027-01-01T16:19:58.430831+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 2-4",,,
+2027-01-01T16:19:58.430831+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 0-0",,,
+2027-01-01T16:19:58.430831+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 0-0",,,
+2027-01-01T16:19:58.430831+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T16:19:58.430831+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,0.36,0.37,
+2027-01-01T16:19:58.430831+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,0.43,0.47,0.4300
+2027-01-01T16:19:58.430831+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.72,0.76,0.7600
+2027-01-01T16:19:58.430831+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,,,
+2027-01-01T16:19:58.430831+00:00,setkameua-derdmy-melole-2027-01-01-dh2,aec-setkameua-derdmy-melole-2027-01-01-dh2,pre,2027-01-01T16:35:00Z,Derevinskyi Dmytro,Melashenko Oleksandr,False,,,0-0,,,
+2027-01-01T16:19:58.430831+00:00,setkameua-riayeh-deimak-2027-01-01,aec-setkameua-riayeh-deimak-2027-01-01,pre,2027-01-01T16:35:00Z,Riadynskyi Yehor,Deineha Maksym,False,,,0-0,,,
+2027-01-01T16:19:58.430831+00:00,setkameua-rakser-shcden-2027-01-01,aec-setkameua-rakser-shcden-2027-01-01,pre,2027-01-01T16:35:00Z,Rak Serhii,Shcherbak Denys,False,,,0-0,,,
+2027-01-01T16:19:58.430831+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,0.41,0.42,0.4200
+2027-01-01T16:20:22.256237+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 0-3",,,
+2027-01-01T16:20:22.256237+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 3-6",,,
+2027-01-01T16:20:22.256237+00:00,setkameua-nazana-selole-2027-01-01,aec-setkameua-nazana-selole-2027-01-01,live,2027-01-01T16:05:00Z,Nazarov Anatolii,Seliuchenko Oleksandr,True,S3,,"9-11, 9-11, 5-10",,,
+2027-01-01T16:20:22.256237+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 5-5",,,
+2027-01-01T16:20:22.256237+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 0-0",0.46,0.47,0.5000
+2027-01-01T16:20:22.256237+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 0-0",0.26,0.27,0.2700
+2027-01-01T16:20:34.586978+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 1-3",,,
+2027-01-01T16:20:34.586978+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 3-6",,,
+2027-01-01T16:20:34.586978+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 6-5",,,
+2027-01-01T16:20:34.586978+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 0-0",,,
+2027-01-01T16:20:34.586978+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 1-1",0.3,0.31,0.3100
+2027-01-01T16:20:55.898558+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 3-3",0.63,0.64,0.6400
+2027-01-01T16:20:55.898558+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 4-7",0.57,0.58,0.5700
+2027-01-01T16:20:55.898558+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 7-5",0.35,0.47,0.3800
+2027-01-01T16:20:55.898558+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 1-1",0.44,0.5,0.4800
+2027-01-01T16:20:55.898558+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 3-1",0.28,0.33,0.3100
+2027-01-01T16:21:05.898710+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 3-3",0.58,0.59,0.5800
+2027-01-01T16:21:05.898710+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 5-7",0.57,0.58,0.5700
+2027-01-01T16:21:05.898710+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 7-6",0.41,0.42,0.3800
+2027-01-01T16:21:05.898710+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 1-2",0.4,0.45,0.4800
+2027-01-01T16:21:05.898710+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 3-1",0.27,0.28,0.3100
+2027-01-01T16:21:05.898710+00:00,setkameua-tsokos-mykmyk-2027-01-01,aec-setkameua-tsokos-mykmyk-2027-01-01,pre,2027-01-01T16:40:00Z,Tsoi Kostiantyn,Mykhailenko Mykhailo,False,,,0-0,,,
+2027-01-01T16:21:05.898710+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,,,
+2027-01-01T16:21:05.898710+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,,,
+2027-01-01T16:21:05.898710+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,,,
+2027-01-01T16:21:05.898710+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.71,0.76,0.7600
+2027-01-01T16:21:05.898710+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,0.72,0.73,0.7200
+2027-01-01T16:21:05.898710+00:00,setkameua-derdmy-melole-2027-01-01-dh2,aec-setkameua-derdmy-melole-2027-01-01-dh2,pre,2027-01-01T16:35:00Z,Derevinskyi Dmytro,Melashenko Oleksandr,False,,,0-0,0.63,0.64,0.6100
+2027-01-01T16:21:05.898710+00:00,setkameua-riayeh-deimak-2027-01-01,aec-setkameua-riayeh-deimak-2027-01-01,pre,2027-01-01T16:35:00Z,Riadynskyi Yehor,Deineha Maksym,False,,,0-0,0.58,0.59,
+2027-01-01T16:21:05.898710+00:00,setkameua-rakser-shcden-2027-01-01,aec-setkameua-rakser-shcden-2027-01-01,pre,2027-01-01T16:35:00Z,Rak Serhii,Shcherbak Denys,False,,,0-0,0.59,0.6,0.5700
+2027-01-01T16:21:05.898710+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,0.41,0.42,0.4200
+2027-01-01T16:21:32.984059+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 3-5",0.42,0.49,0.4600
+2027-01-01T16:21:32.984059+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 5-8",0.49,0.56,0.5200
+2027-01-01T16:21:32.984059+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 9-7",0.45,0.56,0.4900
+2027-01-01T16:21:32.984059+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 3-3",0.61,0.62,0.5900
+2027-01-01T16:21:32.984059+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 4-2",,,
+2027-01-01T16:21:42.984211+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 3-6",0.5,0.51,0.4600
+2027-01-01T16:21:42.984211+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 5-8",0.56,0.57,0.5200
+2027-01-01T16:21:42.984211+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 9-7",0.53,0.54,0.5400
+2027-01-01T16:21:42.984211+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 5-3",0.65,0.7,0.6200
+2027-01-01T16:21:42.984211+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 4-3",0.31,0.32,0.3200
+2027-01-01T16:22:07.870386+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 5-6",0.61,0.62,0.4600
+2027-01-01T16:22:07.870386+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 6-8",0.5,0.51,0.5200
+2027-01-01T16:22:07.870386+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 10-8",0.47,0.48,0.6000
+2027-01-01T16:22:07.870386+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 6-4",0.56,0.63,0.6000
+2027-01-01T16:22:07.870386+00:00,setkamecz-listom-braale-2027-01-01,aec-setkamecz-listom-braale-2027-01-01,live,2027-01-01T16:15:00Z,Liska Tomas,Brandtl Ales,True,S2,,"7-11, 5-4",0.36,0.37,0.3700
+2027-01-01T16:22:07.870386+00:00,setkameua-tsokos-mykmyk-2027-01-01,aec-setkameua-tsokos-mykmyk-2027-01-01,pre,2027-01-01T16:40:00Z,Tsoi Kostiantyn,Mykhailenko Mykhailo,False,,,0-0,,,
+2027-01-01T16:22:07.870386+00:00,setkameua-kozden-slomyk-2027-01-01,aec-setkameua-kozden-slomyk-2027-01-01,pre,2027-01-01T16:25:00Z,Kozoriz Denys,Slozka Mykola,False,,,0-0,,,
+2027-01-01T16:22:07.870386+00:00,setkameua-pysyev-cherom-2027-01-01,aec-setkameua-pysyev-cherom-2027-01-01,pre,2027-01-01T16:25:00Z,Pysmennyi Yevhen,Cherevko Roman,False,,,0-0,,,
+2027-01-01T16:22:07.870386+00:00,setkameua-yurart-mars-2027-01-01,aec-setkameua-yurart-mars-2027-01-01,pre,2027-01-01T16:30:00Z,Yurkov Artem,Marushchak Vitalii S.,False,,,0-0,,,
+2027-01-01T16:22:07.870386+00:00,setkameua-fediva-kasart-2027-01-01,aec-setkameua-fediva-kasart-2027-01-01,pre,2027-01-01T16:30:00Z,Fedoryshyn Ivan,Kasyanov Artem,False,,,0-0,0.72,0.76,0.7600
+2027-01-01T16:22:07.870386+00:00,setkameua-simvia-zvoyur-2027-01-01,aec-setkameua-simvia-zvoyur-2027-01-01,pre,2027-01-01T16:30:00Z,Simchuk Viacheslav,Zvolynskyi Yurii,False,,,0-0,0.72,0.78,0.7800
+2027-01-01T16:22:07.870386+00:00,setkameua-derdmy-melole-2027-01-01-dh2,aec-setkameua-derdmy-melole-2027-01-01-dh2,pre,2027-01-01T16:35:00Z,Derevinskyi Dmytro,Melashenko Oleksandr,False,,,0-0,0.63,0.64,0.6100
+2027-01-01T16:22:07.870386+00:00,setkameua-riayeh-deimak-2027-01-01,aec-setkameua-riayeh-deimak-2027-01-01,pre,2027-01-01T16:35:00Z,Riadynskyi Yehor,Deineha Maksym,False,,,0-0,0.58,0.59,
+2027-01-01T16:22:07.870386+00:00,setkameua-rakser-shcden-2027-01-01,aec-setkameua-rakser-shcden-2027-01-01,pre,2027-01-01T16:35:00Z,Rak Serhii,Shcherbak Denys,False,,,0-0,0.59,0.6,0.5700
+2027-01-01T16:22:07.870386+00:00,setkamecz-soumil-sempet-2027-01-01,aec-setkamecz-soumil-sempet-2027-01-01,pre,2027-01-01T16:30:00Z,Soukup Milos,Semrad Petr,False,,,0-0,0.41,0.42,0.4200
+2027-01-01T16:22:23.144323+00:00,setkameua-durole-kundmy-2027-01-01,aec-setkameua-durole-kundmy-2027-01-01,live,2027-01-01T16:10:00Z,Durduka Oleksandr,Kunchurov Dmytro,True,S3,,"11-1, 10-12, 6-6",,,
+2027-01-01T16:22:23.144323+00:00,setkameua-levana-kolole-2027-01-01,aec-setkameua-levana-kolole-2027-01-01,live,2027-01-01T16:00:00Z,Levshyn Anatolii,Kolbasenko Oleksandr,True,S4,,"11-7, 2-11, 11-9, 6-9",,,
+2027-01-01T16:22:23.144323+00:00,setkameua-pesden-necvad-2027-01-01,aec-setkameua-pesden-necvad-2027-01-01,live,2027-01-01T16:05:00Z,Pesternikov Denys,Nechyporuk Vadym,True,S3,,"17-15, 8-11, 10-9",,,
+2027-01-01T16:22:23.144323+00:00,setkamemd-gondmi-efriur-2027-01-01,aec-setkamemd-gondmi-efriur-2027-01-01,live,2027-01-01T16:15:00Z,Goncharov Dmitri,Efros Iuri,True,S2,,"14-12, 7-5",,,
