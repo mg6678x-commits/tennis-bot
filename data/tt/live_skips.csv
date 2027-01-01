@@ -126,3 +126,5 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T19:11:18.214932+00:00,match,setkameua-strole-makvol-2027-01-01,aec-setkameua-strole-makvol-2027-01-01,Strutinskiy Oleksandr,long,1,9-9,0.6127,0.69,0.57,,edge too small at the real price (-7.7c)
 2027-01-01T19:12:20.521746+00:00,match,setkameua-pesden-koziva-2027-01-01,aec-setkameua-pesden-koziva-2027-01-01,Pesternikov Denys,long,2,"11-9, 3-3",0.6101,0.48,0.5,0.48,live bets are off
 2027-01-01T19:32:06.422714+00:00,match,setkamecz-plyole-cizmar-2027-01-01,aec-setkamecz-plyole-cizmar-2027-01-01,Cizek Marek,short,1,2-2,0.6525,0.53,0.55,,paper only: league setkamecz
+2027-01-01T20:33:10.488004+00:00,match,setkameua-tuzole-melval-2027-01-01,aec-setkameua-tuzole-melval-2027-01-01,Melnyk Valerii,short,2,"9-11, 4-4",0.6112,0.53,0.55,,price recheck: no book
+2027-01-01T20:37:55.536183+00:00,match,ttelite-sr78336936,aec-ttelite-sr78336936,Piotr Wiciok,long,2,"11-6, 5-6",0.8105,0.71,0.73,,paper only: league ttelite
