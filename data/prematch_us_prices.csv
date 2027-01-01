@@ -1614,3 +1614,9 @@ time_utc,us_slug,event_slug,title,start_utc,mins_to_start,checkpoint,long,short,
 2027-01-01T07:25:51.411427+00:00,aec-utr-maeyu-endkan-2026-12-31,utr-maeyu-endkan-2026-12-31,Yu Maeda vs. Kango Endoh,2027-01-01T08:25:00+00:00,59.1,60m,"Maeda, Yu","Endoh, Kango",0.51,0.52,False
 2027-01-01T07:31:52.001706+00:00,aec-utr-ironat-miyrei-2026-12-31,utr-ironat-miyrei-2026-12-31,Natsuki Irokawa vs. Rei Miyamoto,2027-01-01T08:30:00+00:00,58.1,60m,"Irokawa, Natsuki","Miyamoto, Rei",0.75,0.76,False
 2027-01-01T07:31:52.001706+00:00,aec-wta-majchw-belben-2027-01-01,wta-majchw-belben-2027-01-01,Maja Chwalinska vs. Belinda Bencic,2027-01-01T09:00:00+00:00,88.1,first,Maja Chwalinska,Belinda Bencic,0.43,0.44,False
+2027-01-01T08:07:54.847904+00:00,aec-utr-sinjit-yamnat-2026-12-31,utr-sinjit-yamnat-2026-12-31,Aryan Jit Singh vs. Natsuki Yamamoto,2027-01-01T09:35:00+00:00,87.1,first,"Singh, Aryan Jit","Yamamoto, Natsuki",0.42,0.43,False
+2027-01-01T08:10:55.178093+00:00,aec-utr-yamshi-hisyut-2026-12-31,utr-yamshi-hisyut-2026-12-31,Shion Yamada vs. Yuto Hisano,2027-01-01T09:10:00+00:00,59.1,60m,"Yamada, Shion","Hisano,Yuto",0.85,0.89,False
+2027-01-01T08:10:55.178093+00:00,aec-utr-maeyu-endkan-2026-12-31,utr-maeyu-endkan-2026-12-31,Yu Maeda vs. Kango Endoh,2027-01-01T08:25:00+00:00,14.1,15m,"Maeda, Yu","Endoh, Kango",0.51,0.52,False
+2027-01-01T08:16:55.819222+00:00,aec-utr-ironat-miyrei-2026-12-31,utr-ironat-miyrei-2026-12-31,Natsuki Irokawa vs. Rei Miyamoto,2027-01-01T08:30:00+00:00,13.1,15m,"Irokawa, Natsuki","Miyamoto, Rei",0.75,0.76,False
+2027-01-01T08:22:56.424312+00:00,aec-wta-majchw-belben-2027-01-01,wta-majchw-belben-2027-01-01,Maja Chwalinska vs. Belinda Bencic,2027-01-01T09:20:00+00:00,57.1,60m,Maja Chwalinska,Belinda Bencic,0.42,0.43,False
+2027-01-01T08:25:56.747182+00:00,aec-utr-maeyu-endkan-2026-12-31,utr-maeyu-endkan-2026-12-31,Yu Maeda vs. Kango Endoh,2027-01-01T08:25:00+00:00,-0.9,start,"Maeda, Yu","Endoh, Kango",0.51,0.52,False
