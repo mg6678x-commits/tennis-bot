@@ -1816,12 +1816,25 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1815,TT sets,paper,2027-01-01T11:33:50Z,2027-01-01,astatc-setkameua-hubmak-kuzdmy-2027-01-01-sw2,Hubenko Maksym,0.51,-104,1,won,0.9267,0.9267
 1816,TT sets,paper,2027-01-01T11:37:53Z,2027-01-01,astatc-setkameua-kolval-kotand-2027-01-01-sw2,Kotiash Andrii,0.55,-122,1,won,0.7869,0.7869
 1817,Tennis edge,paper,2027-01-01T11:38:03Z,2027-01-01,itf-djuric1-kivatt1-2027-01-01,Branko Djuric,0.77,-335,1,open,,
-1818,Tennis edge,paper,2027-01-01T11:38:18Z,2027-01-01,itf-hemery2-pujolr1-2027-01-01,Calvin Hemery,0.58,-138,1,open,,
+1818,Tennis edge,paper,2027-01-01T11:38:18Z,2027-01-01,itf-hemery2-pujolr1-2027-01-01,Calvin Hemery,0.58,-138,1,won,0.6949,0.6949
 1819,TT sets,paper,2027-01-01T11:39:56Z,2027-01-01,astatc-setkameua-shcyur-senmyk-2027-01-01-sw3,Shcherbak Yuriy,0.53,-113,1,won,0.8541,0.8541
 1820,TT sets,paper,2027-01-01T11:41:44Z,2027-01-01,astatc-setkameua-hubmak-kuzdmy-2027-01-01-sw4,Hubenko Maksym,0.61,-156,1,won,0.6122,0.6122
 1821,TT sets,paper,2027-01-01T11:46:29Z,2027-01-01,astatc-setkameua-durole-kuzsta-2027-01-01-sw2,Kuzko Stanislav,0.69,-223,1,won,0.4277,0.4277
 1822,TT sets,paper,2027-01-01T11:49:39Z,2027-01-01,astatc-setkameua-voryar-pohole-2027-01-01-sw4,Pohonov Oleksandr,0.56,-127,1,won,0.7551,0.7551
 1823,TT sets,paper,2027-01-01T11:56:40Z,2027-01-01,astatc-setkameua-durole-kuzsta-2027-01-01-sw4,Kuzko Stanislav,0.71,-245,1,won,0.3883,0.3883
-1824,BTC 5-min,paper,2027-01-01T12:07:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1205z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
-1825,BTC 5-min,paper,2027-01-01T12:17:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1215z,Down (rule B),0.92,-1150,0.98,won,0.0801,0.0814
-1826,BTC 5-min,paper,2027-01-01T12:26:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1225z,Up (rule A),0.91,-1011,0.98,sold,-0.7017,-0.714
+1824,TT sets,paper,2027-01-01T12:00:13Z,2027-01-01,astatc-setkameua-sydvik-dunvol-2027-01-01-sw1,Sydorchuk Viktor,0.8,-400,1,lost,-1.0139,-1.0139
+1825,TT sets,paper,2027-01-01T12:05:17Z,2027-01-01,astatc-setkameua-sykole-mirser-2027-01-01-sw2,Syksa Oleksandr,0.59,-144,1,won,0.6664,0.6664
+1826,BTC 5-min,paper,2027-01-01T12:07:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1205z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1827,TT sets,paper,2027-01-01T12:07:38Z,2027-01-01,astatc-setkameua-kobvit-slavad-2027-01-01-sw3,Slabyshev Vadym,0.64,-178,1,won,0.5375,0.5375
+1828,TT match,paper,2027-01-01T12:11:30Z,2027-01-01,setkameua-sydvik-dunvol-2027-01-01,Dunas Volodymyr,0.42,+138,1,won,1.3406,1.3406
+1829,BTC 5-min,paper,2027-01-01T12:17:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1215z,Down (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1830,TT sets,paper,2027-01-01T12:19:59Z,2027-01-01,astatc-setkameua-tsokos-bohpav-2027-01-01-sw2,Bohdan Pavlo,0.81,-426,1,won,0.2214,0.2214
+1831,TT sets,paper,2027-01-01T12:21:22Z,2027-01-01,astatc-setkamemd-plevit-buiedu-2027-01-01-sw2,Buianov Eduard,0.53,-113,1,won,0.8541,0.8541
+1832,TT sets,paper,2027-01-01T12:21:23Z,2027-01-01,astatc-setkameua-nazavr-krovit-2027-01-01-sw4,Nazrin Avraham,0.68,-213,1,lost,-1.0222,-1.0222
+1833,BTC 5-min,paper,2027-01-01T12:26:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1225z,Up (rule A),0.91,-1011,0.98,sold,-0.7017,-0.714
+1834,TT sets,paper,2027-01-01T12:27:29Z,2027-01-01,astatc-setkameua-bolole-melpav-2027-01-01-sw1,Melnichuk Pavlo,0.51,-104,1,lost,-1.0341,-1.0341
+1835,BTC 5-min,paper,2027-01-01T12:31:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1230z,Up (rule A),0.9,-900,0.98,won,0.1022,0.1042
+1836,TT sets,paper,2027-01-01T12:32:34Z,2027-01-01,astatc-setkameua-usdan-marmak-2027-01-01-sw2,Marchuk Maksym,0.74,-285,1,won,0.3333,0.3333
+1837,TT sets,paper,2027-01-01T12:33:00Z,2027-01-01,astatc-setkameua-khamyk-stemak-2027-01-01-sw3,Stetsenko Maksym,0.7,-233,1,won,0.4077,0.4077
+1838,TT sets,paper,2027-01-01T12:37:03Z,2027-01-01,astatc-setkameua-bolole-melpav-2027-01-01-sw3,Melnichuk Pavlo,0.56,-127,1,lost,-1.0306,-1.0306
+1839,Tennis edge,paper,2027-01-01T12:57:48Z,2027-01-01,itf-omarkh1-sahtal1-2027-01-01,Toufik Sahtali,0.74,-285,1,open,,
