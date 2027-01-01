@@ -1537,3 +1537,718 @@ ts,slug,market,kind,start_utc,long,short,live,period,elapsed,score,bid,offer,las
 2027-01-01T01:30:47.049287+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,2-2,0.62,0.75,0.6500
 2027-01-01T01:30:47.049287+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,LIVE,,0-0,0.23,0.4,
 2027-01-01T01:30:47.049287+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 2-5",0.7,0.71,0.7200
+2027-01-01T01:30:47.049287+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 3-3",0.7,0.71,0.7100
+2027-01-01T01:30:47.049287+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,1-2,,,
+2027-01-01T01:31:00.540478+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,2-2,0.56,0.65,0.7100
+2027-01-01T01:31:00.540478+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,3-2,0.65,0.76,0.6500
+2027-01-01T01:31:00.540478+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,1-1,0.27,0.42,
+2027-01-01T01:31:00.540478+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 2-6",0.68,0.72,0.7000
+2027-01-01T01:31:00.540478+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 3-4",,,
+2027-01-01T01:31:00.540478+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,1-3,,,
+2027-01-01T01:31:10.540674+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,2-3,,,
+2027-01-01T01:31:10.540674+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,4-3,,,
+2027-01-01T01:31:10.540674+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,2-1,0.27,0.42,
+2027-01-01T01:31:10.540674+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 2-6",0.68,0.69,0.6800
+2027-01-01T01:31:10.540674+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 4-4",,,
+2027-01-01T01:31:10.540674+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,2-3,,,
+2027-01-01T01:31:20.677653+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,2-3,0.52,0.68,0.7100
+2027-01-01T01:31:20.677653+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,4-4,0.64,0.73,0.6600
+2027-01-01T01:31:20.677653+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,3-1,0.31,0.46,
+2027-01-01T01:31:20.677653+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 3-7",0.67,0.7,0.6800
+2027-01-01T01:31:20.677653+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 4-5",,,
+2027-01-01T01:31:20.677653+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,2-4,,,
+2027-01-01T01:31:41.314727+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,3-4,,,
+2027-01-01T01:31:41.314727+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,4-6,0.49,0.65,0.5600
+2027-01-01T01:31:41.314727+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,4-2,0.33,0.48,
+2027-01-01T01:31:41.314727+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 3-8",0.65,0.66,0.6500
+2027-01-01T01:31:41.314727+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 5-5",0.75,0.8,0.7700
+2027-01-01T01:31:41.314727+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,2-5,0.15,0.16,0.2100
+2027-01-01T01:31:41.314727+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,pre,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,False,,,0-0,0.58,0.59,0.5900
+2027-01-01T01:31:41.314727+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.27,0.28,0.2800
+2027-01-01T01:31:56.341532+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,3-5,,,
+2027-01-01T01:31:56.341532+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,4-8,,,
+2027-01-01T01:31:56.341532+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,4-3,,,
+2027-01-01T01:31:56.341532+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 3-9",,,
+2027-01-01T01:31:56.341532+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 7-5",0.78,0.79,0.7900
+2027-01-01T01:31:56.341532+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,3-6,0.18,0.21,0.1700
+2027-01-01T01:32:07.990561+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,5-6,0.5,0.65,0.4900
+2027-01-01T01:32:07.990561+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,5-8,0.44,0.58,0.4100
+2027-01-01T01:32:07.990561+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,5-3,0.32,0.51,
+2027-01-01T01:32:07.990561+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 4-9",0.65,0.67,0.6500
+2027-01-01T01:32:07.990561+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 7-5",,,
+2027-01-01T01:32:07.990561+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,4-6,,,
+2027-01-01T01:32:17.990705+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,5-7,0.44,0.61,0.4900
+2027-01-01T01:32:17.990705+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,5-9,0.41,0.55,0.4100
+2027-01-01T01:32:17.990705+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,5-4,0.29,0.45,
+2027-01-01T01:32:17.990705+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 5-9",0.63,0.64,0.6300
+2027-01-01T01:32:17.990705+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 7-6",0.73,0.74,0.7500
+2027-01-01T01:32:17.990705+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,4-6,,,
+2027-01-01T01:32:27.990852+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,6-7,0.49,0.64,0.4900
+2027-01-01T01:32:27.990852+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,6-9,0.41,0.59,0.4600
+2027-01-01T01:32:27.990852+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,5-5,0.26,0.42,
+2027-01-01T01:32:27.990852+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S4,,"11-5, 9-11, 11-7, 5-10",0.64,0.65,0.6300
+2027-01-01T01:32:27.990852+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 7-7",0.78,0.79,0.7700
+2027-01-01T01:32:27.990852+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,4-7,0.14,0.15,0.1500
+2027-01-01T01:32:44.509978+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,7-7,0.54,0.7,0.5400
+2027-01-01T01:32:44.509978+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,7-11,0.37,0.5,0.4600
+2027-01-01T01:32:44.509978+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,7-5,0.34,0.51,
+2027-01-01T01:32:44.509978+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-0",0.62,0.63,0.6300
+2027-01-01T01:32:44.509978+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 8-7",0.83,0.84,0.8300
+2027-01-01T01:32:44.509978+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,4-9,,,
+2027-01-01T01:32:44.509978+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,pre,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,False,,,0-0,0.57,0.58,0.5700
+2027-01-01T01:32:44.509978+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.27,0.28,0.2800
+2027-01-01T01:32:56.134084+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,8-8,0.47,0.62,0.4700
+2027-01-01T01:32:56.134084+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,7-11,0.37,0.5,0.4600
+2027-01-01T01:32:56.134084+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,7-5,0.34,0.49,
+2027-01-01T01:32:56.134084+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-0",0.62,0.63,0.6200
+2027-01-01T01:32:56.134084+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 9-7",,,
+2027-01-01T01:32:56.134084+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,5-9,,,
+2027-01-01T01:33:06.134260+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,9-8,0.6,0.67,0.6700
+2027-01-01T01:33:06.134260+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S1,,7-11,0.37,0.5,0.4600
+2027-01-01T01:33:06.134260+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,7-5,0.34,0.51,
+2027-01-01T01:33:06.134260+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-0",0.62,0.63,0.6200
+2027-01-01T01:33:06.134260+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 9-8",,,
+2027-01-01T01:33:06.134260+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S1,,5-10,,,
+2027-01-01T01:33:20.784144+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,10-8,0.63,0.8,0.6700
+2027-01-01T01:33:20.784144+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 1-1",0.4,0.53,0.4600
+2027-01-01T01:33:20.784144+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,9-5,0.44,0.6,
+2027-01-01T01:33:20.784144+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-0",0.62,0.63,0.6300
+2027-01-01T01:33:20.784144+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 9-9",0.67,0.8,0.7400
+2027-01-01T01:33:20.784144+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:33:30.784338+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,11-8,0.7,0.85,0.6700
+2027-01-01T01:33:30.784338+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 2-1",,,
+2027-01-01T01:33:30.784338+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,9-5,,,
+2027-01-01T01:33:30.784338+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-0",,,
+2027-01-01T01:33:30.784338+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 9-9",,,
+2027-01-01T01:33:30.784338+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 0-0",0.13,0.14,0.1400
+2027-01-01T01:33:45.103316+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,11-8,0.72,0.87,0.8800
+2027-01-01T01:33:45.103316+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 3-1",0.47,0.6,0.4600
+2027-01-01T01:33:45.103316+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,11-5,0.49,0.65,0.6100
+2027-01-01T01:33:45.103316+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-0",0.62,0.63,0.6200
+2027-01-01T01:33:45.103316+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 10-10",,,
+2027-01-01T01:33:45.103316+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:33:45.103316+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,pre,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,False,,,0-0,0.56,0.57,0.5700
+2027-01-01T01:33:45.103316+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.27,0.28,0.2800
+2027-01-01T01:33:56.975959+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S1,,11-8,,,
+2027-01-01T01:33:56.975959+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 4-1",,,
+2027-01-01T01:33:56.975959+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,11-5,,,
+2027-01-01T01:33:56.975959+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-0",,,
+2027-01-01T01:33:56.975959+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 10-11",0.55,0.56,0.5600
+2027-01-01T01:33:56.975959+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 0-0",0.13,0.14,0.1400
+2027-01-01T01:34:08.296775+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 0-1",0.74,0.78,0.7600
+2027-01-01T01:34:08.296775+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 4-1",0.47,0.6,0.4600
+2027-01-01T01:34:08.296775+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S1,,11-5,0.53,0.65,0.6100
+2027-01-01T01:34:08.296775+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-1",0.53,0.54,0.5400
+2027-01-01T01:34:08.296775+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S2,,"11-3, 10-11",,,
+2027-01-01T01:34:08.296775+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:34:18.296961+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 0-1",0.7,0.83,0.7600
+2027-01-01T01:34:18.296961+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 4-2",0.44,0.57,0.4600
+2027-01-01T01:34:18.296961+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 1-0",0.57,0.69,0.6100
+2027-01-01T01:34:18.296961+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-1",0.5,0.61,0.5000
+2027-01-01T01:34:18.296961+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-0",0.55,0.56,0.5600
+2027-01-01T01:34:18.296961+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 0-0",0.13,0.14,0.1400
+2027-01-01T01:34:28.297133+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 0-2",0.68,0.79,0.7600
+2027-01-01T01:34:28.297133+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 5-2",0.47,0.61,0.4600
+2027-01-01T01:34:28.297133+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 2-0",0.66,0.72,0.6100
+2027-01-01T01:34:28.297133+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 0-1",0.53,0.67,0.5000
+2027-01-01T01:34:28.297133+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-0",,,
+2027-01-01T01:34:28.297133+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:34:39.874699+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 0-4",0.64,0.67,0.6900
+2027-01-01T01:34:39.874699+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 5-3",0.49,0.52,0.4600
+2027-01-01T01:34:39.874699+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 3-0",0.6,0.71,0.6100
+2027-01-01T01:34:39.874699+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 1-1",0.53,0.67,0.5300
+2027-01-01T01:34:39.874699+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-0",,,
+2027-01-01T01:34:39.874699+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 1-0",,,
+2027-01-01T01:34:49.874881+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 0-4",0.61,0.67,0.6900
+2027-01-01T01:34:49.874881+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 6-3",0.5,0.62,0.4600
+2027-01-01T01:34:49.874881+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 3-1",0.66,0.7,0.6100
+2027-01-01T01:34:49.874881+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 2-1",0.6,0.61,0.6100
+2027-01-01T01:34:49.874881+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-0",0.55,0.56,0.5600
+2027-01-01T01:34:49.874881+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 2-0",0.17,0.19,0.1400
+2027-01-01T01:34:49.874881+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,pre,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,False,,,0-0,,,
+2027-01-01T01:34:49.874881+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,,,
+2027-01-01T01:35:01.737985+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 1-4",0.63,0.69,0.6900
+2027-01-01T01:35:01.737985+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 7-4",0.52,0.64,0.4600
+2027-01-01T01:35:01.737985+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 3-1",0.71,0.74,0.6100
+2027-01-01T01:35:01.737985+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 2-2",0.52,0.68,0.6100
+2027-01-01T01:35:01.737985+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-0",,,
+2027-01-01T01:35:01.737985+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 2-1",,,
+2027-01-01T01:35:14.850001+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 1-5",0.6,0.69,0.6200
+2027-01-01T01:35:14.850001+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 7-4",0.5,0.63,0.4600
+2027-01-01T01:35:14.850001+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 4-1",0.74,0.77,0.6100
+2027-01-01T01:35:14.850001+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 2-2",0.51,0.52,0.5200
+2027-01-01T01:35:14.850001+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-0",,,
+2027-01-01T01:35:14.850001+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 2-2",,,
+2027-01-01T01:35:24.850159+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 2-5",0.63,0.7,0.6200
+2027-01-01T01:35:24.850159+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 8-5",0.48,0.65,0.4600
+2027-01-01T01:35:24.850159+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 5-1",0.65,0.77,0.6100
+2027-01-01T01:35:24.850159+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 2-3",0.42,0.43,0.5200
+2027-01-01T01:35:24.850159+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-0",,,
+2027-01-01T01:35:24.850159+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,0-0,,,
+2027-01-01T01:35:24.850159+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 2-2",,,
+2027-01-01T01:35:36.178988+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 3-6",0.66,0.69,0.6200
+2027-01-01T01:35:36.178988+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 8-5",0.48,0.62,0.4600
+2027-01-01T01:35:36.178988+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 6-1",0.68,0.81,0.7800
+2027-01-01T01:35:36.178988+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 2-4",,,
+2027-01-01T01:35:36.178988+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 0-1",0.53,0.54,0.5000
+2027-01-01T01:35:36.178988+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,1-1,,,
+2027-01-01T01:35:36.178988+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 2-3",0.1,0.13,0.1300
+2027-01-01T01:35:50.744725+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 3-7",0.59,0.65,0.6200
+2027-01-01T01:35:50.744725+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 10-5",0.51,0.72,0.4600
+2027-01-01T01:35:50.744725+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 7-1",0.7,0.85,0.7800
+2027-01-01T01:35:50.744725+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 2-4",0.32,0.49,0.4000
+2027-01-01T01:35:50.744725+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 1-1",,,
+2027-01-01T01:35:50.744725+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,2-2,,,
+2027-01-01T01:35:50.744725+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 2-4",,,
+2027-01-01T01:35:50.744725+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.5800
+2027-01-01T01:35:50.744725+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.27,0.28,0.2800
+2027-01-01T01:36:02.300607+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 3-8",,,
+2027-01-01T01:36:02.300607+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 11-5",,,
+2027-01-01T01:36:02.300607+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 9-1",,,
+2027-01-01T01:36:02.300607+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 2-4",,,
+2027-01-01T01:36:02.300607+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 3-1",0.63,0.64,0.6300
+2027-01-01T01:36:02.300607+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,2-3,0.42,0.45,0.4400
+2027-01-01T01:36:02.300607+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 2-5",0.09,0.1,0.0900
+2027-01-01T01:36:16.984528+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 3-8",,,
+2027-01-01T01:36:16.984528+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 11-5",,,
+2027-01-01T01:36:16.984528+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 10-1",,,
+2027-01-01T01:36:16.984528+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 3-5",,,
+2027-01-01T01:36:16.984528+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 4-2",0.72,0.73,0.6300
+2027-01-01T01:36:16.984528+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,2-5,0.41,0.42,0.4100
+2027-01-01T01:36:16.984528+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 3-5",0.08,0.09,0.0900
+2027-01-01T01:36:31.501114+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 5-8",0.58,0.64,0.5500
+2027-01-01T01:36:31.501114+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S2,,"7-11, 11-5",0.55,0.68,0.4600
+2027-01-01T01:36:31.501114+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 11-1",0.73,0.85,0.7800
+2027-01-01T01:36:31.501114+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 3-5",0.47,0.48,0.4700
+2027-01-01T01:36:31.501114+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 5-2",,,
+2027-01-01T01:36:31.501114+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,2-6,,,
+2027-01-01T01:36:31.501114+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 4-5",,,
+2027-01-01T01:36:44.909564+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 6-8",0.62,0.74,0.6500
+2027-01-01T01:36:44.909564+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 0-2",0.5,0.63,0.4600
+2027-01-01T01:36:44.909564+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 11-1",0.79,0.85,0.7800
+2027-01-01T01:36:44.909564+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 4-5",0.38,0.57,0.4700
+2027-01-01T01:36:44.909564+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 6-3",,,
+2027-01-01T01:36:44.909564+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,4-6,,,
+2027-01-01T01:36:44.909564+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 5-5",,,
+2027-01-01T01:36:56.523353+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 7-8",0.65,0.76,0.6500
+2027-01-01T01:36:56.523353+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 0-3",0.44,0.56,0.4600
+2027-01-01T01:36:56.523353+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 11-1",0.75,0.85,0.7800
+2027-01-01T01:36:56.523353+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 4-5",0.36,0.37,0.3700
+2027-01-01T01:36:56.523353+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 7-3",,,
+2027-01-01T01:36:56.523353+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,4-7,,,
+2027-01-01T01:36:56.523353+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 6-6",,,
+2027-01-01T01:36:56.523353+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:36:56.523353+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.27,0.28,0.2800
+2027-01-01T01:37:08.310062+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 7-9",0.6,0.7,0.6500
+2027-01-01T01:37:08.310062+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 0-4",0.39,0.48,0.4600
+2027-01-01T01:37:08.310062+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 11-1",0.84,0.85,0.7800
+2027-01-01T01:37:08.310062+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 4-6",0.26,0.44,0.3700
+2027-01-01T01:37:08.310062+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 8-3",,,
+2027-01-01T01:37:08.310062+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,4-9,,,
+2027-01-01T01:37:08.310062+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 6-6",,,
+2027-01-01T01:37:18.310284+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 7-9",0.69,0.7,0.6500
+2027-01-01T01:37:18.310284+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 1-5",,,
+2027-01-01T01:37:18.310284+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S2,,"11-5, 11-1",0.84,0.85,0.7800
+2027-01-01T01:37:18.310284+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 4-6",0.23,0.24,0.2600
+2027-01-01T01:37:18.310284+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 8-3",0.75,0.78,0.7500
+2027-01-01T01:37:18.310284+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,5-9,0.34,0.35,0.3500
+2027-01-01T01:37:18.310284+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 7-6",0.16,0.2,0.1600
+2027-01-01T01:37:30.192671+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 8-9",0.66,0.79,0.6500
+2027-01-01T01:37:30.192671+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 2-5",0.41,0.56,0.4600
+2027-01-01T01:37:30.192671+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 1-0",0.86,0.93,0.8500
+2027-01-01T01:37:30.192671+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 4-7",0.31,0.32,0.3000
+2027-01-01T01:37:30.192671+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 9-3",0.78,0.79,0.7900
+2027-01-01T01:37:30.192671+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S1,,6-10,,,
+2027-01-01T01:37:30.192671+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 7-7",,,
+2027-01-01T01:37:41.689028+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 8-10",,,
+2027-01-01T01:37:41.689028+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 3-5",,,
+2027-01-01T01:37:41.689028+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 2-0",,,
+2027-01-01T01:37:41.689028+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 5-7",0.31,0.33,0.3100
+2027-01-01T01:37:41.689028+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S3,,"11-3, 10-12, 9-4",,,
+2027-01-01T01:37:41.689028+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-0",0.32,0.33,0.3500
+2027-01-01T01:37:41.689028+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 7-8",0.06,0.1,0.0900
+2027-01-01T01:37:56.001664+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 9-10",0.57,0.76,0.6800
+2027-01-01T01:37:56.001664+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 3-7",0.34,0.51,0.4600
+2027-01-01T01:37:56.001664+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 4-0",0.95,0.99,0.9900
+2027-01-01T01:37:56.001664+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 6-7",0.31,0.56,0.4300
+2027-01-01T01:37:56.001664+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-0",,,
+2027-01-01T01:37:56.001664+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:37:56.001664+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 7-9",,,
+2027-01-01T01:38:07.632844+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 9-10",0.6,0.77,0.6800
+2027-01-01T01:38:07.632844+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 4-7",0.4,0.53,0.4600
+2027-01-01T01:38:07.632844+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 5-0",0.97,0.99,0.9900
+2027-01-01T01:38:07.632844+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 6-7",0.57,0.58,0.5600
+2027-01-01T01:38:07.632844+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-0",,,
+2027-01-01T01:38:07.632844+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:38:07.632844+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 8-9",,,
+2027-01-01T01:38:07.632844+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:38:07.632844+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.27,0.28,0.2800
+2027-01-01T01:38:19.391348+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 10-10",0.7,0.8,0.6800
+2027-01-01T01:38:19.391348+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 4-8",0.34,0.48,0.4600
+2027-01-01T01:38:19.391348+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 6-0",0.98,0.99,0.9900
+2027-01-01T01:38:19.391348+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 7-7",0.44,0.62,0.5800
+2027-01-01T01:38:19.391348+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-0",,,
+2027-01-01T01:38:19.391348+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:38:19.391348+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 8-9",,,
+2027-01-01T01:38:29.391474+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 11-10",0.78,0.89,0.8700
+2027-01-01T01:38:29.391474+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 5-8",0.37,0.5,0.4600
+2027-01-01T01:38:29.391474+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 7-0",0.99,,0.9900
+2027-01-01T01:38:29.391474+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 7-7",0.44,0.62,0.6200
+2027-01-01T01:38:29.391474+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-0",0.79,0.8,0.7900
+2027-01-01T01:38:29.391474+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-0",0.32,0.33,0.3500
+2027-01-01T01:38:29.391474+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 9-9",0.11,0.19,0.0900
+2027-01-01T01:38:39.391619+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 11-10",0.77,0.92,0.8700
+2027-01-01T01:38:39.391619+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 5-9",0.35,0.5,0.4600
+2027-01-01T01:38:39.391619+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 8-0",0.99,,0.9900
+2027-01-01T01:38:39.391619+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 7-7",0.44,0.62,0.6200
+2027-01-01T01:38:39.391619+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-0",0.79,0.8,0.7900
+2027-01-01T01:38:39.391619+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-0",0.3,0.35,0.3500
+2027-01-01T01:38:39.391619+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 9-9",,,
+2027-01-01T01:38:49.835475+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 11-11",0.69,0.85,0.8700
+2027-01-01T01:38:49.835475+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 6-9",0.36,0.49,0.4600
+2027-01-01T01:38:49.835475+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 8-0",0.99,,0.9900
+2027-01-01T01:38:49.835475+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 7-7",0.71,0.72,0.7200
+2027-01-01T01:38:49.835475+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-0",,,
+2027-01-01T01:38:49.835475+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-0",,,
+2027-01-01T01:38:49.835475+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 10-9",,,
+2027-01-01T01:38:59.835652+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 12-11",0.77,0.9,0.8700
+2027-01-01T01:38:59.835652+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 6-10",0.24,0.47,0.4600
+2027-01-01T01:38:59.835652+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 9-0",0.99,,0.9900
+2027-01-01T01:38:59.835652+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 8-7",0.71,0.72,0.7100
+2027-01-01T01:38:59.835652+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-0",,,
+2027-01-01T01:38:59.835652+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 0-1",0.3,0.35,0.3000
+2027-01-01T01:38:59.835652+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 10-9",0.15,0.16,0.1600
+2027-01-01T01:39:09.835840+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 12-12",0.84,0.86,0.8700
+2027-01-01T01:39:09.835840+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 6-11",0.28,0.4,0.4300
+2027-01-01T01:39:09.835840+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 9-1",,,
+2027-01-01T01:39:09.835840+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 8-7",0.71,0.72,0.7200
+2027-01-01T01:39:09.835840+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-1",0.72,0.73,0.8100
+2027-01-01T01:39:09.835840+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 1-1",0.27,0.31,0.3000
+2027-01-01T01:39:09.835840+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 10-10",0.12,0.19,0.1600
+2027-01-01T01:39:09.835840+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:39:09.835840+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.27,0.28,0.2800
+2027-01-01T01:39:29.470231+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 14-13",0.75,0.86,0.8700
+2027-01-01T01:39:29.470231+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S3,,"7-11, 11-5, 6-11",0.23,0.36,0.4300
+2027-01-01T01:39:29.470231+00:00,czechligapro-id2503634978307146,aec-czechligapro-id2503634978307146,live,2027-01-01T01:30:00Z,Ondrej Kucirek,Yurii Holovatiuk,True,S3,,"11-5, 11-1, 11-1",0.99,,0.9900
+2027-01-01T01:39:29.470231+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 8-7",0.71,0.72,0.7100
+2027-01-01T01:39:29.470231+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-3",,,
+2027-01-01T01:39:29.470231+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 1-3",,,
+2027-01-01T01:39:29.470231+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S2,,"6-11, 10-11",,,
+2027-01-01T01:39:39.470357+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 14-13",0.77,0.92,0.8700
+2027-01-01T01:39:39.470357+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 0-2",0.21,0.23,0.4300
+2027-01-01T01:39:39.470357+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 8-7",0.71,0.72,0.7100
+2027-01-01T01:39:39.470357+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-3",0.61,0.65,0.8100
+2027-01-01T01:39:39.470357+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 2-3",0.24,0.25,0.2700
+2027-01-01T01:39:39.470357+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 0-0",0.04,0.05,0.0500
+2027-01-01T01:39:49.470522+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 14-14",0.69,0.85,0.8700
+2027-01-01T01:39:49.470522+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 1-2",0.2,0.36,0.4300
+2027-01-01T01:39:49.470522+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 8-7",0.71,0.72,0.7100
+2027-01-01T01:39:49.470522+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 0-4",0.63,0.7,0.6400
+2027-01-01T01:39:49.470522+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 2-4",0.2,0.21,0.2700
+2027-01-01T01:39:49.470522+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 0-0",,,
+2027-01-01T01:40:01.494296+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 14-15",0.6,0.78,0.8700
+2027-01-01T01:40:01.494296+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 2-2",0.2,0.34,0.4300
+2027-01-01T01:40:01.494296+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 8-7",0.81,0.86,0.8500
+2027-01-01T01:40:01.494296+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 1-5",0.62,0.63,0.6300
+2027-01-01T01:40:01.494296+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 2-5",,,
+2027-01-01T01:40:01.494296+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 0-0",,,
+2027-01-01T01:40:11.494454+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 15-15",,,
+2027-01-01T01:40:11.494454+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 2-2",,,
+2027-01-01T01:40:11.494454+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 9-7",,,
+2027-01-01T01:40:11.494454+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 1-5",,,
+2027-01-01T01:40:11.494454+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 2-6",0.18,0.21,0.1800
+2027-01-01T01:40:11.494454+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 0-0",0.04,0.05,0.0500
+2027-01-01T01:40:11.494454+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.28,0.41,
+2027-01-01T01:40:11.494454+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.55,
+2027-01-01T01:40:11.494454+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:40:11.494454+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:40:11.494454+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:40:11.494454+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,,,
+2027-01-01T01:40:32.083372+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 16-15",,,
+2027-01-01T01:40:32.083372+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 3-4",0.23,0.38,0.2800
+2027-01-01T01:40:32.083372+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 9-9",,,
+2027-01-01T01:40:32.083372+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 2-5",,,
+2027-01-01T01:40:32.083372+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 3-7",,,
+2027-01-01T01:40:32.083372+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 0-0",0.04,0.05,0.0500
+2027-01-01T01:40:43.726284+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 17-15",0.88,0.91,0.9100
+2027-01-01T01:40:43.726284+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 4-4",0.26,0.4,0.2800
+2027-01-01T01:40:43.726284+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 9-9",0.3,0.31,0.3300
+2027-01-01T01:40:43.726284+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 2-5",0.66,0.73,0.6400
+2027-01-01T01:40:43.726284+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 4-8",,,
+2027-01-01T01:40:43.726284+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 0-0",,,
+2027-01-01T01:40:53.726438+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 17-15",,,
+2027-01-01T01:40:53.726438+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 4-4",0.25,0.4,0.2800
+2027-01-01T01:40:53.726438+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 9-10",0.3,0.31,0.3100
+2027-01-01T01:40:53.726438+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 3-5",0.74,0.75,0.6400
+2027-01-01T01:40:53.726438+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 4-9",,,
+2027-01-01T01:40:53.726438+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 1-0",,,
+2027-01-01T01:41:03.837926+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 17-15",0.83,0.91,0.9100
+2027-01-01T01:41:03.837926+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 6-4",0.41,0.44,0.2800
+2027-01-01T01:41:03.837926+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 9-10",0.06,0.5,0.0600
+2027-01-01T01:41:03.837926+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 4-5",0.71,0.78,0.7400
+2027-01-01T01:41:03.837926+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 5-9",0.14,0.17,0.1400
+2027-01-01T01:41:03.837926+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 1-0",,,
+2027-01-01T01:41:15.272288+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S2,,"11-8, 17-15",0.89,0.91,0.9100
+2027-01-01T01:41:15.272288+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 7-4",0.42,0.56,0.2800
+2027-01-01T01:41:15.272288+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 9-10",0.34,0.74,0.5300
+2027-01-01T01:41:15.272288+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 5-5",0.75,0.83,0.7800
+2027-01-01T01:41:15.272288+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 7-9",,,
+2027-01-01T01:41:15.272288+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 2-0",,,
+2027-01-01T01:41:15.272288+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.29,0.41,
+2027-01-01T01:41:15.272288+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.55,
+2027-01-01T01:41:15.272288+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:41:15.272288+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:41:15.272288+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:41:15.272288+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,,,
+2027-01-01T01:41:36.058840+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 0-2",0.86,0.91,0.9600
+2027-01-01T01:41:36.058840+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 8-4",0.47,0.58,0.2800
+2027-01-01T01:41:36.058840+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 10-11",0.06,0.51,0.3400
+2027-01-01T01:41:36.058840+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 6-5",0.79,0.8,0.8000
+2027-01-01T01:41:36.058840+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 9-9",,,
+2027-01-01T01:41:36.058840+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 3-0",0.07,0.08,0.0800
+2027-01-01T01:41:50.674585+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 0-4",0.84,0.86,0.9600
+2027-01-01T01:41:50.674585+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 9-5",0.53,0.56,0.5900
+2027-01-01T01:41:50.674585+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 10-11",0.54,0.55,0.5400
+2027-01-01T01:41:50.674585+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 6-6",0.79,0.8,0.7900
+2027-01-01T01:41:50.674585+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 9-10",,,
+2027-01-01T01:41:50.674585+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 3-1",,,
+2027-01-01T01:42:02.123038+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 0-5",,,
+2027-01-01T01:42:02.123038+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 9-5",,,
+2027-01-01T01:42:02.123038+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 11-11",,,
+2027-01-01T01:42:02.123038+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 6-6",,,
+2027-01-01T01:42:02.123038+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 10-10",0.31,0.32,0.3000
+2027-01-01T01:42:02.123038+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 4-1",0.07,0.09,0.1000
+2027-01-01T01:42:16.449509+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 0-6",0.8,0.83,0.9600
+2027-01-01T01:42:16.449509+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 9-7",0.46,0.5,0.6000
+2027-01-01T01:42:16.449509+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 11-11",0.79,0.8,0.7800
+2027-01-01T01:42:16.449509+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 7-7",0.79,0.8,0.8100
+2027-01-01T01:42:16.449509+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 10-11",,,
+2027-01-01T01:42:16.449509+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 4-2",,,
+2027-01-01T01:42:16.449509+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.29,0.41,
+2027-01-01T01:42:16.449509+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.55,
+2027-01-01T01:42:16.449509+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:42:16.449509+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:42:16.449509+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:42:16.449509+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,,,
+2027-01-01T01:42:37.338479+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 2-7",0.82,0.83,0.8400
+2027-01-01T01:42:37.338479+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 10-7",0.57,0.59,0.5700
+2027-01-01T01:42:37.338479+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 12-12",,,
+2027-01-01T01:42:37.338479+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 8-7",0.8,0.89,0.8100
+2027-01-01T01:42:37.338479+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S2,,"6-11, 11-12",0.12,0.13,0.1300
+2027-01-01T01:42:37.338479+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 4-3",0.05,0.06,0.1000
+2027-01-01T01:42:48.965837+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 2-7",0.81,0.84,0.8400
+2027-01-01T01:42:48.965837+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 11-7",0.51,0.62,0.5700
+2027-01-01T01:42:48.965837+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 12-12",0.36,0.76,0.5600
+2027-01-01T01:42:48.965837+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 8-7",0.92,0.93,0.9100
+2027-01-01T01:42:48.965837+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 0-0",0.12,0.13,0.1300
+2027-01-01T01:42:48.965837+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 4-4",,,
+2027-01-01T01:43:00.460232+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 3-7",0.82,0.86,0.8400
+2027-01-01T01:43:00.460232+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S4,,"7-11, 11-5, 6-11, 11-7",0.51,0.68,0.5700
+2027-01-01T01:43:00.460232+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 12-12",0.3,0.31,0.3100
+2027-01-01T01:43:00.460232+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 9-7",0.97,0.98,0.9700
+2027-01-01T01:43:00.460232+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 0-0",0.12,0.13,0.1300
+2027-01-01T01:43:00.460232+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 5-4",0.06,0.08,0.0600
+2027-01-01T01:43:10.460380+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 4-7",,,
+2027-01-01T01:43:10.460380+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 1-0",,,
+2027-01-01T01:43:10.460380+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 12-13",,,
+2027-01-01T01:43:10.460380+00:00,setkameua-derdmy-naiole-2027-01-01,aec-setkameua-derdmy-naiole-2027-01-01,live,2027-01-01T01:25:00Z,Derevinskyi Dmytro,Naida Oleksandr,True,S4,,"11-3, 10-12, 11-4, 10-7",,,
+2027-01-01T01:43:10.460380+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 0-0",0.12,0.13,0.1300
+2027-01-01T01:43:10.460380+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 5-4",0.06,0.07,0.0500
+2027-01-01T01:43:22.243992+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 4-9",0.81,0.82,0.8400
+2027-01-01T01:43:22.243992+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 1-1",0.51,0.67,0.5700
+2027-01-01T01:43:22.243992+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 12-13",0.06,0.52,0.3400
+2027-01-01T01:43:22.243992+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 0-0",0.12,0.13,0.1300
+2027-01-01T01:43:22.243992+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 5-5",,,
+2027-01-01T01:43:22.243992+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.29,0.41,
+2027-01-01T01:43:22.243992+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.55,
+2027-01-01T01:43:22.243992+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:43:22.243992+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:43:22.243992+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T01:43:22.243992+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,0.26,0.27,0.2600
+2027-01-01T01:43:46.214532+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 6-9",,,
+2027-01-01T01:43:46.214532+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 2-3",,,
+2027-01-01T01:43:46.214532+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 13-13",,,
+2027-01-01T01:43:46.214532+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 0-0",,,
+2027-01-01T01:43:46.214532+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 7-5",0.05,0.06,0.0700
+2027-01-01T01:44:00.578157+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 6-10",0.74,0.81,0.7300
+2027-01-01T01:44:00.578157+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 2-4",0.3,0.46,0.3400
+2027-01-01T01:44:00.578157+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 13-14",0.31,0.32,0.3200
+2027-01-01T01:44:00.578157+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 0-1",0.12,0.13,0.1100
+2027-01-01T01:44:00.578157+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 7-6",0.05,0.06,0.0700
+2027-01-01T01:44:10.578320+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 7-10",,,
+2027-01-01T01:44:10.578320+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 2-5",,,
+2027-01-01T01:44:10.578320+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 13-14",,,
+2027-01-01T01:44:10.578320+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 1-1",,,
+2027-01-01T01:44:10.578320+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 7-7",0.06,0.09,0.0700
+2027-01-01T01:44:22.076135+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 7-11",0.75,0.79,0.7300
+2027-01-01T01:44:22.076135+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 2-5",0.18,0.36,0.3500
+2027-01-01T01:44:22.076135+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 14-14",0.36,0.75,0.5700
+2027-01-01T01:44:22.076135+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 1-2",0.11,0.13,0.1100
+2027-01-01T01:44:22.076135+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-7",0.06,0.09,0.0700
+2027-01-01T01:44:32.076283+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 7-11",,,
+2027-01-01T01:44:32.076283+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 3-5",,,
+2027-01-01T01:44:32.076283+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 14-14",,,
+2027-01-01T01:44:32.076283+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 3-2",,,
+2027-01-01T01:44:32.076283+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-7",0.03,0.04,0.0400
+2027-01-01T01:44:32.076283+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.29,0.41,
+2027-01-01T01:44:32.076283+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.42,0.54,
+2027-01-01T01:44:32.076283+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:44:32.076283+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:44:32.076283+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:44:32.076283+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,pre,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,False,,,0-0,,,
+2027-01-01T01:44:55.740924+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S3,,"11-8, 17-15, 7-11",0.7,0.76,0.7300
+2027-01-01T01:44:55.740924+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 5-5",0.49,0.67,0.5300
+2027-01-01T01:44:55.740924+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 15-14",0.58,0.83,0.7900
+2027-01-01T01:44:55.740924+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 3-4",0.07,0.08,0.0800
+2027-01-01T01:44:55.740924+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-9",0.03,0.04,0.0300
+2027-01-01T01:45:07.207318+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 0-1",0.69,0.8,0.7300
+2027-01-01T01:45:07.207318+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 6-5",0.61,0.69,0.6700
+2027-01-01T01:45:07.207318+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 15-15",0.55,0.56,0.5600
+2027-01-01T01:45:07.207318+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 3-5",0.06,0.07,0.0600
+2027-01-01T01:45:07.207318+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-9",0.03,0.04,0.0300
+2027-01-01T01:45:17.207506+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 0-2",0.65,0.74,0.7200
+2027-01-01T01:45:17.207506+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 7-5",0.76,0.8,0.7500
+2027-01-01T01:45:17.207506+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 15-15",0.55,0.56,0.5500
+2027-01-01T01:45:17.207506+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 4-6",0.07,0.09,0.0700
+2027-01-01T01:45:17.207506+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-9",0.03,0.04,0.0300
+2027-01-01T01:45:27.356126+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 0-3",,,
+2027-01-01T01:45:27.356126+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 7-5",0.7,0.83,0.8300
+2027-01-01T01:45:27.356126+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 15-15",0.33,0.77,0.5500
+2027-01-01T01:45:27.356126+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 5-7",0.05,0.06,0.0600
+2027-01-01T01:45:27.356126+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-9",0.03,0.04,0.0300
+2027-01-01T01:45:38.748049+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 0-3",,,
+2027-01-01T01:45:38.748049+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 8-5",0.87,0.89,0.8600
+2027-01-01T01:45:38.748049+00:00,setkameua-khomak-stoole-2027-01-01,aec-setkameua-khomak-stoole-2027-01-01,live,2027-01-01T01:15:00Z,Khomenko Maksym,Storozhenko Oleksandr,True,S5,,"11-5, 9-11, 11-7, 6-11, 16-15",0.99,,0.9900
+2027-01-01T01:45:38.748049+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 5-8",0.02,0.03,0.0300
+2027-01-01T01:45:38.748049+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-9",0.03,0.04,0.0300
+2027-01-01T01:45:38.748049+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.3,0.41,
+2027-01-01T01:45:38.748049+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.43,0.54,
+2027-01-01T01:45:38.748049+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:45:38.748049+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:45:38.748049+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,,,
+2027-01-01T01:45:38.748049+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:46:02.706751+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 0-6",0.52,0.57,0.6000
+2027-01-01T01:46:02.706751+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 10-5",0.95,0.99,0.9900
+2027-01-01T01:46:02.706751+00:00,setkameua-sokyev-polmyk-2027-01-01,aec-setkameua-sokyev-polmyk-2027-01-01,live,2027-01-01T01:35:00Z,Sokoltsov Yevhenii,Polysynskyi Mykola,True,S3,,"6-11, 11-13, 6-10",,0.01,0.0100
+2027-01-01T01:46:02.706751+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-9",0.02,0.05,0.0300
+2027-01-01T01:46:12.706878+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 1-6",0.52,0.59,0.6000
+2027-01-01T01:46:12.706878+00:00,czechligapro-id2503634978306150,aec-czechligapro-id2503634978306150,live,2027-01-01T01:30:00Z,Ondrej Svacha,Denis Hofman,True,S5,,"7-11, 11-5, 6-11, 11-7, 10-6",0.94,0.99,0.9900
+2027-01-01T01:46:12.706878+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-9",,0.01,0.0100
+2027-01-01T01:46:22.831391+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 3-6",0.58,0.68,0.6000
+2027-01-01T01:46:22.831391+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-10",,0.01,0.0100
+2027-01-01T01:46:32.831553+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 4-6",0.62,0.73,0.6200
+2027-01-01T01:46:32.831553+00:00,setkameua-kovnaz-zendmy-2027-01-01,aec-setkameua-kovnaz-zendmy-2027-01-01,live,2027-01-01T01:30:00Z,Kovalchuk Nazarii,Zeniuk Dmytro,True,S3,,"6-11, 10-12, 8-10",,0.01,0.0100
+2027-01-01T01:46:42.831686+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 5-6",0.65,0.8,0.7500
+2027-01-01T01:46:42.831686+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.3,0.41,
+2027-01-01T01:46:42.831686+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.43,0.54,
+2027-01-01T01:46:42.831686+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:46:42.831686+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.6200
+2027-01-01T01:46:42.831686+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.61,0.64,0.6500
+2027-01-01T01:46:42.831686+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:46:53.031137+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 5-7",0.65,0.67,0.7500
+2027-01-01T01:47:03.031267+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 6-7",0.7,0.73,0.5900
+2027-01-01T01:47:13.031395+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 6-7",0.64,0.79,0.7300
+2027-01-01T01:47:23.031572+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 7-7",0.77,0.79,0.7700
+2027-01-01T01:47:33.031731+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 8-7",0.84,0.86,0.8400
+2027-01-01T01:47:43.031880+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 9-7",0.9,0.93,0.9100
+2027-01-01T01:47:43.031880+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.3,0.41,
+2027-01-01T01:47:43.031880+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.43,0.54,
+2027-01-01T01:47:43.031880+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.43,0.6,0.5700
+2027-01-01T01:47:43.031880+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.5900
+2027-01-01T01:47:43.031880+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,,,
+2027-01-01T01:47:43.031880+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:47:53.100268+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 9-7",0.9,0.93,0.9300
+2027-01-01T01:48:03.100427+00:00,czechligapro-id2503634978306116,aec-czechligapro-id2503634978306116,live,2027-01-01T01:30:00Z,Vitek Dvorak,Patrik Pycha,True,S4,,"11-8, 17-15, 7-11, 10-7",0.99,,0.9900
+2027-01-01T01:48:03.100427+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,0-0,0.24,0.25,0.2600
+2027-01-01T01:48:13.100592+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,0-1,0.27,0.28,0.2500
+2027-01-01T01:48:23.100730+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,1-1,0.22,0.27,0.2700
+2027-01-01T01:48:33.100866+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,1-2,0.2,0.24,0.2400
+2027-01-01T01:48:43.101029+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,1-3,0.18,0.2,0.2000
+2027-01-01T01:48:43.101029+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.3,0.41,
+2027-01-01T01:48:43.101029+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.43,0.54,
+2027-01-01T01:48:43.101029+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.44,0.6,0.5700
+2027-01-01T01:48:43.101029+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.58,0.59,0.5900
+2027-01-01T01:48:43.101029+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,,,
+2027-01-01T01:48:43.101029+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:48:53.285348+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,1-4,0.18,0.19,0.1800
+2027-01-01T01:49:03.285520+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,1-5,0.17,0.18,0.1800
+2027-01-01T01:49:13.285672+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,1-5,0.18,0.19,0.1900
+2027-01-01T01:49:23.285818+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,2-5,0.18,0.2,0.1900
+2027-01-01T01:49:33.285989+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,2-5,0.19,0.23,0.1900
+2027-01-01T01:49:43.286147+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,3-6,0.17,0.18,0.1800
+2027-01-01T01:49:43.286147+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.3,0.41,
+2027-01-01T01:49:43.286147+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.43,0.54,
+2027-01-01T01:49:43.286147+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.44,0.6,0.5700
+2027-01-01T01:49:43.286147+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.54,0.57,0.5600
+2027-01-01T01:49:43.286147+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,,,
+2027-01-01T01:49:43.286147+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:49:53.532879+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,3-7,0.16,0.17,0.1600
+2027-01-01T01:50:03.533023+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,3-8,0.16,0.17,0.1600
+2027-01-01T01:50:13.533177+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,4-8,0.16,0.17,0.1700
+2027-01-01T01:50:23.533332+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,4-8,0.15,0.16,0.1500
+2027-01-01T01:50:33.533480+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,4-9,0.15,0.16,0.1500
+2027-01-01T01:50:43.533624+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,4-9,0.15,0.16,0.1500
+2027-01-01T01:50:43.533624+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.3,0.41,
+2027-01-01T01:50:43.533624+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.42,0.54,
+2027-01-01T01:50:43.533624+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.44,0.6,0.5700
+2027-01-01T01:50:43.533624+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.54,0.56,0.5600
+2027-01-01T01:50:43.533624+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,,,
+2027-01-01T01:50:43.533624+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:50:53.786895+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,5-9,0.15,0.16,0.1500
+2027-01-01T01:51:03.787022+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,5-10,0.15,0.16,0.1500
+2027-01-01T01:51:13.787182+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S1,,6-10,0.15,0.16,0.1500
+2027-01-01T01:51:23.787354+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-0",0.15,0.16,0.1600
+2027-01-01T01:51:33.787512+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-0",0.14,0.15,0.1500
+2027-01-01T01:51:43.787670+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-0",0.14,0.15,0.1500
+2027-01-01T01:51:43.787670+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.31,0.41,
+2027-01-01T01:51:43.787670+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.42,0.54,
+2027-01-01T01:51:43.787670+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.44,0.59,0.5900
+2027-01-01T01:51:43.787670+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.54,0.55,0.5500
+2027-01-01T01:51:43.787670+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.61,0.63,0.6100
+2027-01-01T01:51:43.787670+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T01:51:53.787828+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-0",0.14,0.15,0.1500
+2027-01-01T01:52:03.787998+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-0",0.14,0.15,0.1500
+2027-01-01T01:52:13.788157+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-0",0.14,0.15,0.1500
+2027-01-01T01:52:23.788322+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-0",0.13,0.16,0.1500
+2027-01-01T01:52:33.788489+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-1",0.11,0.13,0.1500
+2027-01-01T01:52:43.788652+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 0-1",0.14,0.15,0.1500
+2027-01-01T01:52:43.788652+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.3,0.41,0.3000
+2027-01-01T01:52:43.788652+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.36,0.53,0.3500
+2027-01-01T01:52:43.788652+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.44,0.59,0.5900
+2027-01-01T01:52:43.788652+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.54,0.56,0.5500
+2027-01-01T01:52:43.788652+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,,,
+2027-01-01T01:52:43.788652+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:52:53.860349+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 1-1",0.11,0.13,0.1500
+2027-01-01T01:53:03.860531+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 1-2",0.14,0.15,0.1500
+2027-01-01T01:53:13.860706+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 2-2",0.13,0.14,0.1500
+2027-01-01T01:53:23.860882+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 3-2",0.15,0.18,0.1600
+2027-01-01T01:53:33.861042+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 3-2",0.19,0.2,0.1900
+2027-01-01T01:53:43.861227+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 4-2",0.17,0.18,0.1800
+2027-01-01T01:53:43.861227+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.31,0.41,0.3000
+2027-01-01T01:53:43.861227+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.38,0.52,0.5200
+2027-01-01T01:53:43.861227+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.44,0.59,0.5900
+2027-01-01T01:53:43.861227+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.54,0.56,0.5500
+2027-01-01T01:53:43.861227+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.61,0.63,0.6100
+2027-01-01T01:53:43.861227+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T01:53:53.861393+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 4-3",0.19,0.2,0.1900
+2027-01-01T01:54:03.861574+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 5-3",0.18,0.22,0.1900
+2027-01-01T01:54:13.861723+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 5-3",0.15,0.2,0.1800
+2027-01-01T01:54:23.861871+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 5-4",0.2,0.21,0.1800
+2027-01-01T01:54:33.862028+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 6-4",0.19,0.22,0.2100
+2027-01-01T01:54:43.862181+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 6-4",0.21,0.22,0.2000
+2027-01-01T01:54:43.862181+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.31,0.41,0.3000
+2027-01-01T01:54:43.862181+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.38,0.58,0.5200
+2027-01-01T01:54:43.862181+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.45,0.6,0.5900
+2027-01-01T01:54:43.862181+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,pre,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,False,,,0-0,0.55,0.57,0.5600
+2027-01-01T01:54:43.862181+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,,,
+2027-01-01T01:54:43.862181+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:54:54.092029+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 7-5",0.21,0.22,0.2100
+2027-01-01T01:55:04.092160+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 7-5",0.18,0.19,0.1900
+2027-01-01T01:55:14.092306+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 7-6",0.21,0.22,0.2200
+2027-01-01T01:55:24.092500+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 8-6",0.19,0.2,0.2000
+2027-01-01T01:55:34.092672+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,0-0,0.52,0.6,0.5600
+2027-01-01T01:55:34.092672+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 8-7",0.21,0.26,0.2200
+2027-01-01T01:55:44.092857+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,0-0,0.55,0.62,0.5900
+2027-01-01T01:55:44.092857+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 9-7",0.17,0.24,0.2300
+2027-01-01T01:55:44.092857+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.33,0.4,0.3000
+2027-01-01T01:55:44.092857+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.55,0.5200
+2027-01-01T01:55:44.092857+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.46,0.6,0.5900
+2027-01-01T01:55:44.092857+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.61,0.63,0.6300
+2027-01-01T01:55:44.092857+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:55:44.092857+00:00,setkameua-khomak-kanden-2027-01-01,aec-setkameua-khomak-kanden-2027-01-01,pre,2027-01-01T02:15:00Z,Khomenko Maksym,Kantarevych Denys,False,,,0-0,,,
+2027-01-01T01:55:54.142408+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,1-0,0.59,0.65,0.5900
+2027-01-01T01:55:54.142408+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 9-8",0.16,0.17,0.1700
+2027-01-01T01:56:04.142580+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,2-0,0.64,0.65,0.6500
+2027-01-01T01:56:04.142580+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 9-9",0.12,0.21,0.1700
+2027-01-01T01:56:14.142760+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,3-0,0.67,0.68,0.6500
+2027-01-01T01:56:14.142760+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 9-9",0.1,0.11,0.2100
+2027-01-01T01:56:24.142921+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,4-0,0.69,0.7,0.6500
+2027-01-01T01:56:24.142921+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S2,,"6-11, 9-10",0.05,0.06,0.0600
+2027-01-01T01:56:34.143099+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,5-0,0.7,0.72,0.6500
+2027-01-01T01:56:34.143099+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-0",0.05,0.06,0.0600
+2027-01-01T01:56:44.143286+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,5-1,0.66,0.67,0.7000
+2027-01-01T01:56:44.143286+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-0",0.05,0.06,0.0600
+2027-01-01T01:56:44.143286+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.33,0.41,0.3000
+2027-01-01T01:56:44.143286+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.55,0.5200
+2027-01-01T01:56:44.143286+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.46,0.6,0.5900
+2027-01-01T01:56:44.143286+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.61,0.63,0.6300
+2027-01-01T01:56:44.143286+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:56:44.143286+00:00,setkameua-khomak-kanden-2027-01-01,aec-setkameua-khomak-kanden-2027-01-01,pre,2027-01-01T02:15:00Z,Khomenko Maksym,Kantarevych Denys,False,,,0-0,,,
+2027-01-01T01:56:54.373816+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,5-2,0.68,0.71,0.7000
+2027-01-01T01:56:54.373816+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-0",0.05,0.06,0.0600
+2027-01-01T01:57:04.373958+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,6-2,0.67,0.68,0.7000
+2027-01-01T01:57:04.373958+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-0",0.05,0.06,0.0600
+2027-01-01T01:57:14.374110+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,6-3,0.63,0.64,0.6400
+2027-01-01T01:57:14.374110+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-0",0.05,0.06,0.0600
+2027-01-01T01:57:24.374277+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,6-4,0.56,0.63,0.6100
+2027-01-01T01:57:24.374277+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-0",0.05,0.06,0.0500
+2027-01-01T01:57:34.374404+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,6-5,0.51,0.58,0.5000
+2027-01-01T01:57:34.374404+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-0",0.04,0.05,0.0500
+2027-01-01T01:57:44.374553+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,6-6,0.46,0.52,0.4900
+2027-01-01T01:57:44.374553+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 0-1",0.04,0.05,0.0500
+2027-01-01T01:57:44.374553+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.33,0.41,0.3000
+2027-01-01T01:57:44.374553+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.53,0.5300
+2027-01-01T01:57:44.374553+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.48,0.6,0.5900
+2027-01-01T01:57:44.374553+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.61,0.63,0.6300
+2027-01-01T01:57:44.374553+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:57:44.374553+00:00,setkameua-khomak-kanden-2027-01-01,aec-setkameua-khomak-kanden-2027-01-01,pre,2027-01-01T02:15:00Z,Khomenko Maksym,Kantarevych Denys,False,,,0-0,,,
+2027-01-01T01:57:54.553674+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,6-7,0.53,0.54,0.5300
+2027-01-01T01:57:54.553674+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 1-1",0.07,0.08,0.0600
+2027-01-01T01:58:04.553834+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,7-7,0.59,0.6,0.5300
+2027-01-01T01:58:04.553834+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 3-1",0.07,0.08,0.0800
+2027-01-01T01:58:14.554001+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,8-7,0.55,0.64,0.5300
+2027-01-01T01:58:14.554001+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 3-1",0.06,0.07,0.0800
+2027-01-01T01:58:24.554177+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,8-7,0.48,0.59,0.5300
+2027-01-01T01:58:24.554177+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 3-2",0.05,0.07,0.0800
+2027-01-01T01:58:34.554335+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,8-8,0.41,0.51,0.4700
+2027-01-01T01:58:34.554335+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 3-2",0.05,0.06,0.0600
+2027-01-01T01:58:44.554528+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,8-9,0.39,0.4,0.4700
+2027-01-01T01:58:44.554528+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 3-3",0.05,0.06,0.0600
+2027-01-01T01:58:44.554528+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.33,0.41,0.3000
+2027-01-01T01:58:44.554528+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.53,0.5300
+2027-01-01T01:58:44.554528+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.49,0.6,0.5900
+2027-01-01T01:58:44.554528+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.61,0.63,0.6300
+2027-01-01T01:58:44.554528+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:58:44.554528+00:00,setkameua-khomak-kanden-2027-01-01,aec-setkameua-khomak-kanden-2027-01-01,pre,2027-01-01T02:15:00Z,Khomenko Maksym,Kantarevych Denys,False,,,0-0,,,
+2027-01-01T01:58:54.756294+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,8-10,0.4,0.47,0.4300
+2027-01-01T01:58:54.756294+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 3-3",0.05,0.06,0.0600
+2027-01-01T01:59:04.756454+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S1,,9-10,0.36,0.52,0.4300
+2027-01-01T01:59:04.756454+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 4-4",0.04,0.07,0.0600
+2027-01-01T01:59:14.756582+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.34,0.35,0.3500
+2027-01-01T01:59:14.756582+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 4-4",0.06,0.08,0.0600
+2027-01-01T01:59:24.756707+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.34,0.35,0.3500
+2027-01-01T01:59:24.756707+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 5-4",0.07,0.09,0.0800
+2027-01-01T01:59:34.756883+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.34,0.35,0.3500
+2027-01-01T01:59:34.756883+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 6-4",0.1,0.11,0.0900
+2027-01-01T01:59:44.757054+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.34,0.35,0.3500
+2027-01-01T01:59:44.757054+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 7-4",0.1,0.11,0.1000
+2027-01-01T01:59:44.757054+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,pre,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,False,,,0-0,0.33,0.41,0.3000
+2027-01-01T01:59:44.757054+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,pre,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,False,,,0-0,0.41,0.54,0.5300
+2027-01-01T01:59:44.757054+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,pre,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,False,,,0-0,0.49,0.6,0.5900
+2027-01-01T01:59:44.757054+00:00,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,pre,2027-01-01T02:05:00Z,Kim Dmytro,Yelfimov Ivan,False,,,0-0,0.6,0.63,0.6000
+2027-01-01T01:59:44.757054+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,pre,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,False,,,0-0,,,
+2027-01-01T01:59:44.757054+00:00,setkameua-khomak-kanden-2027-01-01,aec-setkameua-khomak-kanden-2027-01-01,pre,2027-01-01T02:15:00Z,Khomenko Maksym,Kantarevych Denys,False,,,0-0,,,
+2027-01-01T01:59:54.842058+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.34,0.35,0.3500
+2027-01-01T01:59:54.842058+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 8-4",0.12,0.13,0.1200
+2027-01-01T02:00:04.842265+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.34,0.35,0.3500
+2027-01-01T02:00:04.842265+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 8-4",0.12,0.13,0.1300
+2027-01-01T02:00:14.842390+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,live,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,True,S1,,0-1,0.29,0.46,0.3000
+2027-01-01T02:00:14.842390+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,live,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,True,LIVE,,0-0,0.33,0.62,0.5300
+2027-01-01T02:00:14.842390+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.32,0.35,0.3500
+2027-01-01T02:00:14.842390+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,live,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,True,S1,,0-0,0.37,0.38,0.3800
+2027-01-01T02:00:14.842390+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 8-5",,,
+2027-01-01T02:00:24.842544+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,live,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,True,S1,,0-2,0.31,0.35,0.3000
+2027-01-01T02:00:24.842544+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,live,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,True,S1,,0-2,0.4,0.48,0.5300
+2027-01-01T02:00:24.842544+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 0-0",0.34,0.35,0.3200
+2027-01-01T02:00:24.842544+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,live,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,True,S1,,0-0,0.4,0.41,0.4100
+2027-01-01T02:00:24.842544+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 8-5",0.09,0.11,0.1200
+2027-01-01T02:00:36.313940+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,live,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,True,S1,,0-2,0.29,0.38,0.3000
+2027-01-01T02:00:36.313940+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,live,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,True,S1,,1-2,0.38,0.55,0.5300
+2027-01-01T02:00:36.313940+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,live,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,True,S1,,1-0,0.51,0.55,0.5900
+2027-01-01T02:00:36.313940+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 1-0",0.37,0.38,0.3700
+2027-01-01T02:00:36.313940+00:00,setkameua-koziva-zenand-2027-01-01,aec-setkameua-koziva-zenand-2027-01-01,live,2027-01-01T02:00:00Z,Kozachuk Ivan,Zeniuk Andrii,True,S1,,1-0,0.42,0.49,0.4600
+2027-01-01T02:00:36.313940+00:00,setkameua-malden-kovvla-2027-01-01,aec-setkameua-malden-kovvla-2027-01-01,live,2027-01-01T01:45:00Z,Maltsev Denys,Kovalchuk Vladyslav,True,S3,,"6-11, 9-11, 8-6",,,
+2027-01-01T02:00:50.972489+00:00,czechligapro-id2503634978306180,aec-czechligapro-id2503634978306180,live,2027-01-01T02:00:00Z,Viktor Vejvoda,Jan Simecek,True,S1,,1-2,0.28,0.43,0.3000
+2027-01-01T02:00:50.972489+00:00,czechligapro-id2503634978306228,aec-czechligapro-id2503634978306228,live,2027-01-01T02:00:00Z,Richard Krejci,Michal Regner,True,S1,,2-2,0.48,0.54,0.5300
+2027-01-01T02:00:50.972489+00:00,czechligapro-id2503634978307122,aec-czechligapro-id2503634978307122,live,2027-01-01T02:00:00Z,Roman Guliak,Jiri Plachy,True,S1,,2-1,0.54,0.6,0.5500
+2027-01-01T02:00:50.972489+00:00,setkameua-abaspa-skaser-2027-01-01,aec-setkameua-abaspa-skaser-2027-01-01,live,2027-01-01T01:55:00Z,Abalmaz Spartak,Skachenko Serhii,True,S2,,"9-11, 2-0",0.43,0.45,0.4500
