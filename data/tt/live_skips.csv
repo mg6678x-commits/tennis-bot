@@ -36,3 +36,5 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T00:15:10.018124+00:00,match,setkameua-kovnaz-zenand-2027-01-01,aec-setkameua-kovnaz-zenand-2027-01-01,Zeniuk Andrii,short,3,"11-5, 9-11, 5-7",0.7198,0.69,0.67,,edge too small at the real price (3.0c)
 2027-01-01T00:22:59.524265+00:00,match,czechligapro-id2503634978307120,aec-czechligapro-id2503634978307120,Dmitro Parhomenko,short,5,"11-13, 8-11, 12-10, 12-10, 4-7",0.8706,0.77,0.79,,paper only: league czechligapro
 2027-01-01T01:25:44.955758+00:00,match,setkameua-shavik-fommyk-2027-01-01,aec-setkameua-shavik-fommyk-2027-01-01,Sharpai Viktor,long,5,"10-12, 11-9, 5-11, 11-8, 4-2",0.652,0.56,0.58,,paper only: set 5
+2027-01-01T02:10:11.839689+00:00,match,setkameua-kimdmy-elfiva-2027-01-01,aec-setkameua-kimdmy-elfiva-2027-01-01,Kim Dmytro,long,1,11-10,0.6997,0.59,0.61,0.59,live bets are off
+2027-01-01T02:20:19.071156+00:00,match,setkameua-khomak-kanden-2027-01-01,aec-setkameua-khomak-kanden-2027-01-01,Kantarevych Denys,short,2,"9-11, 4-3",0.6359,0.55,0.57,0.55,live bets are off
