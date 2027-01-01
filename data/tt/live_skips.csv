@@ -98,3 +98,4 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T14:28:19.394336+00:00,match,setkameua-andrus-slomyk-2027-01-01,aec-setkameua-andrus-slomyk-2027-01-01,Slozka Mykola,short,1,7-8,0.6,0.64,0.56,,edge too small at the real price (-4.0c)
 2027-01-01T14:31:22.652350+00:00,match,setkameua-nazana-strole-2027-01-01,aec-setkameua-nazana-strole-2027-01-01,Nazarov Anatolii,long,5,"11-7, 3-11, 11-7, 6-11, 10-7",0.9145,0.83,0.85,,paper only: set 5
 2027-01-01T14:46:57.685414+00:00,match,setkameua-pesden-shcden-2027-01-01,aec-setkameua-pesden-shcden-2027-01-01,Shcherbak Denys,short,2,"10-12, 4-4",0.8364,0.75,0.77,,price recheck: no book
+2027-01-01T15:03:48.140337+00:00,match,setkameua-melval-masyev-2027-01-01,aec-setkameua-melval-masyev-2027-01-01,Masko Yevhenii,short,2,"10-12, 10-10",0.7253,0.8,0.68,,edge too small at the real price (-7.5c)
