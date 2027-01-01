@@ -129,3 +129,7 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T20:33:10.488004+00:00,match,setkameua-tuzole-melval-2027-01-01,aec-setkameua-tuzole-melval-2027-01-01,Melnyk Valerii,short,2,"9-11, 4-4",0.6112,0.53,0.55,,price recheck: no book
 2027-01-01T20:37:55.536183+00:00,match,ttelite-sr78336936,aec-ttelite-sr78336936,Piotr Wiciok,long,2,"11-6, 5-6",0.8105,0.71,0.73,,paper only: league ttelite
 2027-01-01T21:10:59.135803+00:00,match,setkamemd-marant-burvad-2027-01-01,aec-setkamemd-marant-burvad-2027-01-01,Burucenco Vadim,short,2,"15-17, 9-9",0.7644,0.83,0.72,,edge too small at the real price (-6.6c)
+2027-01-01T21:19:45.161050+00:00,match,ttelite-sr78336954,aec-ttelite-sr78336954,Krzysztof Bladziak,short,5,"11-6, 11-7, 7-11, 6-11, 0-1",0.6182,0.51,0.53,,paper only: league ttelite
+2027-01-01T21:29:46.708987+00:00,match,setkameua-hurore-kovnaz-2027-01-01,aec-setkameua-hurore-kovnaz-2027-01-01,Hura Orest,long,5,"11-9, 16-14, 5-11, 5-11, 3-0",0.6794,0.59,0.61,,paper only: set 5
+2027-01-01T21:33:39.759332+00:00,match,setkamemd-tudcri-petste-2027-01-01,aec-setkamemd-tudcri-petste-2027-01-01,Tudorean Cristian,long,1,6-1,0.7412,0.66,0.68,,price recheck: no book
+2027-01-01T21:46:08.489213+00:00,match,ttelite-sr78336960,aec-ttelite-sr78336960,Gracjan Kesik,long,3,"13-11, 8-11, 10-9",0.6596,0.6,0.61,,paper only: league ttelite
