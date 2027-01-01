@@ -90,3 +90,6 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T13:32:53.385305+00:00,match,setkameua-rehdmy-marmak-2027-01-01,aec-setkameua-rehdmy-marmak-2027-01-01,Rehotun Dmytro,long,2,"11-9, 10-8",0.7439,0.81,0.7,,edge too small at the real price (-6.6c)
 2027-01-01T13:34:08.404450+00:00,match,setkameua-konvas-stemak-2027-01-01,aec-setkameua-konvas-stemak-2027-01-01,Stetsenko Maksym,short,3,"11-13, 11-5, 6-5",0.6274,0.58,0.58,,edge too small at the real price (4.7c)
 2027-01-01T13:39:41.206387+00:00,match,setkamemd-salvea-barser-2027-01-01,aec-setkamemd-salvea-barser-2027-01-01,Salcutan Veaceslav,long,2,"11-8, 8-7",0.775,0.61,0.63,0.61,live bets are off
+2027-01-01T13:55:18.101118+00:00,match,setkamemd-salvea-barser-2027-01-01,aec-setkamemd-salvea-barser-2027-01-01,Barancean Sergiu,short,5,"11-8, 8-11, 11-7, 6-11, 9-10",0.7405,0.76,0.7,,paper only: set 5
+2027-01-01T13:57:07.251836+00:00,match,setkameua-slavad-usdan-2027-01-01,aec-setkameua-slavad-usdan-2027-01-01,Slabyshev Vadym,long,1,5-4,0.6685,0.44,0.46,0.44,live bets are off
+2027-01-01T14:01:48.677615+00:00,match,setkameua-kozden-dobvol-2027-01-01,aec-setkameua-kozden-dobvol-2027-01-01,Dobrovolskyi Volodymyr,short,1,13-12,0.6183,0.5,0.52,0.5,live bets are off
