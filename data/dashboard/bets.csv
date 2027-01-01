@@ -1699,5 +1699,9 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1698,BTC 5-min,paper,2027-01-01T04:41:00Z,2026-12-31,cpc-btc-updown-5m-2027-01-01-0440z,Down (rule A),0.92,-1150,0.98,won,0.0801,0.0814
 1699,TT sets,paper,2027-01-01T04:48:58Z,2026-12-31,astatc-setkameua-sokyev-elfiva-2027-01-01-sw3,Sokoltsov Yevhenii,0.51,-104,1,lost,-1.0341,-1.0341
 1700,TT sets,paper,2027-01-01T04:52:28Z,2026-12-31,astatc-setkameua-sokyev-elfiva-2027-01-01-sw3,Yelfimov Ivan,0.5,+100,1,won,0.9652,0.9652
-1701,BTC 5-min,paper,2027-01-01T05:07:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0505z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
-1702,BTC 5-min,paper,2027-01-01T05:12:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0510z,Up (rule B),0.92,-1150,0.98,open,,
+1701,TT sets,paper,2027-01-01T04:56:08Z,2026-12-31,astatc-setkameua-abaspa-hnorom-2027-01-01-sw1,Hnoiovyi Roman,0.64,-178,1,won,0.5375,0.5375
+1702,TT match,paper,2027-01-01T05:04:09Z,2027-01-01,setkameua-abaspa-hnorom-2027-01-01,Hnoiovyi Roman,0.63,-170,1,won,0.5616,0.5616
+1703,BTC 5-min,paper,2027-01-01T05:07:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0505z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
+1704,BTC 5-min,paper,2027-01-01T05:12:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0510z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1705,TT sets,paper,2027-01-01T05:16:28Z,2027-01-01,astatc-setkameua-fommyk-polmyk-2027-01-01-sw3,Fomin Mykyta,0.86,-614,1,won,0.1531,0.1531
+1706,TT match,paper,2027-01-01T05:25:39Z,2027-01-01,setkameua-shcyur-dunvol-2027-01-01,Dunas Volodymyr,0.55,-122,1,won,0.7869,0.7869
