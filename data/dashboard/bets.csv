@@ -1748,3 +1748,11 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1747,TT sets,paper,2027-01-01T08:09:51Z,2027-01-01,astatc-setkameua-senmyk-sydvik-2027-01-01-sw3,Senyk Mykhailo,0.51,-104,1,lost,-1.0341,-1.0341
 1748,TT sets,paper,2027-01-01T08:31:28Z,2027-01-01,astatc-setkameua-lobval-usdan-2027-01-01-sw2,Lobas Valentyn,0.6,-150,1,won,0.6389,0.6389
 1749,TT sets,paper,2027-01-01T08:34:29Z,2027-01-01,astatc-setkameua-skhser-khamyk-2027-01-01-sw4,Khalenko Mykhailo,0.51,-104,1,lost,-1.0341,-1.0341
+1750,TT sets,paper,2027-01-01T08:35:38Z,2027-01-01,astatc-setkameua-kuzdmy-mirser-2027-01-01-sw2,Kuzmenko Dmytro,0.51,-104,1,won,0.9267,0.9267
+1751,TT sets,paper,2027-01-01T08:36:13Z,2027-01-01,astatc-setkameua-levmyh-ponser-2027-01-01-sw2,Ponomarenko Serhii,0.51,-104,1,won,0.9267,0.9267
+1752,TT sets,paper,2027-01-01T08:36:53Z,2027-01-01,astatc-setkameua-shcyur-bolole-2027-01-01-sw3,Bolnyh Oleksandr,0.71,-245,1,lost,-1.0202,-1.0202
+1753,TT sets,paper,2027-01-01T08:37:44Z,2027-01-01,astatc-setkameua-efiiva-ishvad-2027-01-01-sw1,Efimenko Ivan,0.7,-233,1,lost,-1.0209,-1.0209
+1754,TT sets,paper,2027-01-01T08:52:31Z,2027-01-01,astatc-setkameua-voryar-shcdmy-2027-01-01-sw4,Vorsulyak Yaroslav,0.54,-117,1,won,0.8199,0.8199
+1755,BTC 5-min,paper,2027-01-01T09:06:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0905z,Up (rule A),0.85,-567,0.99,won,0.1637,0.166
+1756,BTC 5-min,paper,2027-01-01T09:11:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0910z,Up (rule A),0.87,-669,0.98,won,0.138,0.1404
+1757,BTC 5-min,paper,2027-01-01T09:27:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0925z,Up (rule B),0.9,-900,0.98,open,,
