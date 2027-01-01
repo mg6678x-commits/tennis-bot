@@ -93,3 +93,8 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T13:55:18.101118+00:00,match,setkamemd-salvea-barser-2027-01-01,aec-setkamemd-salvea-barser-2027-01-01,Barancean Sergiu,short,5,"11-8, 8-11, 11-7, 6-11, 9-10",0.7405,0.76,0.7,,paper only: set 5
 2027-01-01T13:57:07.251836+00:00,match,setkameua-slavad-usdan-2027-01-01,aec-setkameua-slavad-usdan-2027-01-01,Slabyshev Vadym,long,1,5-4,0.6685,0.44,0.46,0.44,live bets are off
 2027-01-01T14:01:48.677615+00:00,match,setkameua-kozden-dobvol-2027-01-01,aec-setkameua-kozden-dobvol-2027-01-01,Dobrovolskyi Volodymyr,short,1,13-12,0.6183,0.5,0.52,0.5,live bets are off
+2027-01-01T14:23:27.557473+00:00,match,setkameua-chuhser-kasart-2027-01-01,aec-setkameua-chuhser-kasart-2027-01-01,Kasyanov Artem,short,5,"11-4, 10-12, 11-8, 8-11, 4-5",0.6107,0.62,0.57,,paper only: set 5
+2027-01-01T14:24:31.827450+00:00,match,setkameua-chuhser-kasart-2027-01-01,aec-setkameua-chuhser-kasart-2027-01-01,Chuhai Serhii,long,5,"11-4, 10-12, 11-8, 8-11, 7-6",0.6384,0.35,0.37,,paper only: set 5
+2027-01-01T14:28:19.394336+00:00,match,setkameua-andrus-slomyk-2027-01-01,aec-setkameua-andrus-slomyk-2027-01-01,Slozka Mykola,short,1,7-8,0.6,0.64,0.56,,edge too small at the real price (-4.0c)
+2027-01-01T14:31:22.652350+00:00,match,setkameua-nazana-strole-2027-01-01,aec-setkameua-nazana-strole-2027-01-01,Nazarov Anatolii,long,5,"11-7, 3-11, 11-7, 6-11, 10-7",0.9145,0.83,0.85,,paper only: set 5
+2027-01-01T14:46:57.685414+00:00,match,setkameua-pesden-shcden-2027-01-01,aec-setkameua-pesden-shcden-2027-01-01,Shcherbak Denys,short,2,"10-12, 4-4",0.8364,0.75,0.77,,price recheck: no book
