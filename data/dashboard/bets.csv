@@ -1775,8 +1775,25 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1774,TT match,paper,2027-01-01T09:43:11Z,2027-01-01,setkameua-kobvit-rehdmy-2027-01-01,Kobets Vitalii,0.78,-355,1,won,0.2668,0.2668
 1775,TT sets,paper,2027-01-01T09:52:55Z,2027-01-01,astatc-setkameua-pohole-krovit-2027-01-01-sw4,Krokhmal Vitalii,0.76,-317,1,lost,-1.0167,-1.0167
 1776,BTC 5-min,paper,2027-01-01T09:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0955z,Down (rule B),0.92,-1150,0.98,won,0.0801,0.0814
-1777,BTC 5-min,paper,2027-01-01T10:02:01Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1000z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
-1778,BTC 5-min,paper,2027-01-01T10:07:01Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1005z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
-1779,BTC 5-min,paper,2027-01-01T10:12:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1010z,Down (rule B),0.9,-900,0.98,sold,-0.4508,-0.4595
-1780,BTC 5-min,paper,2027-01-01T10:21:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1020z,Down (rule A),0.88,-733,0.99,won,0.1262,0.128
-1781,BTC 5-min,paper,2027-01-01T10:26:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1025z,Down (rule A),0.89,-809,0.99,open,,
+1777,TT sets,paper,2027-01-01T09:59:40Z,2027-01-01,astatc-setkameua-skhser-leoole-2027-01-01-sw3,Leonenko Oleksandr,0.88,-733,1,won,0.128,0.128
+1778,BTC 5-min,paper,2027-01-01T10:02:01Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1000z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
+1779,TT sets,paper,2027-01-01T10:03:18Z,2027-01-01,astatc-setkameua-kusser-ponser-2027-01-01-sw1,Ponomarenko Serhii,0.59,-144,1,lost,-1.0285,-1.0285
+1780,BTC 5-min,paper,2027-01-01T10:07:01Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1005z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1781,TT sets,paper,2027-01-01T10:07:27Z,2027-01-01,astatc-setkameua-efiiva-zhyole-2027-01-01-sw1,Efimenko Ivan,0.77,-335,1,won,0.2827,0.2827
+1782,TT sets,paper,2027-01-01T10:08:29Z,2027-01-01,astatc-setkameua-voryar-nazavr-2027-01-01-sw1,Nazrin Avraham,0.51,-104,1,lost,-1.0341,-1.0341
+1783,TT sets,paper,2027-01-01T10:09:36Z,2027-01-01,astatc-setkameua-kusser-ponser-2027-01-01-sw3,Ponomarenko Serhii,0.65,-186,1,lost,-1.0243,-1.0243
+1784,TT sets,paper,2027-01-01T10:11:31Z,2027-01-01,astatc-setkameua-efiiva-zhyole-2027-01-01-sw2,Efimenko Ivan,0.78,-355,1,won,0.2668,0.2668
+1785,BTC 5-min,paper,2027-01-01T10:12:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1010z,Down (rule B),0.9,-900,0.98,sold,-0.4508,-0.4595
+1786,TT sets,paper,2027-01-01T10:13:02Z,2027-01-01,astatc-setkameua-voryar-nazavr-2027-01-01-sw2,Vorsulyak Yaroslav,0.66,-194,1,won,0.4915,0.4915
+1787,TT sets,paper,2027-01-01T10:17:10Z,2027-01-01,astatc-setkameua-efiiva-zhyole-2027-01-01-sw3,Efimenko Ivan,0.8,-400,1,won,0.2361,0.2361
+1788,TT sets,paper,2027-01-01T10:17:48Z,2027-01-01,astatc-setkameua-voryar-nazavr-2027-01-01-sw3,Nazrin Avraham,0.9,-900,1,won,0.1042,0.1042
+1789,TT sets,paper,2027-01-01T10:18:35Z,2027-01-01,astatc-setkameua-efiiva-zhyole-2027-01-01-sw3,Zhyrnov Oleksandr,0.63,-170,1,lost,-1.0257,-1.0257
+1790,TT sets,paper,2027-01-01T10:20:40Z,2027-01-01,astatc-setkameua-voryar-nazavr-2027-01-01-sw4,Nazrin Avraham,0.82,-456,1,won,0.207,0.207
+1791,BTC 5-min,paper,2027-01-01T10:21:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1020z,Down (rule A),0.88,-733,0.99,won,0.1262,0.128
+1792,BTC 5-min,paper,2027-01-01T10:26:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1025z,Down (rule A),0.89,-809,0.99,won,0.1145,0.1159
+1793,BTC 5-min,paper,2027-01-01T10:31:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1030z,Up (rule A),0.88,-733,0.99,won,0.1262,0.128
+1794,TT sets,paper,2027-01-01T10:31:09Z,2027-01-01,astatc-setkameua-senmyk-bolole-2027-01-01-sw2,Bolnyh Oleksandr,0.52,-108,1,won,0.8897,0.8897
+1795,TT sets,paper,2027-01-01T10:33:44Z,2027-01-01,astatc-setkameua-konvas-khamyk-2027-01-01-sw4,Khalenko Mykhailo,0.62,-163,1,won,0.5865,0.5865
+1796,Tennis edge,paper,2027-01-01T10:41:02Z,2027-01-01,itf-rahman1-wyk1-2027-01-01,Kasra Rahmani,0.57,-133,1,open,,
+1797,BTC 5-min,paper,2027-01-01T10:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1055z,Up (rule B),0.9,-900,0.98,open,,
+1798,Tennis edge,paper,2027-01-01T11:00:47Z,2027-01-01,itf-bosio1-ciocca1-2027-01-01,Gabriele Bosio,0.84,-525,1,open,,
