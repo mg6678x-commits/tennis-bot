@@ -1728,3 +1728,10 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1727,TT sets,paper,2027-01-01T06:21:44Z,2027-01-01,astatc-setkameua-volyur-zhyole-2027-01-01-sw4,Volkov Yurii,0.81,-426,1,won,0.2214,0.2214
 1728,BTC 5-min,paper,2027-01-01T06:32:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0630z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
 1729,BTC 5-min,paper,2027-01-01T07:11:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0710z,Up (rule A),0.92,-1150,0.98,won,0.0801,0.0814
+1730,TT sets,paper,2027-01-01T07:13:13Z,2027-01-01,astatc-setkameua-lobval-marmak-2027-01-01-sw3,Lobas Valentyn,0.57,-133,1,won,0.7245,0.7245
+1731,TT sets,paper,2027-01-01T07:15:30Z,2027-01-01,astatc-setkameua-shcyur-melpav-2027-01-01-sw2,Shcherbak Yuriy,0.5,+100,1,won,0.9652,0.9652
+1732,TT sets,paper,2027-01-01T07:27:38Z,2027-01-01,astatc-setkameua-shcyur-melpav-2027-01-01-sw4,Melnichuk Pavlo,0.55,-122,1,lost,-1.0313,-1.0313
+1733,BTC 5-min,paper,2027-01-01T07:32:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0730z,Up (rule B),0.91,-1011,0.98,won,0.0911,0.0927
+1734,TT match,paper,2027-01-01T07:33:28Z,2027-01-01,setkameua-shcyur-melpav-2027-01-01,Shcherbak Yuriy,0.6,-150,1,won,0.6389,0.6389
+1735,TT sets,paper,2027-01-01T07:36:29Z,2027-01-01,astatc-setkameua-kobvit-usdan-2027-01-01-sw3,Us Danylo,0.52,-108,1,won,0.8897,0.8897
+1736,BTC 5-min,paper,2027-01-01T07:52:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0750z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
