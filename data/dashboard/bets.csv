@@ -1798,9 +1798,18 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1797,TT sets,paper,2027-01-01T10:37:38Z,2027-01-01,astatc-setkameua-pohole-shcdmy-2027-01-01-sw1,Pohonov Oleksandr,0.63,-170,1,won,0.5616,0.5616
 1798,TT sets,paper,2027-01-01T10:39:27Z,2027-01-01,astatc-setkameua-hubmak-mirser-2027-01-01-sw3,Hubenko Maksym,0.59,-144,1,won,0.6664,0.6664
 1799,Tennis edge,paper,2027-01-01T10:41:02Z,2027-01-01,itf-rahman1-wyk1-2027-01-01,Kasra Rahmani,0.57,-133,1,open,,
-1800,BTC 5-min,paper,2027-01-01T10:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1055z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
-1801,Tennis edge,paper,2027-01-01T11:00:47Z,2027-01-01,itf-bosio1-ciocca1-2027-01-01,Gabriele Bosio,0.84,-525,1,open,,
-1802,BTC 5-min,paper,2027-01-01T11:01:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1100z,Up (rule A),0.86,-614,0.98,won,0.1501,0.1531
-1803,BTC 5-min,paper,2027-01-01T11:07:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1105z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
-1804,Tennis edge,paper,2027-01-01T11:25:32Z,2027-01-01,itf-nijboe1-pereir3-2027-01-01,Tiago Pereira,0.74,-285,1,open,,
-1805,Tennis edge,paper,2027-01-01T11:26:17Z,2027-01-01,itf-kopp1-gakhov1-2027-01-01,Sandro Kopp,0.74,-285,1,open,,
+1800,TT sets,paper,2027-01-01T10:54:47Z,2027-01-01,astatc-setkameua-mytole-stemak-2027-01-01-sw1,Stetsenko Maksym,0.71,-245,1,won,0.3883,0.3883
+1801,BTC 5-min,paper,2027-01-01T10:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1055z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
+1802,Tennis edge,paper,2027-01-01T11:00:47Z,2027-01-01,itf-bosio1-ciocca1-2027-01-01,Gabriele Bosio,0.84,-525,1,open,,
+1803,BTC 5-min,paper,2027-01-01T11:01:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1100z,Up (rule A),0.86,-614,0.98,won,0.1501,0.1531
+1804,TT sets,paper,2027-01-01T11:01:09Z,2027-01-01,astatc-setkameua-mytole-stemak-2027-01-01-sw2,Mytsyk Oleksandr,0.57,-133,1,lost,-1.0299,-1.0299
+1805,TT sets,paper,2027-01-01T11:02:50Z,2027-01-01,astatc-setkameua-ariser-ziaole-2027-01-01-sw1,Aristarkhov Serhii,0.83,-488,1,won,0.193,0.193
+1806,TT sets,paper,2027-01-01T11:05:50Z,2027-01-01,astatc-setkameua-kobvit-marmak-2027-01-01-sw3,Kobets Vitalii,0.64,-178,1,won,0.5375,0.5375
+1807,TT sets,paper,2027-01-01T11:06:29Z,2027-01-01,astatc-setkameua-mytole-stemak-2027-01-01-sw3,Stetsenko Maksym,0.59,-144,1,lost,-1.0285,-1.0285
+1808,BTC 5-min,paper,2027-01-01T11:07:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1105z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+1809,TT sets,paper,2027-01-01T11:08:34Z,2027-01-01,astatc-setkameua-troand-lobars-2027-01-01-sw2,Lobanov Arsenii,0.58,-138,1,won,0.6949,0.6949
+1810,TT sets,paper,2027-01-01T11:22:59Z,2027-01-01,astatc-setkameua-efiiva-droand-2027-01-01-sw4,Droshchynskyi Andrii,0.74,-285,1,won,0.3333,0.3333
+1811,Tennis edge,paper,2027-01-01T11:25:32Z,2027-01-01,itf-nijboe1-pereir3-2027-01-01,Tiago Pereira,0.74,-285,1,open,,
+1812,Tennis edge,paper,2027-01-01T11:26:17Z,2027-01-01,itf-kopp1-gakhov1-2027-01-01,Sandro Kopp,0.74,-285,1,open,,
+1813,Tennis edge,paper,2027-01-01T11:38:03Z,2027-01-01,itf-djuric1-kivatt1-2027-01-01,Branko Djuric,0.77,-335,1,open,,
+1814,Tennis edge,paper,2027-01-01T11:38:18Z,2027-01-01,itf-hemery2-pujolr1-2027-01-01,Calvin Hemery,0.58,-138,1,open,,
