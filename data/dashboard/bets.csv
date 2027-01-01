@@ -1734,4 +1734,9 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1733,BTC 5-min,paper,2027-01-01T07:32:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0730z,Up (rule B),0.91,-1011,0.98,won,0.0911,0.0927
 1734,TT match,paper,2027-01-01T07:33:28Z,2027-01-01,setkameua-shcyur-melpav-2027-01-01,Shcherbak Yuriy,0.6,-150,1,won,0.6389,0.6389
 1735,TT sets,paper,2027-01-01T07:36:29Z,2027-01-01,astatc-setkameua-kobvit-usdan-2027-01-01-sw3,Us Danylo,0.52,-108,1,won,0.8897,0.8897
-1736,BTC 5-min,paper,2027-01-01T07:52:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0750z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1736,TT sets,paper,2027-01-01T07:36:50Z,2027-01-01,astatc-setkameua-shcdmy-krovit-2027-01-01-sw1,Krokhmal Vitalii,0.55,-122,1,won,0.7869,0.7869
+1737,TT sets,paper,2027-01-01T07:38:43Z,2027-01-01,astatc-setkameua-horrom-levmyh-2027-01-01-sw2,Horokh Roman,0.61,-156,1,lost,-1.0271,-1.0271
+1738,TT match,paper,2027-01-01T07:42:46Z,2027-01-01,setkameua-ziaole-kuzdmy-2027-01-01,Kuzmenko Dmytro,0.8,-400,1,won,0.2361,0.2361
+1739,TT sets,paper,2027-01-01T07:44:01Z,2027-01-01,astatc-setkameua-volyur-holevh-2027-01-01-sw3,Holoborodko Evhenii,0.58,-138,1,won,0.6949,0.6949
+1740,TT sets,paper,2027-01-01T07:46:51Z,2027-01-01,astatc-setkameua-bolole-dunvol-2027-01-01-sw3,Dunas Volodymyr,0.56,-127,1,lost,-1.0306,-1.0306
+1741,BTC 5-min,paper,2027-01-01T07:52:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0750z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
