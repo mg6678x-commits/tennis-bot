@@ -99,3 +99,7 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T14:31:22.652350+00:00,match,setkameua-nazana-strole-2027-01-01,aec-setkameua-nazana-strole-2027-01-01,Nazarov Anatolii,long,5,"11-7, 3-11, 11-7, 6-11, 10-7",0.9145,0.83,0.85,,paper only: set 5
 2027-01-01T14:46:57.685414+00:00,match,setkameua-pesden-shcden-2027-01-01,aec-setkameua-pesden-shcden-2027-01-01,Shcherbak Denys,short,2,"10-12, 4-4",0.8364,0.75,0.77,,price recheck: no book
 2027-01-01T15:03:48.140337+00:00,match,setkameua-melval-masyev-2027-01-01,aec-setkameua-melval-masyev-2027-01-01,Masko Yevhenii,short,2,"10-12, 10-10",0.7253,0.8,0.68,,edge too small at the real price (-7.5c)
+2027-01-01T15:31:22.673400+00:00,match,setkameua-necvad-zenand-2027-01-01,aec-setkameua-necvad-zenand-2027-01-01,Nechyporuk Vadym,long,4,"11-8, 11-8, 8-11, 10-10",0.7833,0.66,0.68,,price recheck: no book
+2027-01-01T15:47:42.216698+00:00,match,setkameua-melole-pontym-2027-01-01,aec-setkameua-melole-pontym-2027-01-01,Ponomarenko Tymur,short,3,"12-10, 7-11, 9-10",0.7087,0.5,0.52,0.5,live bets are off
+2027-01-01T15:51:08.333277+00:00,match,setkameua-mars-chovol-2027-01-01,aec-setkameua-mars-chovol-2027-01-01,Marushchak Vitalii S.,long,4,"10-12, 11-3, 11-8, 7-8",0.6795,0.65,0.63,,edge too small at the real price (2.9c)
+2027-01-01T15:52:03.792671+00:00,match,setkameua-koziva-rakser-2027-01-01,aec-setkameua-koziva-rakser-2027-01-01,Rak Serhii,short,3,"11-3, 6-11, 0-0",0.6335,0.45,0.47,0.45,live bets are off
