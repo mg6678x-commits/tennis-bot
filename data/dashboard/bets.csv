@@ -1715,4 +1715,16 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1714,TT match,paper,2027-01-01T05:44:49Z,2027-01-01,setkameua-voryar-krovit-2027-01-01,Krokhmal Vitalii,0.71,-245,1,won,0.3883,0.3883
 1715,TT sets,paper,2027-01-01T05:49:48Z,2027-01-01,astatc-setkameua-voryar-krovit-2027-01-01-sw3,Vorsulyak Yaroslav,0.7,-233,1,lost,-1.0209,-1.0209
 1716,TT sets,paper,2027-01-01T05:51:29Z,2027-01-01,astatc-setkameua-voryar-krovit-2027-01-01-sw3,Krokhmal Vitalii,0.51,-104,1,won,0.9267,0.9267
-1717,BTC 5-min,paper,2027-01-01T06:06:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0605z,Down (rule A),0.89,-809,0.99,won,0.1145,0.1159
+1717,TT sets,paper,2027-01-01T06:01:37Z,2027-01-01,astatc-setkameua-horrom-ponser-2027-01-01-sw1,Ponomarenko Serhii,0.55,-122,1,lost,-1.0313,-1.0313
+1718,TT sets,paper,2027-01-01T06:02:21Z,2027-01-01,astatc-setkameua-horrom-ponser-2027-01-01-sw1,Horokh Roman,0.52,-108,1,won,0.8897,0.8897
+1719,BTC 5-min,paper,2027-01-01T06:06:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0605z,Down (rule A),0.89,-809,0.99,won,0.1145,0.1159
+1720,TT match,paper,2027-01-01T06:07:37Z,2027-01-01,setkameua-pohole-slovik-2027-01-01,Slozka Viktor,0.51,-104,1,won,0.9267,0.9267
+1721,TT sets,paper,2027-01-01T06:08:21Z,2027-01-01,astatc-setkameua-pohole-slovik-2027-01-01-sw1,Slozka Viktor,0.67,-203,1,lost,-1.0229,-1.0229
+1722,TT sets,paper,2027-01-01T06:08:21Z,2027-01-01,astatc-setkameua-horrom-ponser-2027-01-01-sw2,Ponomarenko Serhii,0.88,-733,1,won,0.128,0.128
+1723,TT sets,paper,2027-01-01T06:09:22Z,2027-01-01,astatc-setkameua-volyur-zhyole-2027-01-01-sw1,Zhyrnov Oleksandr,0.55,-122,1,won,0.7869,0.7869
+1724,TT match,paper,2027-01-01T06:11:54Z,2027-01-01,setkameua-volyur-zhyole-2027-01-01,Zhyrnov Oleksandr,0.71,-245,1,won,0.3883,0.3883
+1725,TT sets,paper,2027-01-01T06:12:28Z,2027-01-01,astatc-setkameua-pohole-slovik-2027-01-01-sw2,Slozka Viktor,0.71,-245,1,won,0.3883,0.3883
+1726,TT sets,paper,2027-01-01T06:16:39Z,2027-01-01,astatc-setkameua-volyur-zhyole-2027-01-01-sw3,Volkov Yurii,0.74,-285,1,won,0.3333,0.3333
+1727,TT sets,paper,2027-01-01T06:21:44Z,2027-01-01,astatc-setkameua-volyur-zhyole-2027-01-01-sw4,Volkov Yurii,0.81,-426,1,won,0.2214,0.2214
+1728,BTC 5-min,paper,2027-01-01T06:32:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0630z,Up (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+1729,BTC 5-min,paper,2027-01-01T07:11:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0710z,Up (rule A),0.92,-1150,0.98,won,0.0801,0.0814
