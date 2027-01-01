@@ -1640,5 +1640,5 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1639,TT sets,paper,2026-12-31T23:07:25Z,2026-12-31,astatc-setkamemd-panhen-ghifio-2026-12-31-sw2,Ghimp Fiodor,0.56,-127,1,won,0.7551,0.7551
 1640,TT sets,paper,2026-12-31T23:15:15Z,2026-12-31,astatc-setkamemd-panhen-ghifio-2026-12-31-sw3,Paniivan Hennadii,0.85,-567,1,won,0.166,0.166
 1641,TT sets,paper,2026-12-31T23:19:36Z,2026-12-31,astatc-setkamemd-panhen-ghifio-2026-12-31-sw4,Ghimp Fiodor,0.57,-133,1,won,0.7245,0.7245
-1642,BTC 5-min,paper,2026-12-31T23:27:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2325z,Down (rule B),0.9,-900,0.98,open,,
-1643,TT match,paper,2026-12-31T23:34:50Z,2026-12-31,setkameua-koziva-zendmy-2026-12-31,Zeniuk Dmytro,0.7,-233,1,open,,
+1642,BTC 5-min,paper,2026-12-31T23:27:00Z,2026-12-31,cpc-btc-updown-5m-2026-12-31-2325z,Down (rule B),0.9,-900,0.98,sold,-0.3299,-0.3363
+1643,TT match,paper,2026-12-31T23:34:50Z,2026-12-31,setkameua-koziva-zendmy-2026-12-31,Zeniuk Dmytro,0.7,-233,1,lost,-1.0209,-1.0209
