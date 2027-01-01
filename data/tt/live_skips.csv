@@ -85,3 +85,8 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T13:08:31.042917+00:00,match,ttelite-sr78336708,aec-ttelite-sr78336708,Michal Murawski,short,1,7-8,0.5863,0.64,0.54,,paper only: league ttelite
 2027-01-01T13:18:40.626652+00:00,match,setkameua-andrus-potmyk-2027-01-01,aec-setkameua-andrus-potmyk-2027-01-01,Potapov Mykhailo,short,5,"8-11, 4-11, 11-6, 11-5, 3-4",0.6848,0.59,0.61,,paper only: set 5
 2027-01-01T13:18:42.054239+00:00,match,setkameua-ziaole-mirser-2027-01-01,aec-setkameua-ziaole-mirser-2027-01-01,Ziakun Oleksandr,long,5,"11-7, 9-11, 9-11, 11-8, 1-0",0.7202,0.64,0.66,,paper only: set 5
+2027-01-01T13:26:25.812191+00:00,match,setkamemd-plevit-dumvit-2027-01-01,aec-setkamemd-plevit-dumvit-2027-01-01,Dumitriu Vitaliy,short,3,"13-11, 8-11, 0-1",0.6963,0.62,0.64,0.62,live bets are off
+2027-01-01T13:30:30.364519+00:00,match,setkameua-durole-bohpav-2027-01-01,aec-setkameua-durole-bohpav-2027-01-01,Durduka Oleksandr,long,5,"8-11, 12-10, 11-7, 5-11, 4-3",0.6501,0.56,0.58,,paper only: set 5
+2027-01-01T13:32:53.385305+00:00,match,setkameua-rehdmy-marmak-2027-01-01,aec-setkameua-rehdmy-marmak-2027-01-01,Rehotun Dmytro,long,2,"11-9, 10-8",0.7439,0.81,0.7,,edge too small at the real price (-6.6c)
+2027-01-01T13:34:08.404450+00:00,match,setkameua-konvas-stemak-2027-01-01,aec-setkameua-konvas-stemak-2027-01-01,Stetsenko Maksym,short,3,"11-13, 11-5, 6-5",0.6274,0.58,0.58,,edge too small at the real price (4.7c)
+2027-01-01T13:39:41.206387+00:00,match,setkamemd-salvea-barser-2027-01-01,aec-setkamemd-salvea-barser-2027-01-01,Salcutan Veaceslav,long,2,"11-8, 8-7",0.775,0.61,0.63,0.61,live bets are off
