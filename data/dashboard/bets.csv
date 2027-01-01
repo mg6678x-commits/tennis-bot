@@ -2006,7 +2006,24 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 2005,TT sets,paper,2027-01-01T18:07:44Z,2027-01-01,astatc-setkameua-lusand-kasart-2027-01-01-sw2,Kasyanov Artem,0.77,-335,1,won,0.2827,0.2827
 2006,TT sets,paper,2027-01-01T18:09:03Z,2027-01-01,astatc-setkameua-derdmy-hrykos-2027-01-01-sw1,Derevinskyi Dmytro,0.54,-117,1,lost,-1.032,-1.032
 2007,TT sets,paper,2027-01-01T18:13:49Z,2027-01-01,astatc-setkameua-pruser-dobvol-2027-01-01-sw3,Prus Serhii,0.55,-122,1,won,0.7869,0.7869
-2008,TT sets,paper,2027-01-01T18:15:43Z,2027-01-01,astatc-setkameua-riayeh-selole-2027-01-01-sw2,Seliuchenko Oleksandr,0.67,-203,1,won,0.4696,0.4696
-2009,TT sets,paper,2027-01-01T18:23:37Z,2027-01-01,astatc-setkameua-riayeh-selole-2027-01-01-sw4,Riadynskyi Yehor,0.72,-257,1,won,0.3694,0.3694
-2010,TT match,paper,2027-01-01T18:28:19Z,2027-01-01,setkameua-koziva-necvad-2027-01-01,Nechyporuk Vadym,0.64,-178,1,won,0.5375,0.5375
-2011,BTC 5-min,paper,2027-01-01T19:02:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1900z,Down (rule B),0.91,-1011,0.98,won,0.0911,0.0927
+2008,TT sets,paper,2027-01-01T18:14:36Z,2027-01-01,astatc-setkameua-kundmy-kuzsta-2027-01-01-sw1,Kuzko Stanislav,0.67,-203,1,won,0.4696,0.4696
+2009,TT sets,paper,2027-01-01T18:15:43Z,2027-01-01,astatc-setkameua-riayeh-selole-2027-01-01-sw2,Seliuchenko Oleksandr,0.67,-203,1,won,0.4696,0.4696
+2010,TT sets,paper,2027-01-01T18:23:37Z,2027-01-01,astatc-setkameua-riayeh-selole-2027-01-01-sw4,Riadynskyi Yehor,0.72,-257,1,won,0.3694,0.3694
+2011,TT sets,paper,2027-01-01T18:25:30Z,2027-01-01,astatc-setkameua-kundmy-kuzsta-2027-01-01-sw3,Kunchurov Dmytro,0.54,-117,1,lost,-1.032,-1.032
+2012,TT match,paper,2027-01-01T18:28:19Z,2027-01-01,setkameua-koziva-necvad-2027-01-01,Nechyporuk Vadym,0.64,-178,1,won,0.5375,0.5375
+2013,TT sets,paper,2027-01-01T18:32:36Z,2027-01-01,astatc-setkamecz-plyole-kalste-2027-01-01-sw1,Kalensky Stepan,0.56,-127,1,won,0.7551,0.7551
+2014,TT sets,paper,2027-01-01T18:47:23Z,2027-01-01,astatc-setkamemd-lecmar-efriur-2027-01-01-sw1,Leca Marcel,0.71,-245,1,won,0.3883,0.3883
+2015,TT sets,paper,2027-01-01T18:49:05Z,2027-01-01,astatc-setkamecz-hybtom-grujos-2027-01-01-sw1,Hybl Tomas,0.5,+100,1,won,0.9652,0.9652
+2016,TT sets,paper,2027-01-01T18:53:28Z,2027-01-01,astatc-setkameua-nazana-deimak-2027-01-01-sw4,Nazarov Anatolii,0.75,-300,1,lost,-1.0174,-1.0174
+2017,TT sets,paper,2027-01-01T18:53:28Z,2027-01-01,astatc-setkameua-kroyan-melole-2027-01-01-sw3,Krol Yan,0.57,-133,1,lost,-1.0299,-1.0299
+2018,TT sets,paper,2027-01-01T18:53:29Z,2027-01-01,astatc-setkamecz-hybtom-grujos-2027-01-01-sw2,Gruber Josef,0.66,-194,1,lost,-1.0236,-1.0236
+2019,TT match,paper,2027-01-01T18:57:07Z,2027-01-01,setkameua-nazana-deimak-2027-01-01,Nazarov Anatolii,0.7,-233,1,lost,-1.0209,-1.0209
+2020,TT sets,paper,2027-01-01T18:59:01Z,2027-01-01,astatc-setkameua-mykmyk-bohpav-2027-01-01-sw2,Bohdan Pavlo,0.55,-122,1,won,0.7869,0.7869
+2021,TT match,paper,2027-01-01T19:00:20Z,2027-01-01,setkameua-kroyan-melole-2027-01-01,Krol Yan,0.53,-113,1,won,0.8541,0.8541
+2022,TT match,paper,2027-01-01T19:01:08Z,2027-01-01,setkamemd-lecmar-efriur-2027-01-01,Efros Iuri,0.53,-113,1,lost,-1.0327,-1.0327
+2023,BTC 5-min,paper,2027-01-01T19:02:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1900z,Down (rule B),0.91,-1011,0.98,won,0.0911,0.0927
+2024,TT sets,paper,2027-01-01T19:04:51Z,2027-01-01,astatc-setkamemd-bulale-evsvio-2027-01-01-sw1,Bulat Alexandru,0.78,-355,1,won,0.2668,0.2668
+2025,TT sets,paper,2027-01-01T19:10:52Z,2027-01-01,astatc-setkamemd-bulale-evsvio-2027-01-01-sw2,Bulat Alexandru,0.54,-117,1,won,0.8199,0.8199
+2026,TT match,paper,2027-01-01T19:12:20Z,2027-01-01,setkameua-pesden-koziva-2027-01-01,Pesternikov Denys,0.48,+108,1,open,,
+2027,TT sets,paper,2027-01-01T19:13:21Z,2027-01-01,astatc-setkamemd-bulale-evsvio-2027-01-01-sw3,Bulat Alexandru,0.58,-138,1,won,0.6949,0.6949
+2028,BTC 5-min,paper,2027-01-01T19:21:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1920z,Up (rule A),0.92,-1150,0.98,won,0.0801,0.0814
