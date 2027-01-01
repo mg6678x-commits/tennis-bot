@@ -1650,4 +1650,6 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1649,TT sets,paper,2027-01-01T00:07:56Z,2026-12-31,astatc-setkameua-derdmy-skaser-2026-12-31-sw3,Skachenko Serhii,0.81,-426,1,won,0.2214,0.2214
 1650,TT sets,paper,2027-01-01T00:14:38Z,2026-12-31,astatc-setkameua-kovnaz-zenand-2027-01-01-sw3,Zeniuk Andrii,0.78,-355,1,won,0.2668,0.2668
 1651,BTC 5-min,paper,2027-01-01T01:01:00Z,2026-12-31,cpc-btc-updown-5m-2027-01-01-0100z,Up (rule A),0.88,-733,0.99,won,0.1262,0.128
-1652,BTC 5-min,paper,2027-01-01T01:17:00Z,2026-12-31,cpc-btc-updown-5m-2027-01-01-0115z,Down (rule B),0.92,-1150,0.98,open,,
+1652,TT sets,paper,2027-01-01T01:08:53Z,2026-12-31,astatc-setkameua-shavik-fommyk-2027-01-01-sw1,Fomin Mykyta,0.54,-117,1,won,0.8199,0.8199
+1653,BTC 5-min,paper,2027-01-01T01:17:00Z,2026-12-31,cpc-btc-updown-5m-2027-01-01-0115z,Down (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1654,BTC 5-min,paper,2027-01-01T01:46:00Z,2026-12-31,cpc-btc-updown-5m-2027-01-01-0145z,Up (rule A),0.92,-1150,0.98,open,,
