@@ -1903,7 +1903,37 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1902,TT sets,paper,2027-01-01T15:01:33Z,2027-01-01,astatc-setkamecz-braale-svoluk-2027-01-01-sw4,Brandtl Ales,0.52,-108,1,won,0.8897,0.8897
 1903,BTC 5-min,paper,2027-01-01T15:02:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1500z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
 1904,TT sets,paper,2027-01-01T15:04:00Z,2027-01-01,astatc-setkamecz-braale-svoluk-2027-01-01-sw4,Svoboda Lukas,0.51,-104,1,lost,-1.0341,-1.0341
-1905,TT sets,paper,2027-01-01T15:05:48Z,2027-01-01,astatc-setkameua-melval-masyev-2027-01-01-sw3,Masko Yevhenii,0.62,-163,1,won,0.5865,0.5865
-1906,TT sets,paper,2027-01-01T15:05:48Z,2027-01-01,astatc-setkameua-badmak-kasart-2027-01-01-sw2,Badai Maksym,0.68,-213,1,won,0.4483,0.4483
-1907,TT sets,paper,2027-01-01T15:13:49Z,2027-01-01,astatc-setkameua-simvia-kurval-2027-01-01-sw3,Simchuk Viacheslav,0.57,-133,1,won,0.7245,0.7245
-1908,TT sets,paper,2027-01-01T15:19:13Z,2027-01-01,astatc-setkameua-simvia-kurval-2027-01-01-sw4,Simchuk Viacheslav,0.82,-456,1,won,0.207,0.207
+1905,TT sets,paper,2027-01-01T15:04:38Z,2027-01-01,astatc-setkamemd-filmih-salvea-2027-01-01-sw1,Salcutan Veaceslav,0.64,-178,1,lost,-1.025,-1.025
+1906,TT sets,paper,2027-01-01T15:05:48Z,2027-01-01,astatc-setkameua-melval-masyev-2027-01-01-sw3,Masko Yevhenii,0.62,-163,1,won,0.5865,0.5865
+1907,TT sets,paper,2027-01-01T15:05:48Z,2027-01-01,astatc-setkameua-badmak-kasart-2027-01-01-sw2,Badai Maksym,0.68,-213,1,won,0.4483,0.4483
+1908,TT sets,paper,2027-01-01T15:06:36Z,2027-01-01,astatc-setkameua-yurart-kolole-2027-01-01-sw2,Kolbasenko Oleksandr,0.58,-138,1,won,0.6949,0.6949
+1909,TT sets,paper,2027-01-01T15:07:38Z,2027-01-01,astatc-setkameua-necvad-zenand-2027-01-01-sw1,Nechyporuk Vadym,0.55,-122,1,won,0.7869,0.7869
+1910,TT sets,paper,2027-01-01T15:12:35Z,2027-01-01,astatc-setkameua-yurart-kolole-2027-01-01-sw3,Yurkov Artem,0.64,-178,1,lost,-1.025,-1.025
+1911,TT sets,paper,2027-01-01T15:12:48Z,2027-01-01,astatc-setkamecz-sempet-hajmir-2027-01-01-sw3,Semrad Petr,0.86,-614,1,won,0.1531,0.1531
+1912,TT sets,paper,2027-01-01T15:13:38Z,2027-01-01,astatc-setkamemd-filmih-salvea-2027-01-01-sw3,Salcutan Veaceslav,0.78,-355,1,won,0.2668,0.2668
+1913,TT sets,paper,2027-01-01T15:13:49Z,2027-01-01,astatc-setkameua-simvia-kurval-2027-01-01-sw3,Simchuk Viacheslav,0.57,-133,1,won,0.7245,0.7245
+1914,TT sets,paper,2027-01-01T15:15:01Z,2027-01-01,astatc-setkameua-kundmy-bohpav-2027-01-01-sw1,Bohdan Pavlo,0.64,-178,1,won,0.5375,0.5375
+1915,TT sets,paper,2027-01-01T15:19:13Z,2027-01-01,astatc-setkameua-simvia-kurval-2027-01-01-sw4,Simchuk Viacheslav,0.82,-456,1,won,0.207,0.207
+1916,TT sets,paper,2027-01-01T15:20:21Z,2027-01-01,astatc-setkameua-necvad-zenand-2027-01-01-sw3,Nechyporuk Vadym,0.66,-194,1,lost,-1.0236,-1.0236
+1917,BTC 5-min,live,2027-01-01T15:21:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1520z,Up (rule A),0.91,-1011,0.97,sold,-0.6848,-0.7033
+1918,TT sets,paper,2027-01-01T15:21:17Z,2027-01-01,astatc-setkameua-kundmy-bohpav-2027-01-01-sw2,Kunchurov Dmytro,0.59,-144,1,lost,-1.0285,-1.0285
+1919,TT sets,paper,2027-01-01T15:24:48Z,2027-01-01,astatc-setkamecz-listom-svoluk-2027-01-01-sw3,Liska Tomas,0.53,-113,1,lost,-1.0327,-1.0327
+1920,BTC 5-min,live,2027-01-01T15:26:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1525z,Down (rule A),0.89,-809,0.99,won,0.1145,0.1159
+1921,TT sets,paper,2027-01-01T15:27:05Z,2027-01-01,astatc-setkameua-kundmy-bohpav-2027-01-01-sw3,Kunchurov Dmytro,0.72,-257,1,lost,-1.0195,-1.0195
+1922,TT sets,paper,2027-01-01T15:28:26Z,2027-01-01,astatc-setkameua-necvad-zenand-2027-01-01-sw4,Nechyporuk Vadym,0.67,-203,1,lost,-1.0229,-1.0229
+1923,TT sets,paper,2027-01-01T15:29:36Z,2027-01-01,astatc-setkameua-pruser-kozden-2027-01-01-sw1,Prus Serhii,0.52,-108,1,lost,-1.0334,-1.0334
+1924,TT sets,paper,2027-01-01T15:31:28Z,2027-01-01,astatc-setkamecz-listom-svoluk-2027-01-01-sw4,Svoboda Lukas,0.5,+100,1,won,0.9652,0.9652
+1925,TT sets,paper,2027-01-01T15:32:01Z,2027-01-01,astatc-setkamecz-soumil-hajmir-2027-01-01-sw1,Hajek Miroslav,0.69,-223,1,won,0.4277,0.4277
+1926,TT sets,paper,2027-01-01T15:33:45Z,2027-01-01,astatc-setkameua-zvoyur-honser-2027-01-01-sw1,Zvolynskyi Yurii,0.84,-525,1,won,0.1794,0.1794
+1927,TT sets,paper,2027-01-01T15:35:26Z,2027-01-01,astatc-setkameua-pruser-kozden-2027-01-01-sw2,Prus Serhii,0.73,-270,1,lost,-1.0188,-1.0188
+1928,TT sets,paper,2027-01-01T15:36:26Z,2027-01-01,astatc-setkamecz-soumil-hajmir-2027-01-01-sw2,Hajek Miroslav,0.59,-144,1,lost,-1.0285,-1.0285
+1929,TT sets,paper,2027-01-01T15:36:50Z,2027-01-01,astatc-setkameua-rezrom-pysyev-2027-01-01-sw3,Reznychenko Roman,0.68,-213,1,won,0.4483,0.4483
+1930,BTC 5-min,paper,2027-01-01T15:37:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1535z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1931,TT sets,paper,2027-01-01T15:40:34Z,2027-01-01,astatc-setkamemd-barser-corrad-2027-01-01-sw2,Barancean Sergiu,0.5,+100,1,won,0.9652,0.9652
+1932,TT sets,paper,2027-01-01T15:41:49Z,2027-01-01,astatc-setkameua-chuhser-fediva-2027-01-01-sw3,Fedoryshyn Ivan,0.58,-138,1,lost,-1.0292,-1.0292
+1933,BTC 5-min,paper,2027-01-01T15:42:01Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1540z,Up (rule B),0.94,-1567,0.99,won,0.0589,0.0597
+1934,TT sets,paper,2027-01-01T15:43:57Z,2027-01-01,astatc-setkameua-zvoyur-honser-2027-01-01-sw3,Zvolynskyi Yurii,0.75,-300,1,lost,-1.0174,-1.0174
+1935,TT sets,paper,2027-01-01T15:44:45Z,2027-01-01,astatc-setkameua-deimak-makvol-2027-01-01-sw3,Maksiuta Volodymyr,0.78,-355,1,won,0.2668,0.2668
+1936,TT sets,paper,2027-01-01T15:46:18Z,2027-01-01,astatc-setkamecz-soumil-hajmir-2027-01-01-sw4,Hajek Miroslav,0.74,-285,1,lost,-1.0181,-1.0181
+1937,TT match,paper,2027-01-01T15:47:42Z,2027-01-01,setkameua-melole-pontym-2027-01-01,Ponomarenko Tymur,0.5,+100,1,won,0.9652,0.9652
+1938,TT match,paper,2027-01-01T15:52:03Z,2027-01-01,setkameua-koziva-rakser-2027-01-01,Rak Serhii,0.45,+122,1,lost,-1.0382,-1.0382
