@@ -190,7 +190,8 @@ def prematch(T):
     finally:
         os.chdir(cwd)
     for x in legs:
-        if 0.75 <= x["px"] < 0.90 and x["level"] not in ("M15", "W15"):
+        # only matches after the rule was chosen (Dec 27 2026): the older ones were used to pick it (they went 24-0)
+        if x["t"] >= "2026-12-27T21" and 0.75 <= x["px"] < 0.90 and x["level"] not in ("M15", "W15"):
             out.append(row("Pre-match favs", "paper", x["t"], x["game"], x["side"], x["px"], 1,
                            "won" if x["won"] else "lost", per1(x["px"], x["won"])))
     for o in read(f"{T}/data/prematch_live_orders.csv"):
