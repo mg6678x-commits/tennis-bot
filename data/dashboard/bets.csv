@@ -1968,7 +1968,31 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1967,TT sets,paper,2027-01-01T16:40:49Z,2027-01-01,astatc-setkameua-fediva-kasart-2027-01-01-sw3,Fedoryshyn Ivan,0.63,-170,1,lost,-1.0257,-1.0257
 1968,TT sets,paper,2027-01-01T16:42:59Z,2027-01-01,astatc-setkameua-rakser-shcden-2027-01-01-sw2,Rak Serhii,0.71,-245,1,won,0.3883,0.3883
 1969,TT sets,paper,2027-01-01T16:54:46Z,2027-01-01,astatc-setkamecz-svoluk-krajan-2027-01-01-sw3,Krames Jan Sr,0.55,-122,1,lost,-1.0313,-1.0313
-1970,BTC 5-min,paper,2027-01-01T17:01:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1700z,Up (rule A),0.86,-614,0.98,sold,-0.7527,-0.7677
-1971,BTC 5-min,paper,2027-01-01T17:06:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1705z,Up (rule A),0.87,-669,0.98,won,0.138,0.1404
-1972,TT sets,paper,2027-01-01T17:06:06Z,2027-01-01,astatc-setkameua-melval-rezrom-2027-01-01-sw3,Melnyk Valerii,0.73,-270,1,won,0.3511,0.3511
-1973,TT sets,paper,2027-01-01T17:13:28Z,2027-01-01,astatc-setkamemd-bulale-axeion-2027-01-01-sw3,Bulat Alexandru,0.57,-133,1,won,0.7245,0.7245
+1970,TT sets,paper,2027-01-01T16:59:24Z,2027-01-01,astatc-setkameua-pruser-potmyk-2027-01-01-sw1,Prus Serhii,0.69,-223,1,won,0.4277,0.4277
+1971,BTC 5-min,paper,2027-01-01T17:01:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1700z,Up (rule A),0.86,-614,0.98,sold,-0.7527,-0.7677
+1972,BTC 5-min,paper,2027-01-01T17:06:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1705z,Up (rule A),0.87,-669,0.98,won,0.138,0.1404
+1973,TT sets,paper,2027-01-01T17:06:06Z,2027-01-01,astatc-setkameua-melval-rezrom-2027-01-01-sw3,Melnyk Valerii,0.73,-270,1,won,0.3511,0.3511
+1974,TT sets,paper,2027-01-01T17:06:43Z,2027-01-01,astatc-setkameua-pruser-potmyk-2027-01-01-sw2,Prus Serhii,0.7,-233,1,won,0.4077,0.4077
+1975,TT sets,paper,2027-01-01T17:06:54Z,2027-01-01,astatc-setkameua-kolole-chovol-2027-01-01-sw1,Kolbasenko Oleksandr,0.74,-285,1,won,0.3333,0.3333
+1976,TT sets,paper,2027-01-01T17:07:41Z,2027-01-01,astatc-setkameua-koziva-zenand-2027-01-01-dh2-sw1,Zeniuk Andrii,0.56,-127,1,won,0.7551,0.7551
+1977,TT sets,paper,2027-01-01T17:08:15Z,2027-01-01,astatc-setkameua-kurval-honser-2027-01-01-sw2,Kurliuk Valentyn,0.74,-285,1,won,0.3333,0.3333
+1978,TT sets,paper,2027-01-01T17:11:47Z,2027-01-01,astatc-setkameua-chuhser-lusand-2027-01-01-sw2,Chuhai Serhii,0.62,-163,1,won,0.5865,0.5865
+1979,TT sets,paper,2027-01-01T17:13:28Z,2027-01-01,astatc-setkamemd-bulale-axeion-2027-01-01-sw3,Bulat Alexandru,0.57,-133,1,won,0.7245,0.7245
+1980,TT sets,paper,2027-01-01T17:14:02Z,2027-01-01,astatc-setkameua-hrykos-gomole-2027-01-01-sw2,Gomilko Oleksandr,0.66,-194,1,won,0.4915,0.4915
+1981,TT sets,paper,2027-01-01T17:16:52Z,2027-01-01,astatc-setkamemd-gondmi-lecmar-2027-01-01-sw1,Goncharov Dmitri,0.51,-104,1,won,0.9267,0.9267
+1982,TT sets,paper,2027-01-01T17:18:29Z,2027-01-01,astatc-setkameua-koziva-zenand-2027-01-01-dh2-sw3,Kozachuk Ivan,0.89,-809,1,won,0.116,0.116
+1983,TT sets,paper,2027-01-01T17:20:38Z,2027-01-01,astatc-setkamemd-gondmi-lecmar-2027-01-01-sw2,Goncharov Dmitri,0.66,-194,1,lost,-1.0236,-1.0236
+1984,TT sets,paper,2027-01-01T17:21:16Z,2027-01-01,astatc-setkameua-kolole-chovol-2027-01-01-sw4,Chornobab Volodymyr,0.53,-113,1,won,0.8541,0.8541
+1985,TT sets,paper,2027-01-01T17:21:27Z,2027-01-01,astatc-setkameua-koziva-zenand-2027-01-01-dh2-sw4,Zeniuk Andrii,0.56,-127,1,lost,-1.0306,-1.0306
+1986,TT sets,paper,2027-01-01T17:22:05Z,2027-01-01,astatc-setkameua-selole-strole-2027-01-01-sw4,Strutinskiy Oleksandr,0.69,-223,1,lost,-1.0215,-1.0215
+1987,TT match,paper,2027-01-01T17:28:48Z,2027-01-01,setkameua-andrus-kozden-2027-01-01,Kozoriz Denys,0.55,-122,1,won,0.7869,0.7869
+1988,TT sets,paper,2027-01-01T17:29:15Z,2027-01-01,astatc-setkamemd-gondmi-lecmar-2027-01-01-sw4,Leca Marcel,0.5,+100,1,won,0.9652,0.9652
+1989,BTC 5-min,paper,2027-01-01T17:32:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1730z,Up (rule B),0.93,-1329,0.99,won,0.0694,0.0704
+1990,TT sets,paper,2027-01-01T17:34:20Z,2027-01-01,astatc-setkamemd-evsvio-angvit-2027-01-01-sw1,Anghel Vitalie,0.58,-138,1,won,0.6949,0.6949
+1991,TT sets,paper,2027-01-01T17:35:42Z,2027-01-01,astatc-setkameua-simvia-sverom-2027-01-01-sw2,Simchuk Viacheslav,0.51,-104,1,lost,-1.0341,-1.0341
+1992,TT sets,paper,2027-01-01T17:38:00Z,2027-01-01,astatc-setkamemd-evsvio-angvit-2027-01-01-sw2,Anghel Vitalie,0.77,-335,1,lost,-1.016,-1.016
+1993,TT match,paper,2027-01-01T17:39:11Z,2027-01-01,setkamemd-evsvio-angvit-2027-01-01,Anghel Vitalie,0.7,-233,1,won,0.4077,0.4077
+1994,TT sets,paper,2027-01-01T17:40:24Z,2027-01-01,astatc-setkamemd-evsvio-angvit-2027-01-01-sw2,Evstratii Viorel,0.75,-300,1,won,0.316,0.316
+1995,TT sets,paper,2027-01-01T17:41:14Z,2027-01-01,astatc-setkameua-kroyan-pontym-2027-01-01-sw2,Ponomarenko Tymur,0.51,-104,1,lost,-1.0341,-1.0341
+1996,TT sets,paper,2027-01-01T17:43:40Z,2027-01-01,astatc-setkameua-pesden-rakser-2027-01-01-sw2,Rak Serhii,0.53,-113,1,lost,-1.0327,-1.0327
+1997,TT sets,paper,2027-01-01T17:45:20Z,2027-01-01,astatc-setkameua-kroyan-pontym-2027-01-01-sw3,Ponomarenko Tymur,0.75,-300,1,lost,-1.0174,-1.0174
