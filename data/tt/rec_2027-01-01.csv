@@ -13876,3 +13876,1082 @@ ts,slug,market,kind,start_utc,long,short,live,period,elapsed,score,bid,offer,las
 2027-01-01T09:39:56.931407+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,pre,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,False,,,0-0,,,
 2027-01-01T09:39:56.931407+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
 2027-01-01T09:40:40.053520+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S3,,"11-4, 11-9, 8-7",0.78,0.87,0.8300
+2027-01-01T09:40:40.053520+00:00,setkameua-ariser-kuzdmy-2027-01-01,aec-setkameua-ariser-kuzdmy-2027-01-01,live,2027-01-01T09:30:00Z,Aristarkhov Serhii,Kuzmenko Dmytro,True,S3,,"11-9, 11-8, 5-1",0.98,0.99,0.9800
+2027-01-01T09:40:40.053520+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 3-3",,,
+2027-01-01T09:40:40.053520+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 0-0",0.59,0.6,0.5900
+2027-01-01T09:40:40.053520+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S3,,"9-11, 11-9, 1-1",0.63,0.64,0.6200
+2027-01-01T09:40:40.053520+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 0-0",,,
+2027-01-01T09:40:40.053520+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S2,,"9-11, 1-1",,,
+2027-01-01T09:40:40.053520+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 4-4",,,
+2027-01-01T09:40:40.053520+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 4-8",0.21,0.28,0.3000
+2027-01-01T09:40:40.053520+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 0-0",,,
+2027-01-01T09:40:40.053520+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 5-0",,,
+2027-01-01T09:40:40.053520+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 2-1",,,
+2027-01-01T09:41:03.177773+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S3,,"11-4, 11-9, 8-9",,,
+2027-01-01T09:41:03.177773+00:00,setkameua-ariser-kuzdmy-2027-01-01,aec-setkameua-ariser-kuzdmy-2027-01-01,live,2027-01-01T09:30:00Z,Aristarkhov Serhii,Kuzmenko Dmytro,True,S3,,"11-9, 11-8, 5-3",,,
+2027-01-01T09:41:03.177773+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 3-5",,,
+2027-01-01T09:41:03.177773+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 0-0",,,
+2027-01-01T09:41:03.177773+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S3,,"9-11, 11-9, 1-2",0.67,0.68,0.6300
+2027-01-01T09:41:03.177773+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 0-0",0.36,0.37,0.3600
+2027-01-01T09:41:03.177773+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S2,,"9-11, 2-2",,,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 5-4",0.89,0.91,0.8800
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-8",,,
+2027-01-01T09:41:03.177773+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 0-0",,,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 5-1",,,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 2-3",0.65,0.74,
+2027-01-01T09:41:03.177773+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:41:03.177773+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,0.36,0.38,0.3900
+2027-01-01T09:41:03.177773+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.45,0.46,
+2027-01-01T09:41:03.177773+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:41:03.177773+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,,,
+2027-01-01T09:41:03.177773+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,pre,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,False,,,0-0,,,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,pre,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,False,,,0-0,,,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,,NS,,,0.56,0.68,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,,NS,,,0.18,0.41,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,,NS,,,0.53,0.6,
+2027-01-01T09:41:03.177773+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,,NS,,,0.38,0.58,0.5100
+2027-01-01T09:41:03.177773+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,0.34,0.62,
+2027-01-01T09:41:40.447643+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 0-0",,,
+2027-01-01T09:41:40.447643+00:00,setkameua-ariser-kuzdmy-2027-01-01,aec-setkameua-ariser-kuzdmy-2027-01-01,live,2027-01-01T09:30:00Z,Aristarkhov Serhii,Kuzmenko Dmytro,True,S3,,"11-9, 11-8, 7-5",,,
+2027-01-01T09:41:40.447643+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 5-7",,,
+2027-01-01T09:41:40.447643+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 0-1",,,
+2027-01-01T09:41:40.447643+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S3,,"9-11, 11-9, 4-3",0.67,0.68,0.7100
+2027-01-01T09:41:40.447643+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 0-1",0.32,0.33,0.3000
+2027-01-01T09:41:40.447643+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S2,,"9-11, 5-2",0.46,0.47,0.4400
+2027-01-01T09:41:40.447643+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 9-5",0.94,0.96,0.9400
+2027-01-01T09:41:40.447643+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 0-0",0.14,0.17,0.1000
+2027-01-01T09:41:40.447643+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 2-1",0.15,0.24,0.1700
+2027-01-01T09:41:40.447643+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 7-2",0.51,0.53,0.5300
+2027-01-01T09:41:40.447643+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 4-4",0.72,0.84,
+2027-01-01T09:42:15.551218+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 0-0",0.69,0.7,0.7000
+2027-01-01T09:42:15.551218+00:00,setkameua-ariser-kuzdmy-2027-01-01,aec-setkameua-ariser-kuzdmy-2027-01-01,live,2027-01-01T09:30:00Z,Aristarkhov Serhii,Kuzmenko Dmytro,True,S3,,"11-9, 11-8, 8-8",0.91,0.92,0.9500
+2027-01-01T09:42:15.551218+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 6-8",0.64,0.77,0.6300
+2027-01-01T09:42:15.551218+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 3-3",0.63,0.73,0.5800
+2027-01-01T09:42:15.551218+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S3,,"9-11, 11-9, 5-4",,,
+2027-01-01T09:42:15.551218+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 1-3",,,
+2027-01-01T09:42:15.551218+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S2,,"9-11, 7-3",,,
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 0-0",,,
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 1-2",0.06,0.12,0.1300
+2027-01-01T09:42:15.551218+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 3-2",0.19,0.21,0.1700
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 9-4",0.5,0.56,0.5400
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 7-4",0.85,0.86,0.8400
+2027-01-01T09:42:15.551218+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:42:15.551218+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T09:42:15.551218+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.45,0.46,
+2027-01-01T09:42:15.551218+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:42:15.551218+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:42:15.551218+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,pre,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,False,,,0-0,,,
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,pre,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,False,,,0-0,,,
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,,NS,,,,,
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,,NS,,,,,
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,,NS,,,0.53,0.6,
+2027-01-01T09:42:15.551218+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,,NS,,,0.38,0.55,0.5100
+2027-01-01T09:42:15.551218+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,0.34,0.62,
+2027-01-01T09:42:50.193740+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 1-0",0.69,0.7,0.7000
+2027-01-01T09:42:50.193740+00:00,setkameua-ariser-kuzdmy-2027-01-01,aec-setkameua-ariser-kuzdmy-2027-01-01,live,2027-01-01T09:30:00Z,Aristarkhov Serhii,Kuzmenko Dmytro,True,S3,,"11-9, 11-8, 8-9",0.96,0.97,0.9500
+2027-01-01T09:42:50.193740+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 9-8",0.78,0.79,0.7900
+2027-01-01T09:42:50.193740+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 6-4",0.72,0.84,0.7800
+2027-01-01T09:42:50.193740+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S3,,"9-11, 11-9, 6-6",0.61,0.62,0.6200
+2027-01-01T09:42:50.193740+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 3-3",,,
+2027-01-01T09:42:50.193740+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 0-0",,,
+2027-01-01T09:42:50.193740+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 0-2",,,
+2027-01-01T09:42:50.193740+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 2-4",,,
+2027-01-01T09:42:50.193740+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 4-3",,,
+2027-01-01T09:42:50.193740+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 10-6",,,
+2027-01-01T09:42:50.193740+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 9-5",,,
+2027-01-01T09:43:23.515027+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 2-2",0.74,0.75,0.6000
+2027-01-01T09:43:23.515027+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 10-10",0.77,0.78,0.7900
+2027-01-01T09:43:23.515027+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 6-5",0.57,0.71,0.6400
+2027-01-01T09:43:23.515027+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S3,,"9-11, 11-9, 6-8",0.52,0.53,0.4800
+2027-01-01T09:43:23.515027+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 6-4",,,
+2027-01-01T09:43:23.515027+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 0-0",,,
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 2-2",,,
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 4-4",,,
+2027-01-01T09:43:23.515027+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 4-4",0.14,0.17,0.1700
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 0-0",0.45,0.49,0.5300
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 0-0",0.86,0.92,0.8900
+2027-01-01T09:43:23.515027+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,,,
+2027-01-01T09:43:23.515027+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,,,
+2027-01-01T09:43:23.515027+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,,,
+2027-01-01T09:43:23.515027+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,,,
+2027-01-01T09:43:23.515027+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:43:23.515027+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,pre,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,False,,,0-0,0.48,0.56,
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,pre,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,False,,,0-0,0.48,0.54,
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,,NS,,,0.56,0.69,
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,,NS,,,,,
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,,NS,,,0.53,0.6,
+2027-01-01T09:43:23.515027+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,,NS,,,,,
+2027-01-01T09:43:23.515027+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
+2027-01-01T09:43:54.954206+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 4-3",0.81,0.82,0.6000
+2027-01-01T09:43:54.954206+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 10-11",0.68,0.88,0.6800
+2027-01-01T09:43:54.954206+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 7-7",0.55,0.72,0.7200
+2027-01-01T09:43:54.954206+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S3,,"9-11, 11-9, 10-8",0.77,0.78,0.7000
+2027-01-01T09:43:54.954206+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 9-5",,,
+2027-01-01T09:43:54.954206+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 0-0",,,
+2027-01-01T09:43:54.954206+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 3-3",,,
+2027-01-01T09:43:54.954206+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 6-5",,,
+2027-01-01T09:43:54.954206+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 4-5",,,
+2027-01-01T09:43:54.954206+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 1-1",0.47,0.57,0.5300
+2027-01-01T09:43:54.954206+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 0-1",0.86,0.91,0.8100
+2027-01-01T09:44:16.469907+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 5-4",0.71,0.83,0.6000
+2027-01-01T09:44:16.469907+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 12-11",0.78,0.79,0.7800
+2027-01-01T09:44:16.469907+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 7-8",0.47,0.63,0.7200
+2027-01-01T09:44:16.469907+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 0-0",0.82,0.83,0.8100
+2027-01-01T09:44:16.469907+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 9-6",,,
+2027-01-01T09:44:16.469907+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 0-2",,,
+2027-01-01T09:44:16.469907+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 4-4",,,
+2027-01-01T09:44:16.469907+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 8-5",,,
+2027-01-01T09:44:16.469907+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 4-7",0.01,0.02,0.0200
+2027-01-01T09:44:16.469907+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 1-2",0.41,0.51,0.5300
+2027-01-01T09:44:16.469907+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 1-2",0.88,0.92,0.8100
+2027-01-01T09:44:27.854453+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 5-4",,,
+2027-01-01T09:44:27.854453+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S4,,"12-10, 7-11, 11-3, 12-12",,,
+2027-01-01T09:44:27.854453+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 8-8",,,
+2027-01-01T09:44:27.854453+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 0-0",,,
+2027-01-01T09:44:27.854453+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S2,,"9-11, 10-6",0.54,0.55,0.5300
+2027-01-01T09:44:27.854453+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 1-2",0.48,0.49,0.4500
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 5-4",0.93,0.97,0.9600
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 8-5",0.34,0.36,0.2500
+2027-01-01T09:44:27.854453+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 4-9",,0.03,0.0100
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 1-2",,,
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 2-3",0.87,0.89,0.8100
+2027-01-01T09:44:27.854453+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:44:27.854453+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T09:44:27.854453+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:44:27.854453+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:44:27.854453+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,,,
+2027-01-01T09:44:27.854453+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,pre,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,False,,,0-0,,,
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,pre,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,False,,,0-0,,,
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,,NS,,,0.56,0.68,
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,,NS,,,0.18,0.41,
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,,NS,,,0.53,0.6,
+2027-01-01T09:44:27.854453+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,,NS,,,0.38,0.55,0.5100
+2027-01-01T09:44:27.854453+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,0.34,0.62,
+2027-01-01T09:45:03.391631+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 7-5",0.78,0.79,0.7900
+2027-01-01T09:45:03.391631+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 0-0",0.54,0.55,0.5400
+2027-01-01T09:45:03.391631+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 8-8",0.63,0.64,0.6400
+2027-01-01T09:45:03.391631+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 0-0",0.82,0.83,0.8300
+2027-01-01T09:45:03.391631+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 0-0",,,
+2027-01-01T09:45:03.391631+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 3-3",,,
+2027-01-01T09:45:03.391631+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 7-5",,,
+2027-01-01T09:45:03.391631+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 10-6",,,
+2027-01-01T09:45:03.391631+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 4-11",,0.01,0.0100
+2027-01-01T09:45:03.391631+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 4-2",0.56,0.6,0.5700
+2027-01-01T09:45:03.391631+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 3-6",0.79,0.84,0.8100
+2027-01-01T09:45:14.750197+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 7-6",,,
+2027-01-01T09:45:14.750197+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 0-0",,,
+2027-01-01T09:45:14.750197+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 8-8",,,
+2027-01-01T09:45:14.750197+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 0-0",,,
+2027-01-01T09:45:14.750197+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 0-0",0.54,0.55,0.5500
+2027-01-01T09:45:14.750197+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 4-4",0.58,0.59,0.4900
+2027-01-01T09:45:14.750197+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 7-6",,,
+2027-01-01T09:45:14.750197+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 0-0",0.4,0.42,0.2500
+2027-01-01T09:45:14.750197+00:00,ttcup-sr78341848,aec-ttcup-sr78341848,live,2027-01-01T09:25:00Z,Jonas Kulveit,Zdenek Zahradka,True,LIVE,,"1-11, 8-11, 11-7, 4-11",,,
+2027-01-01T09:45:14.750197+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 4-2",0.59,0.68,0.5700
+2027-01-01T09:45:14.750197+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 3-7",,,
+2027-01-01T09:45:45.131981+00:00,setkameua-kotand-lobars-2027-01-01,aec-setkameua-kotand-lobars-2027-01-01,live,2027-01-01T09:30:00Z,Kotiash Andrii,Lobanov Arsenii,True,S4,,"11-4, 11-9, 9-11, 9-7",,,
+2027-01-01T09:45:45.131981+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 0-0",0.54,0.55,0.5500
+2027-01-01T09:45:45.131981+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 8-8",0.52,0.53,0.5400
+2027-01-01T09:45:45.131981+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 0-1",0.86,0.87,0.8000
+2027-01-01T09:45:45.131981+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 0-0",0.5,0.51,0.5100
+2027-01-01T09:45:45.131981+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 5-4",0.59,0.6,0.4900
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 10-6",0.96,0.99,0.9400
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 0-0",,,
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 6-3",,,
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 4-9",,,
+2027-01-01T09:45:45.131981+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:45:45.131981+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T09:45:45.131981+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:45:45.131981+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:45:45.131981+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:45:45.131981+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:45:45.131981+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:45:45.131981+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,,,
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.53,0.6,
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,0.38,0.55,0.5100
+2027-01-01T09:45:45.131981+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,,NS,,,0.42,0.66,
+2027-01-01T09:45:45.131981+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,0.35,0.61,
+2027-01-01T09:46:13.670334+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 0-0",0.62,0.63,0.5500
+2027-01-01T09:46:13.670334+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 9-9",0.5,0.79,0.6300
+2027-01-01T09:46:13.670334+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 4-1",0.95,0.96,0.9500
+2027-01-01T09:46:13.670334+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 1-1",0.64,0.65,0.5300
+2027-01-01T09:46:13.670334+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 6-6",,,
+2027-01-01T09:46:13.670334+00:00,ttelite-sr78336616,aec-ttelite-sr78336616,live,2027-01-01T09:30:00Z,Artur Bialek,Grzegorz Adamiak,True,LIVE,,"11-4, 11-5, 11-7",,,
+2027-01-01T09:46:13.670334+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 2-0",,,
+2027-01-01T09:46:13.670334+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 8-3",,,
+2027-01-01T09:46:13.670334+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 0-0",,,
+2027-01-01T09:46:13.670334+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,0-0,0.63,0.72,
+2027-01-01T09:46:13.670334+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,1-1,,,
+2027-01-01T09:46:38.091185+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 2-0",0.78,0.79,0.7900
+2027-01-01T09:46:38.091185+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S4,,"12-14, 11-7, 12-10, 9-10",0.38,0.39,0.6300
+2027-01-01T09:46:38.091185+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 6-1",0.97,0.98,0.9700
+2027-01-01T09:46:38.091185+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 3-1",0.64,0.65,0.5300
+2027-01-01T09:46:38.091185+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 6-7",,,
+2027-01-01T09:46:38.091185+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 4-1",,,
+2027-01-01T09:46:38.091185+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 9-4",,,
+2027-01-01T09:46:38.091185+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 0-0",,,
+2027-01-01T09:46:38.091185+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,2-0,0.59,0.74,
+2027-01-01T09:46:38.091185+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,3-1,0.41,0.5,
+2027-01-01T09:46:49.605129+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 3-0",0.85,0.86,0.8400
+2027-01-01T09:46:49.605129+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 0-0",0.38,0.39,0.3800
+2027-01-01T09:46:49.605129+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 7-2",0.96,0.97,0.9800
+2027-01-01T09:46:49.605129+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 4-2",0.64,0.65,0.6400
+2027-01-01T09:46:49.605129+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 6-8",0.33,0.34,0.3300
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 4-2",,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 9-5",,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 0-1",,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,3-1,,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,3-3,0.46,0.55,
+2027-01-01T09:46:49.605129+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:46:49.605129+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T09:46:49.605129+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:46:49.605129+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:46:49.605129+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:46:49.605129+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:46:49.605129+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T09:46:49.605129+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,,,
+2027-01-01T09:46:49.605129+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,,NS,,,,,
+2027-01-01T09:46:49.605129+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
+2027-01-01T09:47:19.377005+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 5-1",0.86,0.87,0.8000
+2027-01-01T09:47:19.377005+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 0-0",,,
+2027-01-01T09:47:19.377005+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 7-4",0.97,0.98,0.9800
+2027-01-01T09:47:19.377005+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 5-2",0.65,0.66,0.6400
+2027-01-01T09:47:19.377005+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S3,,"9-11, 11-3, 7-10",0.27,0.32,0.3000
+2027-01-01T09:47:19.377005+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 5-2",0.65,0.8,0.7400
+2027-01-01T09:47:19.377005+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 0-0",0.75,0.82,0.7400
+2027-01-01T09:47:19.377005+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 3-1",0.89,0.91,0.8100
+2027-01-01T09:47:19.377005+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,6-1,,,
+2027-01-01T09:47:19.377005+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,4-4,,,
+2027-01-01T09:47:31.550257+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 5-1",0.89,0.92,0.8800
+2027-01-01T09:47:31.550257+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 0-0",0.38,0.39,0.3900
+2027-01-01T09:47:31.550257+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 8-4",0.93,0.97,0.9600
+2027-01-01T09:47:31.550257+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 5-3",0.69,0.7,0.6400
+2027-01-01T09:47:31.550257+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 0-0",,,
+2027-01-01T09:47:31.550257+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 6-2",,,
+2027-01-01T09:47:31.550257+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 0-1",,,
+2027-01-01T09:47:31.550257+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 4-1",,,
+2027-01-01T09:47:31.550257+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,6-2,,,
+2027-01-01T09:47:31.550257+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,5-4,,,
+2027-01-01T09:47:50.378019+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 6-2",0.83,0.92,0.9300
+2027-01-01T09:47:50.378019+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 0-0",,,
+2027-01-01T09:47:50.378019+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 8-6",,,
+2027-01-01T09:47:50.378019+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 6-3",0.71,0.72,0.6400
+2027-01-01T09:47:50.378019+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 0-0",,,
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 7-2",0.93,0.94,0.9200
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 1-1",0.75,0.82,0.7500
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 6-2",0.92,0.94,0.9200
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,7-2,,,
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,6-4,0.42,0.5,
+2027-01-01T09:47:50.378019+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:47:50.378019+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T09:47:50.378019+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:47:50.378019+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:47:50.378019+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,,,
+2027-01-01T09:47:50.378019+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:47:50.378019+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:47:50.378019+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,0.6,0.67,0.6600
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.21,0.41,
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.53,0.6,
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,0.41,0.53,0.5600
+2027-01-01T09:47:50.378019+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,,NS,,,,,
+2027-01-01T09:47:50.378019+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
+2027-01-01T09:48:34.508272+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 7-4",0.77,0.78,0.8500
+2027-01-01T09:48:34.508272+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 2-1",0.58,0.59,0.4100
+2027-01-01T09:48:34.508272+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S4,,"9-11, 11-9, 11-8, 9-10",0.59,0.6,0.6000
+2027-01-01T09:48:34.508272+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 10-4",0.78,0.79,0.7900
+2027-01-01T09:48:34.508272+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 0-0",,,
+2027-01-01T09:48:34.508272+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 9-4",,,
+2027-01-01T09:48:34.508272+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 1-3",,,
+2027-01-01T09:48:34.508272+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 7-5",,,
+2027-01-01T09:48:34.508272+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,8-6,0.67,0.75,
+2027-01-01T09:48:34.508272+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,8-6,0.58,0.64,
+2027-01-01T09:48:55.723275+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 8-5",0.78,0.79,0.7900
+2027-01-01T09:48:55.723275+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 4-1",0.62,0.76,0.6700
+2027-01-01T09:48:55.723275+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 0-0",0.59,0.6,0.6000
+2027-01-01T09:48:55.723275+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S3,,"9-11, 11-6, 10-6",0.78,0.79,0.7900
+2027-01-01T09:48:55.723275+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 0-1",,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336618,aec-ttelite-sr78336618,live,2027-01-01T09:30:00Z,Stapor Rafal,Bartosz Czerwinski,True,LIVE,,"7-11, 11-9, 6-11, 11-7, 10-5",,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 1-4",,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 8-6",,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,9-7,0.76,0.8,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,9-7,0.41,0.49,
+2027-01-01T09:48:55.723275+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:48:55.723275+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,0.37,0.38,0.3800
+2027-01-01T09:48:55.723275+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:48:55.723275+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:48:55.723275+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,,,
+2027-01-01T09:48:55.723275+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:48:55.723275+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:48:55.723275+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.21,0.41,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,,,
+2027-01-01T09:48:55.723275+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,,NS,,,0.43,0.64,
+2027-01-01T09:48:55.723275+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
+2027-01-01T09:49:25.677711+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 8-7",,,
+2027-01-01T09:49:25.677711+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 4-3",,,
+2027-01-01T09:49:25.677711+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 0-0",0.59,0.6,0.6000
+2027-01-01T09:49:25.677711+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 0-0",0.78,0.79,0.7900
+2027-01-01T09:49:25.677711+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 1-2",0.21,0.29,0.2300
+2027-01-01T09:49:25.677711+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 2-5",0.66,0.7,0.6100
+2027-01-01T09:49:25.677711+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 10-7",,,
+2027-01-01T09:49:25.677711+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 0-0",,,
+2027-01-01T09:49:25.677711+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,10-9,0.42,0.51,
+2027-01-01T09:49:37.832535+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 9-7",0.93,0.95,0.8300
+2027-01-01T09:49:37.832535+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 5-3",0.73,0.74,0.5400
+2027-01-01T09:49:37.832535+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 0-0",0.59,0.6,0.6000
+2027-01-01T09:49:37.832535+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 0-0",0.78,0.79,0.7900
+2027-01-01T09:49:37.832535+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 2-2",,,
+2027-01-01T09:49:37.832535+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 3-5",,,
+2027-01-01T09:49:37.832535+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 10-7",,,
+2027-01-01T09:49:37.832535+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 0-0",,,
+2027-01-01T09:49:37.832535+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,10-9,0.35,0.56,
+2027-01-01T09:49:49.176101+00:00,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,live,2027-01-01T09:25:00Z,Kobets Vitalii,Rehotun Dmytro,True,S5,,"12-10, 7-11, 11-3, 12-14, 10-7",0.99,,0.9900
+2027-01-01T09:49:49.176101+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 6-3",0.67,0.82,0.7000
+2027-01-01T09:49:49.176101+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 0-0",0.59,0.6,0.6000
+2027-01-01T09:49:49.176101+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 0-0",0.78,0.79,0.7900
+2027-01-01T09:49:49.176101+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 2-3",0.25,0.26,0.2300
+2027-01-01T09:49:49.176101+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 4-6",0.62,0.72,0.7200
+2027-01-01T09:49:49.176101+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 11-8",,,
+2027-01-01T09:49:49.176101+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 1-0",,,
+2027-01-01T09:49:49.176101+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,10-10,,,
+2027-01-01T09:49:59.176214+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 6-3",0.56,0.76,0.6500
+2027-01-01T09:49:59.176214+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 0-0",0.59,0.6,0.5900
+2027-01-01T09:49:59.176214+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 0-0",0.78,0.79,0.7900
+2027-01-01T09:49:59.176214+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 3-3",0.21,0.3,0.2300
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 4-6",0.72,0.75,0.7200
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336622,aec-ttelite-sr78336622,live,2027-01-01T09:35:00Z,Dawid Kotwica,Maciej Sinicki,True,LIVE,,"11-9, 11-5, 6-11, 11-8",0.99,,0.9900
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 2-1",0.8,0.82,0.7900
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,10-11,0.31,0.5,
+2027-01-01T09:49:59.176214+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,,,
+2027-01-01T09:49:59.176214+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,pre,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,False,,,0-0,,,
+2027-01-01T09:49:59.176214+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,,,
+2027-01-01T09:49:59.176214+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,,,
+2027-01-01T09:49:59.176214+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:49:59.176214+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:49:59.176214+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T09:49:59.176214+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,0.6,0.67,0.6600
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.21,0.41,
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.53,0.6,
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,,,
+2027-01-01T09:49:59.176214+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,,NS,,,,,
+2027-01-01T09:49:59.176214+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
+2027-01-01T09:50:18.668358+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 6-4",,,
+2027-01-01T09:50:18.668358+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 0-1",0.55,0.62,0.5900
+2027-01-01T09:50:18.668358+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 0-0",0.78,0.79,0.7800
+2027-01-01T09:50:18.668358+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 4-3",0.32,0.39,0.3100
+2027-01-01T09:50:18.668358+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 5-7",0.61,0.72,0.7200
+2027-01-01T09:50:18.668358+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 2-2",0.78,0.84,0.7900
+2027-01-01T09:50:18.668358+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 0-0",,,
+2027-01-01T09:50:29.315204+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,0-0,0.35,0.36,0.3700
+2027-01-01T09:50:29.315204+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 6-5",0.31,0.54,0.4300
+2027-01-01T09:50:29.315204+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 1-1",0.62,0.7,0.5900
+2027-01-01T09:50:29.315204+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 1-1",0.75,0.82,0.7600
+2027-01-01T09:50:29.315204+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 5-3",,,
+2027-01-01T09:50:29.315204+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 5-7",,,
+2027-01-01T09:50:29.315204+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 3-2",,,
+2027-01-01T09:50:29.315204+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 0-0",,,
+2027-01-01T09:50:39.315348+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,0-1,0.32,0.33,0.3300
+2027-01-01T09:50:39.315348+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 6-6",,,
+2027-01-01T09:50:39.315348+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 2-1",0.75,0.76,0.7200
+2027-01-01T09:50:39.315348+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 1-1",,,
+2027-01-01T09:50:39.315348+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 6-3",0.36,0.37,0.3900
+2027-01-01T09:50:39.315348+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 5-8",0.63,0.66,0.6100
+2027-01-01T09:50:39.315348+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 3-3",,,
+2027-01-01T09:50:39.315348+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 0-0",0.17,0.3,0.3100
+2027-01-01T09:50:49.315450+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,0-2,0.32,0.33,0.3300
+2027-01-01T09:50:49.315450+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 7-6",0.43,0.44,0.4300
+2027-01-01T09:50:49.315450+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 3-1",0.82,0.83,0.7200
+2027-01-01T09:50:49.315450+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 1-2",0.7,0.71,0.7800
+2027-01-01T09:50:49.315450+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 6-4",0.32,0.41,0.3900
+2027-01-01T09:50:49.315450+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 6-8",0.59,0.73,0.6100
+2027-01-01T09:50:49.315450+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 4-3",0.78,0.84,0.7900
+2027-01-01T09:50:49.315450+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 0-1",0.25,0.28,0.3100
+2027-01-01T09:50:59.315596+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,0-2,0.35,0.36,0.3300
+2027-01-01T09:50:59.315596+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 7-7",0.3,0.58,0.3000
+2027-01-01T09:50:59.315596+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 4-1",0.74,0.8,0.7600
+2027-01-01T09:50:59.315596+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 1-3",0.67,0.74,0.6700
+2027-01-01T09:50:59.315596+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 6-4",,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 6-8",,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 4-3",,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 1-1",,,
+2027-01-01T09:50:59.315596+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:50:59.315596+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:50:59.315596+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:50:59.315596+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:50:59.315596+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:50:59.315596+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:50:59.315596+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,,,
+2027-01-01T09:50:59.315596+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,,,
+2027-01-01T09:50:59.315596+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
+2027-01-01T09:51:30.060801+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,2-3,0.33,0.38,0.3600
+2027-01-01T09:51:30.060801+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 7-9",0.09,0.25,0.2500
+2027-01-01T09:51:30.060801+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 4-4",,,
+2027-01-01T09:51:30.060801+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 1-5",0.62,0.63,0.6700
+2027-01-01T09:51:30.060801+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 9-5",0.43,0.44,0.3900
+2027-01-01T09:51:30.060801+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 7-10",0.6,0.62,0.6100
+2027-01-01T09:51:30.060801+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 7-4",,,
+2027-01-01T09:51:30.060801+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 3-1",0.32,0.46,0.3100
+2027-01-01T09:51:52.632667+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,3-5,0.34,0.35,0.3200
+2027-01-01T09:51:52.632667+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 9-9",0.43,0.44,0.4300
+2027-01-01T09:51:52.632667+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 5-4",0.77,0.78,0.5900
+2027-01-01T09:51:52.632667+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 2-5",0.65,0.72,0.6800
+2027-01-01T09:51:52.632667+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 9-7",0.34,0.45,0.3900
+2027-01-01T09:51:52.632667+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 0-0",0.51,0.56,0.6100
+2027-01-01T09:51:52.632667+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 8-5",0.86,0.92,0.8800
+2027-01-01T09:51:52.632667+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 5-1",0.36,0.49,0.3100
+2027-01-01T09:52:02.632808+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,4-5,,,
+2027-01-01T09:52:02.632808+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 9-9",,,
+2027-01-01T09:52:02.632808+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 6-4",,,
+2027-01-01T09:52:02.632808+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 3-5",,,
+2027-01-01T09:52:02.632808+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 9-7",0.43,0.47,0.3900
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 0-0",,,
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 8-6",0.77,0.87,0.8800
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 5-1",0.36,0.49,0.3100
+2027-01-01T09:52:02.632808+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:52:02.632808+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:52:02.632808+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:52:02.632808+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:52:02.632808+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:52:02.632808+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:52:02.632808+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.21,0.41,
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.53,0.59,
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,0.42,0.53,0.5600
+2027-01-01T09:52:02.632808+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.43,0.64,
+2027-01-01T09:52:02.632808+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,,,
+2027-01-01T09:52:41.355142+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,4-9,,,
+2027-01-01T09:52:41.355142+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 10-10",0.21,0.22,0.2200
+2027-01-01T09:52:41.355142+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 7-6",0.71,0.9,0.5900
+2027-01-01T09:52:41.355142+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 4-8",0.61,0.62,0.5800
+2027-01-01T09:52:41.355142+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 10-8",0.32,0.4,0.3900
+2027-01-01T09:52:41.355142+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 0-2",0.31,0.41,0.3600
+2027-01-01T09:52:41.355142+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 9-8",,,
+2027-01-01T09:52:41.355142+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 7-3",,,
+2027-01-01T09:52:56.654876+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S1,,5-9,,,
+2027-01-01T09:52:56.654876+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 10-11",,,
+2027-01-01T09:52:56.654876+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 9-6",,,
+2027-01-01T09:52:56.654876+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 5-8",,,
+2027-01-01T09:52:56.654876+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S4,,"9-11, 11-3, 7-11, 10-9",0.46,0.47,0.3900
+2027-01-01T09:52:56.654876+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 0-3",0.26,0.41,0.3100
+2027-01-01T09:52:56.654876+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 9-9",0.77,0.92,0.8800
+2027-01-01T09:52:56.654876+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 8-3",0.41,0.52,0.3100
+2027-01-01T09:53:18.071518+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 0-0",0.21,0.22,0.2200
+2027-01-01T09:53:18.071518+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 11-12",0.05,0.42,0.4300
+2027-01-01T09:53:18.071518+00:00,setkameua-kiiser-levmyh-2027-01-01,aec-setkameua-kiiser-levmyh-2027-01-01,live,2027-01-01T09:30:00Z,Kiilo Serhii,Levytskyi Myhailo,True,S5,,"9-11, 11-9, 11-8, 9-11, 9-7",0.94,0.98,0.9500
+2027-01-01T09:53:18.071518+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 6-8",0.65,0.66,0.6500
+2027-01-01T09:53:18.071518+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 0-0",0.46,0.47,0.3900
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 2-3",0.35,0.5,0.5000
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-10",,,
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 8-3",,,
+2027-01-01T09:53:18.071518+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:53:18.071518+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:53:18.071518+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:53:18.071518+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:53:18.071518+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:53:18.071518+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T09:53:18.071518+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,0.67,0.68,0.7000
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,,,
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,,,
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,,,
+2027-01-01T09:53:18.071518+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.43,0.63,
+2027-01-01T09:53:18.071518+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,,,0-0,0.35,0.61,
+2027-01-01T09:53:37.594194+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 0-0",,,
+2027-01-01T09:53:37.594194+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 11-12",,,
+2027-01-01T09:53:37.594194+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 6-8",,,
+2027-01-01T09:53:37.594194+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 0-0",,,
+2027-01-01T09:53:37.594194+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 2-4",0.21,0.24,0.2600
+2027-01-01T09:53:37.594194+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-11",0.58,0.59,0.5800
+2027-01-01T09:53:37.594194+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 10-3",0.47,0.52,0.3100
+2027-01-01T09:53:49.056511+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 0-0",,,
+2027-01-01T09:53:49.056511+00:00,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,live,2027-01-01T09:25:00Z,Senyk Mykhailo,Dunas Volodymyr,True,S5,,"12-14, 11-7, 12-10, 9-11, 11-12",,,
+2027-01-01T09:53:49.056511+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 6-8",,,
+2027-01-01T09:53:49.056511+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 0-0",,,
+2027-01-01T09:53:49.056511+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 2-5",0.2,0.31,0.2600
+2027-01-01T09:53:49.056511+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 0-0",0.54,0.64,0.6000
+2027-01-01T09:53:49.056511+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 10-4",0.48,0.51,0.3100
+2027-01-01T09:54:00.519290+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 0-0",0.21,0.22,0.2200
+2027-01-01T09:54:00.519290+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 6-8",0.61,0.71,0.6100
+2027-01-01T09:54:00.519290+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 0-0",0.4,0.54,0.4000
+2027-01-01T09:54:00.519290+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 2-5",0.2,0.31,0.2600
+2027-01-01T09:54:00.519290+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 0-0",,,
+2027-01-01T09:54:00.519290+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 10-4",,,
+2027-01-01T09:54:10.593697+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 0-0",0.21,0.22,0.2200
+2027-01-01T09:54:10.593697+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 6-8",0.61,0.71,0.6100
+2027-01-01T09:54:10.593697+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 0-0",0.52,0.59,0.5500
+2027-01-01T09:54:10.593697+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 2-5",0.29,0.32,0.2600
+2027-01-01T09:54:10.593697+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 1-0",,,
+2027-01-01T09:54:10.593697+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 0-0",,,
+2027-01-01T09:54:20.593836+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 0-0",0.23,0.24,0.2200
+2027-01-01T09:54:20.593836+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 6-8",0.6,0.61,0.6100
+2027-01-01T09:54:20.593836+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 1-0",0.63,0.64,0.5500
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 3-5",0.24,0.39,0.2600
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 1-0",,,
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 0-0",,,
+2027-01-01T09:54:20.593836+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.36,0.37,0.3700
+2027-01-01T09:54:20.593836+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:54:20.593836+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,pre,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,False,,,0-0,0.57,0.58,0.5800
+2027-01-01T09:54:20.593836+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,pre,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,False,,,0-0,0.79,0.8,0.7900
+2027-01-01T09:54:20.593836+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:54:20.593836+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:54:20.593836+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.35,0.41,
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.53,0.59,
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,,,
+2027-01-01T09:54:20.593836+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.43,0.63,
+2027-01-01T09:54:20.593836+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,pre,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,False,ENDED,,0-0,,,
+2027-01-01T09:54:52.341447+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 3-0",0.27,0.29,0.2900
+2027-01-01T09:54:52.341447+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 8-9",0.78,0.79,0.8000
+2027-01-01T09:54:52.341447+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 3-1",0.57,0.73,0.7300
+2027-01-01T09:54:52.341447+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 5-5",0.27,0.29,0.3100
+2027-01-01T09:54:52.341447+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 5-0",0.77,0.82,0.6000
+2027-01-01T09:54:52.341447+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 1-1",0.41,0.47,0.3100
+2027-01-01T09:55:08.670213+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 3-1",0.28,0.29,0.2900
+2027-01-01T09:55:08.670213+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 9-9",0.8,0.91,0.8900
+2027-01-01T09:55:08.670213+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 3-2",0.49,0.66,0.5300
+2027-01-01T09:55:08.670213+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 5-7",0.36,0.38,0.3500
+2027-01-01T09:55:08.670213+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 6-0",,,
+2027-01-01T09:55:08.670213+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 1-3",,,
+2027-01-01T09:55:18.670350+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 4-1",,,
+2027-01-01T09:55:18.670350+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 10-9",0.77,0.78,0.7800
+2027-01-01T09:55:18.670350+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 3-2",0.46,0.47,0.4600
+2027-01-01T09:55:18.670350+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 6-7",0.22,0.25,0.2600
+2027-01-01T09:55:18.670350+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 7-0",0.81,0.82,0.6000
+2027-01-01T09:55:18.670350+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 1-3",0.31,0.47,0.3100
+2027-01-01T09:55:33.127753+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 5-2",0.32,0.33,0.3000
+2027-01-01T09:55:33.127753+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 10-10",0.88,0.89,0.8800
+2027-01-01T09:55:33.127753+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 3-3",0.37,0.38,0.4600
+2027-01-01T09:55:33.127753+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,0-0,0.67,0.7,0.7100
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 7-8",0.2,0.77,0.2600
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 7-1",,,
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 2-3",,,
+2027-01-01T09:55:33.127753+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,,,
+2027-01-01T09:55:33.127753+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:55:33.127753+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:55:33.127753+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:55:33.127753+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,0.62,0.66,0.6600
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.35,0.41,0.3500
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.65,0.67,0.6300
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,0.42,0.53,0.5600
+2027-01-01T09:55:33.127753+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.44,0.62,
+2027-01-01T09:55:56.904165+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 8-2",,,
+2027-01-01T09:55:56.904165+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 11-11",,,
+2027-01-01T09:55:56.904165+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 4-4",,,
+2027-01-01T09:55:56.904165+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,1-1,,,
+2027-01-01T09:55:56.904165+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,1-0,0.77,0.78,0.8000
+2027-01-01T09:55:56.904165+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 7-9",0.11,0.52,0.4200
+2027-01-01T09:55:56.904165+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 9-2",,,
+2027-01-01T09:55:56.904165+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 2-4",0.28,0.61,0.3100
+2027-01-01T09:55:56.904165+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,1-0,0.02,0.98,
+2027-01-01T09:56:18.244575+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S2,,"5-11, 10-2",0.38,0.39,0.3900
+2027-01-01T09:56:18.244575+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 12-11",0.77,0.78,0.7800
+2027-01-01T09:56:18.244575+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 5-4",0.68,0.69,0.6900
+2027-01-01T09:56:18.244575+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,4-1,0.72,0.73,0.7200
+2027-01-01T09:56:18.244575+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,1-3,,,
+2027-01-01T09:56:18.244575+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 9-9",,,
+2027-01-01T09:56:18.244575+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 9-3",,,
+2027-01-01T09:56:18.244575+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 3-5",,,
+2027-01-01T09:56:18.244575+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,3-0,0.02,0.98,
+2027-01-01T09:56:32.610101+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 0-0",0.39,0.4,0.3900
+2027-01-01T09:56:32.610101+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 12-12",0.88,0.89,0.7800
+2027-01-01T09:56:32.610101+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 6-4",0.61,0.78,0.6100
+2027-01-01T09:56:32.610101+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,4-2,0.74,0.75,0.7300
+2027-01-01T09:56:32.610101+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,1-4,,,
+2027-01-01T09:56:32.610101+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 9-10",,,
+2027-01-01T09:56:32.610101+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 10-4",,,
+2027-01-01T09:56:32.610101+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 3-6",,,
+2027-01-01T09:56:32.610101+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,4-0,0.02,0.98,
+2027-01-01T09:56:43.956575+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 0-0",0.39,0.4,0.4000
+2027-01-01T09:56:43.956575+00:00,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,live,2027-01-01T09:35:00Z,Pohonov Oleksandr,Krokhmal Vitalii,True,S4,,"9-11, 11-6, 11-6, 13-12",0.88,0.89,0.7800
+2027-01-01T09:56:43.956575+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 7-4",0.75,0.83,0.7500
+2027-01-01T09:56:43.956575+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,5-2,0.77,0.78,0.7700
+2027-01-01T09:56:43.956575+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,2-4,,,
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336620,aec-ttelite-sr78336620,live,2027-01-01T09:35:00Z,Pawel Kurek,Schaniel Krzysztof,True,LIVE,,"7-11, 11-7, 11-5, 8-11, 9-10",,,
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 0-0",,,
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 3-6",,,
+2027-01-01T09:56:43.956575+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,4-0,0.64,0.73,
+2027-01-01T09:56:43.956575+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,,,
+2027-01-01T09:56:43.956575+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,,,
+2027-01-01T09:56:43.956575+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:56:43.956575+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:56:43.956575+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,0.67,0.68,0.7000
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,0.62,0.66,0.6600
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.35,0.41,0.3500
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.65,0.67,0.6500
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,0.42,0.53,0.5600
+2027-01-01T09:56:43.956575+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.44,0.62,
+2027-01-01T09:57:09.945785+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 0-0",,,
+2027-01-01T09:57:09.945785+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 7-5",,,
+2027-01-01T09:57:09.945785+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,7-2,,,
+2027-01-01T09:57:09.945785+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,3-5,,,
+2027-01-01T09:57:09.945785+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 0-0",0.76,0.84,0.8400
+2027-01-01T09:57:09.945785+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 5-7",0.27,0.45,0.3100
+2027-01-01T09:57:09.945785+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,6-0,0.62,0.71,
+2027-01-01T09:57:21.615960+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 0-0",0.37,0.43,0.3900
+2027-01-01T09:57:21.615960+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 8-5",0.75,0.76,0.7600
+2027-01-01T09:57:21.615960+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,8-2,0.79,0.8,0.7800
+2027-01-01T09:57:21.615960+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,3-5,0.77,0.78,0.7500
+2027-01-01T09:57:21.615960+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 0-1",,,
+2027-01-01T09:57:21.615960+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 5-7",,,
+2027-01-01T09:57:21.615960+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,6-1,,,
+2027-01-01T09:57:40.930678+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 0-1",0.31,0.32,0.3100
+2027-01-01T09:57:40.930678+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 8-6",0.63,0.64,0.6500
+2027-01-01T09:57:40.930678+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,8-5,0.74,0.75,0.7700
+2027-01-01T09:57:40.930678+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,4-5,0.8,0.81,0.7900
+2027-01-01T09:57:40.930678+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 0-1",0.81,0.84,0.8400
+2027-01-01T09:57:40.930678+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 6-7",0.5,0.51,0.3100
+2027-01-01T09:57:40.930678+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,6-2,0.63,0.71,
+2027-01-01T09:57:50.930823+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 0-2",,,
+2027-01-01T09:57:50.930823+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 8-7",,,
+2027-01-01T09:57:50.930823+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,8-6,,,
+2027-01-01T09:57:50.930823+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,5-5,,,
+2027-01-01T09:57:50.930823+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 1-1",0.87,0.92,0.8400
+2027-01-01T09:57:50.930823+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 7-7",0.38,0.45,0.3100
+2027-01-01T09:57:50.930823+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,7-2,0.61,0.73,
+2027-01-01T09:57:50.930823+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,,,
+2027-01-01T09:57:50.930823+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,,,
+2027-01-01T09:57:50.930823+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,,,
+2027-01-01T09:57:50.930823+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T09:57:50.930823+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,0.67,0.68,0.7000
+2027-01-01T09:57:50.930823+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:57:50.930823+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,0.35,0.41,0.3500
+2027-01-01T09:57:50.930823+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,0.58,0.61,0.6400
+2027-01-01T09:57:50.930823+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,,,
+2027-01-01T09:57:50.930823+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,,,
+2027-01-01T09:58:23.598641+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 1-3",,,
+2027-01-01T09:58:23.598641+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 9-7",0.91,0.92,0.9200
+2027-01-01T09:58:23.598641+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,9-7,,,
+2027-01-01T09:58:23.598641+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,6-6,0.8,0.81,0.8300
+2027-01-01T09:58:23.598641+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 3-2",0.81,0.84,0.8400
+2027-01-01T09:58:23.598641+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 8-8",0.42,0.62,0.3100
+2027-01-01T09:58:23.598641+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,7-5,,,
+2027-01-01T09:58:35.692783+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 1-4",,,
+2027-01-01T09:58:35.692783+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 10-7",,,
+2027-01-01T09:58:35.692783+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,10-7,,,
+2027-01-01T09:58:35.692783+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,6-6,,,
+2027-01-01T09:58:35.692783+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 3-3",0.85,0.88,0.8400
+2027-01-01T09:58:35.692783+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 8-9",0.26,0.34,0.3100
+2027-01-01T09:58:35.692783+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,7-6,0.55,0.63,
+2027-01-01T09:58:45.692895+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 1-5",0.25,0.26,0.2500
+2027-01-01T09:58:45.692895+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 10-8",0.74,0.97,0.8400
+2027-01-01T09:58:45.692895+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S1,,10-8,,,
+2027-01-01T09:58:45.692895+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,6-6,0.83,0.84,0.8200
+2027-01-01T09:58:45.692895+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 4-3",,,
+2027-01-01T09:58:45.692895+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 8-9",,,
+2027-01-01T09:58:45.692895+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,8-6,,,
+2027-01-01T09:58:55.693043+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 2-5",,,
+2027-01-01T09:58:55.693043+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 10-8",0.72,0.73,0.7200
+2027-01-01T09:58:55.693043+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 0-0",0.8,0.81,0.8100
+2027-01-01T09:58:55.693043+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,7-6,,,
+2027-01-01T09:58:55.693043+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 4-3",,,
+2027-01-01T09:58:55.693043+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 8-10",,,
+2027-01-01T09:58:55.693043+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,8-6,0.56,0.69,
+2027-01-01T09:58:55.693043+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,pre,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,False,,,0-0,0.32,0.34,0.3300
+2027-01-01T09:58:55.693043+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,pre,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,False,,,0-0,0.46,0.47,0.4700
+2027-01-01T09:58:55.693043+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,pre,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,False,,,0-0,0.09,0.11,0.1300
+2027-01-01T09:58:55.693043+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T09:58:55.693043+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T09:58:55.693043+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,pre,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,False,,,0-0,,,
+2027-01-01T09:58:55.693043+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,pre,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,False,,,0-0,,,
+2027-01-01T09:58:55.693043+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,pre,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,False,,,0-0,,,
+2027-01-01T09:58:55.693043+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,pre,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,False,,,0-0,0.35,0.6,0.5600
+2027-01-01T09:58:55.693043+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.44,0.57,
+2027-01-01T09:59:21.576741+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 2-7",0.18,0.19,0.1900
+2027-01-01T09:59:21.576741+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 10-10",0.72,0.73,0.7000
+2027-01-01T09:59:21.576741+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 0-0",0.8,0.81,0.8100
+2027-01-01T09:59:21.576741+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,8-7,0.79,0.8,0.7900
+2027-01-01T09:59:21.576741+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 5-5",0.77,0.88,0.8300
+2027-01-01T09:59:21.576741+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-10",0.23,0.28,0.3100
+2027-01-01T09:59:21.576741+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,9-6,0.64,0.73,
+2027-01-01T09:59:31.576884+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 2-8",,,
+2027-01-01T09:59:31.576884+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 11-10",,,
+2027-01-01T09:59:31.576884+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 0-0",,,
+2027-01-01T09:59:31.576884+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,8-8,,,
+2027-01-01T09:59:31.576884+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 5-6",0.77,0.88,0.8300
+2027-01-01T09:59:31.576884+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 0-0",0.21,0.27,0.3100
+2027-01-01T09:59:31.576884+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,10-6,0.66,0.75,
+2027-01-01T09:59:52.555451+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 5-8",0.19,0.2,0.2200
+2027-01-01T09:59:52.555451+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 11-11",0.25,0.49,0.5000
+2027-01-01T09:59:52.555451+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 0-0",0.83,0.84,0.8100
+2027-01-01T09:59:52.555451+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S1,,8-10,0.61,0.62,0.6300
+2027-01-01T09:59:52.555451+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 7-6",,,
+2027-01-01T09:59:52.555451+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 0-0",,,
+2027-01-01T09:59:52.555451+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 0-0",,,
+2027-01-01T10:00:02.555593+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 5-9",0.18,0.2,0.2200
+2027-01-01T10:00:02.555593+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 11-11",0.22,0.23,0.2300
+2027-01-01T10:00:02.555593+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 1-0",0.86,0.87,0.8400
+2027-01-01T10:00:02.555593+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 0-0",0.61,0.62,0.6300
+2027-01-01T10:00:02.555593+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 7-6",0.91,0.94,0.9200
+2027-01-01T10:00:02.555593+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 0-0",,,
+2027-01-01T10:00:02.555593+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 0-0",,,
+2027-01-01T10:00:02.555593+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,0.27,0.28,0.2900
+2027-01-01T10:00:02.555593+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T10:00:02.555593+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,0.62,0.64,0.6400
+2027-01-01T10:00:02.555593+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.44,0.56,
+2027-01-01T10:00:02.555593+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,,NS,,,,,
+2027-01-01T10:00:02.555593+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,,NS,,,,,
+2027-01-01T10:00:21.629042+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 6-9",,,
+2027-01-01T10:00:21.629042+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 11-12",0.47,0.48,0.4800
+2027-01-01T10:00:21.629042+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 2-1",,,
+2027-01-01T10:00:21.629042+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 0-0",,,
+2027-01-01T10:00:21.629042+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 9-6",0.94,0.98,0.9700
+2027-01-01T10:00:21.629042+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 1-1",,,
+2027-01-01T10:00:21.629042+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 0-0",0.67,0.74,
+2027-01-01T10:00:33.607754+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 7-9",,,
+2027-01-01T10:00:33.607754+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,0-0,,,
+2027-01-01T10:00:33.607754+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 12-12",,,
+2027-01-01T10:00:33.607754+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 3-1",,,
+2027-01-01T10:00:33.607754+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 0-0",0.61,0.62,0.6100
+2027-01-01T10:00:33.607754+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 9-7",0.94,0.97,0.9800
+2027-01-01T10:00:33.607754+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 2-1",0.2,0.27,0.3100
+2027-01-01T10:00:33.607754+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 0-1",0.62,0.79,
+2027-01-01T10:00:45.025703+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 8-9",,,
+2027-01-01T10:00:45.025703+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,0-1,,,
+2027-01-01T10:00:45.025703+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 12-12",,,
+2027-01-01T10:00:45.025703+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 3-1",,,
+2027-01-01T10:00:45.025703+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 0-0",0.61,0.62,0.6100
+2027-01-01T10:00:45.025703+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 10-7",0.99,,0.9900
+2027-01-01T10:00:45.025703+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 2-1",0.17,0.33,0.3100
+2027-01-01T10:00:45.025703+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,0-0,0.6,0.68,0.6600
+2027-01-01T10:00:45.025703+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 1-1",0.58,0.71,
+2027-01-01T10:00:59.331849+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S3,,"5-11, 11-2, 8-10",,,
+2027-01-01T10:00:59.331849+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,0-2,,,
+2027-01-01T10:00:59.331849+00:00,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,live,2027-01-01T09:35:00Z,Ishchuk Vadym,Holoborodko Evhenii,True,S5,,"9-11, 11-3, 7-11, 11-9, 12-13",,,
+2027-01-01T10:00:59.331849+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 3-2",,,
+2027-01-01T10:00:59.331849+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 0-0",0.64,0.65,0.6200
+2027-01-01T10:00:59.331849+00:00,ttelite-sr78336624,aec-ttelite-sr78336624,live,2027-01-01T09:45:00Z,Lukasz Bernacki,Jakub Michalski,True,LIVE,,"11-7, 10-12, 11-4, 11-8",,,
+2027-01-01T10:00:59.331849+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 2-2",,,
+2027-01-01T10:00:59.331849+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,0-1,0.64,0.66,0.6600
+2027-01-01T10:00:59.331849+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 1-2",0.64,0.68,
+2027-01-01T10:01:20.287386+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,0-0,0.34,0.35,0.3500
+2027-01-01T10:01:20.287386+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 0-0",0.17,0.18,0.1900
+2027-01-01T10:01:20.287386+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,2-3,0.48,0.49,0.4300
+2027-01-01T10:01:20.287386+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 3-4",0.73,0.74,0.7400
+2027-01-01T10:01:20.287386+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 1-0",,,
+2027-01-01T10:01:20.287386+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 4-2",,,
+2027-01-01T10:01:20.287386+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,1-2,,,
+2027-01-01T10:01:20.287386+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,1-0,,,
+2027-01-01T10:01:20.287386+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,0-1,0.56,0.69,0.6400
+2027-01-01T10:01:20.287386+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 2-3",0.73,0.77,
+2027-01-01T10:01:20.287386+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,,,
+2027-01-01T10:01:20.287386+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,,,
+2027-01-01T10:01:20.287386+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,,,
+2027-01-01T10:01:20.287386+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,,,
+2027-01-01T10:01:20.287386+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,,NS,,,0.2,0.32,
+2027-01-01T10:01:20.287386+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,,NS,,,0.52,0.68,0.6700
+2027-01-01T10:01:42.857108+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,1-1,0.31,0.32,0.3200
+2027-01-01T10:01:42.857108+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 0-0",0.17,0.18,0.1800
+2027-01-01T10:01:42.857108+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,4-3,0.49,0.5,0.4900
+2027-01-01T10:01:42.857108+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 3-6",0.71,0.72,0.7000
+2027-01-01T10:01:42.857108+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 1-1",,,
+2027-01-01T10:01:42.857108+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,0-0,,,
+2027-01-01T10:01:42.857108+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 5-3",,,
+2027-01-01T10:01:42.857108+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,1-4,,,
+2027-01-01T10:01:42.857108+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,1-2,0.19,0.26,0.3500
+2027-01-01T10:01:42.857108+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,3-0,0.59,0.71,0.6400
+2027-01-01T10:01:42.857108+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 4-3",0.72,0.8,
+2027-01-01T10:02:07.063752+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,1-2,0.31,0.32,0.2900
+2027-01-01T10:02:07.063752+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 0-0",0.17,0.18,0.1800
+2027-01-01T10:02:07.063752+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,6-4,0.54,0.55,0.5700
+2027-01-01T10:02:07.063752+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 5-6",0.78,0.79,0.7500
+2027-01-01T10:02:07.063752+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 1-3",0.48,0.53,0.4800
+2027-01-01T10:02:07.063752+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,2-1,,,
+2027-01-01T10:02:07.063752+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 6-4",,,
+2027-01-01T10:02:07.063752+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,1-6,,,
+2027-01-01T10:02:07.063752+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,1-4,,,
+2027-01-01T10:02:07.063752+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,5-2,0.6,0.73,0.6400
+2027-01-01T10:02:07.063752+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,1-1,0.44,0.51,0.5600
+2027-01-01T10:02:07.063752+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 5-4",0.61,0.7,
+2027-01-01T10:02:21.561333+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,2-2,0.31,0.32,0.3200
+2027-01-01T10:02:21.561333+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 0-0",0.15,0.2,0.1800
+2027-01-01T10:02:21.561333+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,6-5,0.49,0.5,0.4900
+2027-01-01T10:02:21.561333+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 6-6",0.74,0.75,0.7800
+2027-01-01T10:02:21.561333+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 2-3",,,
+2027-01-01T10:02:21.561333+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,3-1,,,
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 6-4",,,
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,1-6,,,
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,2-4,,,
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,5-2,,,
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,2-1,,,
+2027-01-01T10:02:21.561333+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 5-6",,,
+2027-01-01T10:02:21.561333+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,0.27,0.28,0.2900
+2027-01-01T10:02:21.561333+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T10:02:21.561333+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,0.62,0.63,0.6400
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.44,0.56,
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,,NS,,,0.2,0.32,
+2027-01-01T10:02:21.561333+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,,NS,,,0.52,0.68,0.6700
+2027-01-01T10:02:41.024124+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,4-3,,,
+2027-01-01T10:02:41.024124+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 0-0",,,
+2027-01-01T10:02:41.024124+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,6-7,,,
+2027-01-01T10:02:41.024124+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 6-7",,,
+2027-01-01T10:02:41.024124+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 2-4",,,
+2027-01-01T10:02:41.024124+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,3-3,,,
+2027-01-01T10:02:41.024124+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 6-5",,,
+2027-01-01T10:02:41.024124+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,3-6,,,
+2027-01-01T10:02:41.024124+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,4-5,0.21,0.38,0.3500
+2027-01-01T10:02:41.024124+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,5-3,0.44,0.52,0.6400
+2027-01-01T10:02:41.024124+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,3-2,0.5,0.54,0.5600
+2027-01-01T10:02:41.024124+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 6-6",0.72,0.81,
+2027-01-01T10:03:19.188281+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,6-5,0.33,0.34,0.3700
+2027-01-01T10:03:19.188281+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 3-0",0.27,0.33,0.2800
+2027-01-01T10:03:19.188281+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,8-9,0.42,0.43,0.4400
+2027-01-01T10:03:19.188281+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 7-9",0.64,0.65,0.6800
+2027-01-01T10:03:19.188281+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 4-4",0.58,0.59,0.5800
+2027-01-01T10:03:19.188281+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,6-5,,,
+2027-01-01T10:03:19.188281+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 8-6",,,
+2027-01-01T10:03:19.188281+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,5-7,,,
+2027-01-01T10:03:19.188281+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,6-6,,,
+2027-01-01T10:03:19.188281+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,7-6,0.58,0.71,0.6400
+2027-01-01T10:03:19.188281+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,5-3,0.44,0.61,0.5600
+2027-01-01T10:03:19.188281+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 9-7",0.73,0.82,
+2027-01-01T10:03:33.579311+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,7-6,0.37,0.38,0.3400
+2027-01-01T10:03:33.579311+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 3-1",0.23,0.24,0.2800
+2027-01-01T10:03:33.579311+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,9-9,0.57,0.58,0.5600
+2027-01-01T10:03:33.579311+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S2,,"11-8, 7-10",0.62,0.63,0.6400
+2027-01-01T10:03:33.579311+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 4-5",,,
+2027-01-01T10:03:33.579311+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,7-5,,,
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 9-6",,,
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,5-7,,,
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,6-6,,,
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,8-6,,,
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,5-4,0.38,0.56,0.5600
+2027-01-01T10:03:33.579311+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 9-8",0.67,0.76,
+2027-01-01T10:03:33.579311+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,0.27,0.28,0.2900
+2027-01-01T10:03:33.579311+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T10:03:33.579311+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,0.62,0.63,0.6400
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.44,0.56,
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,,NS,,,,,
+2027-01-01T10:03:33.579311+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,,NS,,,,,
+2027-01-01T10:04:07.561681+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S1,,10-6,,,
+2027-01-01T10:04:07.561681+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 5-2",0.35,0.36,0.2800
+2027-01-01T10:04:07.561681+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,11-10,0.49,0.5,0.5000
+2027-01-01T10:04:07.561681+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 0-0",0.62,0.63,0.6200
+2027-01-01T10:04:07.561681+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 4-6",0.52,0.53,0.5200
+2027-01-01T10:04:07.561681+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,8-8,,,
+2027-01-01T10:04:07.561681+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 9-9",,,
+2027-01-01T10:04:07.561681+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,6-9,,,
+2027-01-01T10:04:07.561681+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,8-7,0.34,0.52,0.3500
+2027-01-01T10:04:07.561681+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,9-9,0.56,0.72,0.4600
+2027-01-01T10:04:07.561681+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,6-6,0.39,0.42,0.5600
+2027-01-01T10:04:07.561681+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 9-10",0.56,0.85,
+2027-01-01T10:04:30.661453+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 0-0",0.51,0.52,0.4800
+2027-01-01T10:04:30.661453+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 7-2",0.37,0.4,0.2800
+2027-01-01T10:04:30.661453+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S1,,12-11,0.57,0.58,0.5700
+2027-01-01T10:04:30.661453+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 0-0",0.62,0.63,0.6200
+2027-01-01T10:04:30.661453+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 6-6",,,
+2027-01-01T10:04:30.661453+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S1,,9-10,,,
+2027-01-01T10:04:30.661453+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 10-9",,,
+2027-01-01T10:04:30.661453+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 0-0",,,
+2027-01-01T10:04:30.661453+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,9-8,0.44,0.47,0.3500
+2027-01-01T10:04:30.661453+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,10-10,,,
+2027-01-01T10:04:30.661453+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,7-8,0.31,0.37,0.5600
+2027-01-01T10:04:30.661453+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-11",,,
+2027-01-01T10:04:49.592808+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 0-0",0.51,0.52,0.4800
+2027-01-01T10:04:49.592808+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 8-2",0.42,0.43,0.4200
+2027-01-01T10:04:49.592808+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 0-0",,,
+2027-01-01T10:04:49.592808+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 0-1",0.53,0.6,0.5800
+2027-01-01T10:04:49.592808+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 7-7",0.57,0.58,0.5900
+2027-01-01T10:04:49.592808+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S2,,"9-11, 0-0",0.05,0.06,0.0600
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336626,aec-ttelite-sr78336626,live,2027-01-01T09:45:00Z,Piotr Goniowski,Yurij Fomin,True,LIVE,,"10-12, 11-4, 9-11, 10-10",0.11,0.15,0.1400
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 0-0",,,
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,10-9,,,
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,11-11,,,
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,7-10,,,
+2027-01-01T10:04:49.592808+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 0-0",,,
+2027-01-01T10:04:49.592808+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,0.27,0.28,0.2900
+2027-01-01T10:04:49.592808+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,pre,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,False,,,0-0,0.49,0.5,0.4500
+2027-01-01T10:04:49.592808+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,pre,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,False,,,0-0,0.62,0.63,0.6400
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,pre,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,False,,,0-0,0.17,0.83,
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,False,,,0-0,,,
+2027-01-01T10:04:49.592808+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,False,,,0-0,,,
+2027-01-01T10:05:23.675047+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 0-0",,,
+2027-01-01T10:05:23.675047+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S4,,"5-11, 11-2, 9-11, 10-3",,,
+2027-01-01T10:05:23.675047+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 0-0",,,
+2027-01-01T10:05:23.675047+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 3-1",,,
+2027-01-01T10:05:23.675047+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S2,,"8-11, 9-7",0.73,0.75,0.7300
+2027-01-01T10:05:23.675047+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S2,,"9-11, 0-0",0.04,0.06,0.0500
+2027-01-01T10:05:23.675047+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S1,,0-0,0.69,0.7,0.6700
+2027-01-01T10:05:23.675047+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 1-1",0.51,0.55,0.4800
+2027-01-01T10:05:23.675047+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,11-11,0.32,0.57,0.3700
+2027-01-01T10:05:23.675047+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,12-13,0.33,0.37,0.3400
+2027-01-01T10:05:23.675047+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 0-0",0.24,0.3,0.5600
+2027-01-01T10:05:23.675047+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 0-0",0.46,0.55,
+2027-01-01T10:05:57.363754+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 1-2",0.53,0.54,0.5100
+2027-01-01T10:05:57.363754+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 0-0",0.43,0.44,0.4400
+2027-01-01T10:05:57.363754+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 1-1",0.65,0.66,0.6500
+2027-01-01T10:05:57.363754+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 4-2",0.65,0.66,0.7400
+2027-01-01T10:05:57.363754+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 0-0",0.75,0.76,0.7600
+2027-01-01T10:05:57.363754+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S2,,"9-11, 1-1",,,
+2027-01-01T10:05:57.363754+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,0-0,,,
+2027-01-01T10:05:57.363754+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S1,,3-1,,,
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 4-1",,,
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 0-0",0.44,0.6,0.3700
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 0-1",0.36,0.38,0.3600
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 0-1",0.25,0.3,0.5600
+2027-01-01T10:05:57.363754+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 2-0",0.58,0.7,0.5100
+2027-01-01T10:05:57.363754+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,,,
+2027-01-01T10:05:57.363754+00:00,setkameua-rehdmy-usdan-2027-01-01,aec-setkameua-rehdmy-usdan-2027-01-01,pre,2027-01-01T10:25:00Z,Rehotun Dmytro,Us Danylo,False,,,0-0,,,
+2027-01-01T10:05:57.363754+00:00,setkameua-senmyk-bolole-2027-01-01,aec-setkameua-senmyk-bolole-2027-01-01,pre,2027-01-01T10:25:00Z,Senyk Mykhailo,Bolnyh Oleksandr,False,,,0-0,,,
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,False,,,0-0,,,
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,False,,,0-0,0.58,0.67,0.6700
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336642,aec-ttelite-sr78336642,pre,2027-01-01T10:25:00Z,Adam Ruszkiewicz,Schaniel Krzysztof,,NS,,,0.46,0.54,0.5600
+2027-01-01T10:05:57.363754+00:00,ttelite-sr78336644,aec-ttelite-sr78336644,pre,2027-01-01T10:25:00Z,Piotr Strus,Maciej Sinicki,,NS,,,0.23,0.32,
+2027-01-01T10:05:57.363754+00:00,ttcup-sr78341852,aec-ttcup-sr78341852,pre,2027-01-01T10:25:00Z,Robert Jamrich,Jonas Kulveit,,NS,,,0.32,0.58,
+2027-01-01T10:06:22.616578+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 2-4",0.46,0.47,0.4800
+2027-01-01T10:06:22.616578+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 0-0",0.43,0.44,0.4300
+2027-01-01T10:06:22.616578+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 1-4",0.59,0.6,0.5800
+2027-01-01T10:06:22.616578+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 4-4",0.65,0.66,0.7400
+2027-01-01T10:06:22.616578+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 0-0",0.75,0.76,0.7500
+2027-01-01T10:06:22.616578+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S2,,"9-11, 2-3",,,
+2027-01-01T10:06:22.616578+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,1-1,,,
+2027-01-01T10:06:22.616578+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S1,,3-3,,,
+2027-01-01T10:06:22.616578+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 5-2",,,
+2027-01-01T10:06:22.616578+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 0-1",,,
+2027-01-01T10:06:22.616578+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 2-1",,,
+2027-01-01T10:06:22.616578+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 1-1",,,
+2027-01-01T10:06:22.616578+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,0-0,,,
+2027-01-01T10:06:22.616578+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 4-0",0.71,0.74,0.5100
+2027-01-01T10:06:53.300737+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 3-4",0.46,0.47,0.5000
+2027-01-01T10:06:53.300737+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 0-2",0.21,0.34,0.2100
+2027-01-01T10:06:53.300737+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 3-4",0.66,0.67,0.6600
+2027-01-01T10:06:53.300737+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 6-5",0.59,0.6,0.7400
+2027-01-01T10:06:53.300737+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 0-0",,,
+2027-01-01T10:06:53.300737+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S2,,"9-11, 2-6",,,
+2027-01-01T10:06:53.300737+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,2-3,,,
+2027-01-01T10:06:53.300737+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S1,,6-3,,,
+2027-01-01T10:06:53.300737+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 6-4",0.61,0.64,0.4800
+2027-01-01T10:06:53.300737+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 1-3",0.42,0.47,0.6100
+2027-01-01T10:06:53.300737+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 5-3",0.41,0.44,0.3600
+2027-01-01T10:06:53.300737+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 2-3",0.16,0.19,0.5600
+2027-01-01T10:06:53.300737+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,1-3,0.51,0.61,
+2027-01-01T10:06:53.300737+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 6-1",,,
+2027-01-01T10:07:28.794130+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 3-7",0.39,0.4,0.4100
+2027-01-01T10:07:28.794130+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 1-4",0.12,0.13,0.1400
+2027-01-01T10:07:28.794130+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 4-6",0.66,0.67,0.6600
+2027-01-01T10:07:28.794130+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 7-6",0.72,0.73,0.5900
+2027-01-01T10:07:28.794130+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 2-1",,,
+2027-01-01T10:07:28.794130+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S2,,"9-11, 4-10",,,
+2027-01-01T10:07:28.794130+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,3-6,,,
+2027-01-01T10:07:28.794130+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S1,,10-4,,,
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 9-4",0.65,0.69,0.4800
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 3-4",0.47,0.66,0.4700
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 7-5",0.37,0.41,0.4000
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 4-5",0.16,0.26,0.5600
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,5-3,,,
+2027-01-01T10:07:28.794130+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 7-2",0.72,0.79,0.5100
+2027-01-01T10:07:28.794130+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,0.27,0.28,0.2900
+2027-01-01T10:07:28.794130+00:00,setkameua-rehdmy-usdan-2027-01-01,aec-setkameua-rehdmy-usdan-2027-01-01,pre,2027-01-01T10:25:00Z,Rehotun Dmytro,Us Danylo,False,,,0-0,0.5,0.51,0.4700
+2027-01-01T10:07:28.794130+00:00,setkameua-senmyk-bolole-2027-01-01,aec-setkameua-senmyk-bolole-2027-01-01,pre,2027-01-01T10:25:00Z,Senyk Mykhailo,Bolnyh Oleksandr,False,,,0-0,0.3,0.32,0.3200
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,False,,,0-0,0.28,0.32,
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,False,,,0-0,0.58,0.67,0.6700
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336642,aec-ttelite-sr78336642,pre,2027-01-01T10:25:00Z,Adam Ruszkiewicz,Schaniel Krzysztof,,NS,,,0.46,0.54,0.5600
+2027-01-01T10:07:28.794130+00:00,ttelite-sr78336644,aec-ttelite-sr78336644,pre,2027-01-01T10:25:00Z,Piotr Strus,Maciej Sinicki,,NS,,,0.23,0.32,
+2027-01-01T10:07:28.794130+00:00,ttcup-sr78341852,aec-ttcup-sr78341852,pre,2027-01-01T10:25:00Z,Robert Jamrich,Jonas Kulveit,,NS,,,0.32,0.58,
+2027-01-01T10:07:52.519548+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 5-7",,,
+2027-01-01T10:07:52.519548+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 1-5",,,
+2027-01-01T10:07:52.519548+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 7-6",,,
+2027-01-01T10:07:52.519548+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S3,,"11-8, 7-11, 9-6",,,
+2027-01-01T10:07:52.519548+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 3-1",,,
+2027-01-01T10:07:52.519548+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S3,,"9-11, 4-11, 0-0",,,
+2027-01-01T10:07:52.519548+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,5-6,,,
+2027-01-01T10:07:52.519548+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S2,,"11-4, 0-0",,,
+2027-01-01T10:07:52.519548+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 11-4, 0-0",0.54,0.59,0.6900
+2027-01-01T10:07:52.519548+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 5-5",0.49,0.55,0.6100
+2027-01-01T10:07:52.519548+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 7-7",0.38,0.4,0.3800
+2027-01-01T10:07:52.519548+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 5-6",0.24,0.28,0.5600
+2027-01-01T10:07:52.519548+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,7-4,0.76,0.77,0.6800
+2027-01-01T10:07:52.519548+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 8-3",0.7,0.74,0.5100
+2027-01-01T10:08:30.744938+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S2,,"11-6, 6-10",0.37,0.39,0.3900
+2027-01-01T10:08:30.744938+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 3-6",0.11,0.22,0.1500
+2027-01-01T10:08:30.744938+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 8-9",0.66,0.67,0.6500
+2027-01-01T10:08:30.744938+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S4,,"11-8, 7-11, 11-6, 0-0",0.83,0.84,0.8400
+2027-01-01T10:08:30.744938+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 6-1",,,
+2027-01-01T10:08:30.744938+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S3,,"9-11, 4-11, 0-0",,,
+2027-01-01T10:08:30.744938+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,7-7,,,
+2027-01-01T10:08:30.744938+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S2,,"11-4, 0-0",,,
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 11-4, 0-2",0.53,0.58,0.6900
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 6-7",0.37,0.48,0.6100
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 8-7",0.26,0.34,0.3100
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 7-7",0.25,0.3,0.5600
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,10-4,,,
+2027-01-01T10:08:30.744938+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 8-5",,,
+2027-01-01T10:08:30.744938+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,0.27,0.28,0.2500
+2027-01-01T10:08:30.744938+00:00,setkameua-rehdmy-usdan-2027-01-01,aec-setkameua-rehdmy-usdan-2027-01-01,pre,2027-01-01T10:25:00Z,Rehotun Dmytro,Us Danylo,False,,,0-0,0.5,0.51,0.4700
+2027-01-01T10:08:30.744938+00:00,setkameua-senmyk-bolole-2027-01-01,aec-setkameua-senmyk-bolole-2027-01-01,pre,2027-01-01T10:25:00Z,Senyk Mykhailo,Bolnyh Oleksandr,False,,,0-0,0.3,0.32,0.3200
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,False,,,0-0,0.29,0.32,
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,False,,,0-0,,,
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336642,aec-ttelite-sr78336642,pre,2027-01-01T10:25:00Z,Adam Ruszkiewicz,Schaniel Krzysztof,,NS,,,,,
+2027-01-01T10:08:30.744938+00:00,ttelite-sr78336644,aec-ttelite-sr78336644,pre,2027-01-01T10:25:00Z,Piotr Strus,Maciej Sinicki,,NS,,,,,
+2027-01-01T10:08:30.744938+00:00,ttcup-sr78341852,aec-ttcup-sr78341852,pre,2027-01-01T10:25:00Z,Robert Jamrich,Jonas Kulveit,,NS,,,,,
+2027-01-01T10:09:02.030721+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S3,,"11-6, 6-11, 0-0",,,
+2027-01-01T10:09:02.030721+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 5-6",0.44,0.45,0.3200
+2027-01-01T10:09:02.030721+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S2,,"13-11, 10-10",0.66,0.67,0.6600
+2027-01-01T10:09:02.030721+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S4,,"11-8, 7-11, 11-6, 0-0",0.8,0.87,0.8300
+2027-01-01T10:09:02.030721+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 7-2",,,
+2027-01-01T10:09:02.030721+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S3,,"9-11, 4-11, 1-1",,,
+2027-01-01T10:09:02.030721+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,9-9,,,
+2027-01-01T10:09:02.030721+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S2,,"11-4, 1-1",0.79,0.8,0.7900
+2027-01-01T10:09:02.030721+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 11-4, 1-4",0.49,0.52,0.6400
+2027-01-01T10:09:02.030721+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 7-10",,,
+2027-01-01T10:09:02.030721+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 10-9",0.52,0.53,0.3100
+2027-01-01T10:09:02.030721+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 8-8",,,
+2027-01-01T10:09:02.030721+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,"11-5, 0-0",0.76,0.81,0.6800
+2027-01-01T10:09:02.030721+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 9-6",,,
+2027-01-01T10:09:37.433819+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S3,,"11-6, 6-11, 0-0",0.37,0.38,0.3700
+2027-01-01T10:09:37.433819+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 8-6",0.62,0.63,0.8600
+2027-01-01T10:09:37.433819+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S3,,"13-11, 10-12, 0-0",0.5,0.51,0.5000
+2027-01-01T10:09:37.433819+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S4,,"11-8, 7-11, 11-6, 0-2",0.78,0.8,0.8300
+2027-01-01T10:09:37.433819+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 7-4",,,
+2027-01-01T10:09:37.433819+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S3,,"9-11, 4-11, 4-2",,,
+2027-01-01T10:09:37.433819+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S1,,11-10,,,
+2027-01-01T10:09:37.433819+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S2,,"11-4, 3-3",,,
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 11-4, 2-6",0.36,0.4,0.6400
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 8-11, 0-0",0.25,0.3,0.3100
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 11-9, 1-1",0.56,0.59,0.5600
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 10-10",0.34,0.39,0.5600
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,"11-5, 2-0",0.75,0.84,0.6800
+2027-01-01T10:09:37.433819+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 10-8",0.73,0.77,0.4600
+2027-01-01T10:09:37.433819+00:00,setkameua-konvas-khamyk-2027-01-01,aec-setkameua-konvas-khamyk-2027-01-01,pre,2027-01-01T10:20:00Z,Kondratenko Vasyl,Khalenko Mykhailo,False,,,0-0,,,
+2027-01-01T10:09:37.433819+00:00,setkameua-rehdmy-usdan-2027-01-01,aec-setkameua-rehdmy-usdan-2027-01-01,pre,2027-01-01T10:25:00Z,Rehotun Dmytro,Us Danylo,False,,,0-0,,,
+2027-01-01T10:09:37.433819+00:00,setkameua-senmyk-bolole-2027-01-01,aec-setkameua-senmyk-bolole-2027-01-01,pre,2027-01-01T10:25:00Z,Senyk Mykhailo,Bolnyh Oleksandr,False,,,0-0,,,
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336638,aec-ttelite-sr78336638,pre,2027-01-01T10:20:00Z,Grzegorz Adamiak,Michal Murawski,False,,,0-0,,,
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336640,aec-ttelite-sr78336640,pre,2027-01-01T10:20:00Z,Stapor Rafal,Milosz Piecowski,False,,,0-0,0.58,0.66,0.6700
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336642,aec-ttelite-sr78336642,pre,2027-01-01T10:25:00Z,Adam Ruszkiewicz,Schaniel Krzysztof,,NS,,,0.46,0.54,0.5600
+2027-01-01T10:09:37.433819+00:00,ttelite-sr78336644,aec-ttelite-sr78336644,pre,2027-01-01T10:25:00Z,Piotr Strus,Maciej Sinicki,,NS,,,0.23,0.32,
+2027-01-01T10:09:37.433819+00:00,ttcup-sr78341852,aec-ttcup-sr78341852,pre,2027-01-01T10:25:00Z,Robert Jamrich,Jonas Kulveit,,NS,,,0.32,0.58,
+2027-01-01T10:10:02.677753+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S3,,"11-6, 6-11, 1-0",0.37,0.38,0.4000
+2027-01-01T10:10:02.677753+00:00,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,live,2027-01-01T09:50:00Z,Skhabitskiy Sergii,Leonenko Oleksandr,True,S5,,"5-11, 11-2, 9-11, 11-3, 9-7",0.86,0.87,0.8600
+2027-01-01T10:10:02.677753+00:00,setkameua-ziaole-sykole-2027-01-01,aec-setkameua-ziaole-sykole-2027-01-01,live,2027-01-01T10:00:00Z,Ziakun Oleksandr,Syksa Oleksandr,True,S3,,"13-11, 10-12, 0-0",0.5,0.51,0.5000
+2027-01-01T10:10:02.677753+00:00,setkameua-lobval-slavad-2027-01-01,aec-setkameua-lobval-slavad-2027-01-01,live,2027-01-01T09:55:00Z,Lobas Valentyn,Slabyshev Vadym,True,S4,,"11-8, 7-11, 11-6, 2-2",0.86,0.87,0.8200
+2027-01-01T10:10:02.677753+00:00,setkameua-shcyur-sydvik-2027-01-01,aec-setkameua-shcyur-sydvik-2027-01-01,live,2027-01-01T09:55:00Z,Shcherbak Yuriy,Sydorchuk Viktor,True,S3,,"8-11, 11-7, 8-4",,,
+2027-01-01T10:10:02.677753+00:00,setkameua-kusser-ponser-2027-01-01,aec-setkameua-kusser-ponser-2027-01-01,live,2027-01-01T10:00:00Z,Kushnirenko Serhii,Ponomarenko Serhii,True,S3,,"9-11, 4-11, 4-4",,,
+2027-01-01T10:10:02.677753+00:00,setkameua-voryar-nazavr-2027-01-01,aec-setkameua-voryar-nazavr-2027-01-01,live,2027-01-01T10:05:00Z,Vorsulyak Yaroslav,Nazrin Avraham,True,S2,,"12-10, 0-0",,,
+2027-01-01T10:10:02.677753+00:00,setkameua-efiiva-zhyole-2027-01-01,aec-setkameua-efiiva-zhyole-2027-01-01,live,2027-01-01T10:05:00Z,Efimenko Ivan,Zhyrnov Oleksandr,True,S2,,"11-4, 4-5",,,
+2027-01-01T10:10:02.677753+00:00,ttelite-sr78336628,aec-ttelite-sr78336628,live,2027-01-01T10:00:00Z,Grzegorz Felkel,Jakub Kuzmicz,True,LIVE,,"6-11, 11-4, 2-8",,,
+2027-01-01T10:10:02.677753+00:00,ttelite-sr78336630,aec-ttelite-sr78336630,live,2027-01-01T10:00:00Z,Karol Kufel,Konrad Staszczyk,True,LIVE,,"13-11, 8-11, 0-2",,,
+2027-01-01T10:10:02.677753+00:00,ttelite-sr78336632,aec-ttelite-sr78336632,live,2027-01-01T10:00:00Z,Mariusz Baron,Jerzy Pelka,True,LIVE,,"12-14, 11-9, 2-1",,,
+2027-01-01T10:10:02.677753+00:00,ttelite-sr78336634,aec-ttelite-sr78336634,live,2027-01-01T10:00:00Z,Miroslaw Piecowski,Dawid Pelczar,True,LIVE,,"8-11, 11-10",,,
+2027-01-01T10:10:02.677753+00:00,ttelite-sr78336636,aec-ttelite-sr78336636,live,2027-01-01T10:05:00Z,Jakub Pruszkowski,Rafal Skotniczny,True,LIVE,,"11-5, 2-2",0.63,0.78,0.6800
+2027-01-01T10:10:02.677753+00:00,ttcup-sr78341850,aec-ttcup-sr78341850,live,2027-01-01T09:55:00Z,Jakub Dvorak,Zdenek Zahradka,True,LIVE,,"11-6, 10-12, 11-8, 0-0",0.73,0.77,0.4600
+2027-01-01T10:10:38.088286+00:00,setkameua-kolval-kovyar-2027-01-01,aec-setkameua-kolval-kovyar-2027-01-01,live,2027-01-01T10:00:00Z,Kolesnykov Valerii,Kovshun Yaroslav,True,S3,,"11-6, 6-11, 1-3",0.24,0.25,0.2400

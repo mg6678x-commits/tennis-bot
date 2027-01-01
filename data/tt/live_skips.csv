@@ -62,3 +62,9 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-01T09:06:13.207399+00:00,match,setkameua-slavad-marmak-2027-01-01,aec-setkameua-slavad-marmak-2027-01-01,Marchuk Maksym,short,2,"13-15, 10-10",0.6767,0.5,0.52,,price recheck: no book
 2027-01-01T09:19:49.206012+00:00,match,setkameua-hubmak-ziaole-2027-01-01,aec-setkameua-hubmak-ziaole-2027-01-01,Hubenko Maksym,long,4,"11-7, 9-11, 12-10, 10-11",0.7023,0.62,0.64,0.62,live bets are off
 2027-01-01T09:28:08.160048+00:00,match,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,Dunas Volodymyr,short,1,7-6,0.6869,0.63,0.64,0.63,live bets are off
+2027-01-01T09:43:11.304568+00:00,match,setkameua-kobvit-rehdmy-2027-01-01,aec-setkameua-kobvit-rehdmy-2027-01-01,Kobets Vitalii,long,4,"12-10, 7-11, 11-3, 9-8",0.8706,0.78,0.8,0.78,live bets are off
+2027-01-01T09:45:59.008283+00:00,match,setkameua-senmyk-dunvol-2027-01-01,aec-setkameua-senmyk-dunvol-2027-01-01,Senyk Mykhailo,long,4,"12-14, 11-7, 12-10, 8-8",0.6296,0.63,0.58,,edge too small at the real price (-0.0c)
+2027-01-01T09:53:17.486846+00:00,match,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,Holoborodko Evhenii,short,4,"9-11, 11-3, 7-11, 10-9",0.6327,0.54,0.56,,price recheck: no book
+2027-01-01T09:55:32.551837+00:00,match,setkameua-pohole-krovit-2027-01-01,aec-setkameua-pohole-krovit-2027-01-01,Pohonov Oleksandr,long,4,"9-11, 11-6, 11-6, 10-9",0.892,0.89,0.85,,edge too small at the real price (0.2c)
+2027-01-01T09:57:41.169573+00:00,match,setkameua-ishvad-holevh-2027-01-01,aec-setkameua-ishvad-holevh-2027-01-01,Ishchuk Vadym,long,5,"9-11, 11-3, 7-11, 11-9, 8-6",0.7695,0.64,0.66,,paper only: set 5
+2027-01-01T10:09:24.891375+00:00,match,setkameua-skhser-leoole-2027-01-01,aec-setkameua-skhser-leoole-2027-01-01,Leonenko Oleksandr,short,5,"5-11, 11-2, 9-11, 11-3, 5-6",0.6692,0.26,0.28,,paper only: set 5
