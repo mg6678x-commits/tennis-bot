@@ -284,17 +284,21 @@ def btc(B):
         if r["event"] == "buy":
             sh, px = fnum(r["shares"]) or 0, fnum(r["price"])
             if sh > 0 and px:
-                open_[key] = dict(t=r["time_utc"], side=r["side"], px=px, stake=sh * px, rule=r["rule"], pl=0.0,
+                open_[key] = dict(t=r["time_utc"], side=r["side"], px=px, stake=sh * px, rule=r["rule"], pl=0.0, left=sh,
                                   how=None)
         elif r["event"] in ("sell", "settle") and key in open_:
             o = open_[key]
             o["pl"] += fnum(r["result"]) or 0
             if r["event"] == "sell":
-                o["how"] = "sold"
+                # a stop order can fill nothing or only part; the bet stays open until every share is gone
+                got = fnum(r["shares"]) or 0
+                o["left"] -= got
+                if got > 0:
+                    o["how"] = "sold"
             else:
                 o["how"] = o["how"] or ("won" if (fnum(r["price"]) or 0) >= 0.5 else "lost")
                 o["done"] = True
-            if r["event"] == "settle" or o["how"] == "sold":
+            if r["event"] == "settle" or o["left"] <= 0.001:
                 out.append(row("BTC 5-min", mode, o["t"], r["slug"], f"{o['side']} (rule {o['rule']})", o["px"],
                                o["stake"], o["how"], o["pl"]))
                 open_.pop(key)
