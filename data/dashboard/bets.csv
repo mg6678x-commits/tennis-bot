@@ -1793,7 +1793,14 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1792,BTC 5-min,paper,2027-01-01T10:26:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1025z,Down (rule A),0.89,-809,0.99,won,0.1145,0.1159
 1793,BTC 5-min,paper,2027-01-01T10:31:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1030z,Up (rule A),0.88,-733,0.99,won,0.1262,0.128
 1794,TT sets,paper,2027-01-01T10:31:09Z,2027-01-01,astatc-setkameua-senmyk-bolole-2027-01-01-sw2,Bolnyh Oleksandr,0.52,-108,1,won,0.8897,0.8897
-1795,TT sets,paper,2027-01-01T10:33:44Z,2027-01-01,astatc-setkameua-konvas-khamyk-2027-01-01-sw4,Khalenko Mykhailo,0.62,-163,1,won,0.5865,0.5865
-1796,Tennis edge,paper,2027-01-01T10:41:02Z,2027-01-01,itf-rahman1-wyk1-2027-01-01,Kasra Rahmani,0.57,-133,1,open,,
-1797,BTC 5-min,paper,2027-01-01T10:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1055z,Up (rule B),0.9,-900,0.98,open,,
-1798,Tennis edge,paper,2027-01-01T11:00:47Z,2027-01-01,itf-bosio1-ciocca1-2027-01-01,Gabriele Bosio,0.84,-525,1,open,,
+1795,TT sets,paper,2027-01-01T10:32:19Z,2027-01-01,astatc-setkameua-kiiser-horrom-2027-01-01-sw1,Horokh Roman,0.53,-113,1,won,0.8541,0.8541
+1796,TT sets,paper,2027-01-01T10:33:44Z,2027-01-01,astatc-setkameua-konvas-khamyk-2027-01-01-sw4,Khalenko Mykhailo,0.62,-163,1,won,0.5865,0.5865
+1797,TT sets,paper,2027-01-01T10:37:38Z,2027-01-01,astatc-setkameua-pohole-shcdmy-2027-01-01-sw1,Pohonov Oleksandr,0.63,-170,1,won,0.5616,0.5616
+1798,TT sets,paper,2027-01-01T10:39:27Z,2027-01-01,astatc-setkameua-hubmak-mirser-2027-01-01-sw3,Hubenko Maksym,0.59,-144,1,won,0.6664,0.6664
+1799,Tennis edge,paper,2027-01-01T10:41:02Z,2027-01-01,itf-rahman1-wyk1-2027-01-01,Kasra Rahmani,0.57,-133,1,open,,
+1800,BTC 5-min,paper,2027-01-01T10:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1055z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
+1801,Tennis edge,paper,2027-01-01T11:00:47Z,2027-01-01,itf-bosio1-ciocca1-2027-01-01,Gabriele Bosio,0.84,-525,1,open,,
+1802,BTC 5-min,paper,2027-01-01T11:01:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1100z,Up (rule A),0.86,-614,0.98,won,0.1501,0.1531
+1803,BTC 5-min,paper,2027-01-01T11:07:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1105z,Down (rule B),0.95,-1900,0.99,won,0.0486,0.0492
+1804,Tennis edge,paper,2027-01-01T11:25:32Z,2027-01-01,itf-nijboe1-pereir3-2027-01-01,Tiago Pereira,0.74,-285,1,open,,
+1805,Tennis edge,paper,2027-01-01T11:26:17Z,2027-01-01,itf-kopp1-gakhov1-2027-01-01,Sandro Kopp,0.74,-285,1,open,,
