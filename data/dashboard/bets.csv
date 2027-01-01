@@ -1762,4 +1762,21 @@ id,bot,mode,time_utc,day_et,market,pick,price,odds,stake,result,pl,pl_per_1
 1761,TT match,paper,2027-01-01T09:19:49Z,2027-01-01,setkameua-hubmak-ziaole-2027-01-01,Hubenko Maksym,0.62,-163,1,won,0.5865,0.5865
 1762,BTC 5-min,paper,2027-01-01T09:27:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0925z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
 1763,TT match,paper,2027-01-01T09:28:08Z,2027-01-01,setkameua-senmyk-dunvol-2027-01-01,Dunas Volodymyr,0.63,-170,1,won,0.5616,0.5616
-1764,BTC 5-min,paper,2027-01-01T09:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0955z,Down (rule B),0.92,-1150,0.98,open,,
+1764,TT sets,paper,2027-01-01T09:31:35Z,2027-01-01,astatc-setkameua-kobvit-rehdmy-2027-01-01-sw2,Kobets Vitalii,0.56,-127,1,lost,-1.0306,-1.0306
+1765,TT sets,paper,2027-01-01T09:32:58Z,2027-01-01,astatc-setkameua-senmyk-dunvol-2027-01-01-sw2,Senyk Mykhailo,0.62,-163,1,won,0.5865,0.5865
+1766,TT sets,paper,2027-01-01T09:33:57Z,2027-01-01,astatc-setkameua-ariser-kuzdmy-2027-01-01-sw1,Aristarkhov Serhii,0.81,-426,1,won,0.2214,0.2214
+1767,TT sets,paper,2027-01-01T09:34:08Z,2027-01-01,astatc-setkameua-kiiser-levmyh-2027-01-01-sw1,Kiilo Serhii,0.57,-133,1,lost,-1.0299,-1.0299
+1768,TT sets,paper,2027-01-01T09:35:30Z,2027-01-01,astatc-setkameua-ariser-kuzdmy-2027-01-01-sw2,Aristarkhov Serhii,0.52,-108,1,won,0.8897,0.8897
+1769,TT sets,paper,2027-01-01T09:37:13Z,2027-01-01,astatc-setkameua-ariser-kuzdmy-2027-01-01-sw2,Kuzmenko Dmytro,0.57,-133,1,lost,-1.0299,-1.0299
+1770,TT sets,paper,2027-01-01T09:38:45Z,2027-01-01,astatc-setkameua-ishvad-holevh-2027-01-01-sw1,Holoborodko Evhenii,0.51,-104,1,won,0.9267,0.9267
+1771,TT sets,paper,2027-01-01T09:39:31Z,2027-01-01,astatc-setkameua-kotand-lobars-2027-01-01-sw3,Kotiash Andrii,0.56,-127,1,lost,-1.0306,-1.0306
+1772,TT sets,paper,2027-01-01T09:42:14Z,2027-01-01,astatc-setkameua-kiiser-levmyh-2027-01-01-sw3,Kiilo Serhii,0.58,-138,1,won,0.6949,0.6949
+1773,TT sets,paper,2027-01-01T09:43:11Z,2027-01-01,astatc-setkameua-kobvit-rehdmy-2027-01-01-sw4,Kobets Vitalii,0.54,-117,1,lost,-1.032,-1.032
+1774,TT match,paper,2027-01-01T09:43:11Z,2027-01-01,setkameua-kobvit-rehdmy-2027-01-01,Kobets Vitalii,0.78,-355,1,won,0.2668,0.2668
+1775,TT sets,paper,2027-01-01T09:52:55Z,2027-01-01,astatc-setkameua-pohole-krovit-2027-01-01-sw4,Krokhmal Vitalii,0.76,-317,1,lost,-1.0167,-1.0167
+1776,BTC 5-min,paper,2027-01-01T09:57:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-0955z,Down (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1777,BTC 5-min,paper,2027-01-01T10:02:01Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1000z,Up (rule B),0.9,-900,0.98,won,0.1022,0.1042
+1778,BTC 5-min,paper,2027-01-01T10:07:01Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1005z,Up (rule B),0.92,-1150,0.98,won,0.0801,0.0814
+1779,BTC 5-min,paper,2027-01-01T10:12:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1010z,Down (rule B),0.9,-900,0.98,sold,-0.4508,-0.4595
+1780,BTC 5-min,paper,2027-01-01T10:21:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1020z,Down (rule A),0.88,-733,0.99,won,0.1262,0.128
+1781,BTC 5-min,paper,2027-01-01T10:26:00Z,2027-01-01,cpc-btc-updown-5m-2027-01-01-1025z,Down (rule A),0.89,-809,0.99,open,,
