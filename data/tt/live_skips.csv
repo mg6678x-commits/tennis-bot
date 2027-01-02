@@ -171,3 +171,7 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-02T04:51:05.413926+00:00,match,ttelite-sr78356246,aec-ttelite-sr78356246,Petr David,long,1,8-6,0.6855,0.67,0.64,,paper only: league ttelite
 2027-01-02T04:52:17.213962+00:00,match,ttelite-sr78356242,aec-ttelite-sr78356242,Wojciech Pytlas,short,4,"13-15, 11-9, 4-11, 9-10",0.9175,0.92,0.87,,paper only: league ttelite
 2027-01-02T05:07:09.135635+00:00,match,setkameua-sokyev-kimdmy-2027-01-02,aec-setkameua-sokyev-kimdmy-2027-01-02,Sokoltsov Yevhenii,long,1,2-3,0.6018,0.59,0.56,,edge too small at the real price (1.2c)
+2027-01-02T05:31:26.579633+00:00,match,setkameua-lobars-troand-2027-01-02,aec-setkameua-lobars-troand-2027-01-02,Lobanov Arsenii,long,1,1-1,0.7233,0.56,0.58,0.56,live bets are off
+2027-01-02T05:34:20.969693+00:00,match,setkameua-naiole-rubedu-2027-01-02,aec-setkameua-naiole-rubedu-2027-01-02,Rubtsov Eduard,short,2,"9-11, 9-9",0.8083,0.69,0.71,,price recheck: no book
+2027-01-02T05:39:28.061092+00:00,match,setkameua-necvad-shcden-2027-01-02,aec-setkameua-necvad-shcden-2027-01-02,Shcherbak Denys,short,1,9-9,0.6221,0.41,0.43,0.41,live bets are off
+2027-01-02T05:39:28.394470+00:00,match,ttelite-sr78356270,aec-ttelite-sr78356270,Pawel Polok,short,2,"20-22, 3-3",0.6836,0.6,0.62,,paper only: league ttelite
