@@ -191,3 +191,6 @@ time_utc,type,slug,market,player,side,set_no,score,fair,price,limit,recheck_pric
 2027-01-02T09:03:37.620325+00:00,match,setkameua-khyvol-danant-2027-01-02,aec-setkameua-khyvol-danant-2027-01-02,Khyzhnyak Volodymyr,long,1,7-6,0.674,0.7,0.63,,edge too small at the real price (-2.6c)
 2027-01-02T09:10:41.452632+00:00,match,setkameua-mykvol-kuzsta-2027-01-02,aec-setkameua-mykvol-kuzsta-2027-01-02,Mykhalchenko Volodymyr,long,5,"9-11, 10-12, 11-8, 11-8, 1-0",0.7551,0.59,0.61,,paper only: set 5
 2027-01-02T09:23:34.973802+00:00,match,setkamecz-hervit-hybtom-2027-01-02,aec-setkamecz-hervit-hybtom-2027-01-02,Hybl Tomas,short,3,"9-11, 11-8, 8-9",0.7271,0.68,0.68,,paper only: league setkamecz
+2027-01-02T10:25:33.279941+00:00,match,setkameua-rakser-necvad-2027-01-02,aec-setkameua-rakser-necvad-2027-01-02,Nechyporuk Vadym,short,4,"11-6, 5-11, 11-13, 2-1",0.7173,0.64,0.66,0.66,live bets are off
+2027-01-02T10:36:31.031099+00:00,match,ttelite-sr78356404,aec-ttelite-sr78356404,Jakub Kosowski,short,3,"9-11, 11-8, 3-5",0.6439,0.55,0.57,,paper only: league ttelite
+2027-01-02T10:42:36.439865+00:00,match,setkameua-levole-khyvol-2027-01-02,aec-setkameua-levole-khyvol-2027-01-02,Khyzhnyak Volodymyr,short,4,"13-11, 6-11, 4-11, 0-2",0.705,0.59,0.61,0.59,live bets are off
